@@ -436,3 +436,108 @@ Secuencia de cierre: `84f97ab13561cf8f77aa55da0a54ed379d142aa1` añadió esta tr
 - **CI de feature:** run `46173968948` terminó SUCCESS, pero su validación corresponde exclusivamente a Kuroshio. No acredita DOI de Llantas ni ejecuta `--check-doi`. La consulta de las últimas 100 Actions no encontró una ejecución reciente de `capcot-grok-dispatch`; los últimos runs coincidentes son del 1-nov. No se disparó ningún workflow ni se envió payload.
 
 - **Cierre de esta pasada:** no hubo cambio de slot ni de publicación que habilitara promoción. Se conserva el bloqueo ya documentado de Llantas: sin entrada plana, sin estado Grok individual y con conflicto de slot en main. No se duplicó ni se redispatchó.
+
+
+## Relectura incremental — 2026-11-28 15:29 CDMX
+
+### Snapshot y cambios desde el último corte
+
+- HEAD de feature auditado antes de las escrituras documentales: `6f25ed1c10742f1971202a76ca01c771f34360df`. HEAD de main al corte: `fa3c184d1d062d1af3afc7ee47a4c74aed07cc08`.
+- El árbol de feature contiene **96** `proyectos/<id>/storyboard.json`. Frente al commit de cierre anterior `22dbaea61d3bb870dbd5a3ff93a8ea67ccdb5499`, se añadieron dos storyboards: Llantas/albedo (28-nov) y Elefantes huérfanos (1-dic); se modificaron PAV1, Liquen y Rapaces. La comparación de las tres narraciones modificadas confirma texto concatenado idéntico: no se repitió su QA narrativo. Cambiaron estados de fuentes:
+  - PAV1: `VERIFICADO_URL` → `VERIFICADO_CROSSREF`; QA permanece PASS/90.
+  - Liquen: DOI pendiente → `VERIFICADO_CROSSREF`; QA permanece PASS/93.
+  - Rapaces: DOI pendiente → `VERIFICADO_CROSSREF`; QA permanece FAIL/82.
+- El avance de main desde el snapshot de las 14:02 consta de dos commits: `428cfda0dd529105b60bd103c86de8a7b6bfbb2f` modificó solo `data/endscreens_rotacion.json`; `fa3c184d1d062d1af3afc7ee47a4c74aed07cc08` modificó solo `tools/orquestador/reporte.md`. No cambiaron `data/horarios.json`, `data/publicaciones.json`, `data/rotacion.json`, proyectos ni colas de main en ese avance.
+
+### Paquetes y proyectos del 28-nov
+
+| Paquete | Creación observada | Fecha objetivo / slot | Estado y dispatch |
+|---|---|---|---|
+| `2026-11-28_llantas-hielo-albedo` en feature | Commit inicial `c21c7ce5e8c69d7546179a57b532df8b61383f33`, 2026-11-28 08:15:37Z (02:15:37 CDMX); última edición del storyboard `a864743fa733abb27175a2064095279e103e2320`, 10:56:02Z | 28-nov / 23:30; **falta `slot_cesta`** | Está solo en `proyectos/`, no en cola: **NOT_DISPATCHABLE**. |
+| `2026-11-28_magnetismo-p-wave-eusi` en main | Commit `2a71927ac73f1ba2244ee004ef1947b71d83a6b0`, 2026-11-28 16:37:51Z (10:37:51 CDMX) | Prefijo de ID 28-nov; `programacion.json` fija 17:15 CDMX, YouTube/TikTok, privacidad `private`; falta `fecha_objetivo` y `slot_cesta` explícitos en el storyboard | Está en `cola/entrada/2026-11-28_magnetismo-p-wave-eusi/storyboard.json`, carpeta anidada: **NOT_DISPATCHABLE**. Ya tiene programación privada: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. |
+| `2026-11-23_animal-tama` en main | Metadata creada en commit `a0cfd2c7875a12f0c9b4fe1dc2c122156e9f5cd3`, 23-nov 15:01:53Z (09:01:53 CDMX) | Reserva documental `hueco=2026-11-28 23:30`; `publishAt_utc=null`, sin `programacion.json` ni video ID | Tiene `render.log`, `render_en.log`, `qa_es.json` y `qa_en.json`: procesamiento/QA audiovisual preexistente, no publicación confirmada. Colisiona con Llantas a 23:30. |
+
+**Llantas/albedo — lectura estática del JSON vigente:**
+
+- El JSON actual tiene **225 palabras** (no 229 como se anotó en el corte anterior), 7 escenas, 78 s de escenas + cortinilla de 6 s = 84 s; gancho de 5 palabras.
+- `narrative_qa` sigue exactamente **PASS/90**, siete checks true, `review_basis=lectura_en_frio_solo_narracion`, `critical_flags=[]`. No se repitió la lectura narrativa.
+- SRC-001 `10.1038/s41558-026-02800-z` = `VERIFICADO_CROSSREF`; SRC-002 `10.5281/zenodo.23299235` = `VERIFICADO_RESOLVEDOR`.
+- Voz `es-MX-JorgeNeural`, rate +7%, pitch -2 Hz; source_ids presentes; prompt_base de `stencil_banksy` coincide en las siete escenas; hay capa mapa y capa dato; ambiente y SFX presentes en todas las escenas.
+- No hay `asset_filename`, `asset_type`, rutas de assets ni nombre de exportación; `approved_assets=[]`; `export.render_status=NOT_GENERATED`.
+- No se ejecutó `scripts/validar_storyboard.py` sobre Llantas ni `--check-doi` para este proyecto en CI. La validación estructural no está acreditada por el run Kuroshio. La falta de `slot_cesta` y el conflicto 23:30 con Tama impiden promoción aunque el QA narrativo sea PASS.
+- `main/proyectos/2026-11-23_animal-tama/qa_es.json` mide 85.11 s y `qa_en.json` 89.57 s; ambas duraciones están dentro de 75–90 s, aunque sus checks locales usan el rango amplio 60–120. Los dos QA contienen sus checks audiovisuales en true. Los MP4 referidos en metadata están fuera del árbol GitHub: `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. No hay evidencia de publicación: `publishAt_utc=null`, sin ID de YouTube.
+
+**Magnetismo p-wave — paquete anidado de main:**
+
+- `storyboard.json`: 6 escenas, 102 palabras, 67 s de escenas + 6 s de cortinilla = 73 s; sin `narrative_contract` ni `narrative_qa`.
+- Introduce `asset_filename` en las seis escenas y `export.filename=capsula.mp4`; los archivos referidos no aparecen en el árbol. No es apto como storyboard de preproducción.
+- `programacion.json`: `publish_at=2026-11-28T23:15:00Z` (=17:15 CDMX), `estado=programado_paquete`, privacidad `private`. El estado individual Grok devuelve 404: `RECEPCION_GROK_NO_CONFIRMADA`.
+- No colisiona con el slot fijo 23:30 de Llantas, pero sí ocupa la ventana de tarde. No se reenvía ni se modifica.
+
+### Cola, dispatch y recepción
+
+- Feature: **cero entradas de cola del 28-nov**; el único paquete histórico de entrada sigue siendo el robot orbital del 9-nov, bajo `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json` (ruta anidada).
+- Main: una entrada del 28-nov, Magnetismo, bajo `cola/entrada/2026-11-28_magnetismo-p-wave-eusi/storyboard.json` (ruta anidada). No hay JSON plano de primer nivel del 28-nov.
+- `.github/workflows/capcot-grok-dispatch.yml` existe en feature/PR #3, no en main (main devuelve 404). El workflow de feature escucha `cola/entrada/*.json` y su selector manual busca a profundidad máxima 1. Ambas carpetas anidadas son **NOT_DISPATCHABLE** por ruta. El procesador `scripts/procesar_cola.py` sí escanea JSON planos y `*/storyboard.json`, pero por defecto filtra la fecha CDMX actual; `--fecha` permite solicitar una fecha histórica manualmente. No hay protección absoluta frente a una invocación histórica explícita.
+- `scripts/registro_editorial.py` sí recorre recursivamente `proyectos/`, `cola/`, `salidas/` y `handoffs/grok_inbox/`; mantiene separados los markers de handoff y los acuses de estado.
+- Estados consultados: `cola/estado/2026-11-28_llantas-hielo-albedo.json` en feature, `cola/estado/2026-11-28_magnetismo-p-wave-eusi.json` en main y `cola/estado/2026-11-18_dato-catorce-campos-hidrotermales.json` en feature devuelven 404. Para los doce IDs canónicos, los doce estados individuales también devuelven 404. Estado literal: `RECEPCION_GROK_NO_CONFIRMADA`.
+- `handoffs/grok_inbox/` conserva solo el marker del robot orbital del 9-nov, `status=pending`; no hay marker del 28-nov. Ese marker no demuestra lectura por Grok.
+- Última ejecución observada del dispatcher: run #147 `41306776689`, 2026-11-01 12:29:58Z, failure. El job falla en “Verificar configuración del receptor”; log literal: `Falta configurar GROK_WEBHOOK_URL.` El paso de entrega/acuses quedó skipped. No hay ejecución posterior del dispatcher entre las últimas 100 Actions consultadas. El chequeo de `GROK_WEBHOOK_TOKEN` no llegó a ejecutarse; no se consultaron ni registraron valores de secretos.
+
+### Revalidación del lote canónico 5–7 nov
+
+Los doce storyboards no cambiaron desde el último corte; se conservaron sus narrative_qa existentes sin repetir la lectura concatenada. Los doce project_id, fecha_objetivo, slot_local y slot_cesta coinciden con `data/horario_semana_2026-11-01_07.json`:
+
+- Venus 5-nov 07:00 kids — PASS/88.
+- Palomitas 5-nov 13:30 comida_familia — FAIL/82.
+- Árboles 5-nov 17:00 intermedio_1 — FAIL/78.
+- Rayo globular 5-nov 17:45 intermedio_2 — FAIL/81.
+- Ballena 6-nov 07:00 kids — FAIL/80.
+- Aguacate 6-nov 13:30 comida_familia — FAIL/79.
+- Ranas 6-nov 17:00 intermedio_1 — FAIL/83.
+- Arena cantante 6-nov 17:45 intermedio_2 — PASS/94.
+- Huesos bebé 7-nov 07:00 kids — FAIL/82.
+- Hielo caliente 7-nov 13:30 comida_familia — FAIL/81.
+- Pulpo sueños 7-nov 17:00 intermedio_1 — FAIL/72.
+- Nubes pesan 7-nov 17:45 intermedio_2 — FAIL/78.
+
+**Corrección del informe anterior:** Rayo globular y Arena cantante no tienen discrepancia de slot. El campo activo `hora` del horario es 17:45; `hora_original=19:00` conserva la hora histórica retirada. Nubes pesan también es 17:45. No se altera el JSON de horario.
+
+- Total: 85 escenas; faltan 510 campos narrativos (seis por escena: `dramatic_beat`, `scene_function`, `causal_bridge_from_previous`, `question_state`, `reason_to_continue`, `new_information`); 75 escenas tienen SFX vacío.
+- Ambiente está presente en 85/85 escenas y los prompts coinciden con el prompt_base en 85/85. Once proyectos tienen capa mapa y capa dato; Árboles no tiene ninguna y su narración mide 169 palabras (mínimo 170).
+- Los doce tienen `approved_assets=[]`, `render_status=NOT_GENERATED` y no introducen rutas de assets. Todos tienen cortinilla de 6 s y duración total declarada de 84 s; los ganchos tienen máximo 5 palabras.
+- El storyboard canónico de Árboles sigue tratando redes micorrícicas comunes y Karst et al. 2023; no hay desajuste temático. La variante `2026-11-05_inter-arboles-mito-respiran` en bloqueados es otro artefacto, no el storyboard canónico.
+- Pulpo sueños mantiene el flag de fuente primaria discordante: `Octopus laqueus` frente a `Octopus insularis`.
+- Copias bloqueadas con ID exacto: Rayo, Aguacate, Ranas, Arena, Huesos y Nubes. La copia `2026-11-05_comida-palomitas-explotan` es variante de nombre distinto; no se presume idéntica al canónico. No hay entradas de cola para los doce.
+- Los snapshots de 8–11 nov registran procesamiento/publicación posterior para cuatro IDs: Palomitas (YT `zTP5akrGA9M`, TT/FB publicados); Ranas (YT `UBFuKBU3cx0`, TT publicado, FB programado); Aguacate (YT `nSS_q2tj2P0`, TT publicado, FB programado); Ballena (YT `wbFrlM2e_YE`, TT publicado, FB programado). Se clasifican `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no se borran ni cancelan IDs. No hay `salidas/<project_id>/` exacto para los doce en el árbol actual.
+
+### Backlog y estado documental
+
+- `2026-11-18_dato-catorce-campos-hidrotermales` ya no está pendiente de QA: el JSON vigente contiene **FAIL/68**, siete checks con cuatro false y cuatro critical_flags. `ESTADO_EJECUCION.md` conserva correctamente `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`; no se ejecutó validador estructural y su estado Grok devuelve 404.
+- `2026-12-01_elefantes-huerfanos-integracion-social` fue añadido el 28-nov 10:56:08Z (04:56:08 CDMX) y actualizado con QA el 12:15:20Z (06:15:20 CDMX). El JSON conserva **FAIL/0**, flag `REVISION_INDEPENDIENTE_AUSENTE`; 8 escenas, 189 palabras, 78 s + 6 s = 84 s; slot 1-dic 07:00, sin `slot_cesta`. No se promovió.
+- PAV1, Liquen y Rapaces conservan sus scores/statuses narrativos; las narraciones no cambiaron. Sus fuentes ahora muestran Crossref verificado. Los bloqueos de slot/QA que permanecen no se consideran resueltos por el cambio de fuente.
+- Inventario de feature: 96 storyboards. No se repitieron QA PASS vigentes de narraciones sin cambios.
+
+### Datos, plantillas y catálogo
+
+- Fuente horaria actual en main: `data/horarios.json` actualizado 23-nov; ventanas 06:30–07:30 y 16:30–18:00; slot fijo 23:30 dato; 19:00 y 20–23 h se evitan. `feature/data/horarios.json` sigue en corte 9-nov.
+- Los registros de feature están más atrasados: `temas_del_dia.json` hasta 28-oct, `rotacion.json` hasta 31-oct, `estilos_usados.json` hasta 28-oct, `publicaciones.json` hasta 31-oct. En main: temas hasta 28-oct, rotación hasta 21-nov, estilos hasta 21-nov y publicaciones (62 registros) hasta 24-nov; no hay publicación del 28-nov en ese ledger. `main/data/cola.json` está vacío pese a la carpeta anidada de Magnetismo. El snapshot de miniaturas del 21-nov registra una colisión histórica de 28-nov 17:00 (`gN6svdqe62Q` y `fcSNbU809ao`); no es lectura actual de Studio.
+- El catálogo `scripts/estilos.json` contiene `stencil_banksy`; el prompt_base del storyboard de Llantas coincide literalmente con el catálogo. La rotación reciente no puede certificarse con `estilos_usados.json` por su antigüedad.
+- `templates/storyboard_vertical.template.json` contiene el contrato 9:16/84 s, narrative_contract, campos dramáticos, mapa/dato y voz vigentes. `templates/storyboard.template.json` sigue siendo una plantilla heredada incompatible: 16:9, 120 s, `asset_filename`, `asset_type`, rutas de audio y `export.filename`, sin narrative_contract. `templates/grok_status.template.json` define el acuse individual `RECIBIDO_POR_GROK`.
+- `investigacion/generadores_video/catalogo_actual.json` se generó el 31-oct y clasifica candidatos, no integraciones ni certificaciones. No se detectó evidencia de cambios oficiales nuevos de APIs que justificara una revisión externa en este corte.
+
+### Pull requests y Actions
+
+- PR #3 sigue OPEN/DRAFT, base main, head feature; su diff contiene **729 archivos**, incluidos 13 `data/*.json`, además de scripts, contratos y el workflow Grok. No está integrado; main no contiene el workflow de dispatch.
+- PR #15 sigue OPEN contra feature; dos archivos. Su propuesta de `check_doi()` acepta HTTP 200 sin comprobar que `message.DOI` coincida con el solicitado, a diferencia del validador activo. No se fusionó.
+- PR #14 sigue OPEN contra main; introduce `asset_filename` en ocho escenas y conserva QA histórico FAIL/82. PR #13 es un informe de auditoría, no un QA narrativo independiente. PR #4, #6 y #7–#9 siguen abiertos; #7–#9 son actualizaciones de dependencias de Actions, no cambios de selección editorial. No hubo merge.
+- Kuroshio: run #26 `46173968948`, job `141068385310`, commit `aee512b2fe920c556569ad1610a331414f3f1a0b`, SUCCESS. Comando exacto: `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json`; salida `OK`; comprobación adicional `Expediente textual íntegro; medios no generados; publicación no autorizada.` No incluyó `--check-doi` ni ejecutó la suite de pruebas. Los blobs de storyboard, validador y workflow son idénticos entre el commit del run y HEAD de feature. Se actualizó `ESTADO_EJECUCION.md` para registrar run #26; su estado de promoción no cambia.
+- Semgrep main: run #385 `46184971903`, commit `428cfda0dd529105b60bd103c86de8a7b6bfbb2f`, FAILURE. Log: `Findings: 37 (37 blocking)`; `Ran 361 rules on 1310 files: 37 findings.`; `##[error]Process completed with exit code 1.` Upload SARIF quedó skipped.
+- CodeQL de PR #3 run `46185084571` terminó SUCCESS; no sustituye validador estructural, DOI ni QA narrativo.
+- No hay ejecución reciente del dispatcher después del 1-nov. No se disparó workflow ni se enviaron payloads.
+
+### Escrituras de esta pasada
+
+- Actualizado y releído `proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/ESTADO_EJECUCION.md` con run #26; commit final del estado: `589b00a1446cf148e117d9e2481a2e3603e3f088`. El JSON fuente marca `VERIFICADO_FUENTE_PRIMARIA`; esto no equivale a Crossref/resolvedor y el run no ejecutó `--check-doi`.
+- Este control se actualiza para corregir el conteo de Llantas (225, no 229) y las falsas discrepancias de horario de Rayo/Arena/Nubes (los slots activos son 17:45).
+- No se modificaron `data/*.json`, storyboards, narraciones, claims, cola, bloqueados, estados Grok, workflow, secretos, permisos ni main. No se promovió, redispatchó, produjo ni publicó ningún paquete; no se generaron medios ni se consumieron créditos.
