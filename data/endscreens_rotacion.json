@@ -1,8 +1,8 @@
 {
   "fecha": "2026-11-14",
   "tipo": "endscreens_rotacion",
-  "actualizado_cdmx": "2026-11-28T10:40",
-  "motivo": "28-nov 10:40: orca okcitPbGfHY (3164 en ~42 h, antes Ninguno) -> ola azul HKpani8TTeY (2); monos aulladores q1DsTsF93Ps (209 en ~2.5 h, antes Ninguno) -> platano -1DRh_qj7Bg (2). Video relacionado en Studio, verificado. Sin suscripcion.",
+  "actualizado_cdmx": "2026-11-28 17:40",
+  "motivo": "Schrodinger r1SDhdHbsNY (64, +28/h, antes Ninguno) -> Einstein lSFsYFSpbXg (6). Aplicado y verificado en Studio.",
   "vistas_ref": {
     "phVfyHp3CnY": 94,
     "m4RqQRaz55k": 48,
@@ -174,7 +174,8 @@
     "9RBB5dFsWyA": "RBUcAeptGAU",
     "X7caJzr99to": "cGb7Z0ZEz8w",
     "okcitPbGfHY": "HKpani8TTeY",
-    "q1DsTsF93Ps": "-1DRh_qj7Bg"
+    "q1DsTsF93Ps": "-1DRh_qj7Bg",
+    "r1SDhdHbsNY": "lSFsYFSpbXg"
   },
   "pendiente_studio": false,
   "nota": "Aplicado en YouTube Studio Editor > Pantalla final (video específico). Búsqueda: pegar youtube.com/watch?v=ID en 'Buscar vídeos de otros canales' (tus vídeos no lista Shorts). Sin suscripción ni tarjetas. Actualización 26-oct 19:49: la lista «Elegir un vídeo específico» ya muestra los Shorts.",
@@ -249,7 +250,7 @@
   ],
   "nota_excluidos": "Ave-dino / velociraptor: no mandar tráfico de pantallas finales (riesgo de parecer fusil). Preferir hongos y otros nuevos flojos.",
   "nota_studio": "Hongos destino confirmado en timeline. Origen hongos: Studio mostró título «¿Aves que temen a mujeres?» al pegar watch?v=O7TdKvuBjyg (mismo ID O7Td).",
-  "ultima_revision_cdmx": "2026-11-23T16:30",
+  "ultima_revision_cdmx": "2026-11-28 17:40",
   "comentarios_ref_2026-11-01T21:52": {
     "oGFKLUgBdhA": 2,
     "xBqdEn1Dumg": 2,
