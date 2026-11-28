@@ -227,7 +227,7 @@ No se modifican narración, claims, `data/*.json`, estado Grok ni decisión edit
 - Comprobación adicional literal: `Expediente textual íntegro; medios no generados; publicación no autorizada.`
 - El comando **no** incluyó `--check-doi` y el workflow no ejecutó `tests/test_validar_storyboard_textual.py`; por tanto, este run acredita la validación estructural/textual del storyboard, no la consulta Crossref ni la ejecución de la suite de regresión DOI.
 - Comparación de blobs entre el commit ejecutado y el HEAD actual de feature `6f25ed1c10742f1971202a76ca01c771f34360df`: storyboard `2046152ade90fffaf9527d180e13cc5f6009fb60`, `scripts/validar_storyboard.py` `f14ce4d8e7b9fa9afe8d8fa479f60dfda0776e15` y workflow `e8151c8eb1ee5a0893f3f800f4c625887427ecde`; los tres son idénticos. La validación estructural del run aplica al contenido actual de Kuroshio.
-- El DOI de la fuente primaria conserva el estado del storyboard actual: `10.1038/s41561-026-02139-2` = `PENDIENTE_RESOLVEDOR`; no se declara verificación Crossref.
+- El storyboard actual marca `10.1038/s41561-026-02139-2` como `VERIFICADO_FUENTE_PRIMARIA`. Ese estado acredita la página primaria, pero no equivale a `VERIFICADO_CROSSREF` ni a `VERIFICADO_RESOLVEDOR`; como el run no usó `--check-doi`, la resolución DOI automatizada sigue sin acreditarse.
 - `cola/estado/2026-11-18_dato-kuroshio-puente-atmosferico.json` sigue ausente: `RECEPCION_GROK_NO_CONFIRMADA`.
 - Estado sin cambio: `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. No copiar a cola ni emitir handoff mientras el DOI siga pendiente.
 
