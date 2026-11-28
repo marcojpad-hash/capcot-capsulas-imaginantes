@@ -541,3 +541,11 @@ Los doce storyboards no cambiaron desde el último corte; se conservaron sus nar
 - Actualizado y releído `proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/ESTADO_EJECUCION.md` con run #26; commit final del estado: `589b00a1446cf148e117d9e2481a2e3603e3f088`. El JSON fuente marca `VERIFICADO_FUENTE_PRIMARIA`; esto no equivale a Crossref/resolvedor y el run no ejecutó `--check-doi`.
 - Este control se actualiza para corregir el conteo de Llantas (225, no 229) y las falsas discrepancias de horario de Rayo/Arena/Nubes (los slots activos son 17:45).
 - No se modificaron `data/*.json`, storyboards, narraciones, claims, cola, bloqueados, estados Grok, workflow, secretos, permisos ni main. No se promovió, redispatchó, produjo ni publicó ningún paquete; no se generaron medios ni se consumieron créditos.
+
+
+### Aclaraciones de validación estática
+
+- En el storyboard canónico de Árboles, los `source_ids` están presentes y `narrative_contract` existe; sus dos fuentes DOI figuran como `VERIFICADO`, valor que no pertenece al conjunto canónico de estados `PENDIENTE` / `VERIFICADO_CROSSREF` / `VERIFICADO_RESOLVEDOR`. No se presume por ello verificación Crossref.
+- El JSON vigente de `2026-11-18_dato-catorce-campos-hidrotermales` confirma FAIL/68: checks false en pregunta central, progresión, transiciones, giro y payoff; flags `PREGUNTA_CENTRAL_NO_RECONSTRUIBLE`, `SECUENCIA_DE_HALLAZGOS_SIN_PROGRESION_CAUSAL`, `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`, `CIERRE_RESUMEN_SIN_PAYOFF`. El estado anterior “pendiente” queda supersedido por el JSON actual.
+- En Elefantes huérfanos, el JSON conserva FAIL/0 y `REVISION_INDEPENDIENTE_AUSENTE`; `reviewer_role=auditor_capcot_independiente` contradice la nota que dice que no se acreditó revisor independiente. No se cambió ese campo ni el QA; prevalece FAIL/0 y no se promueve.
+- No hubo runtime local del repositorio. Las comprobaciones de Llantas y del lote 5–7 nov fueron estáticas; el run CI #26 solo validó Kuroshio y no se usa como sustituto para otros storyboards.
