@@ -1,8 +1,10 @@
-# Serie «Parapsicología» — ampliación con 5 temas en 10 cápsulas gemelas (PROPUESTA, sin render ni programación)
+# Serie «Parapsicología» — SEGUNDA TANDA: 11 temas en 22 cápsulas gemelas, noches del 7 al 24-dic-2026 (PROPUESTA, sin render ni programación)
 
-Pedido de Mj (t623u, 28-nov-2026, dictado por voz): meter estigmas, vudú, combustión (dijo «convulsión» espontánea; se asume **combustión humana espontánea**, confirmar), viaje astral y bilocación; redistribuir y extender la serie si hace falta. Formato «gemelas»: por cada tema, primero la cápsula del dato/caso y después la de la investigación científica.
+Pedido de Mj (t623u y t625u, 28-nov-2026, dictados por voz). Formato «gemelas» como la serie ya programada: **dato a las 00:30 y su gemela de ciencia a las 01:30 CDMX, la misma noche**, noche tras noche o cada 2 noches, después del último 00:30/01:30 ocupado. Se deja la propuesta anterior de las 12:00.
 
-Estado: nada está renderizado, subido ni programado. Hashtags: PROPUESTA — verifica Pecas. Todas las referencias y ganchos se verificaron el 28-nov-2026 (ver «Verificación»).
+Temas (11 pares): los 5 de antes (estigmas, vudú, combustión humana espontánea, bilocación, viaje astral) + 6 añadidos: exorcismo, extravisión/visión extraocular (Grinberg), pareidolia, privación sensorial/ganzfeld, accidente de los Andes de 1972 y faquires.
+
+Estado: nada está renderizado, subido ni programado. Hashtags: PROPUESTA — verifica Pecas. Referencias y ganchos verificados el 28-nov-2026. (La carpeta se renombró de `serie_parapsicologia_ampliacion` a `serie_parapsicologia_tanda2`; las cápsulas se renumeraron por orden de salida.)
 
 ## 1. Criterios y parámetros encontrados (y de dónde salen)
 
@@ -13,68 +15,84 @@ Estado: nada está renderizado, subido ni programado. Hashtags: PROPUESTA — ve
   - Por eso **mi propuesta usa el mismo molde**: dato con deslinde → gemela que explica con estudios publicados → pregunta final.
 - **Reglas generales CAPCOT aplicables** (memoria del bot, 15-nov a 26-nov-2026): gancho de actualidad revisado en trends antes de elegir tema (23-nov); explicar cada término técnico en una frase; no abrir siempre con «¿Sabías qué?»; subtítulos TikTok/FB: dato + 4–5 hashtags de tema, sin #Shorts ni mención a YouTube; regla de «ningún día sin reel»; lote semanal; ventanas de `data/horarios.json`.
 - **Reglas del pedido** (agente principal): 85–90 s, voz es-MX-JorgeNeural +7 %, guion ≈200 palabras como referencia, cierre ≤6 s, títulos pregunta / «NO» / nombre conocido, 3–5 hashtags de tema + #sabiasque + #Shorts, imágenes PD/CC, sin inventar, respeto al vudú.
-- **Trends (28-nov-2026, México):** nada de lo trending (clima, fútbol, Messi, «epicentro») se relaciona con el tema; por eso los ganchos son noticias o fechas verificables, no tendencias de búsqueda. Lo más cercano a tendencia en MX: la nota de Excélsior del 25-nov sobre los gritos en el santuario de San Pío (cápsula 01).
+- **Trends (28-nov-2026, México):** nada de lo trending (clima, fútbol, Messi, «epicentro») se relaciona con el tema; por eso los ganchos son noticias o fechas verificables, no tendencias de búsqueda. Lo más cercano a tendencia en MX: la nota de Excélsior del 25-nov sobre los gritos en el santuario de San Pío (cápsulas 01 y 05).
 
-## 2. Calendario real revisado
 
-YouTube Data API (solo lectura, canal UCU2ZI-6pBJEr9aSFsF6bxLw, 235 vídeos revisados; programados hasta 13-dic) y `planes/2026-11-29_semana.md`. Ocupados del 3 al 16 de dic (hora CDMX):
+## 2. Hueco real en YouTube (API de solo lectura, 28-nov-2026)
 
-- **00:30** todos los días del 29-nov al 6-dic (serie paranormal/Sherlock); **07:00** todos los días hasta el 13-dic (serie «Ceguera y saber»; el 7-dic hay **dos** a las 07:00: Hachiko 9qQ-PVy6zlc y «Las que cortan…» WzR4Yu8qOgA); 13-dic: 07, 09, 11, 17 y 19 h; 14 a 17-dic: nada programado (las 4 últimas de la serie ceguera se programaron el 13-dic).
-- **15:00** del 29-nov al 3-dic (dato del día); **12:00** y **18:00**: serie cuántica y serie Harris hasta el 2-dic; **libres desde el 3-dic**.
-- 7-dic 13:30 (cuervo) y 7-dic 17:00 (lobos y cuervos, XXtz7Vg7ZHw).
+Último 00:30 ocupado: **dom 6-dic-2026** (FBI/Quantico, f_PXQNOlFMo). 01:30 ocupado solo el 29 y el 30-nov. No hay nada programado a las 00:30 ni a las 01:30 desde el **lun 7-dic** (se revisó hasta el 13-dic en YouTube y `planes/2026-11-29_semana.md`/`data/horarios.json`: no hay otros usos de esas franjas). Primera noche libre: **lun 7-dic**. No se mueve nada de lo ya programado.
 
-## 3. Calendario propuesto (todas a las 12:00 CDMX, hueco libre que dejan las series cuántica y Harris)
+## 3. Calendario noche por noche (00:30 dato · 01:30 ciencia, CDMX)
 
-| Día | # | Tema | Título | Gancho |
-|---|---|---|---|---|
-| jueves 3-dic-2026 · 12:00 | 01 | Estigmas · dato | ¿Qué pasó con las llagas del Padre Pío? | MODERADO-FUERTE |
-| viernes 4-dic-2026 · 12:00 | 02 | Vudú · dato | NO: el vudú no es magia negra | FUERTE |
-| sábado 5-dic-2026 · 12:00 | 03 | Estigmas · ciencia | ¿Pueden los médicos explicar los estigmas? | MODERADO |
-| domingo 6-dic-2026 · 12:00 | 04 | Vudú · ciencia | ¿Puede una maldición matar de verdad? | DÉBIL |
-| martes 8-dic-2026 · 12:00 | 05 | Combustión humana espontánea · dato | ¿Se incendió sola Mary Reeser? | MODERADO |
-| jueves 10-dic-2026 · 12:00 | 06 | Combustión humana espontánea · ciencia | NO: el cuerpo no se prende solo | MODERADO |
-| viernes 11-dic-2026 · 12:00 | 07 | Bilocación · dato | ¿Visitó Texas una monja sin salir de Ágreda? | DÉBIL |
-| sábado 12-dic-2026 · 12:00 | 08 | Bilocación · ciencia | ¿Puede tu cerebro poner tu cuerpo en dos lugares? | DÉBIL-MODERADO |
-| lunes 14-dic-2026 · 12:00 | 09 | Viaje astral · dato | ¿Estudió el Ejército de EE. UU. el viaje astral? | DÉBIL-MODERADO |
-| miércoles 16-dic-2026 · 12:00 | 10 | Viaje astral · ciencia | ¿Qué hace tu cerebro cuando sales de tu cuerpo? | FUERTE |
+| Noche | Hora | N.º | Tema · tipo | Título | Gancho | Palabras |
+|---|---|---|---|---|---|---|
+| lunes 7-dic-2026 | 00:30 | 01 | Exorcismo · dato | El caso real detrás de «El exorcismo de Emily Rose» | FUERTE | 194 |
+|  | 01:30 | 02 | Exorcismo · ciencia | ¿Qué dice la psiquiatría de las posesiones? | FUERTE | 191 |
+| martes 8-dic-2026 | 00:30 | 03 | Visión extraocular (Grinberg) · dato | El científico mexicano que enseñó a «ver» sin ojos | FUERTE | 182 |
+|  | 01:30 | 04 | Visión extraocular (Grinberg) · ciencia | ¿Qué encontró la UNAM sobre la visión sin ojos? | FUERTE | 199 |
+| jueves 10-dic-2026 | 00:30 | 05 | Estigmas · dato | ¿Qué pasó con las llagas del Padre Pío? | MODERADO-FUERTE | 183 |
+|  | 01:30 | 06 | Estigmas · ciencia | ¿Pueden los médicos explicar los estigmas? | MODERADO | 182 |
+| sábado 12-dic-2026 | 00:30 | 07 | Vudú · dato | NO: el vudú no es magia negra | FUERTE | 198 |
+|  | 01:30 | 08 | Vudú · ciencia | ¿Puede una maldición matar de verdad? | DÉBIL | 212 |
+| lunes 14-dic-2026 | 00:30 | 09 | Combustión humana espontánea · dato | ¿Se incendió sola Mary Reeser? | MODERADO | 189 |
+|  | 01:30 | 10 | Combustión humana espontánea · ciencia | NO: el cuerpo no se prende solo | MODERADO | 207 |
+| miércoles 16-dic-2026 | 00:30 | 11 | Bilocación · dato | ¿Visitó Texas una monja sin salir de Ágreda? | DÉBIL | 183 |
+|  | 01:30 | 12 | Bilocación · ciencia | ¿Puede tu cerebro poner tu cuerpo en dos lugares? | DÉBIL-MODERADO | 189 |
+| viernes 18-dic-2026 | 00:30 | 13 | Viaje astral · dato | ¿Estudió el Ejército de EE. UU. el viaje astral? | MODERADO-FUERTE | 176 |
+|  | 01:30 | 14 | Viaje astral · ciencia | ¿Qué hace tu cerebro cuando sales de tu cuerpo? | FUERTE | 183 |
+| domingo 20-dic-2026 | 00:30 | 15 | Pareidolia (la cara de Marte) · dato | ¿Hay una cara en Marte? | DÉBIL-MODERADO | 186 |
+|  | 01:30 | 16 | Pareidolia (la cara de Marte) · ciencia | ¿Por qué tu cerebro ve caras donde no las hay? | DÉBIL-MODERADO | 185 |
+| lunes 21-dic-2026 | 00:30 | 17 | Privación sensorial y ganzfeld · dato | ¿Qué ve tu mente cuando no hay nada que ver? | MODERADO-FUERTE | 192 |
+|  | 01:30 | 18 | Privación sensorial y ganzfeld · ciencia | ¿Probó el ganzfeld la telepatía? | MODERADO-FUERTE | 185 |
+| martes 22-dic-2026 | 00:30 | 19 | Accidente de los Andes (1972) y los videntes · dato | ¿Un vidente holandés buscó a los sobrevivientes de los Andes? | FUERTE | 196 |
+|  | 01:30 | 20 | Accidente de los Andes (1972) y los videntes · ciencia | ¿Por qué creemos en los videntes cuando aciertan? | FUERTE | 198 |
+| jueves 24-dic-2026 | 00:30 | 21 | Faquires: dolor, fuego y veneno · dato | Mirin Dajo, el hombre al que atravesaban con espadas | DÉBIL-MODERADO | 181 |
+|  | 01:30 | 22 | Faquires: dolor, fuego y veneno · ciencia | ¿Magia o entrenamiento? Fuego, espadas y veneno | DÉBIL-MODERADO | 185 |
 
-Gemelas: 01→03 (2 días), 02→04 (2 días), 05→06 (2 días), 07→08 (1 día), 09→10 (2 días). Cada gemela sale después de su dato.
+Separación entre noches: 7→8 (1), 8→10 (2), 10→12 (2), 12→14 (2), 14→16 (2), 16→18 (2), 18→20 (2), 20→21 (1), 21→22 (1), 22→24 (2). Sin choques con nada programado. Las gemelas salen con 1 h de diferencia, igual que las ya programadas.
 
-**Qué se movió:** nada de lo ya programado. **Conflicto detectado en la serie «Tiempo cíclico»** (aún sin OK): su cápsula 1 propone el lun 7-dic a las 17:00, pero ese minuto ya está ocupado en YouTube por «Socios inesperados: lobos y cuervos cazan juntos» (XXtz7Vg7ZHw). Sugiero mover la cápsula 1 de «Tiempo cíclico» a lun 7-dic 18:00 (o 16:30). Las otras (8-dic 17:30, 9-dic 17:00, 10-dic 17:15, 12-dic 17:00) no chocan con nada, y mi serie va a las 12:00 para no apilarse con ellas.
-Razones: (a) la noticia del Padre Pío se enfría, así que estigmas abre primero (3-dic); (b) la cápsula 09 va 4 días antes del estreno de Avengers: Doomsday (18-dic); (c) el 7-dic queda libre para no cargar el día con tres cápsulas.
+**Por qué este orden:** (a) 7-dic exorcismo: el gancho más fuerte y más caliente (la película de Flanagan y los gritos de San Pío de noviembre); (b) 8-dic Grinberg: salida **el mismo día** del 32.º aniversario de su desaparición (8-dic-1994); (c) 18-dic viaje astral: el día del estreno de *Avengers: Doomsday*; (d) 21-dic ganzfeld: día del solsticio de invierno; (e) 22-dic Andes: aniversario del rescate (22 y 23-dic-1972). Los demás (estigmas, vudú, combustión, bilocación, pareidolia, faquires) tienen gancho débil o moderado y llenan los huecos manteniendo ≤2 noches de separación.
 
-**Alternativa si Mj prefiere el molde ya publicado:** gemelas el mismo día a las 00:30 y 01:30 (franja libre desde el 7-dic). Es menos útil por audiencia (ver `data/horarios.json`), pero respeta el formato de las dos parejas ya programadas.
+## 4. Temas añadidos y de dónde sale cada uno
 
-**Plazo:** hay que renderizar la cápsula 01 antes del 3-dic. Si Mj no confirma antes del 1-dic, se recorre todo el bloque los mismos días (el gancho de 01 y 02 se enfría; el de 09 y 10 no).
+**«Los pendientes que ya se habían acordado»: NO ENCONTRÉ una lista previa.** Busqué en el repo (guiones/, proyectos/, planes/, docs/, data/, pendientes/, investigacion/, ajustes_entre_modelos/) por exorcis, ganzfeld, faquir, croiset, pareidol, psicofon, kuleshova, ginsberg, grinberg, extraocular, stargate, «privación/presión sensorial»: cero resultados relevantes. Tampoco en la memoria del bot ni en la compartida. Los 6 temas salen únicamente del mensaje de Mj (t625u, dictado) y se interpretaron así:
 
-## 4. Las 10 cápsulas (título · gancho)
+| Lo que dijo Mj | Cómo se interpretó | Cápsulas |
+|---|---|---|
+| Exorcismo | Caso Anneliese Michel (Baviera, 1975-76; juicio 1978) + psiquiatría de la posesión (DSM-5, epilepsia del lóbulo temporal) | 01-02 |
+| «Ginsberg con la visión extra / extravisión» | **Jacobo GRINBERG** (neurofisiólogo mexicano, UNAM, desaparecido el 8-dic-1994) y la **visión extraocular**; gemela: la prueba de la UNAM (Mercado, Bruner y Vázquez; Randi, 1982). Candidato más probable por (1) el nombre casi idéntico, (2) «visión extraocular» es literalmente el nombre de su fenómeno y (3) tiene gancho fuerte el 8-dic. **Duda para Mj.** Alternativas: visión remota (Stargate/Ingo Swann/Targ y Puthoff) o Rosa Kuleshova (visión dérmica, 1962) | 03-04 |
+| «Psicopassera o pareidolia» | Se entiende **psicofonías (EVP) y pareidolia**. El par de psicofonías + pareidolia auditiva YA está programado (29-nov 00:30/01:30: *Las voces que aparecían entre los pájaros* y *El cerebro que encuentra palabras en el ruido*). Por eso el par nuevo es de **pareidolia VISUAL (la cara de Marte)**: encaja en UN solo par; las psicofonías no se repiten. **Duda para Mj.** | 15-16 |
+| «La presión sensorial» | **Privación sensorial** y **ganzfeld** (uno solo par): alucinaciones por privación (Harvard 2004, ganzfeld 2026) y si el ganzfeld probó la telepatía (Bem-Honorton 1994 … Hyman 2010) | 17-18 |
+| Accidente de los Andes 1972 | Las familias consultaron videntes. **Madelón Rodríguez** (madre de Carlos Páez) y **Juan José, hermano de Javier Methol**, vieron primero a un vidente anciano de Montevideo (señaló el lado este del volcán Tinguiririca; descartado por Carlos Páez Vilaró, el padre); luego Madelón, a través del astrólogo uruguayo **Boris Cristoff**, contactó a **Gérard Croiset** (Utrecht/Enschede), que estaba en el hospital; atendió su hijo, **Gérard Croiset Jr.**: lago a ~65 km del Planchón, supervivientes, dibujo y cinta (10-nov); búsquedas en Cerro Picasso y Laguna del Alto (Talca, 18-nov): sin resultado; luego dijo «Yo creo que ahora están muertos». Estela Pérez aparece junto a Madelón como creyente en un resumen de BookRags del libro *Alive* (no leído; no se nombra en la voz). **No** fue el padre Croiset (murió en 1980) sino el hijo | 19-20 |
+| Faquires y el veneno | Mirin Dajo (Zúrich, 31-may-1947; muerte 26-may-1948) para el dato; gemela: fuego (Leikind y McCarthy 1988), espadas (BMJ 2006) y veneno (Bill Haast). **NO encontré un faquir con veneno verificado**: no se afirma | 21-22 |
 
-1. **¿Qué pasó con las llagas del Padre Pío?** — [MODERADO-FUERTE] Noticia viva en México: el 17-nov-2026 se oyeron gritos en el santuario de San Pío (San Giovanni Rotondo) durante una oración del cardenal Simoni; el 25-nov Excélsior publicó que la Arquidiócesis de México pide prudencia y que no se ha establecido el origen de los gritos.
-2. **NO: el vudú no es magia negra** — [FUERTE] Haití anunció a fines de oct-2026 una asignación de 50 millones de gourdes al sector vudú (primera vez que el presupuesto le da apoyo específico; presupuesto adoptado el 30-sep-2026) y a principios de nov-2026 hay disputa pública sobre quién la administra.
-3. **¿Pueden los médicos explicar los estigmas?** — [MODERADO] El Año Jubilar Franciscano (800 años de la muerte de san Francisco, 3-oct-1226) está abierto del 10-ene-2026 al 10-ene-2027.
-4. **¿Puede una maldición matar de verdad?** — [DÉBIL] No hay noticia de 2026 sobre «muerte vudú».
-5. **¿Se incendió sola Mary Reeser?** — [MODERADO] Cobertura 2026 sobre el caso: Popular Mechanics (29-abr-2026) revisó el caso Reeser; BBC Sounds «Weird in the Wade: Spontaneous Human Combustion: Mystery or Myth?» (9-nov-2026); revisión en la Revista Colombiana de Cirugía (2-jun-2026).
-6. **NO: el cuerpo no se prende solo** — [MODERADO] Revisión de 2026 en la Revista Colombiana de Cirugía concluye que la combustión humana espontánea no es una causa de muerte reconocida y que el «efecto mecha» explica los hallazgos; más el podcast BBC del 9-nov-2026.
-7. **¿Visitó Texas una monja sin salir de Ágreda?** — [DÉBIL] El 1-feb-2026, el Heraldo-Diario de Soria informó que las Concepcionistas de Ágreda promueven una rehabilitación del convento para ampliar el museo y abrir al público la celda y la enfermería de Sor María de Jesús.
-8. **¿Puede tu cerebro poner tu cuerpo en dos lugares?** — [DÉBIL-MODERADO] Estudio sobre el «efecto de doble cuerpo» (Liang y colegas, iScience, nov-2025), divulgado por la Universidad Nacional de Taiwán el 1-abr-2026: participantes en realidad virtual sintieron como propios dos cuerpos virtuales a la vez, en dos ubicaciones, sin sentir dos «yoes».
-9. **¿Estudió el Ejército de EE. UU. el viaje astral?** — [DÉBIL-MODERADO] Avengers: Doomsday se estrena el 18-dic-2026 (Marvel.com); circula la duda de si volverá Doctor Strange, el personaje asociado a su forma astral.
-10. **¿Qué hace tu cerebro cuando sales de tu cuerpo?** — [FUERTE] Dos estudios de 2026: Consciousness and Cognition 139 (mar-2026), EEG de alta densidad en 35 voluntarios; y EXPLORE 22 (nov-2026), prueba con objetivos ocultos (UVA, comunicado del 13-oct-2026).
+## 5. Solsticio de invierno (lun 21-dic-2026, 14:50 h centro de México)
 
-## 5. Verificación hecha el 28-nov-2026
+Mj: «no lo fuerces». Se usa solo donde encaja de verdad: **ganzfeld / privación sensorial (21-dic 00:30 y 01:30)**: la noche más larga y la oscuridad prolongada son el tema del dato (vendaje de 5 días, privación sensorial). Las demás no se enlazan al solsticio. Se descartó forzarlo en Andes (el gancho es el rescate del 22-dic), en viaje astral (estreno de Marvel) y en combustión. Si Mj prefiere que el ganzfeld salga en la noche del 21 al 22 (más cerca de «la noche más larga»), habría que moverlo al 22 y el par de los Andes pasaría al 23-dic.
 
-- Referencias académicas confirmadas en Crossref/PubMed (título, autores, revista, volumen, páginas): Blanke et al. 2002 (Nature 419:269-270); Cannon 1942 (Am Anthropol 44(2):169-181); Ehrsson 2007 y Lenggenhager et al. 2007 (Science 317); Botvinick y Cohen 1998 (Nature 391:756); Kechichian et al. 2018 (Int J Dermatol 57:885-893, ≈300 casos); Simpson 1984 (BMJ 289:1746); Whitlock y Hynes 1978 (Psychol Med 8:185); Lachapelle 2005 (Configurations 12:77); DeHaan y Nurbakhsh 2001 (J Forensic Sci 46:1076); Campillo-Ferrer et al. 2026 (Conscious Cogn 139; 35 voluntarios, 20 reportes); Weiler et al. 2026 (EXPLORE 22; 13 descripciones sin acierto sobre el azar); Liang et al. 2025 (iScience, doble cuerpo).
-- Documento CIA/Ejército (Gateway, 9-jun-1983, liberado 2003/09/10) leído completo en archive.org.
-- Pendientes dentro de las cápsulas (marcados en cada archivo): texto completo de Blanke 2002 para cifras; AJPH 2002 y «Scared to death» (cápsula 04); informe Warlomont 1875 (cápsula 03); texto de iScience (cápsula 08); fuente oficial de la forma astral de Doctor Strange (cápsula 09); segunda fuente del traslado de la urna del Padre Pío (cápsula 01).
-- **Descartado por error de fecha:** la nota «Jefe vudú pide detener los linchamientos» (El Comercio, fechada 13-nov-2026) es del brote de cólera de 2010 (Max Beauvoir murió en 2015). No se usa.
-- Cuidado: la cápsula 01 no relaciona los gritos del santuario con los estigmas; la voz presenta ambas posturas sobre el ácido carbólico.
+## 6. Verificación hecha el 28-nov-2026
 
-## 6. Dudas que solo Mj puede resolver
+- Referencias académicas confirmadas en PubMed/Crossref (título, autores, revista, volumen, páginas, resumen): las 10 de la tanda 1 (ver cápsulas) y las nuevas: Merabet et al. 2004 (J Neuroophthalmol 24:109-113; 13 sujetos, 10 con alucinaciones); Wackermann et al. 2008 (Cortex 44:1364-1378); Bem y Honorton 1994 (Psychol Bull 115:4-18; 354 sesiones, 329 en el análisis principal, 106 aciertos, 32 % vs 25 % — verificado en el PDF); Milton y Wiseman 1999 (Psychol Bull 125:387-391; 30 estudios, 7 laboratorios); Storm, Tressoldi y Di Risio 2010 (136:471-485); Hyman 2010 (136:486-490); Liu et al. 2014 (Cortex 53:60-77; 34 % caras); Hadjikhani et al. 2009 (NeuroReport 20:403-407; 165 ms); Witcombe y Meyer 2006 (BMJ 333:1285-1287; 46 tragaespadas); Leikind y McCarthy 1988 (Experientia 44:310-315); Fischhoff 1975 (reimpreso en Qual Saf Health Care 12:304-311, 2003).
+- Hoebens 1981 (Skeptical Inquirer 6(1):17-28) leído completo en skepsis.nl (caso Eindhoven; consultas 10-12 por semana; la policía holandesa).
+- Mercado, Bruner y Vázquez: leído el texto reproducido en «El Detractor» (blog escéptico); **pendiente localizar el original** en Acta Psicológica Mexicana (vol. 3, n.º 1, dic-1987).
+- Grinberg: el libro (texto en navegantesdelcosmos.ec), Wikipedia es, Psi Encyclopedia y cobertura de noviembre-2026 (El Financiero 16-nov, TV y Novelas, Ejecentral).
+- Mirin Dajo: reproducción del Tages-Anzeiger del 2-jun-1947 (museo de Wallisellen), Bürgin, TIME 23-jun-1947 (resumen), Wikipedia. Causa de muerte: las fuentes difieren; la voz lo dice.
+- Andes: Sociedad de la Nieve, Caras y Caretas, Clarín, Buenos Aires Herald, Wikipedia (rescate 22-23-dic-1972, búsqueda suspendida a los 8 días).
+- Ganchos: Variety 16-ene-2026 (El Exorcista, 12-mar-2027); Focus Taiwan 1-nov-2026; El Universal 26-nov-2026 (solsticio); bioRxiv 30-sep-2026.
+- **Descartado:** la nota de El Comercio «Nasa capta al Sol con su cara sonriente» muestra fecha de 28-nov-2026 pero su metadato es de nov-2022 (no se usa); el titular «Jefe vudú pide detener los linchamientos» (cólera de 2010).
 
-1. ¿«Convulsión espontánea» era **combustión humana espontánea**?
-2. «Estigmas, ya quedamos»: ¿qué se acordó exactamente? No lo encontré en el repo ni en la memoria; ¿hay otro ángulo o personaje (padre Pío, Louise Lateau, san Francisco)?
-3. ¿Las gemelas van con 1–2 días de distancia (esta propuesta) o el mismo día con 1 h de diferencia, como las dos ya programadas (voces/cerebro, cartas/azar)?
-4. ¿Se acepta la franja de las 12:00 o prefiere 17:00/18:00 (mover «Tiempo cíclico» 1)? Y el conflicto del 7-dic 17:00.
-5. Cápsulas con gancho débil (04 vudú científica, 07 bilocación dato; 08 y 09 débil-moderado): ¿salen igual o se esperan a una noticia real?
-6. Estigmas y Padre Pío: ¿está bien que la 01 recoja la acusación de Luzzatto (con la defensa del lado católico)? Es tema delicado.
-7. Vudú: ¿aprueba el tono (religión viva) y la aclaración de que «muerte vudú» de Cannon no describe la religión?
-8. ¿Qué hacemos con la etiqueta de uso de IA en las imágenes generadas, y se mantiene crédito a Marco Juárez como editor?
+## 7. Dudas que solo Mj puede resolver
+
+1. **«Ginsberg con la visión extra»**: ¿es **Jacobo Grinberg y la visión extraocular** (lo que propongo, par 03-04 el 8-dic)? ¿O quería visión remota (Stargate/Ingo Swann/Targ y Puthoff) o Rosa Kuleshova (visión dérmica)? Cualquiera de las dos sería otro par.
+2. **«Psicopassera o pareidolia»**: ¿psicofonías (EVP)? Ese par (voces entre pájaros + cerebro y ruido) ya está programado el 29-nov. ¿Aprueba el par nuevo de **pareidolia visual (cara de Marte)** o quería otro caso de psicofonías (p. ej. Konstantin Raudive)?
+3. **«La presión sensorial»**: ¿es **privación sensorial / ganzfeld**? Lo asumí.
+4. **Faquires y el veneno**: no hay caso de faquir con veneno verificado. ¿Se queda con Mirin Dajo (heridas) + Bill Haast (tolerancia al veneno, no es faquir) o prefiere otro caso?
+5. **«Combustión espontánea»**: Mj ya confirmó que es combustión humana espontánea; vale.
+6. **Estigmas**: ¿«ya quedamos» era el Padre Pío (propuesto) o algún otro caso? No encontré el acuerdo.
+7. **Horario**: 00:30/01:30 es mala franja de audiencia según `data/horarios.json`, pero es el molde de la serie ya programada; ¿se mantiene?
+8. Ganchos débiles: pareidolia (50 años de la foto de Marte, ya pasó), faquires (Taiwán 1-nov), vudú ciencia, bilocación. ¿Salen igual o se espera una noticia?
+9. Solsticio: ¿ganzfeld la noche del 21 (00:30) o del 22?
+10. Etiqueta de IA, créditos a Marco Juárez como editor, y la cápsula 01 (Anneliese Michel, caso reciente en la memoria de una familia viva).
+
+## 8. Archivos
+`01`…`22` en esta carpeta (cada uno con título ES/EN, fecha propuesta, gancho y su fuente, guion de referencia, fuentes con enlace, hashtags, imágenes candidatas y notas).
