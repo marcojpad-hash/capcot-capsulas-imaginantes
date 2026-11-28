@@ -311,3 +311,57 @@ Se revisaron además listados secundarios de papers recientes, pero no se agreg�
 - Los tres intentos REST de Crossref terminaron con el error literal `URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`. Los intentos del resolvedor DOI mediante el lector web devolvieron `403 Forbidden`.
 - No se marca ningún DOI nuevo como `VERIFICADO_CROSSREF` en este corte. Las páginas editoriales/ESA identifican los DOI, pero la compuerta Crossref-resolvedor queda pendiente.
 - **Recomendación:** conservar los cuatro como candidatos documentales; no crear storyboard. El 28-nov 07:00 ya pasó, la ventana de tarde tiene paquetes programados en main y el slot fijo 23:30 está reservado en main. No hay slot autorizado libre para hoy.
+
+
+## Candidatos incrementales de respaldo — 2026-11-28 15:58 CDMX
+
+Corte de búsqueda complementaria posterior al radar de 12:02 CDMX. Se agregan cuatro artículos primarios recientes; ninguno se selecciona ni se convierte en storyboard en este corte. El slot fijo 23:30 del 28-nov está ocupado en main por `2026-11-23_animal-tama`; la ventana 16:30–18:00 también tiene ocupación previa. No hay autorización horaria libre para desarrollar otro paquete hoy.
+
+### 6. Diseño generativo de ARN con contexto largo
+
+- **Fuente primaria:** Huang et al., *Nature Machine Intelligence*, versión de registro publicada 27-nov-2026: https://www.nature.com/articles/s42256-026-01321-w
+- **DOI editorial:** `10.1038/s42256-026-01321-w`.
+- **Observación:** EVA se entrenó con más de 114 millones de secuencias de ARN completas y utiliza una ventana de 8,192 tokens. El artículo informa resultados en nueve benchmarks y ensayos de aptámeros diseñados; los mejores diseños mostraron aproximadamente el doble de fluorescencia y afinidad de unión frente al control positivo.
+- **Límite:** los resultados de aptámeros son ensayos de laboratorio; no equivalen a eficacia terapéutica. La evaluación de benchmarks no demuestra que el modelo resuelva por igual todas las clases de ARN.
+- **Verificación:** el DOI aparece en la página editorial primaria; Crossref/doi.org no fueron accesibles desde el lector en este corte. `PENDING_RESOLVEDOR`.
+- **Mapa:** el entrenamiento es global y la página no asigna un único sitio experimental para todos los resultados. `PENDING_MAP`.
+- **Decisión:** candidato de biología computacional; no seleccionado hasta resolver mapa, DOI y disponibilidad de slot.
+
+### 7. Electrolito para baterías de ion-litio a baja temperatura
+
+- **Fuente primaria:** Liang et al., *Nature Nanotechnology*, versión de registro publicada 27-nov-2026: https://www.nature.com/articles/s41565-026-02339-2
+- **DOI editorial:** `10.1038/s41565-026-02339-2`.
+- **Observación:** el artículo describe agregados de doble catión y una capa de solvatación núcleo-corteza con TEP y LiDFOB. Reporta operación electroquímica estable hasta −50 °C en distintas configuraciones, incluidas celdas y módulos de 48 V/30 Ah.
+- **Límite:** son pruebas electroquímicas de laboratorio; no acreditan rendimiento comercial general ni durabilidad en flotas o clima real.
+- **Verificación:** DOI visible en la página editorial; Crossref/doi.org no accesibles desde el lector en este corte. `PENDING_RESOLVEDOR`.
+- **Mapa:** la ficha editorial identifica afiliaciones, pero aún no se ha vinculado una coordenada de ensayo a una instalación concreta. `PENDING_MAP`.
+- **Decisión:** candidato de materiales/energía; mantener como respaldo, sin storyboard.
+
+### 8. Vesículas circulantes derivadas de cardiomiocitos
+
+- **Fuente primaria:** Gokulnath et al., *Cell*, publicado 24-nov-2026; página institucional del equipo autor con enlace al artículo: https://news.massgeneralbrigham.org/en/blood-based-heart-diagnostics
+- **DOI editorial:** `10.1016/j.cell.2026.10.050`; el enlace al texto de Cell devolvió 403 en este lector.
+- **Observación:** el estudio identifica POPDC2 y CHRNE como marcadores enriquecidos en cardiomiocitos y usa anticuerpos para inmunocapturar vesículas circulantes desde plasma humano. Reporta firmas transcriptómicas asociadas con insuficiencia cardiaca e infarto, y cambios dinámicos durante cirugía con circulación extracorpórea.
+- **Límite:** es una investigación de biomarcadores; no demuestra que exista una prueba clínica validada ni que el método diagnostique por sí solo a una persona.
+- **Verificación:** DOI y fecha aparecen en la página institucional enlazada al artículo; Crossref/doi.org no accesibles y la página editorial devolvió 403. `PENDING_RESOLVEDOR`.
+- **Mapa:** la investigación incluye afiliaciones hospitalarias múltiples; falta separar centros de reclutamiento, análisis y muestras antes de fijar puntos. `PENDING_MAP`.
+- **Decisión:** candidato de cuerpo/salud; no storyboard ni consejo médico.
+
+### 9. Descenso abrupto del agua superficial durante el calentamiento 2023–2024
+
+- **Fuente primaria:** Zhang et al., *Science*, publicado 26-nov-2026; ficha institucional del instituto autor y enlace editorial: https://english.igsnrr.cas.cn/newsroom/researchprogress/202611/t20261125_1220664.html
+- **DOI editorial:** `10.1126/science.aei2575`; enlace editorial: https://www.science.org/doi/10.1126/science.aei2575
+- **Observación:** el análisis usa observaciones de caudal de 150 grandes cuencas y datos satelitales de más de 1.2 millones de cuerpos de agua. Los autores describen un descenso sincronizado del caudal y almacenamiento superficial durante 2023–2024, el mayor desde 1991 en su serie; estiman que Sudamérica aportó 70.4 ± 4.2% de la caída global del caudal.
+- **Límite:** describe el episodio 2023–2024 y la atribución oceánico-atmosférica del estudio; no es una predicción de sequía futura ni significa que todos los cuerpos de agua disminuyeran por igual.
+- **Verificación:** DOI visible en la ficha institucional y enlace a Science; Crossref/doi.org no accesibles desde el lector en este corte. `PENDING_RESOLVEDOR`.
+- **Mapa:** el estudio presenta cobertura global y mapas de cuencas; falta extraer la capa cartográfica y su sistema de coordenadas del artículo antes de crear un mapa editorial. `PENDING_MAP`.
+- **Decisión:** candidato de clima/agua; priorizable para una fecha futura si se verifica DOI, mapa y slot.
+
+### Resultado del corte
+
+- Candidatos incrementales añadidos: 4.
+- Seleccionados: 0.
+- Storyboards nuevos: 0.
+- DOI nuevos verificados por Crossref/resolvedor en este corte: 0; cuatro permanecen `PENDING_RESOLVEDOR`.
+- Coordenadas/mapas editoriales cerrados: 0; cuatro permanecen `PENDING_MAP`.
+- No se modificaron `data/*.json`, proyectos, cola, estados Grok ni programación; no se generaron medios ni se dispararon workflows.
