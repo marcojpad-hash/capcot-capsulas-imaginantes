@@ -425,3 +425,14 @@ Secuencia de cierre: `84f97ab13561cf8f77aa55da0a54ed379d142aa1` añadió esta tr
 - Commits: `717008b671ee8b5d15a87b817ffb5bc6cd5aeb45` (renderer) y `292e633fbe3f38513c8adad31972bd0e2baf1b8a` (documentación).
 - No se generó medio ni se ejecutó el renderer. El workflow de validación Kuroshio no incluye `scripts/montar_capsula.py` en sus paths; no se atribuye un CI inexistente a este cambio.
 - HEAD de feature antes de este registro de cierre: `292e633fbe3f38513c8adad31972bd0e2baf1b8a`; el commit de esta bitácora es posterior. Los commits de radar, control, validador DOI y pruebas permanecen en el historial de la misma rama.
+
+
+## Revisión incremental — 2026-11-28 14:02 CDMX
+
+- **Snapshot de main:** HEAD observado `dad6e98fdb86b38d71066b87a96cbdcbfffd4980` (20:01 UTC) modificó únicamente `data/endscreens_rotacion.json`. El JSON actual se parsea correctamente; el objeto tiene 127 claves frente a 125 en el padre `21faf58973da2325319d3915cb50dc8366ff17ff`. No hay evidencia de truncamiento destructivo. No cambió `publicaciones.json`, `horarios.json`, `rotacion.json` ni los proyectos; los datos permanecen en solo lectura.
+
+- **CI de main:** run `46184213172` terminó con fallo en Semgrep: 361 reglas sobre 1,310 archivos y 37 hallazgos bloqueantes. El paso `Upload SARIF` quedó `skipped` porque `hashFiles('semgrep.sarif')` no encontró el archivo; el endpoint de artefactos no devolvió SARIF. Gitleaks y el paso de snapshot/push terminaron correctamente. No se dispone del detalle individual de los 37 hallazgos desde este run y no se reejecutó ni modificó main.
+
+- **CI de feature:** run `46173968948` terminó SUCCESS, pero su validación corresponde exclusivamente a Kuroshio. No acredita DOI de Llantas ni ejecuta `--check-doi`. La consulta de las últimas 100 Actions no encontró una ejecución reciente de `capcot-grok-dispatch`; los últimos runs coincidentes son del 1-nov. No se disparó ningún workflow ni se envió payload.
+
+- **Cierre de esta pasada:** no hubo cambio de slot ni de publicación que habilitara promoción. Se conserva el bloqueo ya documentado de Llantas: sin entrada plana, sin estado Grok individual y con conflicto de slot en main. No se duplicó ni se redispatchó.
