@@ -365,3 +365,26 @@ Corte de búsqueda complementaria posterior al radar de 12:02 CDMX. Se agregan c
 - DOI nuevos verificados por Crossref/resolvedor en este corte: 0; cuatro permanecen `PENDING_RESOLVEDOR`.
 - Coordenadas/mapas editoriales cerrados: 0; cuatro permanecen `PENDING_MAP`.
 - No se modificaron `data/*.json`, proyectos, cola, estados Grok ni programación; no se generaron medios ni se dispararon workflows.
+
+
+## Reintento RSS y Google Trends — 2026-11-28 15:58 CDMX
+
+Se reintentaron los feeds definidos en `scripts/tendencias.py` y el RSS de Google Trends México desde el lector web. Errores literales observados:
+
+| Feed | Resultado |
+|---|---|
+| ScienceDaily ciencia | `Failed to fetch https://www.sciencedaily.com/rss/top/science.xml: (400) Unsupported content-type: application/xml` |
+| ScienceDaily salud | `Failed to fetch https://www.sciencedaily.com/rss/top/health.xml: (400) Unsupported content-type: application/xml` |
+| ScienceDaily espacio | `Failed to fetch https://www.sciencedaily.com/rss/space_time.xml: (400) Unsupported content-type: application/xml` |
+| Phys.org | `Failed to fetch https://phys.org/rss-feed/: (400) Unsupported content-type: text/xml` |
+| NASA | `Failed to fetch https://www.nasa.gov/news-release/feed/: (400) Unsupported content-type: application/rss+xml` |
+| ESA Space Science | `Failed to fetch https://www.esa.int/rssfeed/Our_Activities/Space_Science: (404) Not Found` |
+| Nature | `Failed to fetch https://www.nature.com/nature.rss: (400) Unsupported content-type: application/rss+xml` |
+| EurekAlert | `URL https://www.eurekalert.org/rss/news.xml is not accessible via this tool` |
+| SINC | `URL https://www.agenciasinc.es/rss is not accessible via this tool` |
+| UNAM Global | `Failed to fetch https://unamglobal.unam.mx/feed/: (400) Unsupported content-type: application/rss+xml` |
+| Google Trends RSS México | `URL https://trends.google.com/trending/rss?geo=MX is not accessible via this tool` |
+
+El respaldo HTML oficial [Google Trends — México, últimas 24 horas](https://trends.google.com/trending?geo=MX&hl=es) mostró **229 tendencias**. Las primeras 25 están dominadas por fútbol, otros deportes, clima y entretenimiento; `clima` registra 2M+ búsquedas, pero no aparece un tema científico/natural inequívoco. La tendencia no se usa como evidencia científica ni para seleccionar un claim.
+
+No se atribuye el error de content-type del lector a una caída de los servidores RSS. `scripts/tendencias.py` no se ejecutó localmente en este corte. El respaldo de tendencias no cambia la decisión: no hay slot autorizado libre el 28-nov y no se crea otro storyboard.
