@@ -574,3 +574,38 @@ Guardia de producción en main:
 ### Resultado y límites del run
 
 No se creó storyboard, no se promovió entrada, no se movió ningún bloqueado, no se disparó workflow ni webhook, no se creó/alteró cola/estado, no se modificó data/*.json ni main, no se generaron medios ni se consumieron créditos. Únicas escrituras: actualización mecánica de ESTADO_EJECUCION.md de Kuroshio para registrar el run #28 y este control de auditoría.
+
+
+## Revalidación 2026-11-29 16:24 CST — run 3
+
+### Corrección de inventario
+
+- La afirmación anterior de que `scripts/estilos.json` no existe en feature es incorrecta para el HEAD actual. El archivo existe, su JSON parsea y contiene **50 estilos** (blob `9eb6bcdc31c5dedb4df37f3904a5f4b432f38ade`). `docs/ESTILOS_VISUALES.md` lo identifica correctamente como fuente canónica y también declara 50 estilos. Se corrige la conclusión anterior; no se modifica el catálogo ni `data/*.json`.
+- HEAD de feature al corte: `68c19f49d31d21af3e308e90128aca6fae8606f4`. PR #3 continúa DRAFT/OPEN y no mergeable. El diff contiene 733 archivos, incluidos 13 `data/*.json`; no se integra ni se altera su contenido. CodeQL del HEAD actual: run 46314914976, jobs Analyze (python) y Analyze (actions), ambos SUCCESS; esto no equivale a ejecutar pytest ni a validar storyboards.
+
+### Plan semanal de main — lectura de solo lectura
+
+Fuente: `main:planes/2026-11-29_semana.md`, blob `d444865f523df176d670f13e7a3705635338ba1b`.
+
+- YouTube 29-nov: 6 slots (00:30, 01:30, 07:00, 10:00, 12:00, 18:00), uno por encima del límite duro de 5.
+- 30-nov: 5 slots (00:30, 01:30, 07:00, 12:00, 18:00). El borrador Líquenes/Cereales a 17:00 sería un sexto slot: **CONFLICTO_DE_CAPACIDAD_DIARIA**, aunque no coincida exactamente con otra hora.
+- 01-dic: 4 slots existentes; Diversidad/Resiliencia a 17:00 sería el quinto, pero su QA narrativo actual es FAIL/78.
+- 02-dic: 4 slots existentes; Minería/PM2.5 a 07:00 colisiona exactamente con Odín a 07:00 y tiene QA FAIL/78.
+- 03, 04 y 05-dic: 2 slots YouTube cada día en la parrilla leída.
+
+La brecha de automatización sigue confirmada: `registro_editorial.py` no lee `planes/*.md` ni reconcilia main; `rotacion.exigir_cupo()` cuenta la vista local de `registros_dia()`. Por ello, el cupo de main no queda aplicado automáticamente al generar propuestas desde feature. Este control lo detecta manualmente; no se cambió código ni calendario.
+
+### Lectura de vuelta de los cuatro borradores próximos
+
+| Proyecto | Fecha/slot | QA narrativo | Palabras / escenas / duración total | DOI | Decisión |
+|---|---|---:|---:|---|---|
+| Líquenes y cereales | 30-nov 17:00 | PASS/93 (27-nov, no repetido) | 199 / 8 / 84 s | 10.1038/s41586-026-11151-w, Crossref + resolvedor declarados verificados | No promover: sexto slot diario y validador estructural real no ejecutado |
+| Rapaces y clima | 30-nov 07:00 | FAIL/82 | 182 / 8 / 84 s | 10.3389/fevo.2026.1922294; no se revalidó resolver en este corte | No promover: conflicto exacto con Tiresias y flag de giro no explicado |
+| Diversidad forestal | 01-dic 17:00 | FAIL/78 | 196 / 8 / 84 s | No hay DOI en `trend_source` del storyboard leído | No promover: flags de giro no explicado y stakes insuficientes |
+| Minería y PM2.5 | 02-dic 07:00 | FAIL/78 | 188 / 8 / 84 s | 10.1038/s41598-026-81164-y, Crossref + resolvedor declarados verificados | No promover: conflicto exacto con Odín y flag de giro no explicado |
+
+En los cuatro proyectos se releyeron `approved_assets=[]`, `export.render_status=NOT_GENERATED` y `publicacion.status=PENDIENTE_DECISION_GROK`. Para cada ID, `cola/estado/<id>.json`, `salidas/<id>/` y `cola/bloqueados/<id>/` devolvieron 404. Se registra **RECEPCION_GROK_NO_CONFIRMADA**; no hay salida ni bloqueo previo visible en esas rutas. No se creó cola, no se movió ningún archivo y no se disparó workflow/webhook.
+
+### Límite de esta revalidación
+
+No se modificaron `main`, `data/*.json`, storyboards, cola, estados Grok, salidas, programación, workflows, secretos ni medios. Única escritura de este corte: este addendum de control en feature.
