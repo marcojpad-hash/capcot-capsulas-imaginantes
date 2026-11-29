@@ -1,0 +1,145 @@
+{
+  "project_id": "2026-12-03_milgram-obediencia",
+  "title": "¿El 65% apretó el botón hasta el final?",
+  "titulo": "MILGRAM Y LA OBEDIENCIA",
+  "language": "es",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 88,
+  "estilo_id": "foto_commons",
+  "parece_real": false,
+  "proveedor_imagenes": "Wikimedia Commons (PD/CC) y diagramas propios",
+  "titulo_estilo": {
+    "size": 96,
+    "caja_rgb": [
+      205,
+      25,
+      25
+    ],
+    "texto_rgb": [
+      255,
+      222,
+      0
+    ],
+    "subrayado_rgb": [
+      255,
+      222,
+      0
+    ]
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "audio": {
+    "music_asset": "sintetico:menor_calma",
+    "cama_musical": "menor_calma",
+    "music_ia": false,
+    "music_protagonista": false
+  },
+  "sources": [
+    {
+      "id": "milgram1963",
+      "cita_corta": "Milgram, 1963; Burger, 2009.",
+      "url": "https://doi.org/10.1037/h0040525"
+    },
+    {
+      "id": "bbc2026",
+      "cita_corta": "BBC Future, 18-oct-2026.",
+      "url": "https://www.bbc.com/future/article/20261016-the-shocking-truths-about-an-infamous-experiment-in-obedience"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8,
+      "narration": "En octubre de 2026, la BBC volvió a contar el experimento de Stanley Milgram. Lo inquietante no es solo lo que ocurrió en Yale: réplicas más suaves, décadas después, siguen encontrando obediencia alta.",
+      "on_screen_text": "",
+      "visual_description": "milgram1954",
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En junio de 1961, un anuncio en un periódico de New Haven ofrecía cuatro dólares por una hora en un estudio de memoria. Cuarenta hombres entraron a esa primera prueba.",
+      "on_screen_text": "",
+      "visual_description": "harkness1922",
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "Debían aplicar una descarga a un desconocido cada vez que este se equivocaba, y subir el voltaje. Las descargas eran falsas y el desconocido era un cómplice; ellos no lo sabían. Veintiséis de cuarenta, el sesenta y cinco por ciento, llegaron al máximo, marcado como peligroso. Los otros catorce se detuvieron antes.",
+      "on_screen_text": "",
+      "visual_description": "voltage",
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En 2009, Jerry Burger repitió una versión cortada antes, para no exponer tanto a los participantes. Aun así, el setenta por ciento llegó al final de esa prueba más corta. Burger esperaba un resultado parecido, pero dijo que verlo le dejó sin aliento.",
+      "on_screen_text": "",
+      "visual_description": "yale_durfee",
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "El dato no es que todos obedezcamos siempre. El propio Milgram publicó variaciones en las que la obediencia bajaba. El dato es otro: bajo la orden de una autoridad, mucha gente común llega más lejos de lo que cree.",
+      "on_screen_text": "",
+      "visual_description": "card70",
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes de dominio público o CC (Wikimedia Commons) y diagramas propios. Voz sintética. Edición: Marco Juárez.",
+    "firma": "Datos y ociosidades · @datosyociosidades",
+    "bg_rgb": [
+      18,
+      16,
+      14
+    ]
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "plano_seconds": 2.5,
+    "subtitle_max_words": 3
+  },
+  "canal": {
+    "nombre": "Datos y ociosidades",
+    "handle": "@datosyociosidades"
+  }
+}

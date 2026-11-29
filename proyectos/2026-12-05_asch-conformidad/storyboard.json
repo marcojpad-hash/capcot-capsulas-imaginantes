@@ -1,0 +1,145 @@
+{
+  "project_id": "2026-12-05_asch-conformidad",
+  "title": "Asch: ¿cambiarías una respuesta obvia por no quedar mal?",
+  "titulo": "ASCH Y LA CONFORMIDAD",
+  "language": "es",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 88,
+  "estilo_id": "foto_commons",
+  "parece_real": false,
+  "proveedor_imagenes": "Wikimedia Commons (PD/CC) y diagramas propios",
+  "titulo_estilo": {
+    "size": 96,
+    "caja_rgb": [
+      205,
+      25,
+      25
+    ],
+    "texto_rgb": [
+      255,
+      222,
+      0
+    ],
+    "subrayado_rgb": [
+      255,
+      222,
+      0
+    ]
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "audio": {
+    "music_asset": "sintetico:menor_calma",
+    "cama_musical": "menor_calma",
+    "music_ia": false,
+    "music_protagonista": false
+  },
+  "sources": [
+    {
+      "id": "asch1956",
+      "cita_corta": "Asch, 1956, Psychological Monographs.",
+      "url": "https://doi.org/10.1037/h0093718"
+    },
+    {
+      "id": "conv2026",
+      "cita_corta": "The Conversation, 26-oct-2026.",
+      "url": "https://theconversation.com/stanford-prison-experiment-why-do-controversial-psychology-studies-still-have-such-a-hold-on-us-294814"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8,
+      "narration": "En octubre de 2026, al explicar por qué el experimento de Stanford sigue fascinando, The Conversation volvió a citar otro clásico: las líneas de Solomon Asch.",
+      "on_screen_text": "",
+      "visual_description": "asch_diagram",
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En los años cincuenta, Asch sentaba a un estudiante entre un grupo de siete a nueve personas. Debía decir cuál de tres líneas tenía la misma longitud que una línea modelo. La tarea era fácil: la respuesta correcta se veía a simple vista.",
+      "on_screen_text": "",
+      "visual_description": "asch_diagram",
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "El truco era el grupo. El resto eran actores. En doce de dieciocho ensayos, todos daban la misma respuesta incorrecta, y el único participante real hablaba al final.",
+      "on_screen_text": "",
+      "visual_description": "card_12de18",
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En esos ensayos críticos, el treinta y seis coma ocho por ciento de las respuestas se alineó con el error del grupo. El setenta y cinco por ciento de los participantes cedió al menos una vez. En el grupo de control, sin esa presión, el error era menor al uno por ciento. Una cuarta parte no cedió nunca.",
+      "on_screen_text": "",
+      "visual_description": "card_368",
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "La presión no venía de una amenaza, sino de no quedar mal frente al grupo. Asch no demostró que siempre nos doblegamos. Demostró que una mayoría unánime y equivocada basta para que mucha gente dude de lo que está viendo.",
+      "on_screen_text": "",
+      "visual_description": "asch_diagram",
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes de dominio público o CC (Wikimedia Commons) y diagramas propios. Voz sintética. Edición: Marco Juárez.",
+    "firma": "Datos y ociosidades · @datosyociosidades",
+    "bg_rgb": [
+      18,
+      16,
+      14
+    ]
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "plano_seconds": 2.5,
+    "subtitle_max_words": 3
+  },
+  "canal": {
+    "nombre": "Datos y ociosidades",
+    "handle": "@datosyociosidades"
+  }
+}

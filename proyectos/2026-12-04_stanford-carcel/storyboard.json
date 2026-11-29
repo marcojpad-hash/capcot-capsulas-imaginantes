@@ -1,0 +1,145 @@
+{
+  "project_id": "2026-12-04_stanford-carcel",
+  "title": "NO: la cárcel de Stanford no demostró lo que se cuenta",
+  "titulo": "NO: STANFORD NO LO DEMOSTRÓ",
+  "language": "es",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 88,
+  "estilo_id": "foto_commons",
+  "parece_real": false,
+  "proveedor_imagenes": "Wikimedia Commons (PD/CC) y diagramas propios",
+  "titulo_estilo": {
+    "size": 96,
+    "caja_rgb": [
+      205,
+      25,
+      25
+    ],
+    "texto_rgb": [
+      255,
+      222,
+      0
+    ],
+    "subrayado_rgb": [
+      255,
+      222,
+      0
+    ]
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "audio": {
+    "music_asset": "sintetico:menor_calma",
+    "cama_musical": "menor_calma",
+    "music_ia": false,
+    "music_protagonista": false
+  },
+  "sources": [
+    {
+      "id": "letexier",
+      "cita_corta": "Le Texier, 2019, American Psychologist.",
+      "url": "https://doi.org/10.1037/amp0000401"
+    },
+    {
+      "id": "cnn2026",
+      "cita_corta": "CNN, 21-oct-2026; The Conversation, 26-oct-2026.",
+      "url": "https://cnnespanol.cnn.com/2026/10/21/ciencia/experimento-prision-stanfor-reality-netflix-trax"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8,
+      "narration": "En octubre de 2026, Netflix estrenó seis episodios de «El nuevo experimento de la cárcel de Stanford». El estudio de 1971 volvió al centro de la conversación, y también sus grietas.",
+      "on_screen_text": "",
+      "visual_description": "stanford_quad",
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En agosto de ese año, Philip Zimbardo convirtió el sótano del departamento de psicología de Stanford en una prisión improvisada. De más de setenta personas que respondieron a un anuncio, eligió a veinticuatro estudiantes varones y los asignó al azar como guardias o prisioneros. Él mismo actuó como superintendente. Iba a durar dos semanas. Lo detuvo a los seis días. Pocas semanas después, el motín de la prisión de Attica, en Nueva York, atrajo la atención de la prensa hacia su trabajo.",
+      "on_screen_text": "",
+      "visual_description": "stanford_quad",
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "Durante décadas se contó así: el uniforme y el sótano bastaron para que gente común se volviera cruel por sí sola.",
+      "on_screen_text": "",
+      "visual_description": "card_mito",
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En 2019, Thibault Le Texier revisó el archivo de Stanford y entrevistó a quince participantes. Según su análisis, publicado en American Psychologist, el equipo dio a los guardias instrucciones precisas sobre cómo tratar a los prisioneros: no actuaban de forma espontánea. El diseño tomaba elementos de un experimento de estudiantes de tres meses antes, y la recolección de datos fue incompleta y sesgada.",
+      "on_screen_text": "",
+      "visual_description": "card_letexier",
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "Eso no borra las preguntas éticas. Sí cambia lo que aquel estudio puede demostrar.",
+      "on_screen_text": "",
+      "visual_description": "stanford_quad",
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes de dominio público o CC (Wikimedia Commons) y diagramas propios. Voz sintética. Edición: Marco Juárez.",
+    "firma": "Datos y ociosidades · @datosyociosidades",
+    "bg_rgb": [
+      18,
+      16,
+      14
+    ]
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "plano_seconds": 2.5,
+    "subtitle_max_words": 3
+  },
+  "canal": {
+    "nombre": "Datos y ociosidades",
+    "handle": "@datosyociosidades"
+  }
+}

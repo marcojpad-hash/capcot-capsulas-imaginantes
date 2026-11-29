@@ -1,0 +1,145 @@
+{
+  "project_id": "2026-12-08_tercera-ola",
+  "title": "¿En cinco días un profesor creó la Tercera Ola?",
+  "titulo": "LA TERCERA OLA, 1967",
+  "language": "es",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 88,
+  "estilo_id": "foto_commons",
+  "parece_real": false,
+  "proveedor_imagenes": "Wikimedia Commons (PD/CC) y diagramas propios",
+  "titulo_estilo": {
+    "size": 96,
+    "caja_rgb": [
+      205,
+      25,
+      25
+    ],
+    "texto_rgb": [
+      255,
+      222,
+      0
+    ],
+    "subrayado_rgb": [
+      255,
+      222,
+      0
+    ]
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "audio": {
+    "music_asset": "sintetico:menor_calma",
+    "cama_musical": "menor_calma",
+    "music_ia": false,
+    "music_protagonista": false
+  },
+  "sources": [
+    {
+      "id": "zdf2026",
+      "cita_corta": "ZDF Terra Xplore, 27-jul-2026.",
+      "url": "https://www.zdf.de/video/explainer/terra-xplore-brain-projects-historische-psychologische-experimente-und-behandlungen-100/terra-xplore-das-third-wave-experiment-102"
+    },
+    {
+      "id": "jones",
+      "cita_corta": "Ron Jones; documental Lesson Plan.",
+      "url": "https://www.lessonplanmovie.com/"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8,
+      "narration": "En julio de 2026, la televisión pública alemana dedicó un programa de Terra Xplore al experimento de «la Ola».",
+      "on_screen_text": "",
+      "visual_description": "cubberley",
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En 1967, en la Cubberley High School de Palo Alto, el profesor de historia Ron Jones quiso responder una pregunta de sus alumnos: cómo tantas personas en la Alemania nazi pudieron seguir al régimen. Durante cinco días introdujo en el aula disciplina, rituales, un saludo y la idea de una comunidad llamada la Tercera Ola.",
+      "on_screen_text": "",
+      "visual_description": "cubberley",
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "Lo que empezó como un ejercicio de una clase creció. Llegaron estudiantes de otros grupos. Aparecieron informantes. El propio Jones vio que el juego se le iba de las manos. Al cabo de esos cinco días lo cerró y les mostró a qué se parecía aquello.",
+      "on_screen_text": "",
+      "visual_description": "card_5dias",
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "No fue un experimento de laboratorio, con un protocolo publicado y cifras cerradas. Fue una lección que se desbordó, reconstruida después por Jones, por sus alumnos y por un documental hecho con quienes estuvieron ahí.",
+      "on_screen_text": "",
+      "visual_description": "cubberley",
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "La historia se conoció luego como «Die Welle»: una novela muy leída en las escuelas y una película alemana. El dato que queda no es un porcentaje: es lo rápido que una pertenencia puede vestirse de disciplina.",
+      "on_screen_text": "",
+      "visual_description": "card_ola",
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes de dominio público o CC (Wikimedia Commons) y diagramas propios. Voz sintética. Edición: Marco Juárez.",
+    "firma": "Datos y ociosidades · @datosyociosidades",
+    "bg_rgb": [
+      18,
+      16,
+      14
+    ]
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "plano_seconds": 2.5,
+    "subtitle_max_words": 3
+  },
+  "canal": {
+    "nombre": "Datos y ociosidades",
+    "handle": "@datosyociosidades"
+  }
+}

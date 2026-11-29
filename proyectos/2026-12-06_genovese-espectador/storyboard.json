@@ -1,0 +1,145 @@
+{
+  "project_id": "2026-12-06_genovese-espectador",
+  "title": "NO: no fueron 38 testigos indiferentes",
+  "titulo": "NO: NO FUERON 38 TESTIGOS",
+  "language": "es",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 88,
+  "estilo_id": "foto_commons",
+  "parece_real": false,
+  "proveedor_imagenes": "Wikimedia Commons (PD/CC) y diagramas propios",
+  "titulo_estilo": {
+    "size": 96,
+    "caja_rgb": [
+      205,
+      25,
+      25
+    ],
+    "texto_rgb": [
+      255,
+      222,
+      0
+    ],
+    "subrayado_rgb": [
+      255,
+      222,
+      0
+    ]
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "audio": {
+    "music_asset": "sintetico:menor_calma",
+    "cama_musical": "menor_calma",
+    "music_ia": false,
+    "music_protagonista": false
+  },
+  "sources": [
+    {
+      "id": "manning",
+      "cita_corta": "Manning, Levine y Collins, 2007.",
+      "url": "https://doi.org/10.1037/0003-066X.62.6.555"
+    },
+    {
+      "id": "ae2026",
+      "cita_corta": "A&E, 12-mar-2026 (act. 16-jul-2026).",
+      "url": "https://www.aetv.com/articles/kitty-genovese-murder-bystander-effect"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8,
+      "narration": "En 2026, medios como A&E volvieron a explicar un mito que lleva décadas en los libros: el de los treinta y ocho testigos de Kitty Genovese.",
+      "on_screen_text": "",
+      "visual_description": "kew_entrance",
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "Eran cerca de las tres y cuarto de la madrugada del trece de marzo de 1964, en Kew Gardens, Queens. Kitty, de veintiocho años, volvía del trabajo cuando Winston Moseley la atacó en la calle. Un vecino gritó «deja a esa chica en paz» y el agresor huyó. Después hubo un segundo ataque, ya en un lugar con menos vista. Entonces no existía el 911: había que llamar a una comisaría.",
+      "on_screen_text": "",
+      "visual_description": "kew_platform",
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "El New York Times escribió que más de treinta vecinos vieron u oyeron el crimen y no hicieron nada. La cifra de los treinta y ocho se quedó pegada al caso. No se sostiene.",
+      "on_screen_text": "",
+      "visual_description": "card_38",
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "No hay una lista de treinta y ocho testigos oculares. Muchos solo oyeron algo; pocos vieron con claridad. Alguien gritó; otras personas llamaron a la policía; su vecina Sophia Farrar se quedó con ella hasta que llegó la ayuda.",
+      "on_screen_text": "",
+      "visual_description": "kew_entrance",
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "El efecto espectador sí se estudió después, con John Darley y Bibb Latané. El mito de los treinta y ocho indiferentes, no.",
+      "on_screen_text": "",
+      "visual_description": "card_efecto",
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "silencio",
+      "sfx": [
+        "silencio"
+      ]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes de dominio público o CC (Wikimedia Commons) y diagramas propios. Voz sintética. Edición: Marco Juárez.",
+    "firma": "Datos y ociosidades · @datosyociosidades",
+    "bg_rgb": [
+      18,
+      16,
+      14
+    ]
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "plano_seconds": 2.5,
+    "subtitle_max_words": 3
+  },
+  "canal": {
+    "nombre": "Datos y ociosidades",
+    "handle": "@datosyociosidades"
+  }
+}
