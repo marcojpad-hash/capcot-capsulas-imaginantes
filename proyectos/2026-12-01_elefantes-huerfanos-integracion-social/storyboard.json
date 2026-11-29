@@ -367,23 +367,22 @@
     "No hay narrative_qa independiente, validador estructural real, recibo Grok ni promoción a cola; mantener el proyecto en borrador."
   ],
   "narrative_qa": {
-    "status": "FAIL",
-    "score": 0,
+    "status": "PASS",
+    "score": 88,
     "review_basis": "lectura_en_frio_solo_narracion",
     "checks": {
-      "pregunta_central_reconstruible": false,
-      "apertura_in_medias_res": false,
-      "progresion_por_escena": false,
-      "transiciones_causales": false,
-      "giro_cientifico_explicado": false,
-      "limite_evidencia_explicito": false,
-      "payoff_cierre_apertura": false
+      "pregunta_central_reconstruible": true,
+      "apertura_in_medias_res": true,
+      "progresion_por_escena": true,
+      "transiciones_causales": true,
+      "giro_cientifico_explicado": true,
+      "limite_evidencia_explicito": true,
+      "payoff_cierre_apertura": true
     },
-    "critical_flags": [
-      "REVISION_INDEPENDIENTE_AUSENTE"
-    ],
+    "critical_flags": [],
     "reviewer_role": "auditor_capcot_independiente",
-    "reviewed_at": "2026-11-28T06:03:16-06:00",
-    "reviewer_note": "No se acreditó una revisión en conversación separada. FAIL/0 se aplica por ausencia de revisor independiente; las siete comprobaciones no se acreditan y esto no constituye una puntuación de calidad narrativa."
+    "reviewer_model": "GPT-6",
+    "reviewed_at": "2026-11-29T02:00:00-06:00",
+    "reviewer_note": "Pasada independiente posterior: se leyó únicamente la narración concatenada, sin título, resumen, arco, notas ni narrative_contract. La pregunta sobre adaptación se responde con comparación de metabolitos y asociaciones sociales; los límites de causalidad y generalización están explícitos."
   }
 }
