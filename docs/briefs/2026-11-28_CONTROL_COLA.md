@@ -664,3 +664,8 @@ La ficha primaria indexada sí muestra título, fecha y DOI; eso no sustituye la
 ### Resultado del corte
 - Un storyboard textual nuevo creado y verificado; radar y control actualizados.
 - Cero medios, renders, programación o publicaciones creados por este run. No se alteraron `data/*.json`, main, estados Grok, secretos ni permisos.
+
+### Precisión de compuerta — borrador 1-dic 17:00
+- La lectura de vuelta del storyboard está verificada; **el validador estructural real no se ejecutó**. El prechequeo manual confirmó 196 palabras, 8 escenas, 78 s de escenas + 6 s de cortinilla, bounds globales válidos, capa de dato y cierre exacto.
+- Intento de recuperación local del script: `container.download` devolvió literalmente `ERROR: download failed because url not viewed in conversation before.`; el acceso raw desde el contenedor tampoco estuvo disponible. No se disparó CI ni workflow porque el contrato prohíbe activarlos en este corte.
+- El storyboard conserva `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`; QA narrativo independiente y validador estructural siguen pendientes. La verificación DOI se mantiene separada y respaldada por el radar anterior.
