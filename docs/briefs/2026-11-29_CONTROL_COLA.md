@@ -384,3 +384,22 @@ Main avanzó después del corte anterior: commit `df44eb3d` (“Cola entrada paq
 Clasificación de ese paquete: `NOT_DISPATCHABLE`, `RECEPCION_GROK_NO_CONFIRMADA`, `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` y `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. No hay un storyboard equivalente en feature que permita afirmar conflicto de rama para el mismo proyecto. No se escribe en main, no se promueve, no se redispatcha y no se altera su programación.
 
 Por la discrepancia persistente entre visibilidad pública y documentación de privacidad, este addendum omite el identificador, título y hora de publicación del paquete; la fuente de verdad permanece en main.
+
+
+## Revisión de cola, slots y publicaciones — 2026-11-29 13:59 CDMX
+
+### Main — 29 de noviembre
+- `proyectos/2026-11-29_narval-doble-helice/programacion.json` declara `publish_at=2026-11-29T23:15:00Z` (17:15 CDMX), `estado=programado_paquete`, privacidad privada y falta de montaje MP4; no hay `video_id` ni `publicacion.json` en el proyecto. El storyboard referencia `capsula.mp4`, pero no existe medio verificable en el árbol: `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`.
+- El estado individual `cola/estado/2026-11-29_narval-doble-helice.json` devuelve 404: `RECEPCION_GROK_NO_CONFIRMADA`. No hay copia plana `cola/entrada/2026-11-29_narval-doble-helice.json`, salida ni handoff de este ID. Se clasifica `NOT_DISPATCHABLE` y `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` por el `publish_at` ya registrado.
+- La parrilla semanal main para el domingo 29 no contiene 17:15: YouTube tiene 18:00 Lecter; TikTok 23:30 cabra británica. El paquete de 17:15 es preexistente pero no coincide con la parrilla vigente. No se corrige ni cancela desde auditoría.
+
+### Feature — borradores del 30 de noviembre
+- `2026-11-30_liquen-gen-cereales`: `narrative_qa=PASS/93` ya existente y sin cambio de narración; 8 escenas, 199 palabras, 78 s más cortinilla de 6 s, voz y cierre exactos, prompt_base del catálogo, mapa/dato y ambiente/SFX por escena. `approved_assets=[]`, `NOT_GENERATED`, sin rutas de medios y publicación pendiente. No se repitió PASS. El slot 17:00 del lunes no está en la parrilla semanal y el lunes no es día preferente para la ventana de tarde; no se promueve.
+- `2026-11-30_rapaces-clima-reino-unido`: `narrative_qa=FAIL/82` ya existente y sin cambio de narración; 8 escenas, 182 palabras, 78 s más cortinilla de 6 s, voz/cierre y mapa/datos presentes. El slot 07:00 coincide con Tiresias en main: `CONFLICTO_DE_SLOT_ENTRE_RAMAS`. No se reescribe narración ni se promueve.
+- Para ambos IDs, `cola/estado/<id>.json` devuelve 404 (`RECEPCION_GROK_NO_CONFIRMADA`); no existe JSON plano en `cola/entrada`, ni salida, ni carpeta bloqueada específica. Ambos quedan `NOT_DISPATCHABLE`. El validador estructural real con `--check-doi` no se ejecutó; las comprobaciones anteriores son inspección manual y no sustituyen esa compuerta.
+
+### Selector, historial y riesgo de IDs programados
+- `.github/workflows/capcot-grok-dispatch.yml` observa `cola/entrada/*.json` en nivel plano; no se dispara para storyboards en `proyectos/` ni para entradas anidadas. No se disparó el workflow ni se enviaron payloads.
+- No existe un archivo/ruta `historial_youtube` en el árbol de main. Se contrastaron `data/publicaciones.json` (62 registros; último fechado 24-nov), `data/vistas_historico.json` (111 registros; último corte 28-nov), `data/rotacion.json` (último registro 21-nov), `data/temas_del_dia.json` (último registro 28-oct) y la parrilla semanal 29-nov–5-dic. La parrilla semanal es la fuente vigente para los slots; los JSON de data permanecen solo lectura.
+- Los proyectos main del 3 al 12 de diciembre ya contienen `publicacion.json` con video IDs y `publishAt` futuros (uploads privados preexistentes). Se marcan `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no son candidatos nuevos. `data/publicaciones.json` no refleja todavía esos registros de publicación, por lo que hay una discrepancia de sincronización que no se corrige porque `data/*.json` es solo lectura.
+- `cola/entrada` de main conserva un paquete NBP del 26-nov con `publish_at` ya pasado y sin medio/video ID; no se trata como publicación futura. No se detectaron IDs antiguos con `publishAt` futuro fuera de los proyectos futuros ya identificados.
