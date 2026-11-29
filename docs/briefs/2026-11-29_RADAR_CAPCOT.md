@@ -125,3 +125,11 @@ Leí `scripts/tendencias.py` y sus fuentes. El script local no se ejecutó porqu
 Respaldo oficial consultado: páginas editoriales de Nature/Nature Geoscience para artículos primarios ya incluidos en este radar y la página HTML oficial de Google Trends México. El estudio de mercurio del Yukón conserva una distinción obligatoria: el máximo de 486% corresponde a un escenario/modelo, no a una medición de exposición humana. La señal de Google Trends `evento de El Niño de 2026-2027` aparecía con 2K+ búsquedas recientes; es señal de interés, no evidencia científica, y se descarta como tema nuevo por duplicar la cobertura previa.
 
 Los cinco candidatos del radar se mantienen; no agregué un sexto ni cambié selección editorial. La verificación Crossref/resolvedor que figura en el radar es la del pase anterior; este reintento no ejecutó una nueva consulta Crossref. No hay slot libre confirmado frente a la producción/programación ya presente en main para 3–7 dic. No se creó storyboard ni medio.
+
+## Addendum — revalidación de tendencias (2026-11-29)
+
+- Se reintentaron los RSS definidos en `scripts/tendencias.py`. El lector no recuperó cuerpos RSS; los errores específicos por fuente permanecen en la sección de incidencias anterior. No se interpretó la falta de respuesta como cero resultados.
+- Respaldo oficial: Google Trends HTML México, ventana de 24 horas: 251 tendencias. «evento de el niño de 2026-2027» aparece con 5K+ búsquedas, aumento indicado de 1,000% y actualización hace 16 horas. Es señal de interés, no evidencia científica. Se mantiene `NO_DUPLICAR`: el tema ya está cubierto.
+  - Fuente: https://trends.google.com/trending?geo=MX
+- Se conservan los cinco candidatos científicos ya documentados; no se agrega otro ni se crea storyboard porque no hay slot libre confirmado.
+- Los estados Crossref/resolvedor registrados en la revisión previa se conservan sin elevarlos. En esta ejecución, las aperturas nuevas de los DOI y del endpoint JSON de Crossref no devolvieron respuesta utilizable; no se registra una nueva verificación Crossref.
