@@ -301,3 +301,56 @@ No se modificaron data/*.json, main, estados Grok, cola, salidas, medios, progra
 - Para Koko y Tsavo, el expediente contiene `render.log`, QA y registro de YouTube, pero no los MP4 ni la portada referenciada por la ruta local. Clasificación: `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`; no se redispatcha porque ya hay publicación programada.
 - Los registros globales están retrasados respecto de esos expedientes: `data/rotacion.json` tiene 39 registros y termina el 21-nov; `data/publicaciones.json` tiene 62 y termina el 24-nov. `historial_youtube` sigue devolviendo 404. No se corrigieron porque `data/*.json` y main son de solo lectura.
 - Con esos registros incompletos no se declara libre ningún slot adicional para 6–7 dic. No se creó storyboard ni se promovió nada.
+
+
+## Addendum de revalidación — 2026-11-29 10:11 CST
+
+### Inventario, QA y recepción
+
+- Se releyeron desde GitHub los 35 storyboards auditados: 15 de backlog interdiario (6 PASS/9 FAIL), 8 recientes (5 PASS/3 FAIL) y los 12 IDs del lote 5–7-nov (2 PASS/10 FAIL). Los status/scores coinciden con sus JSON; no se repitió lectura narrativa de un PASS ya registrado.
+- Para los 35, el árbol de la rama no contiene `cola/estado/<project_id>.json`: `RECEPCION_GROK_NO_CONFIRMADA`. Tampoco hay copias planas actuales en `cola/entrada/`; la ruta del dispatcher selecciona únicamente JSON de primer nivel, por lo que los proyectos permanecen `NOT_DISPATCHABLE`. El paquete anidado histórico del 9-nov no satisface esa ruta y conserva su bloqueo anterior.
+- No se promovió ni movió ningún archivo. No se creó ni modificó estado Grok.
+
+### Main: producción preexistente y medios no verificables
+
+Corte de solo lectura en main `a5283d46a89538361efb3f15e42bfd596be34e84`. Los expedientes del 3–7-dic confirman producción/programación preexistente:
+
+| Proyecto | Evidencia de main | Publicación local/UTC |
+|---|---|---|
+| `2026-12-03_animal-xin-xin` | video_id `FtYrlU7AGeE`, privado | 3-dic 12:00 CST / 18:00Z |
+| `2026-12-03_milgram-obediencia` | video_id `OSK4fB6yxM8`, privado | 3-dic 18:00 CST / 4-dic 00:00Z |
+| `2026-12-04_animal-balto-togo` | video_id `bcqF6K7E-XE`; upload registrado 29-nov 00:23:05Z; sin `publishAt` en el JSON | horario no confirmado |
+| `2026-12-04_stanford-carcel` | `programacion.json`, privado | 4-dic 18:00 CST / 5-dic 00:00Z |
+| `2026-12-05_animal-dian-fossey` | video_id `EDIwjV3_Dyw`; upload registrado 29-nov 00:23:12Z; sin `publishAt` en el JSON | horario no confirmado |
+| `2026-12-05_asch-conformidad` | `programacion.json`, privado | 5-dic 18:00 CST / 6-dic 00:00Z |
+| `2026-12-06_animal-koko` | video_id `WEh9gyURv0I`, privado | 6-dic 12:00 CST / 18:00Z |
+| `2026-12-06_genovese-espectador` | `programacion.json`, privado | 6-dic 18:00 CST / 7-dic 00:00Z |
+| `2026-12-07_animal-tsavo` | video_id `-CueX5o0wHU`, privado | 7-dic 12:00 CST / 18:00Z |
+| `2026-12-07_pagano-aldeano` | `storyboard_montaje.json` y `storyboard_montaje_en.json` | montaje preexistente; horario no confirmado |
+| `2026-12-07_tanda2-01_exorcismo_dato` | storyboard en main, sin `fecha_objetivo`, `slot_local` ni programación | no asignar slot |
+| `2026-12-07_tanda2-02_exorcismo_ciencia` | storyboard en main, sin `fecha_objetivo`, `slot_local` ni programación | no asignar slot |
+
+Los doce storyboards declaran `export.filename=capsula.mp4`, pero ningún `capsula.mp4` aparece en el árbol de main para esos directorios. Los expedientes con publicación también refieren una portada/thumbnail local que no aparece en el árbol. Clasificación para los doce: `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. La existencia de video_id, publishAt, programación o montaje implica `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no se reenvía ni se cancela nada. Para Balto y Dian solo se afirma que hay video_id; no se infiere privacidad ni horario ausente del JSON.
+
+### Registros globales y rotación
+
+Relectura de los JSON de main, sin modificarlos:
+
+- `data/rotacion.json`: 39 registros; último día 21-nov.
+- `data/publicaciones.json`: 62 registros; último día 24-nov.
+- `data/temas_del_dia.json`: cinco claves, del 24 al 28-oct.
+- No existe `historial_youtube` en el árbol.
+- `data/endscreens_rotacion.json` sí tiene el cambio de Grok Bot del 29-nov (9/9 pantallas), ya documentado arriba.
+
+La rotación y el registro de temas están atrasados frente a los expedientes de main; no se reconstruyen ni modifican porque `data/*.json` y main son de solo lectura. La ausencia de historial de YouTube impide certificar desde el repositorio el estado actual en Studio.
+
+### Actions y validador
+
+- `capcot-grok-dispatch.yml`: el último run recuperado es #41254224883 (run 81, 31-oct 23:51Z), `failure`; el anterior #41252610621 también falló. GitHub devolvió cero jobs para ambos y no hay logs de job; no se atribuye una causa específica ni se declara que los secretos actuales falten. La consulta de runs con evento `workflow_dispatch` devolvió cero. No se disparó workflow ni se enviaron payloads.
+- Kuroshio #46192756148 terminó `success`, pero su log ejecuta el validador sobre Kuroshio sin `--check-doi`. No acredita DOI ni estructura de los 35 storyboards actuales.
+- El intento de checkout local de solo lectura falló literalmente: `fatal: unable to access 'https://github.com/...': Could not resolve host: github.com`. No se pudo ejecutar localmente el validador oficial; el prechequeo estático previo no se eleva a PASS estructural.
+- RSS: los errores por endpoint están registrados en `2026-11-29_RADAR_CAPCOT.md`. El respaldo HTML oficial de Google Trends se recuperó en el corte 29/11/26 1:06 a.m.; los primeros diez resultados visibles fueron deportes/noticias generales, sin señal científica seleccionable. No se tomó tendencia como evidencia.
+
+### Decisión de ejecución
+
+No hay storyboard nuevo ni promoción segura: los slots 29-nov a 2-dic están cubiertos por parrilla, conflicto o cupo diario; main ya contiene producción/programación 3–7-dic; no se encontró parrilla autorizada posterior al 5-dic. Se conserva el radar de cinco candidatos actualizado en el commit `8df235bb88aeee75fd7c7d9375ae41adad59c3e2`. No se tocaron `data/*.json`, main, cola/estado, workflows, secretos, permisos, publicaciones ni medios.
