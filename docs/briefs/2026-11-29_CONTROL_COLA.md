@@ -419,3 +419,158 @@ Por la discrepancia persistente entre visibilidad pública y documentación de p
 
 ### Siguiente paso mínimo
 - Exponer al verificador de slots de feature una fuente de lectura solamente del plan vigente de main (o una instantánea estructurada con fecha y hash) y hacer que la compuerta compare contra ella antes de declarar un slot libre. Requiere una integración de lectura entre ramas; no se modificó main, no se disparó el dispatcher, no se tocaron colas, estados, publicaciones ni datos JSON.
+
+
+
+## Addendum de auditoría — 2026-11-29 15:44 CDMX
+
+**Ramas releídas:** feature HEAD 4047735c67b21ea7c2d3974fc60d9db95618e223; main HEAD 1e13b817… (árbol  bd6a8ff2ed1190a16578780bc93b0a931b6d866a). No se escribió en main.
+
+### Inventario y paquetes del 29-nov
+
+- Feature contiene 98 rutas proyectos/*/storyboard.json. No hay storyboard con fecha objetivo 2026-11-29 ni carpeta de proyecto 2026-11-29. La lista completa está abajo.
+- Main contiene 116 storyboards y exactamente un proyecto del día: 2026-11-29_narval-doble-helice. No existe copia equivalente en feature.
+- cola/entrada en feature: cero JSON planos y un paquete histórico anidado, cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json. En main, cola/entrada/2026-11-29_narval-doble-helice/ solo contiene README.md; no contiene storyboard.json ni JSON plano. Por tanto, no hay entradas JSON de cola del 29-nov en ninguna rama.
+- cola/estado no contiene archivos JSON en feature ni en main. Para Narval y todos los proyectos auditados de feature: RECEPCION_GROK_NO_CONFIRMADA.
+- handoffs/grok_inbox: feature contiene solo el marker 2026-11-09_dato-robot-ensambla-orbita (pending); main contiene ese marker y dos markers del 24-nov (serie_cuantica_evolucion y serie_thomas_harris), ambos pending. No hay marker del 29-nov. Ninguno confirma lectura de Grok.
+
+### Inventario completo de storyboard.json en feature (98 rutas)
+- 2026-10-24: 2026-10-24_abejas-bullying, 2026-10-24_ideonella-pet, 2026-10-24_osedax-comehuesos, 2026-10-24_serpientes-que-ruedan.
+- 2026-10-25: 2026-10-25_ave-jurasica-sin-vuelo, 2026-10-25_corales-contacto, 2026-10-25_reina-olor, 2026-10-25_sueno-electricidad-qom.
+- 2026-10-26: 2026-10-26_baffin-bay-ice-shelf, 2026-10-26_catrina-posada-monerismo, 2026-10-26_hongo-gente-diminuta, 2026-10-26_papel-picado-dia-muertos, 2026-10-26_papel-picado-dia-muertos_parte2, 2026-10-26_pimiento-verde-rojo.
+- 2026-10-27: 2026-10-27_cempasuchil-ciencia, 2026-10-27_corneja-decision-rapida, 2026-10-27_ddm-parte3-pomuch, 2026-10-27_familia-ajolote, 2026-10-27_kids-serpiente-voladora, 2026-10-27_noct-anfibio-marino.
+- 2026-10-28: 2026-10-28_ddm-parte4-templo-mayor, 2026-10-28_familia-voyager-disco-oro, 2026-10-28_kids-titanoboa, 2026-10-28_monarca-almas, 2026-10-28_mosquito-fruitless-audicion, 2026-10-28_noct-lince-milanos, 2026-10-28_pan-de-muerto-huesos.
+- 2026-10-29: 2026-10-29_juno-choque-proa, 2026-10-29_muralismo-cu.
+- 2026-10-30: 2026-10-30_arqueas-origen-eucariotas, 2026-10-30_kromdraai-primera-fecha.
+- 2026-10-31: 2026-10-31_murcielagos-viroma-global, 2026-10-31_pardelas-jetlag-solar, 2026-10-31_sequias-energia-renovable, 2026-10-31_smartpe-edicion-plantas.
+- 2026-11-01: 2026-11-01_dato-cambio-horario-corazon, 2026-11-01_llorar-cebolla-quimica, 2026-11-01_pulpo-tres-corazones, 2026-11-01_red-electrica-pulso-minuto.
+- 2026-11-02: 2026-11-02_camaron-mantis, 2026-11-02_comida-pan-duro.
+- 2026-11-03: 2026-11-03_dato-polvo-africano-microbios, 2026-11-03_kids-leche-enchilado.
+- 2026-11-04: 2026-11-04_cielo-azul-atardecer-rojo, 2026-11-04_dato-polvo-atrapa-oro.
+- 2026-11-05: 2026-11-05_comida-palomitas, 2026-11-05_inter-arboles-se-comunican, 2026-11-05_inter-rayo-globular, 2026-11-05_kids-dia-en-venus.
+- 2026-11-06: 2026-11-06_comida-aguacate-negro, 2026-11-06_inter-arena-cantante, 2026-11-06_inter-ranas-congeladas, 2026-11-06_kids-ballena-azul-corazon.
+- 2026-11-07: 2026-11-07_comida-hielo-caliente, 2026-11-07_inter-nubes-pesan, 2026-11-07_inter-pulpo-suenos, 2026-11-07_kids-huesos-bebe.
+- 2026-11-09: 2026-11-09_dato-robot-ensambla-orbita.
+- 2026-11-10: 2026-11-10_comida-aprendizaje-sabor-nutriente, 2026-11-10_dato-adn-sincroniza-flujo.
+- 2026-11-12: 2026-11-12_dato-pedorreta-chimpances.
+- 2026-11-13: 2026-11-13_dato-caracol-16-embriones.
+- 2026-11-14: 2026-11-14_dato-microplasticos-pantanal.
+- 2026-11-15: 2026-11-15_dato-dia-diapausa-lestes-sponsa, 2026-11-15_dato-quasar-pareja-cosmic-dawn.
+- 2026-11-16: 2026-11-16_dato-polen-desenreda-nanotubos.
+- 2026-11-17: 2026-11-17_dato-suelo-dos-relojes.
+- 2026-11-18: 2026-11-18_dato-catorce-campos-hidrotermales, 2026-11-18_dato-kuroshio-puente-atmosferico.
+- 2026-11-19: 2026-11-19_dato-dia-luz-dos-manos-oro-poroso, 2026-11-19_dato-estrella-dentro-de-estrella.
+- 2026-11-20: 2026-11-20_dato-dia-atlantico-humedad-sapropeles, 2026-11-20_dato-marea-cerebral-en-sueno.
+- 2026-11-21: 2026-11-21_fentale-metano-sin-erupcion, 2026-11-21_homo-erectus-selva-tropical, 2026-11-21_pulsar-gamma-reticulo.
+- 2026-11-22: 2026-11-22_bao-estrella-fusion-andromeda, 2026-11-22_genes-estatura-etapas, 2026-11-22_voyager-1-un-dia-luz, 2026-11-22_yubarta-genoma-soplo.
+- 2026-11-23: 2026-11-23_supersequias-722-eventos, 2026-11-23_tropical-biodiversity-turnover.
+- 2026-11-27: 2026-11-27_dato-pav1-bacteriofago, 2026-11-27_dato-registros-intermareales-1950s.
+- 2026-11-28: 2026-11-28_llantas-hielo-albedo.
+- 2026-11-30: 2026-11-30_liquen-gen-cereales, 2026-11-30_rapaces-clima-reino-unido.
+- 2026-12-01: 2026-12-01_diversidad-resiliencia-bosques, 2026-12-01_elefantes-huerfanos-integracion-social.
+- 2026-12-02: 2026-12-02_mineria-pm25-regional.
+- Respaldo con fecha incompleta: 2026-11-xx_kids-flamencos-rosas_RESPALDO.
+- Legacy/identificadores sin fecha: demo-001, guiones_lote_01, lote01-01-el-nino, lote01-02-petroleo, lote01-03-balon-curva, lote01-04-tardigrado, lote01-05-chicxulub.
+
+### Proyecto actual localizado solo en main: Narval
+
+Ruta: proyectos/2026-11-29_narval-doble-helice/storyboard.json; fecha objetivo 29-nov; programacion.json marca publish_at 17:15 CDMX, privacidad private y estado programado_paquete, sin video_id. El plan semanal main no incluye Narval: ya enumera seis slots YouTube para el día. La séptima entrada de Narval excede el MAX_POR_DIA=5 de la rama feature y no tiene autorización visible en la parrilla. No se trata como selección editorial de feature.
+
+Lectura estructural estática del JSON main: 7 escenas; 88 palabras; 70 s de escenas + cortinilla de 6 s = 76 s, mientras target_duration_seconds dice 82. Tiene 6 s de cortinilla y voz es-MX-JorgeNeural, ambiente y SFX en las siete escenas. No alcanza 170–235 palabras; falta titulo/gancho de máximo seis palabras, narrative_contract y narrative_qa; el primer tramo abre con una pregunta definicional, no in medias res. No hay mapa ni capa de datos/gráfico; source_ids está vacío en la escena 7. El DOI aparece en sources, pero el storyboard no registra estado de verificación DOI ni se ejecutó --check-doi para este paquete.
+
+El objeto no contiene approved_assets=[] ni export.render_status=NOT_GENERATED; en cambio export.filename apunta a capsula.mp4 y las siete escenas contienen asset_filename bajo frames/. No hay archivos de frames ni MP4 en el árbol GitHub: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. La carpeta de cola solo tiene README; el README dice listo para montaje, mientras programacion.json reconoce que falta el MP4. No existe narrative_qa en el JSON. La lectura en frío del auditor es FAIL por gancho genérico, progresión sin puentes causales suficientes, límite de evidencia ausente y cierre sin payoff; no se escribe score ni se modifica main. Clasificación: NOT_DISPATCHABLE; RECEPCION_GROK_NO_CONFIRMADA; PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR por el registro programado preexistente. No hay video_id ni publicación confirmada.
+
+El estilo teatro_sombras existe en docs/ESTILOS_VISUALES.md y el primer image_prompt usa el prefijo literal documentado. Sin embargo, el catálogo declara que scripts/estilos.json es la fuente canónica y ese archivo no existe en el árbol de feature; el template vertical todavía lo referencia. El campo prompt_base/visual_identity tampoco está presente en Narval. La validación exacta de catálogo queda sin fuente JSON.
+
+### QA narrativo actual: 35 storyboards
+
+### QA narrativo releído directamente de los 35 JSON vigentes
+Todos conservan review_basis=lectura_en_frio_solo_narracion y los siete checks explícitos. Los siguientes valores son los del JSON, no un resumen de memoria. La narración no cambió desde la última evaluación; la única modificación de storyboard posterior a ese corte fue metadata/cita de Supersequias, no narración.
+
+| project_id | narrative_qa |
+|---|---:|
+| 2026-11-18_dato-catorce-campos-hidrotermales | FAIL/68 |
+| 2026-11-18_dato-kuroshio-puente-atmosferico | PASS/90 |
+| 2026-11-19_dato-dia-luz-dos-manos-oro-poroso | PASS/91 |
+| 2026-11-19_dato-estrella-dentro-de-estrella | PASS/90 |
+| 2026-11-20_dato-dia-atlantico-humedad-sapropeles | PASS/91 |
+| 2026-11-20_dato-marea-cerebral-en-sueno | FAIL/82 |
+| 2026-11-21_fentale-metano-sin-erupcion | PASS/90 |
+| 2026-11-21_homo-erectus-selva-tropical | FAIL/83 |
+| 2026-11-21_pulsar-gamma-reticulo | FAIL/83 |
+| 2026-11-22_bao-estrella-fusion-andromeda | FAIL/84 |
+| 2026-11-22_genes-estatura-etapas | FAIL/72 |
+| 2026-11-22_voyager-1-un-dia-luz | FAIL/83 |
+| 2026-11-22_yubarta-genoma-soplo | PASS/90 |
+| 2026-11-23_supersequias-722-eventos | FAIL/82 |
+| 2026-11-23_tropical-biodiversity-turnover | FAIL/82 |
+| 2026-11-27_dato-pav1-bacteriofago | PASS/90 |
+| 2026-11-27_dato-registros-intermareales-1950s | PASS/90 |
+| 2026-11-28_llantas-hielo-albedo | PASS/90 |
+| 2026-11-30_liquen-gen-cereales | PASS/93 |
+| 2026-11-30_rapaces-clima-reino-unido | FAIL/82 |
+| 2026-12-01_diversidad-resiliencia-bosques | FAIL/78 |
+| 2026-12-01_elefantes-huerfanos-integracion-social | PASS/88 |
+| 2026-12-02_mineria-pm25-regional | FAIL/78 |
+| 2026-11-05_comida-palomitas | FAIL/82 |
+| 2026-11-05_inter-arboles-se-comunican | FAIL/78 |
+| 2026-11-05_inter-rayo-globular | FAIL/81 |
+| 2026-11-05_kids-dia-en-venus | PASS/88 |
+| 2026-11-06_comida-aguacate-negro | FAIL/79 |
+| 2026-11-06_inter-arena-cantante | PASS/94 |
+| 2026-11-06_inter-ranas-congeladas | FAIL/83 |
+| 2026-11-06_kids-ballena-azul-corazon | FAIL/80 |
+| 2026-11-07_comida-hielo-caliente | FAIL/81 |
+| 2026-11-07_inter-nubes-pesan | FAIL/78 |
+| 2026-11-07_inter-pulpo-suenos | FAIL/72 |
+| 2026-11-07_kids-huesos-bebe | FAIL/82 |
+
+Resumen JSON: 13 PASS y 22 FAIL. La tabla anterior del corte inicial que mostraba FAIL/0 para varios IDs del lote 05–07-nov queda supersedida por estos scores actuales.
+
+### Lote obligatorio 05–07-nov: horario, tema y producción previa
+
+Los 12 project_id, fecha_objetivo, slot_local y slot_cesta de sus storyboards coinciden exactamente con data/horario_semana_2026-11-01_07.json en feature. El tema del canónico 2026-11-05_inter-arboles-se-comunican sí corresponde a redes micorrícicas comunes y Karst et al. 2023; no hay desajuste temático, aunque su JSON sigue FAIL/78 y tiene 169 palabras. La variante inter-arboles-mito-respiran en bloqueados es otro artefacto. 2026-11-07_inter-nubes-pesan es exactamente el ID del slot 17:45/intermedio_2; extra-nubes-pesan es material distinto y no un segundo proyecto. La copia del horario en main aún muestra 19:00 para Nubes; queda registrada como desincronización entre ramas, sin alterar el horario canónico de feature.
+
+QA de esos 12: Venus PASS/88 y Arena cantante PASS/94; los otros diez FAIL con los scores de la tabla. Aun los dos PASS fallan la compuerta estructural: 0/12 estructuralmente aptos para promoción. Pulpo-sueños mantiene desajuste entre especie/claim y SRC-001. No se promovió ni movió ningún artefacto.
+
+Guardia de producción en main:
+- 2026-11-07_comida-hielo-caliente tiene salida/QA audiovisual, YouTube ID HSgrnejAcaI, privacidad private y publishAt 2026-11-11T19:30Z; TikTok figura publicado. Su QA mide 89.83 s, dentro de 75–90, pero no es narrative_qa. El MP4 y los frames referenciados no están en el árbol: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO.
+- 2026-11-07_inter-nubes-pesan figura en data/publicaciones con YouTube ID 4Qpl17Ts_vI, privacidad public, publishAt 2026-11-12T13:00Z y TikTok publicado. No se redispatcha; los medios locales no están verificados en el árbol.
+- 2026-11-07_arboles-comunicacion-bosque es otro project_id, publicado con YouTube ID EX0W3q-yKRw el 13-nov; no se confunde con el canónico 05-nov_inter-arboles-se-comunican.
+- data/vistas_historico.json contiene 111 snapshots; hay actividad histórica para Palomitas, Aguacate, Ranas y Ballena. No existe archivo historial_youtube en el árbol. No se deduce programación actual fuera del repositorio.
+
+### Dispatch, procesador y registro editorial
+
+- capcot-grok-dispatch.yml: push paths y selector solo aceptan cola/entrada/*.json en el primer nivel. workflow_dispatch usa find -maxdepth 1 -type f. No despacha cola/entrada/<id>/storyboard.json ni carpetas anidadas. La única entrada anidada de feature (09-nov) es NOT_DISPATCHABLE; Narval no contiene JSON y también es NOT_DISPATCHABLE.
+- scripts/procesar_cola.py toma JSON planos y storyboard.json de un nivel anidado. La fecha por defecto es la fecha CDMX actual y filtra por prefijo del nombre/ruta, pero --fecha permite elegir cualquier fecha histórica; no es una restricción inmutable a hoy. Tampoco contrasta fecha_objetivo del JSON con la fecha derivada del path. Procesa todas las candidatas de esa fecha hasta agotar cupo.
+- scripts/registro_editorial.py recorre con rglob cualquier profundidad bajo proyectos, cola/entrada, cola/bloqueados, cola y salidas; también toma JSON planos de entrada/bloqueados. handoffs_grok_inbox() existe, pero devuelve inventario separado y no lo incorpora a registros()/rotación. No lee planes/*.md ni reconcilia automáticamente main.
+- El último dispatch run de ese workflow sigue siendo #147, ID 41306776689, 2026-11-01T12:29:58Z, branch feature, commit c2791e806fbf44940f4dd87b64753ba48e04da6f, conclusión failure. Error literal: “Falta configurar GROK_WEBHOOK_URL.” En ese log GROK_WEBHOOK_URL y GROK_WEBHOOK_TOKEN aparecen sin valor; no se exponen valores. El workflow vigente ahora trata el webhook como opcional y escribe markers; no hay ejecución posterior del dispatcher. El marker sigue sin equivaler a recepción.
+
+### Data, catálogo y contradicciones
+
+- Feature: publicaciones 22 (última fecha 31-oct), rotación 27 (31-oct), temas del día 28-oct, estilos usados 28-oct, horarios actualizado 09-nov. Main: publicaciones 62 (24-nov), rotación 39 (21-nov), temas del día 28-oct, estilos usados 21-nov, horarios actualizado 23-nov. El desfase de main no está incorporado en feature.
+- La rotación de feature conserva MAX_POR_DIA=5. El plan main del 29-nov tiene seis slots YouTube y Narval añade un séptimo paquete fuera del plan. No se modifica el cupo ni se valida la parrilla main desde feature.
+- docs/ESTILOS_VISUALES.md declara 50 estilos y señala scripts/estilos.json como fuente canónica, pero scripts/estilos.json no existe en feature. data/tendencias_estilos.json (31-oct) es ponderación de tendencias, no reemplaza el catálogo. templates/storyboard_vertical.template.json referencia el JSON ausente; el template legacy storyboard.template.json todavía contiene asset_filename/asset_type, mientras el vertical no.
+- docs/FLUJO_EXTERNO y guías antiguas conservan referencias de 3 cápsulas/día, ventanas previas y paquetes con frames; el Plan Maestro/contrato vigente exige 5 máximo, storyboard-only, sin medios previos. Se conserva el conflicto documental; no se reescriben contratos en esta auditoría.
+- El radar 29-nov conserva cinco candidatos activos, tres reservas nuevas y North Pacific como reserva rotacional. El Yukón sigue prioritario para un slot futuro; no hay slot autorizado disponible. El Narval de main no aparece como selección del radar de feature.
+
+### Pull requests abiertos revisados
+
+- #3 (draft), feature/capcot-video-discovery-continuity -> main: paquete grande de continuidad, data, scripts y workflow; no merged. El workflow mantiene selector plano y el procesador permite --fecha manual. No se trata como integrado.
+- #14, chatgpt/quasar-audit-fixes-20261115 -> main, OPEN/NOT MERGED: añade asset_filename a ocho escenas, conserva narrative_qa FAIL/82 y no acredita --check-doi. No apto para promoción.
+- #15, fix/capcot-map-coordinate-types-20261122 -> feature, OPEN/NOT MERGED: modifica validador de coordenadas y pruebas; no ejecutado ni integrado.
+- #13, trabajador/11 -> main, OPEN: añade auditoría narrativa de Cuásares; no modifica el storyboard.
+- #6, fix/supervisor-guardia-20261113 -> feature, OPEN; #4, fix/robot-frame-location-20261113 -> feature, OPEN.
+- #7, #8 y #9 son actualizaciones Dependabot de checkout, setup-python y CodeQL hacia main; siguen abiertas. Ningún PR se integró en esta auditoría.
+
+### Actions y ejecución local
+
+- Trabajador de cola run #44, ID 46286211644, main, 2026-11-29T16:50:09Z, success; log: “[trabajador] sin trabajo en cola.” No procesó Narval.
+- Semgrep run #404, ID 46285353111, main, 2026-11-29T16:40:41Z, failure; resumen: 40 hallazgos bloqueantes; error final literal: “Process completed with exit code 1.”
+- Kuroshio run #28, ID 46192756148, job 141127085460, 2026-11-28T21:40:12Z, commit 589b00a1446cf148e117d9e2481a2e3603e3f088; comando exacto python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json; resultado literal OK. No incluyó --check-doi ni suite de tests. Los blobs de storyboard, validador y workflow siguen iguales en HEAD; el run acredita estructura de Kuroshio, no Crossref. Se actualizó ESTADO_EJECUCION.md en feature; el bloqueo DOI y BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION permanecen.
+- Clon local intentado; error literal: fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com. No se ejecutó validador local. Revisión estática únicamente para los demás proyectos.
+- No se encontraron cambios oficiales nuevos de APIs que justificaran revisión adicional; no se modificaron integraciones.
+
+### Resultado y límites del run
+
+No se creó storyboard, no se promovió entrada, no se movió ningún bloqueado, no se disparó workflow ni webhook, no se creó/alteró cola/estado, no se modificó data/*.json ni main, no se generaron medios ni se consumieron créditos. Únicas escrituras: actualización mecánica de ESTADO_EJECUCION.md de Kuroshio para registrar el run #28 y este control de auditoría.
