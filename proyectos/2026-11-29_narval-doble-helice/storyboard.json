@@ -1,0 +1,152 @@
+{
+  "project_id": "2026-11-29_narval-doble-helice",
+  "title": "El colmillo del narval esconde dos hélices opuestas",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 82,
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "ScienceDaily / Nature Communications",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+    "estudio_doi": "10.1038/s41467-026-75689-z",
+    "fecha_publicacion": "2026-08-18",
+    "termino": "narval colmillo doble helice",
+    "fecha_consulta": "2026-11-29"
+  },
+  "estilo_id": "teatro_sombras",
+  "estilo_visual": "Teatro de sombras retroiluminado",
+  "estructura": "pregunta",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Rodriguez-Palomo et al. (2026). The narwhal tusk assembles its macroscopic helix from building blocks with opposing twists. Nature Communications.",
+      "url": "https://doi.org/10.1038/s41467-026-75689-z",
+      "doi": "10.1038/s41467-026-75689-z",
+      "accessed": "2026-11-29",
+      "supports": ["dos hélices opuestas en cementum y dentina", "resistencia a torsión", "escaneos en tres sincrotrones"],
+      "ref_display": "Nature Comm. 2026"
+    },
+    {
+      "id": "SRC-002",
+      "cita_corta": "Paul Scherrer Institute (2026). The narwhal’s legendary unicorn horn holds a remarkable engineering secret. ScienceDaily.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+      "doi": "",
+      "accessed": "2026-11-29",
+      "supports": ["descubrimiento con rayos X", "colmillo hasta 2 m"],
+      "ref_display": "ScienceDaily 2026"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8.0,
+      "narration": "¿Por qué el colmillo del narval crece recto si tiene espiral?",
+      "on_screen_text": "¿Por qué recto?",
+      "visual_description": "Silueta de narval con colmillo largo en teatro de sombras, luz ámbar detrás",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + narwhal silhouette with long spiral tusk underwater shadow theater",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "oceano",
+      "sfx": ["agua_suave"]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Científicos escanearon el colmillo con rayos X en tres sincrotrones europeos.",
+      "on_screen_text": "Rayos X",
+      "visual_description": "Siluetas de científicos y máquina de rayos X sobre el colmillo",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + scientists scanning long tusk with X-ray machine in shadow theater",
+      "source_ids": ["SRC-001", "SRC-002"],
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["maquina"]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 11.0,
+      "narration": "Encontraron dos hélices microscópicas que giran en sentidos opuestos.",
+      "on_screen_text": "Dos hélices",
+      "visual_description": "Detalle del colmillo seccionado mostrando dos espirales opuestas en sombra",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + cross section of tusk with two opposing spiral helices in paper cut",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["giro"]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "La capa exterior gira a la izquierda; la dentina interior a la derecha.",
+      "on_screen_text": "Izquierda y derecha",
+      "visual_description": "Capas del diente en capas de papel recortado iluminadas",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + layered tooth structure outer left helix inner right helix",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["capas"]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 9.0,
+      "narration": "Esa oposición le da fuerza contra la torsión y le permite crecer hasta dos metros.",
+      "on_screen_text": "Hasta 2 metros",
+      "visual_description": "Narval nadando con colmillo largo recto en sombras",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + narwhal swimming with long straight spiral tusk in arctic sea shadows",
+      "source_ids": ["SRC-001", "SRC-002"],
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "oceano",
+      "sfx": ["nado"]
+    },
+    {
+      "id": "scene_006",
+      "arc": "cierre_historia",
+      "duration_seconds": 10.0,
+      "narration": "El colmillo del unicornio del mar es en realidad un diente de ingeniería natural perfecta.",
+      "on_screen_text": "Ingeniería natural",
+      "visual_description": "Colmillo como unicornio marino en teatrino",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + mythical unicorn horn becoming narwhal tusk in shadow theater",
+      "source_ids": ["SRC-002"],
+      "asset_filename": "frames/scene_006.jpg",
+      "ambiente": "oceano",
+      "sfx": ["mar"]
+    },
+    {
+      "id": "scene_007",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 12.0,
+      "narration": "¿Qué otras estructuras de la naturaleza esconden secretos así? Esto fue Datos y ociosidades.",
+      "on_screen_text": "Datos y ociosidades",
+      "visual_description": "Cierre con silueta de narval y firma",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, vertical 9:16, no text + final narwhal silhouette fading into theater curtain",
+      "source_ids": [],
+      "asset_filename": "frames/scene_007.jpg",
+      "ambiente": "oceano",
+      "sfx": ["cierre"]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  }
+}
