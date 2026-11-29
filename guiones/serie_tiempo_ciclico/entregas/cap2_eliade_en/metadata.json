@@ -1,0 +1,77 @@
+{
+ "serie": "Cyclical Time",
+ "capitulo": 2,
+ "idioma": "en",
+ "canal": {
+  "nombre": "Datos y ociosidades (EN)",
+  "handle": "@datosyociosidadesEN"
+ },
+ "titulo": "Did New Year create the world again?",
+ "descripcion": "In Babylon, every New Year, the world was created again from the beginning.\n\nDid New Year create the world again? A Datos y ociosidades short, from the series Cyclical Time: verified facts told as history.\n\nSources:\n• Mircea Eliade, Le mythe de l'éternel retour: archétypes et répétition, Gallimard, París, 1949; trad. inglesa de Willard R. Trask, The Myth of the Eternal Return (1954; reed. Cosmos and History, Harper Torchbooks, 1959). Prefacio a la edición Torchbook y cap. 2 «The Regeneration of Time». http://users.uoa.gr/~cdokou/MythLitMA/Eliade-EternalReturn.pdf\n• Livius.org, «Akitu Festival». https://www.livius.org/articles/religion/akitu\n• Johannes Haubold, Sophus Helle, Enrique Jiménez y Selena Wisnom (eds.), Enuma Elish: The Babylonian Epic of Creation, Oxford (ORA). https://ora.ox.ac.uk/objects/uuid:ef3bd89d-69c6-46c3-925d-42df59e12fa6/files/svh53wz218\n• USCCB, «What is Advent?» (2026). https://www.usccb.org/prayer-worship/liturgical-year/advent\n• Edmund R. Leach, «Sermons by a Man on a Ladder», The New York Review of Books, 20-oct-1966. https://www.nybooks.com/articles/1966/10/20/sermons-by-a-man-on-a-ladder/\n\nImages (Wikimedia Commons, public domain or free license):\n• Glazed Brick Relief of Mushkhushshu Dragon from Ishtar Gate Babylon Istanbul Archaeology Museums. Ywpark2003. CC0. https://commons.wikimedia.org/wiki/File:Glazed_Brick_Relief_of_Mushkhushshu_Dragon_from_Ishtar_Gate_Babylon_Istanbul_Archaeology_Museums.jpg\n• Enuma elish AN1926.373. Zunkir. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Enuma_elish_AN1926.373.jpg\n• Chaos Monster and Sun God. editor Austen Henry Layard , drawing by L. Gruner. Public domain. https://commons.wikimedia.org/wiki/File:Chaos_Monster_and_Sun_God.png\n• Mircea Eliade from Horia Photo 3 English (cropped). TanasescuFamily. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mircea_Eliade_from_Horia_Photo_3_English_(cropped).jpg\n• Les Très Riches Heures du duc de Berry septembre. Limbourg brothers / Barthélemy d'Eyck / Jean Colombe. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_septembre.jpg\n• Fra Angelico - The Annunciation - WGA0455. Fra Angelico. Public domain. https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_The_Annunciation_-_WGA0455.jpg\n• Les Très Riches Heures du duc de Berry mars. Limbourg brothers / Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg\n• Les Très Riches Heures du duc de Berry - Janvier. Limbourg brothers. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_Janvier.jpg\n\nSynthetic voice · synthesized audio.\nSubscribe: @datosyociosidades\n\n#DatosYOciosidades #babylon #mythology #newyear #advent #ritual #religion #myth #time #Shorts",
+ "hashtags_youtube": [
+  "#DatosYOciosidades",
+  "#babylon",
+  "#mythology",
+  "#newyear",
+  "#advent",
+  "#ritual",
+  "#religion",
+  "#myth",
+  "#time",
+  "#Shorts"
+ ],
+ "hashtags_tiktok": [
+  "#babylon",
+  "#mythology",
+  "#newyear",
+  "#advent",
+  "#ritual"
+ ],
+ "tiktok_caption": "In Babylon, every New Year, the world was created again from the beginning. #babylon #mythology #newyear #advent #ritual",
+ "tags_youtube": [
+  "DatosYOciosidades",
+  "babylon",
+  "mythology",
+  "newyear",
+  "DatosYOciosidades",
+  "cyclicaltime"
+ ],
+ "publishAt": "2026-12-10T12:00:00-06:00",
+ "publishAt_utc": "2026-12-10T18:00:00Z",
+ "privacyStatus": "private",
+ "estado": "MONTADO — pendiente de revisión de Pecas; NO subido a YouTube/TikTok/Facebook",
+ "contenido_sintetico": true,
+ "rotulo_ia": "Synthetic voice (AI); images are NOT AI (Wikimedia Commons). Closing card and description say so.",
+ "archivos": {
+  "video": "cap2_eliade_en.mp4",
+  "miniatura": "cap2_eliade_en_miniatura.jpg"
+ },
+ "duracion_s": 88.5,
+ "voz": {
+  "motor": "Kokoro (kokoro-onnx v1.0, local)",
+  "voz": "am_adam",
+  "lang": "en-us",
+  "speed": 0.863
+ },
+ "cama_sonora": {
+  "tipo": "sintetico:pulso",
+  "bpm": 92,
+  "musica_lufs": -27,
+  "ambiente": "silencio (solo cama musical)",
+  "origen": "síntesis propia, scripts/cama_sonora.py"
+ },
+ "portada": {
+  "texto": "DID NEW YEAR CREATE THE WORLD AGAIN?",
+  "estilo": "mayúsculas, texto amarillo sobre caja roja, subrayado amarillo; primer fotograma = miniatura"
+ },
+ "creditos_imagenes": [
+  "Glazed Brick Relief of Mushkhushshu Dragon from Ishtar Gate Babylon Istanbul Archaeology Museums. Ywpark2003. CC0. https://commons.wikimedia.org/wiki/File:Glazed_Brick_Relief_of_Mushkhushshu_Dragon_from_Ishtar_Gate_Babylon_Istanbul_Archaeology_Museums.jpg",
+  "Enuma elish AN1926.373. Zunkir. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Enuma_elish_AN1926.373.jpg",
+  "Chaos Monster and Sun God. editor Austen Henry Layard , drawing by L. Gruner. Public domain. https://commons.wikimedia.org/wiki/File:Chaos_Monster_and_Sun_God.png",
+  "Mircea Eliade from Horia Photo 3 English (cropped). TanasescuFamily. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mircea_Eliade_from_Horia_Photo_3_English_(cropped).jpg",
+  "Les Très Riches Heures du duc de Berry septembre. Limbourg brothers / Barthélemy d'Eyck / Jean Colombe. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_septembre.jpg",
+  "Fra Angelico - The Annunciation - WGA0455. Fra Angelico. Public domain. https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_The_Annunciation_-_WGA0455.jpg",
+  "Les Très Riches Heures du duc de Berry mars. Limbourg brothers / Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg",
+  "Les Très Riches Heures du duc de Berry - Janvier. Limbourg brothers. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_Janvier.jpg"
+ ]
+}

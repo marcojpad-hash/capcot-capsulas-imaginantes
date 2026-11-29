@@ -1,0 +1,77 @@
+{
+ "serie": "Cyclical Time",
+ "capitulo": 3,
+ "idioma": "en",
+ "canal": {
+  "nombre": "Datos y ociosidades (EN)",
+  "handle": "@datosyociosidadesEN"
+ },
+ "titulo": "Did a mistletoe kill a god?",
+ "descripcion": "A mistletoe killed a god. He was Baldr, son of Odin, whom nothing could harm.\n\nDid a mistletoe kill a god? A Datos y ociosidades short, from the series Cyclical Time: verified facts told as history.\n\nSources:\n• Snorri Sturluson, Edda en prosa, Gylfaginning 49 (trad. inglesa Brodeur, 1916). https://openedda.is/gylfaginning/49/\n• Plinio el Viejo, Naturalis historia 16.95 (16.249). https://peterburk.github.io/pliny/ChaptersHtml/16.%20Book%20XVI.%20The%20Natural%20History%20Of%20The%20Forest%20Trees./95.%20Chap.%2095.-Historical%20Facts%20Connected%20With%20The%20Mistletoe..html\n• James G. Frazer, The Golden Bough (1.ª ed. 1890; 3.ª ed. 1906-1915; ed. abreviada 1922), cap. 65 «Balder and the Mistletoe». https://en.wikisource.org/wiki/The_Golden_Bough/Balder_and_the_Mistletoe\n• Edda poética, Völuspá, estrofas 59-62 (trad. inglesa de Henry Adams Bellows, 1923); manuscrito Codex Regius, siglo XIII. https://www.gealdyr.com/poetic-edda/voluspa/\n• U.S. Naval Observatory, «Earth's Seasons — Equinoxes, Solstices, Perihelion, and Aphelion» (2026). https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=true&tz_sign=1&year=2026\n\nImages (Wikimedia Commons, public domain or free license):\n• Baldr dead by Eckersberg. Christoffer Wilhelm Eckersberg. Public domain. https://commons.wikimedia.org/wiki/File:Baldr_dead_by_Eckersberg.jpg\n• Baldr's death by Doepler. Carl Emil Doepler (1824-1905). Public domain. https://commons.wikimedia.org/wiki/File:Baldr%27s_death_by_Doepler.jpg\n• Motte Druide coupant le gui au 6e jour de la lune. Henri-Paul Motte (1846-1922). Public domain. https://commons.wikimedia.org/wiki/File:Motte_Druide_coupant_le_gui_au_6e_jour_de_la_lune.jpg\n• Golden bough. J. M. W. Turner. Public domain. https://commons.wikimedia.org/wiki/File:Golden_bough.jpg\n• Johannes gehrts ragnarok mindre. Johannes Gehrts. Public domain. https://commons.wikimedia.org/wiki/File:Johannes_gehrts_ragnarok_mindre.JPG\n• AM 738 4to, 36v, BW Baldr. Autor desconocido. Public domain. https://commons.wikimedia.org/wiki/File:AM_738_4to,_36v,_BW_Baldr.jpeg\n• Viscum album - Köhler–s Medizinal-Pflanzen-281. Walther Otto Müller. Public domain. https://commons.wikimedia.org/wiki/File:Viscum_album_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-281.jpg\n• Les Très Riches Heures du duc de Berry décembre. Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_d%C3%A9cembre.jpg\n\nSynthetic voice · synthesized audio.\nSubscribe: @datosyociosidades\n\n#DatosYOciosidades #mistletoe #mythology #christmas #solstice #norse #odin #loki #vikings #Shorts",
+ "hashtags_youtube": [
+  "#DatosYOciosidades",
+  "#mistletoe",
+  "#mythology",
+  "#christmas",
+  "#solstice",
+  "#norse",
+  "#odin",
+  "#loki",
+  "#vikings",
+  "#Shorts"
+ ],
+ "hashtags_tiktok": [
+  "#mistletoe",
+  "#mythology",
+  "#christmas",
+  "#solstice",
+  "#norse"
+ ],
+ "tiktok_caption": "A mistletoe killed a god. He was Baldr, son of Odin, whom nothing could harm. #mistletoe #mythology #christmas #solstice #norse",
+ "tags_youtube": [
+  "DatosYOciosidades",
+  "mistletoe",
+  "mythology",
+  "christmas",
+  "DatosYOciosidades",
+  "cyclicaltime"
+ ],
+ "publishAt": "2026-12-11T12:00:00-06:00",
+ "publishAt_utc": "2026-12-11T18:00:00Z",
+ "privacyStatus": "private",
+ "estado": "MONTADO — pendiente de revisión de Pecas; NO subido a YouTube/TikTok/Facebook",
+ "contenido_sintetico": true,
+ "rotulo_ia": "Synthetic voice (AI); images are NOT AI (Wikimedia Commons). Closing card and description say so.",
+ "archivos": {
+  "video": "cap3_frazer_baldr_en.mp4",
+  "miniatura": "cap3_frazer_baldr_en_miniatura.jpg"
+ },
+ "duracion_s": 81.47,
+ "voz": {
+  "motor": "Kokoro (kokoro-onnx v1.0, local)",
+  "voz": "am_adam",
+  "lang": "en-us",
+  "speed": 0.85
+ },
+ "cama_sonora": {
+  "tipo": "sintetico:pulso",
+  "bpm": 92,
+  "musica_lufs": -27,
+  "ambiente": "silencio (solo cama musical)",
+  "origen": "síntesis propia, scripts/cama_sonora.py"
+ },
+ "portada": {
+  "texto": "DID A MISTLETOE KILL A GOD?",
+  "estilo": "mayúsculas, texto amarillo sobre caja roja, subrayado amarillo; primer fotograma = miniatura"
+ },
+ "creditos_imagenes": [
+  "Baldr dead by Eckersberg. Christoffer Wilhelm Eckersberg. Public domain. https://commons.wikimedia.org/wiki/File:Baldr_dead_by_Eckersberg.jpg",
+  "Baldr's death by Doepler. Carl Emil Doepler (1824-1905). Public domain. https://commons.wikimedia.org/wiki/File:Baldr%27s_death_by_Doepler.jpg",
+  "Motte Druide coupant le gui au 6e jour de la lune. Henri-Paul Motte (1846-1922). Public domain. https://commons.wikimedia.org/wiki/File:Motte_Druide_coupant_le_gui_au_6e_jour_de_la_lune.jpg",
+  "Golden bough. J. M. W. Turner. Public domain. https://commons.wikimedia.org/wiki/File:Golden_bough.jpg",
+  "Johannes gehrts ragnarok mindre. Johannes Gehrts. Public domain. https://commons.wikimedia.org/wiki/File:Johannes_gehrts_ragnarok_mindre.JPG",
+  "AM 738 4to, 36v, BW Baldr. Autor desconocido. Public domain. https://commons.wikimedia.org/wiki/File:AM_738_4to,_36v,_BW_Baldr.jpeg",
+  "Viscum album - Köhler–s Medizinal-Pflanzen-281. Walther Otto Müller. Public domain. https://commons.wikimedia.org/wiki/File:Viscum_album_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-281.jpg",
+  "Les Très Riches Heures du duc de Berry décembre. Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_d%C3%A9cembre.jpg"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "serie": "Cyclical Time",
+ "capitulo": 4,
+ "idioma": "en",
+ "canal": {
+  "nombre": "Datos y ociosidades (EN)",
+  "handle": "@datosyociosidadesEN"
+ },
+ "titulo": "Are all myths about the Sun? NO",
+ "descripcion": "Tonight, shooting stars rain down. They come from an asteroid named Phaethon, like the Sun's son in Greek myth.\n\nAre all myths about the Sun? NO A Datos y ociosidades short, from the series Cyclical Time: verified facts told as history.\n\nSources:\n• NASA Science, «Geminids Meteor Shower» (2026); International Meteor Organization, 2026/2027 Meteor Shower Calendar. https://science.nasa.gov/solar-system/meteors-meteorites/geminids/\n• Andrew Lang, Myth, Ritual and Religion, 2 vols., Longmans, Green, Londres, 1887 (índice y capítulos I-V en Wikisource). https://en.wikisource.org/wiki/Myth,_Ritual_and_Religion\n• Resumen del debate: Cambridge Core (European Journal of Sociology), «Some third thoughts on Max Müller and solar mythology»; y Britannica, «Andrew Lang» (Custom and Myth, 1884; Myth, Ritual and Religion, 1887). https://www.cambridge.org/core/journals/european-journal-of-sociology-archives-europeennes-de-sociologie/article/abs/some-third-thoughts-on-max-muller-and-solar-mythology/B433CA017BC06A67BC66B6BA5043A760\n• R. F. Littledale, «The Oxford Solar Myth», Kottabos (1870); reimpresa como apéndice de Max Müller, Comparative Mythology. Explicación en languagehat.com. https://languagehat.com/max-muller-as-a-solar-myth/\n\nImages (Wikimedia Commons, public domain or free license):\n• Geminids Over Kitt Peak National Observatory (iotw2352a). KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab). CC BY 4.0. https://commons.wikimedia.org/wiki/File:Geminids_Over_Kitt_Peak_National_Observatory_(iotw2352a).jpg\n• Sir Peter Paul Rubens, The Fall of Phaeton, c. 1604-1605, probably reworked c. 1606-1608, NGA 71349. Peter Paul Rubens. CC0. https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens,_The_Fall_of_Phaeton,_c._1604-1605,_probably_reworked_c._1606-1608,_NGA_71349.jpg\n• Friedrich Max-Müller, negative, 1883 (by Alexander Bassano; NPG x96551). Alexander Bassano. Public domain. https://commons.wikimedia.org/wiki/File:Friedrich_Max-M%C3%BCller,_negative,_1883_(by_Alexander_Bassano;_NPG_x96551).png\n• Portrait of Andrew Lang. Elliott & Fry. Public domain. https://commons.wikimedia.org/wiki/File:Portrait_of_Andrew_Lang.jpg\n• Guido Reni (1575-1642) (after) - Aurora - 719805 - National Trust. anonymous. Public domain. https://commons.wikimedia.org/wiki/File:Guido_Reni_(1575-1642)_(after)_-_Aurora_-_719805_-_National_Trust.jpg\n• Barque solaire contre Apopi. Soutekh67. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Barque_solaire_contre_Apopi.jpg\n• Friedrich Max-Müller by George Frederic Watts. George Frederic Watts. Public domain. https://commons.wikimedia.org/wiki/File:Friedrich_Max-M%C3%BCller_by_George_Frederic_Watts.jpg\n• Century Mag Andrew Lang at work. Drawing by Burne Murdock; engraving by J. F. Jungling.. Public domain. https://commons.wikimedia.org/wiki/File:Century_Mag_Andrew_Lang_at_work.png\n\nSynthetic voice · synthesized audio.\nSubscribe: @datosyociosidades\n\n#DatosYOciosidades #mythology #sun #anthropology #astronomy #myth #stars #meteor #history #Shorts",
+ "hashtags_youtube": [
+  "#DatosYOciosidades",
+  "#mythology",
+  "#sun",
+  "#anthropology",
+  "#astronomy",
+  "#myth",
+  "#stars",
+  "#meteor",
+  "#history",
+  "#Shorts"
+ ],
+ "hashtags_tiktok": [
+  "#mythology",
+  "#sun",
+  "#astronomy",
+  "#stars",
+  "#meteor"
+ ],
+ "tiktok_caption": "Tonight, shooting stars rain down. They come from an asteroid named Phaethon, like the Sun's son in Greek myth. #mythology #sun #astronomy #stars #meteor",
+ "tags_youtube": [
+  "DatosYOciosidades",
+  "mythology",
+  "sun",
+  "anthropology",
+  "DatosYOciosidades",
+  "cyclicaltime"
+ ],
+ "publishAt": "2026-12-13T12:00:00-06:00",
+ "publishAt_utc": "2026-12-13T18:00:00Z",
+ "privacyStatus": "private",
+ "estado": "MONTADO — pendiente de revisión de Pecas; NO subido a YouTube/TikTok/Facebook",
+ "contenido_sintetico": true,
+ "rotulo_ia": "Synthetic voice (AI); images are NOT AI (Wikimedia Commons). Closing card and description say so.",
+ "archivos": {
+  "video": "cap4_lang_en.mp4",
+  "miniatura": "cap4_lang_en_miniatura.jpg"
+ },
+ "duracion_s": 88.6,
+ "voz": {
+  "motor": "Kokoro (kokoro-onnx v1.0, local)",
+  "voz": "am_adam",
+  "lang": "en-us",
+  "speed": 0.862
+ },
+ "cama_sonora": {
+  "tipo": "sintetico:pulso",
+  "bpm": 92,
+  "musica_lufs": -27,
+  "ambiente": "silencio (solo cama musical)",
+  "origen": "síntesis propia, scripts/cama_sonora.py"
+ },
+ "portada": {
+  "texto": "ARE ALL MYTHS ABOUT THE SUN? NO",
+  "estilo": "mayúsculas, texto amarillo sobre caja roja, subrayado amarillo; primer fotograma = miniatura"
+ },
+ "creditos_imagenes": [
+  "Geminids Over Kitt Peak National Observatory (iotw2352a). KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab). CC BY 4.0. https://commons.wikimedia.org/wiki/File:Geminids_Over_Kitt_Peak_National_Observatory_(iotw2352a).jpg",
+  "Sir Peter Paul Rubens, The Fall of Phaeton, c. 1604-1605, probably reworked c. 1606-1608, NGA 71349. Peter Paul Rubens. CC0. https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens,_The_Fall_of_Phaeton,_c._1604-1605,_probably_reworked_c._1606-1608,_NGA_71349.jpg",
+  "Friedrich Max-Müller, negative, 1883 (by Alexander Bassano; NPG x96551). Alexander Bassano. Public domain. https://commons.wikimedia.org/wiki/File:Friedrich_Max-M%C3%BCller,_negative,_1883_(by_Alexander_Bassano;_NPG_x96551).png",
+  "Portrait of Andrew Lang. Elliott & Fry. Public domain. https://commons.wikimedia.org/wiki/File:Portrait_of_Andrew_Lang.jpg",
+  "Guido Reni (1575-1642) (after) - Aurora - 719805 - National Trust. anonymous. Public domain. https://commons.wikimedia.org/wiki/File:Guido_Reni_(1575-1642)_(after)_-_Aurora_-_719805_-_National_Trust.jpg",
+  "Barque solaire contre Apopi. Soutekh67. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Barque_solaire_contre_Apopi.jpg",
+  "Friedrich Max-Müller by George Frederic Watts. George Frederic Watts. Public domain. https://commons.wikimedia.org/wiki/File:Friedrich_Max-M%C3%BCller_by_George_Frederic_Watts.jpg",
+  "Century Mag Andrew Lang at work. Drawing by Burne Murdock; engraving by J. F. Jungling.. Public domain. https://commons.wikimedia.org/wiki/File:Century_Mag_Andrew_Lang_at_work.png"
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "project_id": "2026-12-07_pagano-aldeano",
+ "serie": "Tiempo cíclico",
+ "title": "¿Por qué «pagano» se volvió despectivo?",
+ "titulo": "¿POR QUÉ «PAGANO» SE VOLVIÓ DESPECTIVO?",
+ "title_en": "Why did “pagan” become derogatory?",
+ "portada_texto": "¿POR QUÉ «PAGANO» SE VOLVIÓ DESPECTIVO?",
+ "portada_texto_en": "WHY DID “PAGAN” BECOME DEROGATORY?",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "target_duration_seconds_en_estimado": 86,
+ "trend_source": {
+  "tipo": "efemeride_verificada",
+  "termino": "Las posadas empiezan el 16 de diciembre (hasta el 24) y con la Navidad vuelve la pregunta de qué es «pagano». Se usa la fecha como gancho; la voz no afirma que sea tendencia.",
+  "fecha_consulta": "2026-11-28",
+  "fuente": "UnoTV, 26-nov-2026: «Posadas 2026: cuándo comienzan, cuándo terminan y cuál es su origen».",
+  "url": "https://www.unotv.com/cultura/posadas-2026-cuando-comienzan-cuando-terminan-y-cual-es-su-origen/",
+  "serie": "Tiempo cíclico"
+ },
+ "estilo_id": "pintura_historica_commons",
+ "estilo_visual": "pinturas, grabados, manuscritos y relieves de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons (dominio público o CC, créditos en metadata)",
+ "parece_real": false,
+ "keywords": [
+  "pagano",
+  "paganus",
+  "etimología",
+  "Roma"
+ ],
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "voice_en": {
+  "engine": "kokoro",
+  "voice_id": "am_adam",
+  "nota": "firma «That was Datos y ociosidades.»"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "cita_corta": "Michele Renee Salzman, «pagan, paganism», Oxford Classical Dictionary (rev. 21-dic-2022; en línea 22-dic-2015).",
+   "url": "https://doi.org/10.1093/acrefore/9780199381135.013.4648",
+   "accessed": "2026-11-28",
+   "supports": [
+    "paganus significó primero un distrito o comunidad rural y luego civil frente a militar; el uso cristiano se explica o por la asociación rural o por el contraste con el «soldado de Cristo»; solo en el siglo IV pagan/paganismus toma el sentido general de «no cristiano»; algunos discuten si el término ya era despectivo en esa fecha"
+   ],
+   "ref_display": "Salzman, OCD"
+  },
+  {
+   "id": "SRC-002",
+   "cita_corta": "Mattias Gassman, «Christianity and Graeco-Roman Paganism», St Andrews Encyclopaedia of Theology, 2022.",
+   "url": "https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism",
+   "accessed": "2026-11-28",
+   "supports": [
+    "al principio los cristianos usaban ethnikos y su latín gentilis (a veces ethnicus) para los no cristianos; paganus se proliferó después entre los autores latinos; el culto público de las ciudades es el marco habitual de la religión tradicional"
+   ],
+   "ref_display": "Gassman, SAET 2022"
+  },
+  {
+   "id": "SRC-003",
+   "cita_corta": "Alan Cameron, The Last Pagans of Rome, Oxford University Press, 2011, cap. 1 «Pagans and Polytheists».",
+   "url": "https://doi.org/10.1093/acprof:oso/9780199747276.003.0002",
+   "accessed": "2026-11-28",
+   "supports": [
+    "el sentido más antiguo de paganus es «rural», de pagus; en el Imperio temprano el sentido dominante es «civil» frente a «militar»; el sentido religioso aparece de pronto hacia mediados del siglo IV; Cameron rechaza que se usara como burla de «paletos»: no equivale a rusticus/agrestis, y el culto tradicional del siglo IV era sobre todo urbano"
+   ],
+   "ref_display": "Cameron 2011"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 4.0,
+   "duration_seconds_en": 4.0,
+   "narration": "Esta azada representa paganus: aldeano en latín.",
+   "narration_en": "This hoe represents paganus: villager in Latin.",
+   "on_screen_text": "Paganus: aldeano en latín",
+   "on_screen_text_en": "Paganus: villager in Latin",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "silencio"
+   ],
+   "source_ids": [
+    "SRC-001",
+    "SRC-003"
+   ],
+   "image_credit": "Millet, Jean-François - Man with a Hoe - Google Art Project. Jean-François Millet. Public domain. https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg",
+   "image_caption_es": "El hombre de la azada (L'Homme à la houe), Jean-François Millet (c. 1860-1862). Pintura del siglo XIX: se ve una azada; no es una escena romana.",
+   "visual_description": "File:Millet, Jean-François - Man with a Hoe - Google Art Project.jpg",
+   "image_prompt": "NO IA: archivo de Wikimedia Commons «Millet, Jean-François - Man with a Hoe - Google Art Project.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen."
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 17.5,
+   "duration_seconds_en": 16.5,
+   "narration": "¿Verdad que esa palabra siempre fue un insulto contra quienes no eran cristianos? No exactamente. En latín, paganus podía nombrar a una persona del campo, de una aldea o distrito rural. Procedía de pagus, término para una comarca. También significaba civil: alguien ajeno al ejército.",
+   "narration_en": "Was this word always an insult to non-Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.",
+   "on_screen_text": "Pagus: la comarca",
+   "on_screen_text_en": "Pagus: a country district",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "silencio"
+   ],
+   "source_ids": [
+    "SRC-001",
+    "SRC-003"
+   ],
+   "image_credit": "Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720. Daderot. Public domain. https://commons.wikimedia.org/wiki/File:Inscription_evoking_the_pagus_Condrustis,_found_in_Hoeilaart,_Brabant,_sandstone_-_Cinquantenaire_Museum_-_Brussels,_Belgium_-_DSC08720.jpg",
+   "image_caption_es": "Inscripción romana que menciona un pagus (pagus Condrustis), Museo del Cincuentenario, Bruselas.",
+   "visual_description": "File:Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720.jpg",
+   "image_prompt": "NO IA: archivo de Wikimedia Commons «Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen."
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 22.5,
+   "duration_seconds_en": 19.5,
+   "narration": "El sentido religioso apareció siglos después. Al principio, los cristianos usaban otras palabras para quienes seguían los cultos tradicionales. Hacia el siglo cuarto, paganus empezó a identificar a quienes no eran cristianos. ¿Por qué? Se discuten dos posibilidades: la asociación rural y el contraste entre el soldado de Cristo y quien permanecía como civil, fuera de ese ejército espiritual.",
+   "narration_en": "The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. By the fourth century, paganus named non-Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.",
+   "on_screen_text": "Siglo IV: sentido religioso",
+   "on_screen_text_en": "Fourth century: religious sense",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "silencio"
+   ],
+   "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003"
+   ],
+   "image_credit": "Trajan's Column - NMR - panel 057 A. Joe Mabel. Public domain. https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_-_NMR_-_panel_057_A.jpg",
+   "image_caption_es": "Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía. Ilustra el contraste militar/civil, no el «soldado de Cristo».",
+   "visual_description": "File:Trajan's Column - NMR - panel 057 A.jpg",
+   "image_prompt": "NO IA: archivo de Wikimedia Commons «Trajan's Column - NMR - panel 057 A.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen."
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 16.0,
+   "duration_seconds_en": 19.0,
+   "narration": "¿Significa eso que los cristianos llamaban aldeanos a sus rivales para humillarlos? No podemos afirmarlo. Esa explicación es conocida, pero no está demostrada. Los cultos tradicionales tampoco estaban confinados al campo: tenían templos y seguidores en las ciudades del Imperio romano.",
+   "narration_en": "Does that mean Christians called their rivals villagers in order to humiliate them? We cannot say so. That explanation is well known, but it has not been proved. The traditional cults were not confined to the countryside either: they had temples and followers in the cities of the Roman Empire.",
+   "on_screen_text": "No está demostrado",
+   "on_screen_text_en": "It is not proved",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "silencio"
+   ],
+   "source_ids": [
+    "SRC-001",
+    "SRC-003"
+   ],
+   "image_credit": "Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project. Giovanni Paolo Panini. Public domain. https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg",
+   "image_caption_es": "Interior del Panteón de Roma, Giovanni Paolo Panini (c. 1734). Pintura posterior; evoca un templo urbano del Imperio.",
+   "visual_description": "File:Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg",
+   "image_prompt": "NO IA: archivo de Wikimedia Commons «Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen."
+  },
+  {
+   "id": "scene_005",
+   "arc": "cierre_historia",
+   "duration_seconds": 13.0,
+   "duration_seconds_en": 13.0,
+   "narration": "Con el tiempo, la palabra adquirió una carga despectiva. Pero su historia no prueba que todos los pueblos agrarios fueran considerados inferiores, ni que el desprecio naciera simplemente de vivir lejos de la ciudad.",
+   "narration_en": "In time, the word took on a derogatory charge. But its history does not prove that all agrarian peoples were considered inferior, nor that the scorn simply sprang from living far from the city.",
+   "on_screen_text": "Carga despectiva, más tarde",
+   "on_screen_text_en": "A later derogatory charge",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "silencio"
+   ],
+   "source_ids": [
+    "SRC-001"
+   ],
+   "image_credit": "Tertullian2. André Thevet. Public domain. https://commons.wikimedia.org/wiki/File:Tertullian2.png",
+   "image_caption_es": "Tertuliano, grabado de André Thevet (siglo XVI). Autor cristiano temprano; evoca el debate posterior sobre el término, no una escena del siglo IV.",
+   "visual_description": "File:Tertullian2.png",
+   "image_prompt": "NO IA: archivo de Wikimedia Commons «Tertullian2.png» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen."
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 9.0,
+   "duration_seconds_en": 8.5,
+   "narration": "Una palabra puede guardar la huella de una disputa antigua. ¿Quién decide cuándo un nombre se vuelve desprecio? Esto fue Datos y ociosidades.",
+   "narration_en": "A word can keep the mark of an ancient dispute. Who decides when a name becomes scorn? That was Datos y ociosidades.",
+   "on_screen_text": "Serie: tiempo cíclico",
+   "on_screen_text_en": "Series: cyclical time",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "silencio"
+   ],
+   "source_ids": [
+    "SRC-001"
+   ],
+   "image_credit": "Labors of the months in Tres Riches Heures du Duc de Berry1. Limbourg brothers and others. Public domain. https://commons.wikimedia.org/wiki/File:Labors_of_the_months_in_Tres_Riches_Heures_du_Duc_de_Berry1.jpg",
+   "image_caption_es": "Trabajos de los meses, Les Très Riches Heures du duc de Berry (composición).",
+   "visual_description": "File:Labors of the months in Tres Riches Heures du Duc de Berry1.jpg",
+   "image_prompt": "NO IA: archivo de Wikimedia Commons «Labors of the months in Tres Riches Heures du Duc de Berry1.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen."
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética (IA). Audio sintetizado.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ],
+  "source_ids_visibles": [
+   "SRC-001",
+   "SRC-002",
+   "SRC-003"
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion",
+ "tipo_titulo": "pregunta",
+ "estado": "PROPUESTA — sin render, sin subir, sin programar",
+ "sources_all": [
+  {
+   "id": "SRC-001",
+   "cita_corta": "Michele Renee Salzman, «pagan, paganism», Oxford Classical Dictionary (rev. 21-dic-2022; en línea 22-dic-2015).",
+   "url": "https://doi.org/10.1093/acrefore/9780199381135.013.4648",
+   "accessed": "2026-11-28",
+   "supports": [
+    "paganus significó primero un distrito o comunidad rural y luego civil frente a militar; el uso cristiano se explica o por la asociación rural o por el contraste con el «soldado de Cristo»; solo en el siglo IV pagan/paganismus toma el sentido general de «no cristiano»; algunos discuten si el término ya era despectivo en esa fecha"
+   ],
+   "ref_display": "Salzman, OCD"
+  },
+  {
+   "id": "SRC-002",
+   "cita_corta": "Mattias Gassman, «Christianity and Graeco-Roman Paganism», St Andrews Encyclopaedia of Theology, 2022.",
+   "url": "https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism",
+   "accessed": "2026-11-28",
+   "supports": [
+    "al principio los cristianos usaban ethnikos y su latín gentilis (a veces ethnicus) para los no cristianos; paganus se proliferó después entre los autores latinos; el culto público de las ciudades es el marco habitual de la religión tradicional"
+   ],
+   "ref_display": "Gassman, SAET 2022"
+  },
+  {
+   "id": "SRC-003",
+   "cita_corta": "Alan Cameron, The Last Pagans of Rome, Oxford University Press, 2011, cap. 1 «Pagans and Polytheists».",
+   "url": "https://doi.org/10.1093/acprof:oso/9780199747276.003.0002",
+   "accessed": "2026-11-28",
+   "supports": [
+    "el sentido más antiguo de paganus es «rural», de pagus; en el Imperio temprano el sentido dominante es «civil» frente a «militar»; el sentido religioso aparece de pronto hacia mediados del siglo IV; Cameron rechaza que se usara como burla de «paletos»: no equivale a rusticus/agrestis, y el culto tradicional del siglo IV era sobre todo urbano"
+   ],
+   "ref_display": "Cameron 2011"
+  }
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ }
+}
