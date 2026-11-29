@@ -110,3 +110,18 @@ Se comprobaron los DOI de los cinco candidatos mediante Crossref y el resolvedor
 - **`approved_assets`:** no se modificó ningún storyboard.
 - **`export.render_status`:** sin cambios; no generado.
 - **Publicación/programación:** ninguna.
+
+## Addendum 2026-11-29 04:21 CST — reintento de feeds y respaldo oficial
+
+Leí `scripts/tendencias.py` y sus fuentes. El script local no se ejecutó porque no quedó un checkout local del repositorio. Las consultas de los endpoints RSS mediante el lector web fallaron en la capa de recuperación; esto **no demuestra** que los feeds estén caídos:
+
+- ScienceDaily `top/science.xml`, `top/health.xml` y `space_time.xml`: `400 Unsupported content-type: application/xml`.
+- Phys.org RSS: `400 Unsupported content-type: text/xml`.
+- NASA News Release RSS y Nature RSS: `400 Unsupported content-type: application/rss+xml`.
+- ESA Space Science RSS: `404 Not Found`.
+- UNAM Global RSS: `400 Unsupported content-type: application/rss+xml`.
+- EurekAlert RSS, SINC RSS y Google Trends RSS: el lector devolvió `URL not accessible via this tool`; no se obtuvo cuerpo RSS.
+
+Respaldo oficial consultado: páginas editoriales de Nature/Nature Geoscience para artículos primarios ya incluidos en este radar y la página HTML oficial de Google Trends México. El estudio de mercurio del Yukón conserva una distinción obligatoria: el máximo de 486% corresponde a un escenario/modelo, no a una medición de exposición humana. La señal de Google Trends `evento de El Niño de 2026-2027` aparecía con 2K+ búsquedas recientes; es señal de interés, no evidencia científica, y se descarta como tema nuevo por duplicar la cobertura previa.
+
+Los cinco candidatos del radar se mantienen; no agregué un sexto ni cambié selección editorial. La verificación Crossref/resolvedor que figura en el radar es la del pase anterior; este reintento no ejecutó una nueva consulta Crossref. No hay slot libre confirmado frente a la producción/programación ya presente en main para 3–7 dic. No se creó storyboard ni medio.
