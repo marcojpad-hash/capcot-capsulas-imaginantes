@@ -619,3 +619,15 @@ Esta sección supersede las conclusiones anteriores que describían el slot 23:3
 - PR #3 continúa `open`, draft=true, mergeable=false; no se fusionó.
 - Cabeza actual de feature tras este run: `459aee340d42a20042c51ce531158593ebbcb109`. Borrador `2026-12-02_mineria-pm25-regional` creado en commit `undefined`. El registro de control y radar también fueron actualizados en feature y leídos de vuelta.
 
+
+
+## Resolución DOI — error literal conservado
+
+Para `10.1038/s41598-026-81164-y` se intentaron el resolvedor DOI y el endpoint de Crossref:
+
+- `https://doi.org/10.1038/s41598-026-81164-y` → `URL ... is not accessible via this tool.`
+- `https://api.crossref.org/works/10.1038%2Fs41598-026-81164-y` → `URL ... is not accessible via this tool.`
+- La apertura directa de la ficha de Nature devolvió HTTP 500 al redirigir a autenticación.
+
+La ficha primaria indexada sí muestra título, fecha y DOI; eso no sustituye la verificación del resolvedor. Se conserva `PENDING_CROSSREF`; no se promueve el storyboard.
+
