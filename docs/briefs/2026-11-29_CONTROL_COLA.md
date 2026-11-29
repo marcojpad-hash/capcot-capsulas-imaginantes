@@ -266,3 +266,24 @@ Resultado: 6 PASS y 9 FAIL. El prechequeo programático parcial de estos 15 enco
 La página HTML oficial de Google Trends México volvió a mostrar evento de El Niño de 2026-2027 con 2K+ búsquedas, activo desde hace unas cinco horas y aumento indicado de 1,000%. Es una señal de interés, no evidencia científica; el tema ya está cubierto y queda NO_DUPLICAR. No se añadió candidato ni storyboard.
 
 No se modificaron data/*.json, main, estados Grok, cola, salidas, medios, programación, secretos, permisos, Issues ni PRs.
+
+## Addendum — ejecución y CI del 29 de noviembre (corte de esta ejecución)
+
+### Auditoría de Actions y seguridad
+
+- PR #3, HEAD `a01d8c847c4af8837869170f45715358ff83ad81`: CodeQL, Analyze (actions) y Analyze (python) finalizaron correctamente el 29-nov a las 12:16–12:17 UTC. Son comprobaciones de código; no ejecutaron el validador estructural de todos los storyboards ni `--check-doi`. PR #3 sigue en borrador y no mergeable. Su diff todavía incluye archivos `data/*.json`; permanecen fuera de alcance.
+- En `main`, Semgrep run [#46228857991](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46228857991) terminó en fallo: 40 hallazgos bloqueantes sobre 1,575 archivos. No se modificó `main`.
+- En `main`, Gitleaks run [#46264433222](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46264433222) terminó en fallo con tres detecciones `generic-api-key`. Se revisó el artefacto SARIF redactado:
+  - `data/diagnostico_bajas_vistas_2026-11-23.json:9`, commit `20f9ea52959622645d3a832fcf863fff5e95260e`: identificador público de canal de YouTube de 24 caracteres, no una credencial.
+  - `data/auditoria_hashtags_titulos_2026-11-24.json:46`, commit `052c2f9725250dee9440ab4492b1e7c9fc72ab3a`: identificador operativo de 20 caracteres; no presenta prefijo de credencial conocido.
+  - `docs/SKILL_DRAFT_capsula_diaria.md:17`, commit `a4ccf1974a8966d5801a991ac25609ef4d7cdca7`: literal de ejemplo `CAPCOT_LLM_API_KEY=...`, sin valor de clave.
+  - Clasificación: `PROBABLES_FALSOS_POSITIVOS_PENDIENTES_DE_TRIAGE`. No se copió ningún valor, no se añadió allowlist y no se modificó ningún JSON ni historial.
+- Trabajador de cola [#46234442286](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46234442286): terminó correctamente con `[trabajador] sin trabajo en cola.`; no llamó a Groq.
+- Callback [#46243819783](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46243819783): revisó delegaciones pendientes para Copilot; no registró creación de Issues ni asignaciones. La operación de etiqueta `callback` fue idempotente (`|| true`).
+- PR #15 permanece abierto. En su HEAD `947df50e1ee895e7744e54cc43f3865c78eedf13`, Semgrep OSS pasó y el check bloqueante `semgrep` falló con 26 hallazgos. No hubo merge.
+
+### Prechequeo estructural y límites de ejecución
+
+- Relectura de los ocho storyboards activos: 5 narrative QA PASS y 3 FAIL, sin repetir auditoría narrativa. El prechequeo local no oficial confirma en los campos examinados 7–9 escenas, 170–235 palabras, 84 segundos totales con cortinilla de 6 segundos, voz y prompt_base del catálogo, referencias por escena, mapa con región/puntos/áreas, capa de dato, ambiente/SFX, `approved_assets=[]`, `export.render_status=NOT_GENERATED`, publicación pendiente y ausencia de rutas de medios.
+- No se ejecutó el validador estructural oficial ni `--check-doi`. El intento de clonación de solo lectura falló literalmente con `fatal: unable to access 'https://github.com/...': Could not resolve host: github.com`. El prechequeo anterior no se eleva a PASS estructural.
+- No se promovió ningún proyecto, no se creó storyboard nuevo y no se escribió en `cola/entrada` ni `cola/estado`. La ruta Grok sigue aceptando solo JSON planos en el primer nivel de `cola/entrada`; el paquete anidado no es dispatchable.
