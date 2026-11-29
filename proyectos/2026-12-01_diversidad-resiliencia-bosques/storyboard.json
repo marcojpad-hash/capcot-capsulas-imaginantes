@@ -393,7 +393,7 @@
     ],
     "reviewer_role": "auditor_capcot_independiente",
     "reviewer_model": "GPT-6",
-    "reviewed_at": "2026-11-28T23:59:00-06:00",
+    "reviewed_at": "2026-11-29T00:17:00-06:00",
     "reviewer_note": "No existe evidencia de una revisión verdaderamente separada posterior por otro auditor. Por contrato se registra FAIL/0; no se reescribió la narración ni los claims."
   }
 }
