@@ -207,7 +207,7 @@ Las 11 ubicaciones se transcribieron del XLSX del estudio alojado en Zenodo (arc
 | M77/2-52-2 | -5.483500 | -81.450000 | Zenodo 21784350; cotejo PANGAEA 900467 |
 | MD02-2529 | 8.205500 | -84.122000 | Zenodo 21784350; cotejo PANGAEA 761421 |
 
-Se detectó una discrepancia puntual: el archivo del estudio sitúa SO201-2-85KL en 54.394333, 162.222333, mientras PANGAEA 873903 y otros registros del mismo identificador lo sitúan en 57.505000, 170.413167. No se ha determinado la causa. Para representar el conjunto del artículo se conserva el dato de su propio archivo y se mantiene `CONFLICT_SO201_PANGAEA_VS_ZENODO`; no se sustituye silenciosamente. Los otros diez puntos concuerdan con los cotejos citados.
+Se detectó una discrepancia puntual: el archivo del estudio sitúa SO201-2-85KL en 54.394333, 162.222333, mientras PANGAEA 873903 y otros registros del mismo identificador lo sitúan en 57.505000, 170.413167. No se ha determinado la causa. Para representar el conjunto del artículo se conserva el dato de su propio archivo y se mantiene `CONFLICT_SO201_PANGAEA_VS_ZENODO`; no se sustituye silenciosamente. Los otros diez puntos se mantienen según el archivo primario del estudio; los cotejos independientes disponibles no revelaron otra discrepancia.
 
 Estado bibliográfico: `VERIFIED_CROSSREF`, `DOI_RESOLVED`; mapa: `MAP_COORDINATES_FROM_PRIMARY_DATASET_WITH_ONE_CONFLICT`.
 
