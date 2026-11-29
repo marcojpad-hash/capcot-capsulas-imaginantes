@@ -56,7 +56,7 @@ What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 ## Notas de rigor
 
 - Hook: solsticio del 21-dic 2026 20:50 UT = 14:50 CDMX (USNO). El muérdago navideño es solo el puente visual.
-- SOLAPE con la cápsula ya publicada del 6-dic sobre Frazer y el rey del bosque de Nemi: esta NO repite Nemi ni el esquema magia→religión→ciencia; usa el capítulo 65 de Frazer (Baldr y el muérdago) y el ángulo «el dios que vuelve» (Völuspá). Frazer se nombra pero su esquema evolutivo no se cuenta.
+- Este capítulo no repite Nemi ni el esquema magia-religión-ciencia; usa el capítulo 65 de Frazer (Baldr y el muérdago) y el ángulo del dios que vuelve (Völuspá). Frazer se nombra pero su esquema evolutivo no se cuenta.
 - FECHA de Frazer: el capítulo «Balder and the Mistletoe» NO está en la primera edición (1890): llega en las ediciones ampliadas (3.ª ed., vol. «Balder the Beautiful», 1913) y en la abreviada de 1922. Por eso la voz dice «En La rama dorada» sin año.
 - El muérdago en la Edda de Snorri es un «brote joven» (Brodeur: «mistletoe-sprout»). Plinio habla de Galia y druidas, no de Escandinavia: Frazer los une; la voz lo dice («Unir las piezas es lectura de Frazer»).
 - Numeración de Völuspá: 59-62 en Bellows; otras ediciones numeran distinto (p. ej. 61-63 en Mimisbrunnr).

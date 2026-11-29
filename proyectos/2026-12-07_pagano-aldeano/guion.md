@@ -20,13 +20,13 @@ Con el tiempo, la palabra adquirió una carga despectiva. Pero su historia no pr
 
 Una palabra puede guardar la huella de una disputa antigua. ¿Quién decide cuándo un nombre se vuelve desprecio? Esto fue Datos y ociosidades.
 
-## Script EN (222 words; ~86 s of voice + 6 s sources card)
+## Script EN (208 words; ~80 s of voice + 6 s sources card)
 
 This hoe represents paganus: villager in Latin.
 
-Is it true that this word was always an insult against those who were not Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.
+Was this word always an insult to non-Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.
 
-The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. Toward the fourth century, paganus began to identify those who were not Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.
+The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. By the fourth century, paganus named non-Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.
 
 Does that mean Christians called their rivals villagers in order to humiliate them? We cannot say so. That explanation is well known, but it has not been proved. The traditional cults were not confined to the countryside either: they had temples and followers in the cities of the Roman Empire.
 

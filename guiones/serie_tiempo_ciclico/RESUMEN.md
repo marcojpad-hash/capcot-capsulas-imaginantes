@@ -46,7 +46,7 @@ Libres: viernes 11 y domingo 13 (el 13 ya tiene 5 vídeos). Todos los 07:00 del 
 
 - Sin colisión de nombre de carpeta con proyectos existentes.
 - Cápsula 5 vs `2026-11-23_orficos-bernabe` (CW02WClntYA, «¿Bernabé trató al orfismo como una religión del libro?»): aquella trata de Zagreo, titanes, rayo, cenizas, «religión del libro» y la antropogonía. Esta usa otro ángulo: la rueda/círculo de nacimientos (laminilla de Turios, Proclo y Simplicio, Píndaro, objeción de Edmonds). No repite la línea del rayo ni la del Hieros logos.
-- Cápsula 3 vs `2026-12-06_nemi-rama-dorada`: no repite Nemi; usa Baldr, el muérdago y Völuspá.
+- Cápsula 3: no repite Nemi ni el esquema magia-religión-ciencia; usa el capítulo 65 de Frazer (Baldr y el muérdago) y el ángulo del dios que vuelve (Völuspá).
 - Cápsula 2 (Eliade) y 4 (Lang): temas no cubiertos antes en `proyectos/`.
 
 ## Créditos y etiquetas

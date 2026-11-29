@@ -56,7 +56,7 @@ Otras pendientes que ya estaban abiertas (siguen abiertas):
 - **Gancho actual:** Las posadas empiezan el 16 de diciembre (hasta el 24) y con la Navidad vuelve la pregunta de qué es «pagano». Se usa la fecha como gancho; la voz no afirma que sea tendencia.
   - Fuente: UnoTV, 26-nov-2026: «Posadas 2026: cuándo comienzan, cuándo terminan y cuál es su origen». <https://www.unotv.com/cultura/posadas-2026-cuando-comienzan-cuando-terminan-y-cual-es-su-origen/>
   - Verificado: 2026-11-28. Fecha verificada (miércoles 16-dic a jueves 24-dic). Gancho débil: no hay tendencia medida de «pagano»; se declara.
-- **Duración:** ES 209 palabras ≈ 82 s de voz + 6 s de cortinilla = 88 s · EN 222 palabras ≈ 86 s + 6 s ≈ 92 s
+- **Duración:** ES 209 palabras ≈ 82 s de voz + 6 s de cortinilla = 88 s · EN 208 palabras ≈ 80 s + 6 s ≈ 86 s
 - **Cierre (pregunta final + firma):** ES 13 palabras («¿Quién decide cuándo un nombre se vuelve desprecio? Esto fue Datos y ociosidades.») ≈ 4.9 s · EN 12 palabras («Who decides when a name becomes scorn? That was Datos y ociosidades.») ≈ 4.4 s (límite 6 s)
 
 ### Guion ES
@@ -77,9 +77,9 @@ Una palabra puede guardar la huella de una disputa antigua. ¿Quién decide cuá
 
 This hoe represents paganus: villager in Latin.
 
-Is it true that this word was always an insult against those who were not Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.
+Was this word always an insult to non-Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.
 
-The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. Toward the fourth century, paganus began to identify those who were not Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.
+The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. By the fourth century, paganus named non-Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.
 
 Does that mean Christians called their rivals villagers in order to humiliate them? We cannot say so. That explanation is well known, but it has not been proved. The traditional cults were not confined to the countryside either: they had temples and followers in the cities of the Roman Empire.
 
@@ -95,13 +95,13 @@ A word can keep the mark of an ancient dispute. Who decides when a name becomes 
 - Crédito: Millet, Jean-François - Man with a Hoe - Google Art Project. Jean-François Millet. Public domain. https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Millet, Jean-François - Man with a Hoe - Google Art Project.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 2** · desarrollo · 17.5 s (EN 19.5 s) · fuentes: SRC-001, SRC-003
+**Escena 2** · desarrollo · 17.5 s (EN 16.5 s) · fuentes: SRC-001, SRC-003
 - Texto en pantalla: «Pagus: la comarca» / “Pagus: a country district”
 - Imagen: File:Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720.jpg — Inscripción romana que menciona un pagus (pagus Condrustis), Museo del Cincuentenario, Bruselas.
 - Crédito: Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720. Daderot. Public domain. https://commons.wikimedia.org/wiki/File:Inscription_evoking_the_pagus_Condrustis,_found_in_Hoeilaart,_Brabant,_sandstone_-_Cinquantenaire_Museum_-_Brussels,_Belgium_-_DSC08720.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 3** · desarrollo · 22.5 s (EN 21.5 s) · fuentes: SRC-001, SRC-002, SRC-003
+**Escena 3** · desarrollo · 22.5 s (EN 19.5 s) · fuentes: SRC-001, SRC-002, SRC-003
 - Texto en pantalla: «Siglo IV: sentido religioso» / “Fourth century: religious sense”
 - Imagen: File:Trajan's Column - NMR - panel 057 A.jpg — Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía. Ilustra el contraste militar/civil, no el «soldado de Cristo».
 - Crédito: Trajan's Column - NMR - panel 057 A. Joe Mabel. Public domain. https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_-_NMR_-_panel_057_A.jpg
@@ -427,7 +427,7 @@ What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 ### Notas de rigor y dudas
 
 - Hook: solsticio del 21-dic 2026 20:50 UT = 14:50 CDMX (USNO). El muérdago navideño es solo el puente visual.
-- SOLAPE con la cápsula ya publicada del 6-dic sobre Frazer y el rey del bosque de Nemi: esta NO repite Nemi ni el esquema magia→religión→ciencia; usa el capítulo 65 de Frazer (Baldr y el muérdago) y el ángulo «el dios que vuelve» (Völuspá). Frazer se nombra pero su esquema evolutivo no se cuenta.
+- Este capítulo no repite Nemi ni el esquema magia-religión-ciencia; usa el capítulo 65 de Frazer (Baldr y el muérdago) y el ángulo del dios que vuelve (Völuspá). Frazer se nombra pero su esquema evolutivo no se cuenta.
 - FECHA de Frazer: el capítulo «Balder and the Mistletoe» NO está en la primera edición (1890): llega en las ediciones ampliadas (3.ª ed., vol. «Balder the Beautiful», 1913) y en la abreviada de 1922. Por eso la voz dice «En La rama dorada» sin año.
 - El muérdago en la Edda de Snorri es un «brote joven» (Brodeur: «mistletoe-sprout»). Plinio habla de Galia y druidas, no de Escandinavia: Frazer los une; la voz lo dice («Unir las piezas es lectura de Frazer»).
 - Numeración de Völuspá: 59-62 en Bellows; otras ediciones numeran distinto (p. ej. 61-63 en Mimisbrunnr).
@@ -720,7 +720,7 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 - Calendario: opción B confirmada. Cap. 1 mié 9, cap. 2 jue 10, cap. 3 vie 11, cap. 4 dom 13, cap. 5 lun 14, todos a las 12:00 CDMX (`iso_cdmx` con −06:00). ES y EN a la misma hora.
 - Cap. 1: se sustituyó el guion anterior (193 palabras) por el texto exacto de ChatGPT (209), verificado por Pecas. Storyboard nuevo de 6 escenas. Imagen de la escena 1: Millet, *El hombre de la azada*, dominio público (se ve una azada). Fuentes: Salzman (OCD), Gassman (SAET) y Cameron, *The Last Pagans of Rome*. Traducción EN de este mismo guion.
 - Cap. 2: ES 188→190 (se añadieron «llamado» y «domingo»); EN 179→190, sin tocar el cierre y sin convertir la paráfrasis del Akitu en cita textual.
-- Cap. 3: EN 187→190 («in the north» en la escena del solsticio). El ángulo no cambia (Frazer cap. 65, Baldr, sin Nemi).
+- Cap. 3: EN 187→190 («in the north» en la escena del solsticio). El ángulo no cambia: no repite Nemi ni el esquema magia-religión-ciencia; usa el capítulo 65 de Frazer (Baldr y el muérdago) y el ángulo del dios que vuelve. No existe una cápsula publicada de Frazer/Nemi (Pecas, t651u/t652u).
 - Cap. 4: escena 1 en presente («Esta noche» / “Tonight”), porque se publica el domingo 13, pico de las Gemínidas. El resto del guion no se tocó. Conteos nuevos: ES 203, EN 197 (bajan porque la frase del 13-14 se acortó).
 - Cap. 5: ES recortado en 2 palabras respecto de mi conteo previo (211→209): «las» ante «reencarnaciones» y el segundo «de» ante Simplicio. Sigue en pasado. (Pecas había contado 212; con el método de palabras separadas por espacios el texto anterior daba 211.)
 - Hashtags: reemplazados por los bloques verificados por Pecas, tal cual.
