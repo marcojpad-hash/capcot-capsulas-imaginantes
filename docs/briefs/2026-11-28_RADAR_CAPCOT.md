@@ -429,3 +429,15 @@ El respaldo HTML oficial de Google Trends México (últimas 24 h) sí fue recupe
 - **Estado:** `SELECCIONADO_PARA_BORRADOR_TEXTUAL`; no es selección de producción ni handoff. Storyboard creado en `proyectos/2026-12-02_mineria-pm25-regional/storyboard.json`: 8 escenas, 188 palabras, 78 s de escenas + 6 s de cortinilla = 84 s. Voz, estilo, mapa de extensión global y capa de dato incluidos.
 - **Compuertas pendientes:** DOI/Crossref (`PENDING_CROSSREF`), validador estructural real no ejecutado, QA narrativo independiente no realizado, recepción Grok no confirmada. No se creó `cola/entrada`, estado Grok, ESTADO_EJECUCION ni medios.
 
+## Corte incremental — 28-nov-2026, 21:57 CDMX
+
+### Señales y fuentes reconsultadas
+- Se reintentaron los RSS definidos en `scripts/tendencias.py` y Google Trends RSS México. Los feeds XML/Atom volvieron a ser rechazados por el lector web; ESA respondió 404 y Trends RSS no quedó accesible. Se conserva la matriz de errores exactos del corte anterior; no se sustituye por datos inventados.
+- Respaldo oficial: la página HTML de Google Trends México sí abrió y mostró 242 tendencias. «El Niño 2026–2027» apareció con interés de búsqueda, pero el tema ya fue cubierto en la rotación del 24-oct: **NO_DUPLICAR**.
+- Candidato de reserva: *Methane outburst driven by magma–sediment interactions at Fentale Volcano detected by satellite*, Nature Geoscience, 19-nov-2026, DOI `10.1038/s41561-026-02137-4`. La página primaria confirma fecha, DOI y cifras; también declara que no hay mediciones isotópicas en Fentale y que el origen termogénico es una inferencia. La consulta directa a Crossref y al resolvedor DOI no estuvo disponible en este corte: **PENDING_CROSSREF**. No se asigna slot ni se crea storyboard.
+ 
+### Selección y slot
+- Se asigna el candidato ya documentado y con DOI verificado en el corte previo: *Tree species diversity shapes forest resilience across current and future climates*, Nature Ecology & Evolution, publicado 27-nov-2026, DOI `10.1038/s41559-026-03254-4`.
+- Slot exacto: **2026-12-01 17:00 CDMX**, dentro de la ventana tarde 16:30–18:00. La parrilla de `main` reserva 18:00 ese día, no 17:00; no se encontró proyecto, cola, salida ni programación con ese fecha+slot exacto.
+- Estilo `cubismo_collage`: no aparece en los 39 registros de rotación consultados ni en los cinco storyboards recientes de feature.
+- Borrador creado exclusivamente en `proyectos/2026-12-01_diversidad-resiliencia-bosques/storyboard.json`; commit `85a369cb7c8e6bf77d91ac29eb07b66a443b9d47`. Lectura de vuelta: 196 palabras, 8 escenas, 84 s totales con cortinilla de 6 s, sin `narrative_qa`, `approved_assets=[]`, `render_status=NOT_GENERATED`. Permanece borrador no apto para promoción hasta QA independiente y validador estructural.
