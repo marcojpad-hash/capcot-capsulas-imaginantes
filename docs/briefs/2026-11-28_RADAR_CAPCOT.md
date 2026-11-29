@@ -400,3 +400,32 @@ No se atribuye el error de content-type del lector a una caída de los servidore
 4. Evolución entre virus pequeños y encapsulinas. Nature Communications; DOI 10.1038/s41467-026-78136-1, artículo fechado 14 oct 2026 y difusión del 23 nov. Aunque el mecanismo es distinto, la macrotemática viral se solapa con PAV1 del 27 nov: NO_DUPLICAR en la rotación inmediata.
 
 No se creó storyboard: ningún candidato nuevo pasó todas las compuertas de fuente/DOI y no hay slot autorizado libre en el corte actual. Las fechas del comunicado se mantienen separadas de las fechas de publicación de los artículos; no se presentaron notas de prensa como estudios nuevos.
+
+
+## Corte de selección y fuentes — 28-nov-2026 19:56 CDMX
+
+### Ingesta de tendencias y respaldo oficial
+
+Se reintentaron los RSS definidos en `scripts/tendencias.py` y Google Trends RSS México. Errores exactos del lector:
+
+- Google Trends RSS México: URL no accesible mediante esta herramienta.
+- ScienceDaily ciencia, salud y espacio: HTTP 400, `Unsupported content-type: application/xml`.
+- Phys.org: HTTP 400, `Unsupported content-type: text/xml`.
+- NASA: HTTP 400, `Unsupported content-type: application/rss+xml`.
+- ESA Space Science: HTTP 404, `Not Found`.
+- Nature: HTTP 400, `Unsupported content-type: application/rss+xml`.
+- EurekAlert y SINC: URL no accesible mediante esta herramienta.
+- UNAM Global: HTTP 400, `Unsupported content-type: application/rss+xml`.
+
+El respaldo HTML oficial de Google Trends México (últimas 24 h) sí fue recuperado. Entre los primeros resultados visibles dominaron deportes, clima, sismo/epicentro, invierno y entretenimiento; no apareció una señal científica o natural apta en el primer bloque visible. La tendencia se conserva como señal secundaria, nunca como evidencia científica.
+
+### Candidato seleccionado para borrador textual — 2026-12-02 07:00 CDMX
+
+- **Fuente primaria:** Tai, X.H., *Mine development and regional PM2.5: global evidence from satellite data*, Scientific Reports, publicado el 28-nov-2026. DOI editorial: `10.1038/s41598-026-81164-y`.
+- **Observación:** más de 35,000 sitios mineros en 119 países; estimaciones satelitales de PM2.5; pérdida de bosque usada como proxy del inicio minero; disminución regional global de hasta 4.4% dentro de 100 km y persistencia de hasta una década; aumentos regionales en países de ingreso mediano alto pese a disminución de luz nocturna.
+- **Límite:** no es medición directa de emisiones de cada mina ni de exposición individual. La página editorial indica versión aceptada temprana, susceptible de ser sustituida por la versión final.
+- **Mapa:** extensión mundial `[-90,-180,90,180]` únicamente para representar el ámbito global; no se agregan pines ni coordenadas de minas no publicadas.
+- **Slot:** 2-dic-2026 07:00, miércoles preferente, ventana `manana` 06:30–07:30. Sin proyecto, entrada, salida ni programación de ese slot en main o feature al corte. `data/publicaciones.json` termina el 24-nov y `data/rotacion.json` el 21-nov; `atlas_antiguo` no aparece en los 39 registros de rotación y `historia` no se usó desde el 19-nov.
+- **Estado:** `SELECCIONADO_PARA_BORRADOR_TEXTUAL`; no es selección de producción ni handoff. Storyboard creado en `proyectos/2026-12-02_mineria-pm25-regional/storyboard.json`: 8 escenas, 188 palabras, 78 s de escenas + 6 s de cortinilla = 84 s. Voz, estilo, mapa de extensión global y capa de dato incluidos.
+- **Compuertas pendientes:** DOI/Crossref (`PENDING_CROSSREF`), validador estructural real no ejecutado, QA narrativo independiente no realizado, recepción Grok no confirmada. No se creó `cola/entrada`, estado Grok, ESTADO_EJECUCION ni medios.
+
