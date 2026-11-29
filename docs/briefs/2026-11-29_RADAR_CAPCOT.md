@@ -191,6 +191,24 @@ No se obtuvo un corte nuevo de Trends. Se conserva como último respaldo oficial
 - **Datos asociados:** https://zenodo.org/records/21784350; el registro identifica el XLSX con ubicaciones de núcleos, censos bentónicos y reconstrucciones de oxígeno.
 - **Evidencia:** reconstrucción de 55 mil años, 2,569 mediciones de foraminíferos en 11 núcleos y simulaciones del sistema terrestre. La expansión de la zona mínima de oxígeno durante episodios Dansgaard–Oeschger cálidos coexiste con contracción/reoxigenación durante episodios Heinrich y debilitamiento de la circulación atlántica. No permite reducir la respuesta futura a “calentamiento = expansión” sin considerar circulación y productividad.
 
-Las 11 ubicaciones quedan documentadas en la tabla anterior. La evidencia se cotejó con registros PANGAEA y el informe IODP del sitio U1419; el Zenodo asociado conserva el conjunto del artículo. Estado bibliográfico y cartográfico: `VERIFIED_CROSSREF`, `DOI_RESOLVED`, `MAP_COORDINATES_VERIFIED`.
+Las 11 ubicaciones se transcribieron del XLSX del estudio alojado en Zenodo (archivo: https://zenodo.org/records/21784350/files/Dissolved_O2_data_from_benthic_foraminifera.xlsx?download=1). Coordenadas decimales:
+
+| Núcleo | Latitud | Longitud | Fuente |
+|---|---:|---:|---|
+| MD01-2415 | 53.951500 | 149.958667 | Zenodo 21784350 |
+| SO201-2-85KL | 54.394333 | 162.222333 | Zenodo 21784350; conflicto con PANGAEA 873903 |
+| U1342 | 54.828333 | 176.916667 | Zenodo 21784350; cotejo PANGAEA 876177 |
+| U1419 | 59.532167 | -144.133833 | Zenodo 21784350; cotejo IODP Site U1419 |
+| ODP 893A | 34.287500 | -120.036667 | Zenodo 21784350; cotejo PANGAEA 831235 |
+| MD02-2503 | 34.286167 | -120.036500 | Zenodo 21784350; cotejo PANGAEA 820937 |
+| MD02-2504 | 34.233167 | -119.868000 | Zenodo 21784350; cotejo Biogeosciences, tabla de sitios |
+| MD02-2508 | 23.465167 | -111.595667 | Zenodo 21784350; cotejo Biogeosciences, tabla de sitios |
+| MD02-2519 | 22.514833 | -106.650000 | Zenodo 21784350, core de este estudio |
+| M77/2-52-2 | -5.483500 | -81.450000 | Zenodo 21784350; cotejo PANGAEA 900467 |
+| MD02-2529 | 8.205500 | -84.122000 | Zenodo 21784350; cotejo PANGAEA 761421 |
+
+Se detectó una discrepancia puntual: el archivo del estudio sitúa SO201-2-85KL en 54.394333, 162.222333, mientras PANGAEA 873903 y otros registros del mismo identificador lo sitúan en 57.505000, 170.413167. No se ha determinado la causa. Para representar el conjunto del artículo se conserva el dato de su propio archivo y se mantiene `CONFLICT_SO201_PANGAEA_VS_ZENODO`; no se sustituye silenciosamente. Los otros diez puntos concuerdan con los cotejos citados.
+
+Estado bibliográfico: `VERIFIED_CROSSREF`, `DOI_RESOLVED`; mapa: `MAP_COORDINATES_FROM_PRIMARY_DATASET_WITH_ONE_CONFLICT`.
 
 **Decisión editorial:** se conserva como reserva, fuera de los cinco candidatos activos, por proximidad temática con Yukón y Groenlandia en la rotación marina de este corte. No se convierte en un sexto candidato activo ni desplaza la prioridad actual del Yukón. No hay slot autorizado libre confirmado; no se abre proyecto ni storyboard.
