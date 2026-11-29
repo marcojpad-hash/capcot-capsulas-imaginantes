@@ -212,3 +212,11 @@ Se detectó una discrepancia puntual: el archivo del estudio sitúa SO201-2-85KL
 Estado bibliográfico: `VERIFIED_CROSSREF`, `DOI_RESOLVED`; mapa: `MAP_COORDINATES_FROM_PRIMARY_DATASET_WITH_ONE_CONFLICT`.
 
 **Decisión editorial:** se conserva como reserva, fuera de los cinco candidatos activos, por proximidad temática con Yukón y Groenlandia en la rotación marina de este corte. No se convierte en un sexto candidato activo ni desplaza la prioridad actual del Yukón. No hay slot autorizado libre confirmado; no se abre proyecto ni storyboard.
+
+
+## Revalidación RSS y Google Trends — 2026-11-29 13:59 CDMX
+
+Se reintentaron las fuentes RSS configuradas en `scripts/tendencias.py`: ScienceDaily science/health/space, Phys.org, NASA, ESA, Nature, EurekAlert, SINC y UNAM Global. Las once solicitudes RSS, incluida `https://trends.google.com/trending/rss?geo=MX`, devolvieron el error exacto `Internal Error ()` en el lector disponible. No se sustituyeron por resultados inventados.
+Respaldo oficial: la página Trending Now de Google Trends México (`https://trends.google.com/trending?geo=MX&hl=es-MX`) sí fue localizable. La señal visible vuelve a ser `evento de el niño de 2026-2027` (5K+ búsquedas, crecimiento superior a 1000%, activa hace aproximadamente 20 h en la captura). Ya está registrada en este radar como `NO_DUPLICAR`; no se añadió como sexto candidato ni se cambió la selección.
+Se intentó revalidar en esta pasada Crossref y el resolvedor DOI para los dos storyboards existentes (`10.1038/s41586-026-11151-w` y `10.3389/fevo.2026.1922294`); ambos endpoints devolvieron `Internal Error ()`. Se conservan las verificaciones Crossref previas registradas en los storyboards, pero esta pasada no las vuelve a acreditar. Las páginas editoriales primarias siguen siendo las referencias de lectura.
+Resultado: se mantienen los cinco candidatos ya documentados; la señal de El Niño queda como demanda, no como candidato adicional ni selección editorial.
