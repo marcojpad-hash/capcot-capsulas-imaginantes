@@ -213,3 +213,56 @@ Resultado: 2 PASS, 10 FAIL. `cola/estado/` devuelve 404: no hay estado individua
 - El ledger y `ajustes_entre_modelos/DELEGACIONES.md` de CAPCOT en `main` son el bus CAPCOT, distinto del tablero U6; sus registros son antiguos y no se modificaron.
 
 No se creó storyboard nuevo, no se promovió ninguno, no se generaron medios, no se dispararon workflows, no se enviaron payloads y no se canceló ni reprogramó contenido.
+
+## Addendum 2026-11-29 — backlog interdiario 18–23 nov y reconciliación horaria
+
+### Auditoría de 15 proyectos de backlog
+
+Se releyeron los 15 storyboard.json del 18–23-nov. Los QA existentes ya contienen review_basis=lectura_en_frio_solo_narracion, siete checks y reviewer_role=auditor_capcot_independiente; no se repitieron ni se alteró narración.
+
+| Proyecto | Slot CDMX | QA | Palabras | Escenas | Total |
+|---|---:|---:|---:|---:|---:|
+| 2026-11-18_dato-catorce-campos-hidrotermales | 23:30 | FAIL/68 | 198 | 8 | 84 s |
+| 2026-11-18_dato-kuroshio-puente-atmosferico | 17:00 | PASS/90 | 222 | 8 | 84 s |
+| 2026-11-19_dato-dia-luz-dos-manos-oro-poroso | 23:30 | PASS/91 | 188 | 8 | 84 s |
+| 2026-11-19_dato-estrella-dentro-de-estrella | 17:00 | PASS/90 | 197 | 8 | 84 s |
+| 2026-11-20_dato-dia-atlantico-humedad-sapropeles | 23:30 | PASS/91 | 215 | 8 | 84 s |
+| 2026-11-20_dato-marea-cerebral-en-sueno | 17:00 | FAIL/82 | 218 | 8 | 84 s |
+| 2026-11-21_fentale-metano-sin-erupcion | 23:30 | PASS/90 | 172 | 8 | 84 s |
+| 2026-11-21_homo-erectus-selva-tropical | 07:00 | FAIL/83 | 195 | 8 | 84 s |
+| 2026-11-21_pulsar-gamma-reticulo | 17:00 | FAIL/83 | 208 | 8 | 84 s |
+| 2026-11-22_bao-estrella-fusion-andromeda | 13:30 | FAIL/84 | 192 | 8 | 84 s |
+| 2026-11-22_genes-estatura-etapas | 23:30 | FAIL/72 | 229 | 8 | 84 s |
+| 2026-11-22_voyager-1-un-dia-luz | 07:00 | FAIL/83 | 180 | 8 | 84 s |
+| 2026-11-22_yubarta-genoma-soplo | 17:00 | PASS/90 | 180 | 8 | 84 s |
+| 2026-11-23_supersequias-722-eventos | 23:30 | FAIL/82 | 220 | 8 | 84 s |
+| 2026-11-23_tropical-biodiversity-turnover | 13:30 | FAIL/82 | 171 | 8 | 84 s |
+
+Resultado: 6 PASS y 9 FAIL. El prechequeo programático parcial de estos 15 encontró 170–235 palabras, 8 escenas, 78 s de escenas + 6 s de cortinilla, mapa, capa de dato/gráfico, referencias de fuente válidas por escena, voz declarada correcta, ambiente/SFX por escena, approved_assets=[] y export.render_status=NOT_GENERATED. Este prechequeo no ejecuta scripts/validar_storyboard.py, no comprueba el prompt_base exacto ni sustituye la verificación de coordenadas y DOI/Crossref. No se declara PASS estructural.
+
+### Estado Grok y estados de ejecución
+
+- No hay archivos en cola/estado/ para estos 15 IDs: RECEPCION_GROK_NO_CONFIRMADA en los 15.
+- No hay JSON plano de ninguno en cola/entrada/; tampoco hay copias suyas en cola/bloqueados/. Todos quedan NOT_DISPATCHABLE por ausencia de entrada plana y recepción individual, además de que sus fechas objetivo ya pasaron.
+- Solo existen dos ESTADO_EJECUCION.md en este grupo: Catorce campos y Kuroshio. Ambos ya declaran BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION; no requirieron corrección mecánica. Catorce campos conserva FAIL/68. Kuroshio conserva PASS/90 y CI estructural #46173968948 SUCCESS, pero ese comando no usó --check-doi; su DOI sigue pendiente de resolvedor.
+- La ruta de producción no contiene medios aprobados para estos 15; no se generó ni se redispatchó nada.
+
+### Reconciliación de slots contra main
+
+- El único conflicto exacto del grupo es 22-nov 13:30: Bao coincide con main/proyectos/2026-11-22_pulsar-criptografia/programacion.json, que declara publish_at=2026-11-22T19:30:00Z y hora_cdmx=13:30. Marcar CONFLICTO_DE_SLOT_ENTRE_RAMAS y PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- La política de main/data/horarios.json con corte 23-nov deja activas solo 06:30–07:30 y 16:30–18:00; 13:00–14:30 está en prueba. Por tanto, los dos borradores de 13:30 (Bao y Tropical) no son slots activos. 23:30 es un slot fijo reservado al dato del día, no una ventana variable.
+- Los programas de main de 18-nov (13:30), 19-nov (13:30), 20-nov (13:45) y 23-nov (09:00, 11:00, 17:00) no coinciden exactamente con los demás slots de este grupo. No se infiere por ello que el slot externo esté libre; todas las fechas ya pasaron y no hay recepción Grok.
+- La rama feature conserva data/horarios.json con corte anterior (09-nov), mientras main tiene política 23-nov. Además, scripts/rotacion.py aún declara mediodía como ventana general. Es una discrepancia de política entre ramas; data/*.json permanece de solo lectura y no se parcheó. Aplicar manualmente la política vigente de main y no tratar 13:00–14:30 como activa.
+
+### Reconfirmación de proyectos activos y automatizaciones
+
+- Los ocho proyectos activos mantienen 5 PASS y 3 FAIL. En main hay conflictos exactos para PAV1 (27-nov 07:00 con Microondas), Registros intermareales (27-nov 23:30 con Stubbs), Llantas (28-nov 23:30 con Tama), Rapaces (30-nov 07:00 con Tiresias), Elefantes (01-dic 07:00 con Odiseo) y Minería (02-dic 07:00 con Odín). Liquen (30-nov 17:00) no coincide exactamente con Thomas Harris (18:00), pero el plan del 30-nov ya tiene cinco publicaciones de YouTube; agregar una sexta violaría el máximo diario. Bosques (01-dic 17:00) conserva FAIL/78.
+- El plan de main del 29-nov contiene seis publicaciones de YouTube, una sobre el límite duro de cinco. No se canceló ni reprogramó ninguna.
+- La política vigente de main confirma que 13:30 es prueba, no ventana activa. No se creó storyboard para el 29-nov ni para una fecha futura: el radar vigente conserva cinco candidatos y no hay una fuente nueva con DOI/Crossref comprobado y slot libre.
+- Worker de cola #46234442286 y callback #46243819783 terminaron SUCCESS. El endpoint de logs devolvió contenido vacío; no se afirma salida interna no observada. No hay ejecución reciente de capcot-grok-dispatch.yml; no se disparó workflow ni se envió payload.
+
+### Trends
+
+La página HTML oficial de Google Trends México volvió a mostrar evento de El Niño de 2026-2027 con 2K+ búsquedas, activo desde hace unas cinco horas y aumento indicado de 1,000%. Es una señal de interés, no evidencia científica; el tema ya está cubierto y queda NO_DUPLICAR. No se añadió candidato ni storyboard.
+
+No se modificaron data/*.json, main, estados Grok, cola, salidas, medios, programación, secretos, permisos, Issues ni PRs.
