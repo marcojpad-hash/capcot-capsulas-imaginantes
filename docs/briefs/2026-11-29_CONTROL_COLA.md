@@ -71,7 +71,7 @@ Los QA PASS previos no se repitieron porque sus narraciones no cambiaron. Los FA
 - Se leyó `scripts/validar_storyboard.py` y se inspeccionaron sus requisitos de título/gancho, duración, palabras, escenas, mapa, capa de dato, ambiente/SFX, voz, assets y export.
 - Se intentó obtener el runtime local; el contenedor devolvió literalmente: `ERROR: download failed because url not viewed in conversation before.` La descarga/clonación local no quedó disponible.
 - No se ejecutó el validador estructural real sobre los proyectos actuales. La revisión manual no se etiqueta como PASS.
-- La CI reciente `validar-kuroshio` run #28 fue específica de Kuroshio; no valida los proyectos listados aquí ni sustituye `--check-doi`.
+- La CI reciente `validar-kuroshio` run #28 fue específica de Kuroshio. El comando ejecutado fue `python scripts/validar_storyboard.py .../storyboard.json` sin `--check-doi`; por tanto, no verificó DOI ni valida los proyectos listados aquí.
 - DOI/Crossref y resolvedor se verificaron por separado para Líquenes, Bosques y Minería.
 
 ### 3.2 Ruta Grok y recepción
