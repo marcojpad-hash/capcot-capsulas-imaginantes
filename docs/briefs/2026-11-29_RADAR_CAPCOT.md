@@ -44,17 +44,18 @@ Se comprobaron los DOI de los cinco candidatos mediante Crossref y el resolvedor
 - **Límite:** el contexto de dietas de subsistencia exige explicar con cuidado el alcance del modelo y no convertirlo en consejo dietario individual.
 - **Estado:** candidato prioritario para un próximo slot libre; sin storyboard en este corte porque no hay slot autorizado disponible.
 
-### Candidato 2 — Pérdida de bosques naturales bajo riesgos múltiples
+### Candidato 2 — Recirculación de agua de deshielo en fiordos de Groenlandia
 
-- **Artículo primario:** “A pervasive but uneven loss of global natural forests under multi-risk exposures”, *Nature Communications*, 28-nov-2026.
-- **DOI:** https://doi.org/10.1038/s41467-026-79743-8
-- **Crossref:** https://api.crossref.org/works/10.1038/s41467-026-79743-8 — verificado.
-- **Texto primario:** https://www.nature.com/articles/s41467-026-79743-8
-- **Observación:** el resumen informa 177 millones de hectáreas de pérdida de bosque natural entre 2001 y 2020 y que cerca del 70% de la deforestación analizada ocurre en bosques fragmentados o próximos a bordes.
-- **Inferencia permitida:** la fragmentación espacial importa además del área total perdida; no atribuir causalidad adicional sin leer métodos y resultados completos.
-- **Mapa:** escala global, coherente con el alcance del estudio.
-- **Límite:** la lectura disponible en este corte fue principalmente el resumen; no se redacta guion con detalles metodológicos no comprobados.
-- **Estado:** no seleccionado para el siguiente slot por proximidad temática con el storyboard de diversidad/resiliencia forestal del 1-dic y por ausencia de slot libre.
+- **Artículo primario:** “Exchange between ocean and Greenland fjords regulated by recirculating meltwater in glacial troughs”, *Nature Geoscience*, 25-nov-2026.
+- **DOI:** https://doi.org/10.1038/s41561-026-02147-2
+- **Crossref:** https://api.crossref.org/works/10.1038/s41561-026-02147-2 — revalidado el 29-nov: `status=ok`, DOI y título coincidentes.
+- **Resolvedor:** https://doi.org/10.1038/s41561-026-02147-2 — resuelve a la página del artículo con título y fecha coincidentes.
+- **Texto primario:** https://www.nature.com/articles/s41561-026-02147-2
+- **Observación:** el estudio combina datos hidrográficos de barco, reanálisis oceánico y modelado numérico en canales profundos del oeste de Groenlandia. Describe recirculación anticiclónica recurrente de agua de deshielo en el canal interior de Uummannaq, que aísla el fiordo de la entrada de agua atlántica subsuperficial y limita la penetración de calor oceánico. El canal de Jakobshavn presenta intercambio más eficiente.
+- **Datos asociados:** la disponibilidad del artículo enlaza el levantamiento Healy 2021 (DOI 10.18739/A2DB7VR5M), datos hidrográficos históricos y el modelo ARC60 (DOI 10.5683/SP3/D4A9CL).
+- **Mapa:** la figura 1 identifica seis transectos/sectores de observación: P, U1, U2, J1, J2 y J3. La extracción de esta ejecución no obtuvo coordenadas exactas de las estaciones desde el dataset; no sustituirlas por coordenadas de pueblos o glaciares cercanos.
+- **Límite:** el texto recuperado permitió comprobar resumen, leyendas de figuras y disponibilidad de datos/código, pero no una lectura íntegra de métodos y resultados. No añadir cifras ni generalizar el mecanismo a todos los fiordos.
+- **Estado:** `PENDING_MAP` para coordenadas exactas de estaciones y revisión de métodos; candidato de reserva, sin storyboard.
 
 ### Candidato 3 — Oxidación de SO₂ y sensibilidad de las nubes a aerosoles
 
@@ -133,3 +134,31 @@ Los cinco candidatos del radar se mantienen; no agregué un sexto ni cambié sel
   - Fuente: https://trends.google.com/trending?geo=MX
 - Se conservan los cinco candidatos científicos ya documentados; no se agrega otro ni se crea storyboard porque no hay slot libre confirmado.
 - Los estados Crossref/resolvedor registrados en la revisión previa se conservan sin elevarlos. En esta ejecución, las aperturas nuevas de los DOI y del endpoint JSON de Crossref no devolvieron respuesta utilizable; no se registra una nueva verificación Crossref.
+
+
+## Addendum de revalidación — 2026-11-29 10:11 CST
+
+### Feeds y respaldo de Trends
+
+Se reintentaron las URL exactas de `scripts/tendencias.py` y el RSS de Google Trends México. El lector web devolvió:
+
+- ScienceDaily science.xml, health.xml y space_time.xml: `400 Unsupported content-type: application/xml`.
+- Phys.org RSS: `400 Unsupported content-type: text/xml`.
+- NASA News Release RSS: `400 Unsupported content-type: application/rss+xml`.
+- ESA Space Science RSS: `404 Not Found`.
+- Nature RSS: `400 Unsupported content-type: application/rss+xml`.
+- UNAM Global RSS: `400 Unsupported content-type: application/rss+xml`.
+- EurekAlert y SINC: `URL not accessible via this tool`.
+- Google Trends RSS México: el lector web devolvió `URL not accessible via this tool`; el lector alternativo devolvió `CRAWL_UNEXPECTED_CONTENT_TYPE`.
+
+**Respaldo oficial:** la página HTML de Google Trends México sí se recuperó mediante el lector alternativo. La página mostraba el corte `29/11/26, 1:06 a.m.`; los primeros diez resultados recuperados estaban dominados por deportes y noticias generales. No se tomó una tendencia de búsqueda como evidencia científica ni se infirió que no existan tendencias relevantes fuera de esos diez resultados.
+
+### DOI y selección
+
+Se revalidaron por Crossref y resolvedor los cinco candidatos activos: Yukón, SO₂/nubes, pluma del Pacífico, TransRBP y fiordos de Groenlandia. Los cinco registros Crossref devolvieron `status=ok` con DOI/título coincidentes y los cinco DOI resolvieron a sus artículos correspondientes.
+
+El candidato de pérdida de bosques naturales se retira de la lista activa y queda `NO_DUPLICAR` por proximidad temática con el storyboard forestal existente del 1-dic. Se sustituye por el artículo de fiordos de Groenlandia; no se crea storyboard porque faltan coordenadas exactas de los transectos y no hay slot autorizado confirmado.
+
+### Slots
+
+La parrilla `planes/2026-11-29_semana.md` cubre 29-nov a 5-dic. Main ya contiene producción/programación del 6 al 7-dic. No se localizó una parrilla autorizada para 8–12-dic; la ausencia de esa parrilla no se interpreta como slot libre. Se conserva el candidato Yukón como prioridad futura, sujeto a slot autorizado y revisión editorial.
