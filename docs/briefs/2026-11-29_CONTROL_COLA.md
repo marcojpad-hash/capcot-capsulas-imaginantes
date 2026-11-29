@@ -609,3 +609,10 @@ En los cuatro proyectos se releyeron `approved_assets=[]`, `export.render_status
 ### Límite de esta revalidación
 
 No se modificaron `main`, `data/*.json`, storyboards, cola, estados Grok, salidas, programación, workflows, secretos ni medios. Única escritura de este corte: este addendum de control en feature.
+
+
+### Reconciliación de radar posterior — 16:31 CDMX
+
+- El radar recibió después de este control un candidato adicional como reserva: “Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies”, *Nature Physics*, 27-nov-2026, DOI 10.1038/s41567-026-03530-x.
+- Estado honesto: página primaria identificada, pero Crossref y resolvedor DOI no fueron accesibles en esta pasada; `PENDING_CROSSREF_RESOLVER`. No desplaza los cinco candidatos activos ni autoriza storyboard.
+- Commit de radar: `346d00a31d4689503aa5b83acfe504e5c6e21fda`; lectura de vuelta confirmada.
