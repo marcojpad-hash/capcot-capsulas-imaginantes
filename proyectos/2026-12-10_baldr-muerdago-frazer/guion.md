@@ -2,7 +2,7 @@
 
 **Título / portada (ES):** ¿Un muérdago mató a un dios?
 **Title / cover (EN):** Did a mistletoe kill a god?
-**Publicación PROPUESTA:** jueves 10-dic-2026, 17:15 (hora de la Ciudad de México) — sin render, sin programar
+**Publicación PROPUESTA:** miércoles 9-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
 **Gancho actual:** Solsticio de invierno: lunes 21-dic-2026 a las 20:50 UTC (14:50 hora de la Ciudad de México); el muérdago adorna la Navidad. La voz solo afirma la fecha y la hora.
 **Fuente del gancho (verificada 2026-11-28):** U.S. Naval Observatory, «Earth's Seasons» 2026: solsticio 21-dic, 20:50 UT. https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=true&tz_sign=1&year=2026
 

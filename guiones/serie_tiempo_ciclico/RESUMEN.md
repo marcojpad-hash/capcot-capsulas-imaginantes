@@ -1,5 +1,8 @@
 # Serie «Tiempo cíclico» — semana 7–13 dic 2026 (PROPUESTA, sin render ni programación)
 
+> **ACTUALIZACIÓN 28-nov-2026 (t648u):** el calendario de abajo (17:00/17:30) quedó **reemplazado** por el de Pecas: 7, 8, 9, 10 y 12 de diciembre a las 12:00 CDMX (cap. 1 Paganus, 2 Eliade, 3 Frazer/Baldr, 4 Lang, 5 Bernabé/orfismo). Los choques de las 12:00 (7, 8 y 12) y las alternativas están en `PAQUETE_PECAS.md`. El título del cap. 1 es ahora «¿Por qué «pagano» se volvió despectivo?».
+
+
 Canal: Datos y ociosidades (ES + versión EN). Todo lo de aquí es propuesta: nada está renderizado, subido ni programado. Hashtags: PROPUESTA — verifica Pecas.
 
 ## Calendario propuesto (hora de la Ciudad de México, UTC-6)

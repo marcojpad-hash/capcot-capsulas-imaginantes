@@ -2,13 +2,13 @@
 
 **Título / portada (ES):** ¿Creían los griegos en una rueda de renacimientos?
 **Title / cover (EN):** Did the Greeks believe in a wheel of rebirths?
-**Publicación PROPUESTA:** martes 8-dic-2026 (hueco extra), 17:30 (hora de la Ciudad de México) — sin render, sin programar
-**Gancho actual:** 8 de diciembre de 2026: Bodhi Day (Rohatsu), aniversario del despertar del Buda en la tradición mahāyāna (en la theravāda se celebra en Vesak). La voz dice «parte del mundo budista».
+**Publicación PROPUESTA:** sábado 12-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
+**Gancho actual:** Martes 8 de diciembre de 2026: Bodhi Day (Rohatsu), aniversario del despertar del Buda en la tradición del norte (en la del sur se celebra en Wesak). Con la publicación del sábado 12 el gancho ya pasó: la voz lo dice en pasado («se recordó»). HOOK DÉBIL en esta fecha; ver opción C del paquete (publicar el martes 8).
 **Fuente del gancho (verificada 2026-11-28):** Harvard Divinity School, Multifaith Calendar: «Bodhi Day (Rohatsu), Tue., Dec. 8, 2026». https://www.hds.harvard.edu/community-life/religious-and-spiritual-life/multifaith-calendar
 
-## Guion ES (210 palabras; ~82 s de voz + cortinilla 6 s)
+## Guion ES (211 palabras; ~82 s de voz + cortinilla 6 s)
 
-Hoy, 8 de diciembre, se recuerda el despertar del Buda. Para una parte del budismo, despertar es salir del ciclo de los renacimientos.
+El martes 8 de diciembre se recordó el despertar del Buda. Para una parte del budismo, despertar es salir del ciclo de los renacimientos.
 
 En tumbas griegas del siglo cuarto antes de nuestra era aparecieron laminillas de oro con instrucciones para el alma. Una, de Turios, en el sur de Italia, dice: «Salí volando del círculo del pesado dolor».
 
@@ -24,11 +24,11 @@ No hay prueba de que el budismo y los griegos se influyeran: la comparación es 
 
 ¿La rueda era de vidas, o de dolor? Esto fue Datos y ociosidades.
 
-## Script EN (198 words; ~76 s of voice + 6 s sources card)
+## Script EN (200 words; ~77 s of voice + 6 s sources card)
 
-Today, December 8, the Buddha's awakening is remembered. For part of Buddhism, awakening means leaving the cycle of rebirths.
+On Tuesday, December 8, the Buddha's awakening was remembered. For part of Buddhism, awakening means leaving the cycle of rebirths.
 
-In Greek tombs of the fourth century BCE, gold leaves appeared with instructions for the soul. One, from Thurii in southern Italy, says: “I flew out of the circle of heavy grief.”
+In Greek tombs of the fourth century BCE, gold leaves appeared with instructions for the soul. One, from Thurii in southern Italy, says: “I flew out of the circle of wearying heavy grief.”
 
 For Alberto Bernabé and Ana Isabel Jiménez San Cristóbal, that circle is the cycle of reincarnations, a wheel of births. The reward of initiation would be to leave it.
 
@@ -55,6 +55,7 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 
 ## Notas de rigor
 
+- El texto de la laminilla (Turios A1) en inglés es la traducción de Edmonds; en español es traducción propia.
 - Esta cápsula NO duplica CW02WClntYA («¿Bernabé trató al orfismo como una religión del libro?», 23-nov). Aquel guion trata: religión del libro; Zagreo; titanes; Zeus fulmina; cenizas → humanos; cuerpo cárcel; debate de Edmonds sobre la antropogonía. Este: el verso «Salí volando del círculo» de Turios, la lectura de Bernabé–Jiménez (ciclo de reencarnaciones/rueda), Proclo/Simplicio, Píndaro, y la objeción de Edmonds al «círculo». No hay titanes, ni Zagreo, ni «religión del libro».
 - Las imágenes de laminillas son de Hiponio y Petelia (no de Turios, que no tengo en Commons con licencia clara); el pie de imagen lo dice. Antes de renderizar, revisar si otra cápsula del repo ya usa la misma foto de Hiponio.
 - Hook: Bodhi Day, 8-dic-2026. La comparación budismo/orfismo es del narrador, no de una fuente; la voz lo dice («No hay prueba de que… se influyeran»).
@@ -63,7 +64,7 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 - Proclo (siglo V) y Simplicio (siglo VI) son «siglos después» de las laminillas (siglo IV a. C.). El OF 348 de Bernabé = Proclo in Tim. III 296.7 según BMCR; Kern 230 = Simplicio in Cael. 377.12.
 - Píndaro: texto griego correcto pero la traducción de Wheelwright es libre; la voz traduce del griego. Que ese pasaje sea «órfico» o «pitagórico» es debatido; la voz no lo dice.
 - No se usó ninguna tesis ni libro de Marco Juárez en esta cápsula (no hace falta crédito a Marco Juárez).
-- Elección del día: martes 8-dic por el gancho (Bodhi Day); slot 17:30 (ventana de tarde, mar/mié/sáb preferidos; el 07:00 ya lo ocupa «La patria cabía en un libro»).
+- Calendario de Pecas (t648u): sáb 12-dic 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado; la voz usa «se recordó». Si Pecas prefiere gancho vivo, ver opción C del paquete.
 
 ## Fuentes
 
@@ -71,8 +72,9 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 - [SRC-002] Radcliffe G. Edmonds III (ed.), The «Orphic» Gold Tablets and Greek Religion: Further along the Path, Cambridge University Press, 2011, cap. 1 (texto de la tablilla A1 de Turios; edición Bernabé 2004-2007). https://assets.cambridge.org/97805215/18314/excerpt/9780521518314_excerpt.htm
 - [SRC-003] Radcliffe G. Edmonds III, reseña de Bernabé y Jiménez San Cristóbal, Instructions for the Netherworld, Bryn Mawr Classical Review 2008.10.16. https://bmcr.brynmawr.edu/2008/2008.10.16/
 - [SRC-004] Alberto Bernabé y Ana Isabel Jiménez San Cristóbal, Instrucciones para el más allá: las laminillas órficas de oro, Ediciones Clásicas, Madrid, 2001; ed. inglesa Instructions for the Netherworld, Brill, 2008 (RGRW 162). https://bmcr.brynmawr.edu/2008/2008.10.16/
-- [SRC-005] Otto Kern, Orphicorum Fragmenta (1922), fr. 230: Simplicio, in Aristotelis De caelo 377.12 Heiberg (= verso órfico «κύκλου τ᾽ ἀλλῆξαι καὶ ἀναψῦξαι κακότητος τὰς ἀνθρωπίνας ψυχάς»). https://www.hellenicgods.org/orphic-fragment-230---otto-kern
+- [SRC-005] Otto Kern, Orphicorum Fragmenta, Berlín, 1922, fr. 229 (Proclo, in Platonis Timaeum 42c-d, III 297,3 Diehl) y fr. 230 (Simplicio, in Aristotelis De caelo II 1, 284a14, 377,12 Heiberg), pp. 244-245. https://archive.org/details/orphicorumfragme00orphuoft
 - [SRC-006] Píndaro, Olímpica 2.68-70 (476 a. C.); texto griego «ἐστρίς ἑκατέρωθι μείναντες»; trad. inglesa de C. A. Wheelwright, 1846 (muy libre). https://en.wikisource.org/wiki/Pindar_and_Anacreon/Pindar/Olympic_Odes/2
+- [SRC-007] Entrevista a Alberto Bernabé, «el papiro de Derveni nos ha obligado a reescribir la historia del movimiento órfico», Mediterráneo Antiguo, 5-dic-2019. https://mediterraneoantiguo.com/2019/12/05/alberto-bernabe-el-papiro-de-derveni-nos-ha-obligado-a-reescribir-la-historia-del-movimiento-orfico/
 
 ## Hashtags — PROPUESTA (verifica Pecas)
 

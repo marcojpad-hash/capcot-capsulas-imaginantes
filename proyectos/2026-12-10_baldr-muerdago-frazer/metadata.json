@@ -1,8 +1,8 @@
 {
-  "estado": "PROPUESTA — no programar / sin render. Fecha y hora son propuesta; confirmar contra el calendario real de YouTube antes de programar.",
+  "estado": "PROPUESTA — no programar / sin render. Calendario de Pecas (t648u): 12:00 CDMX; ver choques y alternativas en publishAt_propuesta.",
   "serie": "Tiempo cíclico",
   "orden_en_serie": 3,
-  "capsula_extra_slot": false,
+  "capsula_extra_slot": true,
   "titulo": "¿Un muérdago mató a un dios?",
   "titulo_en": "Did a mistletoe kill a god?",
   "tipo_titulo": "pregunta",
@@ -60,11 +60,14 @@
   "contenido_sintetico": true,
   "privacyStatus": "private",
   "publishAt_propuesta": {
-    "dia": "jueves 10-dic-2026",
-    "hora_cdmx": "17:15",
-    "utc": "2026-12-10T23:15:00Z",
+    "dia": "miércoles 9-dic-2026",
+    "hora_cdmx": "12:00",
+    "utc": "2026-12-09T18:00:00Z",
     "zona": "America/Mexico_City (UTC-6)",
-    "ventana": "tarde 16:30–18:00; 07:00 ya ocupado por la serie «Ceguera y saber»"
+    "ventana": "hueco extra de las 12:00 (calendario de Pecas, t648u)",
+    "choque_en_canal_ES": "Sin choque: 12:00 libre en el canal ES (solo hay 18:00 ese día)",
+    "alternativas_libres": "A: se queda mié 9 12:00. B: vie 11-dic 12:00 (libre).",
+    "verificado": "YouTube Data API v3, solo lectura, 2026-11-28 18:5x CST; canal EN no verificado (token vencido)"
   },
   "hook": {
     "texto": "Solsticio de invierno: lunes 21-dic-2026 a las 20:50 UTC (14:50 hora de la Ciudad de México); el muérdago adorna la Navidad. La voz solo afirma la fecha y la hora.",

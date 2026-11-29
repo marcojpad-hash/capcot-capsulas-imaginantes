@@ -2,13 +2,13 @@
 
 **Título / portada (ES):** ¿Todos los mitos hablan del Sol? NO
 **Title / cover (EN):** Are all myths about the Sun? NO
-**Publicación PROPUESTA:** sábado 12-dic-2026, 17:00 (hora de la Ciudad de México) — sin render, sin programar
-**Gancho actual:** Gemínidas: pico la noche del 13 al 14 de diciembre de 2026 (activas del 4 al 17); su cuerpo padre, el asteroide 3200 Phaethon, se llama como el hijo del dios Sol. Se publica el sábado 12 («este fin de semana»).
+**Publicación PROPUESTA:** jueves 10-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
+**Gancho actual:** Gemínidas: pico la noche del 13 al 14 de diciembre de 2026 (activas del 4 al 17); su cuerpo padre, el asteroide 3200 Phaethon, se llama como el hijo del dios Sol. Se publica el jueves 10 (cuatro días antes del pico), por eso la voz dice «la noche del 13 al 14», no «esta noche».
 **Fuente del gancho (verificada 2026-11-28):** NASA Science, «Geminids» (pico 13-14 dic 2026; origen 3200 Phaethon; nombrado por el personaje que condujo el carro de Helios). International Meteor Organization, calendario 2026/2027 (pico 13-14 dic; Luna 15 % iluminada). https://science.nasa.gov/solar-system/meteors-meteorites/geminids/
 
-## Guion ES (205 palabras; ~80 s de voz + cortinilla 6 s)
+## Guion ES (209 palabras; ~82 s de voz + cortinilla 6 s)
 
-Este fin de semana llueven estrellas fugaces. Vienen de un asteroide llamado Faetón, como el hijo del Sol en el mito griego.
+La noche del 13 al 14 de diciembre llueven estrellas fugaces. Vienen de un asteroide llamado Faetón, como el hijo del Sol en el mito griego.
 
 Faetón quiso conducir el carro de su padre, el Sol, y cayó. El asteroide recibió su nombre por acercarse tanto al Sol.
 
@@ -24,9 +24,9 @@ En 1870, R. F. Littledale se burló de la teoría: con el método de Müller, pr
 
 ¿Cuánto del cielo ves, y cuánto pones tú? Esto fue Datos y ociosidades.
 
-## Script EN (198 words; ~77 s of voice + 6 s sources card)
+## Script EN (204 words; ~79 s of voice + 6 s sources card)
 
-This weekend, shooting stars rain down. They come from an asteroid named Phaethon, like the Sun's son in Greek myth.
+On the night of December 13 to 14, shooting stars rain down. They come from an asteroid named Phaethon, like the Sun's son in Greek myth.
 
 Phaethon tried to drive his father's chariot, the Sun, and fell. The asteroid got his name for passing so close to the Sun.
 
@@ -55,7 +55,7 @@ How much sky do you see, how much do you add? That was Datos y ociosidades.
 
 ## Notas de rigor
 
-- Hook: Gemínidas, pico 13-14 dic 2026 (NASA, IMO); el asteroide 3200 Phaethon lleva el nombre del hijo de Helios (NASA). Se publica el sábado 12 para decir «este fin de semana».
+- Hook: Gemínidas, pico 13-14 dic 2026 (NASA, IMO); el asteroide 3200 Phaethon lleva el nombre del hijo de Helios (NASA). Con la publicación del jueves 10, la voz dice «la noche del 13 al 14». Si se mueve a domingo 13 (opción B del paquete), el gancho mejora: «esta noche».
 - Eslabón cíclico: el MÁS DÉBIL de la serie. Müller leía los mitos como el ciclo del día (amanecer/atardecer); Lang discute eso. Si Mj quiere más tiempo cíclico explícito, alternativa para esta cápsula: Lang y el rito (el rito repite el mito cada año). No lo desarrollé por falta de fuente verificada en esta ronda.
 - Terminología: Lang usa «savage» y «savage state»; hoy es despectivo y su esquema evolutivo está superado. La voz dice «pueblos de todo el mundo» y «un modo de pensar donde todo tiene vida». Marcar en la descripción que es una teoría del siglo XIX.
 - Littledale: la parodia afirma que Müller es un mito solar; «Müller» = molinero (verificado en languagehat, que cita el texto). El significado de «Max» (chief/grande) NO se incluye en la voz por no tener fuente primaria abierta.

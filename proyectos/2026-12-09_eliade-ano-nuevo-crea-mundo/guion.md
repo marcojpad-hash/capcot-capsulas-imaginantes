@@ -2,7 +2,7 @@
 
 **Título / portada (ES):** ¿El Año Nuevo volvía a crear el mundo?
 **Title / cover (EN):** Did New Year create the world again?
-**Publicación PROPUESTA:** miércoles 9-dic-2026, 17:00 (hora de la Ciudad de México) — sin render, sin programar
+**Publicación PROPUESTA:** martes 8-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
 **Gancho actual:** El Adviento empezó el domingo 29-nov-2026: para la Iglesia católica comienza el año litúrgico. Ejemplo vivo de «año nuevo» fuera de enero, a unas semanas del 31 de diciembre.
 **Fuente del gancho (verificada 2026-11-28):** USCCB, «What is Advent?» (domingo 29-nov a jueves 24-dic de 2026; «Beginning the Church's liturgical year»). https://www.usccb.org/prayer-worship/liturgical-year/advent
 

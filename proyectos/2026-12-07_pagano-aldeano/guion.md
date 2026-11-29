@@ -1,16 +1,16 @@
-# Serie Tiempo cíclico · 1/5 — ¿Por qué «pagano» significaba aldeano?
+# Serie Tiempo cíclico · 1/5 — ¿Por qué «pagano» se volvió despectivo?
 
-**Título / portada (ES):** ¿Por qué «pagano» significaba aldeano?
-**Title / cover (EN):** Why did “pagan” mean villager?
-**Publicación PROPUESTA:** lunes 7-dic-2026, 17:00 (hora de la Ciudad de México) — sin render, sin programar
+**Título / portada (ES):** ¿Por qué «pagano» se volvió despectivo?
+**Title / cover (EN):** Why did “pagan” become derogatory?
+**Publicación PROPUESTA:** lunes 7-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
 **Gancho actual:** Las posadas empiezan el 16 de diciembre (hasta el 24) y con la Navidad vuelve la pregunta de qué es «pagano». Se usa la fecha como gancho; la voz no afirma que sea tendencia.
 **Fuente del gancho (verificada 2026-11-28):** UnoTV, 26-nov-2026: «Posadas 2026: cuándo comienzan, cuándo terminan y cuál es su origen». https://www.unotv.com/cultura/posadas-2026-cuando-comienzan-cuando-terminan-y-cual-es-su-origen/
 
-## Guion ES (192 palabras; ~76 s de voz + cortinilla 6 s)
+## Guion ES (193 palabras; ~76 s de voz + cortinilla 6 s)
 
-«Pagano» quería decir aldeano. ¿Cómo acabó nombrando a quien rezaba a otros dioses?
+«Pagano» viene del latín paganus, que significaba aldeano. ¿Cómo acabó siendo una palabra despectiva?
 
-Viene del latín pagus: el distrito rural, la aldea. Ya aparece en inscripciones romanas.
+Paganus deriva de pagus: el distrito rural, la aldea. Ya aparece en inscripciones romanas.
 
 Esos aldeanos vivían al ritmo del campo: siembra, cosecha, otra vez siembra. Tenían su fiesta, las Paganalia, que cada comunidad rural celebraba en sus propios campos.
 
@@ -24,11 +24,11 @@ El historiador James O'Donnell propone, como hipótesis, otra cosa: una burla, l
 
 ¿Quién decide cuándo un nombre se vuelve insulto? Esto fue Datos y ociosidades.
 
-## Script EN (193 words; ~74 s of voice + 6 s sources card)
+## Script EN (194 words; ~74 s of voice + 6 s sources card)
 
-“Pagan” meant villager. How did it end up naming anyone who prayed to other gods?
+“Pagan” comes from the Latin paganus, which meant villager. How did it end up a derogatory word?
 
-It comes from Latin pagus: the rural district, the village. It already appears in Roman inscriptions.
+Paganus derives from pagus: the rural district, the village. It already appears in Roman inscriptions.
 
 Those villagers lived by the rhythm of the fields: sowing, harvest, sowing again. They had their own festival, the Paganalia, which each rural community held in its own fields.
 
@@ -44,7 +44,7 @@ Who decides when a name becomes an insult? That was Datos y ociosidades.
 
 ## Escenas (texto en pantalla · imagen)
 
-1. [hook_medias_res] ««Pagano» = aldeano» / ““Pagan” = villager” — Siembra de otoño, Les Très Riches Heures du duc de Berry (c. 1412-1416, mes de octubre). (Public domain)
+1. [hook_medias_res] «Paganus = aldeano» / “Paganus = villager” — Siembra de otoño, Les Très Riches Heures du duc de Berry (c. 1412-1416, mes de octubre). (Public domain)
 2. [desarrollo] «Pagus: la aldea» / “Pagus: the village” — Inscripción romana que menciona un pagus (pagus Condrustis), Museo del Cincuentenario, Bruselas. (Public domain)
 3. [desarrollo] «Siembra, cosecha, siembra» / “Sow, harvest, sow again” — Trabajos del campo, Les Très Riches Heures du duc de Berry (mes de junio). Imagen medieval como evocación del año agrario. (Public domain)
 4. [desarrollo] «Paganus: el civil» / “Paganus: the civilian” — Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía. (Public domain)

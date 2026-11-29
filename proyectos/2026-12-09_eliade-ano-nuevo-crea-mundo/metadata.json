@@ -1,8 +1,8 @@
 {
-  "estado": "PROPUESTA — no programar / sin render. Fecha y hora son propuesta; confirmar contra el calendario real de YouTube antes de programar.",
+  "estado": "PROPUESTA — no programar / sin render. Calendario de Pecas (t648u): 12:00 CDMX; ver choques y alternativas en publishAt_propuesta.",
   "serie": "Tiempo cíclico",
   "orden_en_serie": 2,
-  "capsula_extra_slot": false,
+  "capsula_extra_slot": true,
   "titulo": "¿El Año Nuevo volvía a crear el mundo?",
   "titulo_en": "Did New Year create the world again?",
   "tipo_titulo": "pregunta",
@@ -60,11 +60,14 @@
   "contenido_sintetico": true,
   "privacyStatus": "private",
   "publishAt_propuesta": {
-    "dia": "miércoles 9-dic-2026",
-    "hora_cdmx": "17:00",
-    "utc": "2026-12-09T23:00:00Z",
+    "dia": "martes 8-dic-2026",
+    "hora_cdmx": "12:00",
+    "utc": "2026-12-08T18:00:00Z",
     "zona": "America/Mexico_City (UTC-6)",
-    "ventana": "tarde 16:30–18:00; 07:00 ya ocupado por la serie «Ceguera y saber»"
+    "ventana": "hueco extra de las 12:00 (calendario de Pecas, t648u)",
+    "choque_en_canal_ES": "OCUPADO: «¿Por qué Tilikum mató a su entrenadora?» (2zOR98_z3k8), 12:00, privado/programado",
+    "alternativas_libres": "A: mar 8-dic 13:30 (libre). B: jue 10-dic 12:00 (libre).",
+    "verificado": "YouTube Data API v3, solo lectura, 2026-11-28 18:5x CST; canal EN no verificado (token vencido)"
   },
   "hook": {
     "texto": "El Adviento empezó el domingo 29-nov-2026: para la Iglesia católica comienza el año litúrgico. Ejemplo vivo de «año nuevo» fuera de enero, a unas semanas del 31 de diciembre.",
