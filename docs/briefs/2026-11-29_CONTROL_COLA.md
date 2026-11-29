@@ -140,3 +140,14 @@ Se leyó `planes/2026-11-29_semana.md`, `data/horarios.json`, `data/rotacion.jso
 3. Recepción Grok por estado individual verificable; la carpeta de inbox no equivale a recibo.
 4. Resolver acceso/estado de los secretos del webhook sin revelar valores.
 5. Confirmar el estado de programación externo de YouTube mediante un registro vigente; el repositorio no contiene `historial_youtube`.
+
+## 7. Issues, PRs y CI abiertos
+
+- **Issue #16 — Pendientes Imaginantes 25-nov:** solicita reenviar 17 MP4, resubir diez publicaciones a TikTok y subir Pancho EN. No se enviaron mensajes, archivos ni publicaciones: son acciones externas y no están autorizadas por este operador.
+- **Issue #11 / PR #13 / PR #14 — Cuásares:** la auditoría independiente sigue registrada como pendiente en varios hallazgos; PR #13 y #14 permanecen abiertos y apuntan a `main`. No se modificaron ni fusionaron.
+- **PR #15 — tipos de coordenadas:** propone rechazar booleanos como coordenadas y fijar HTTPS al consultar Crossref. Sigue abierto contra esta rama. `Semgrep OSS` pasó, pero el check `semgrep` falló: `Findings: 26 (26 blocking)`, exit code 1. No se fusionó. El validador activo todavía no incorpora esa corrección; los storyboards auditados usan coordenadas numéricas.
+- **PR #6 — supervisor genérico:** sigue abierto contra la rama activa. El workflow propuesto se dispara en todo push/PR, hereda secretos y concede `issues: write`; un run terminó success y otro falló con `COMMAND_FAILED`, `FAIL_FAST`, exit code 9. No se fusionó ni se activó.
+- **PR #4 — frames ASTRA del 09-nov:** el registro afirma que existen nueve PNG en el chat de Grok, pero GitHub solo contiene el marcador/inbox y no los binarios. No se inventó una ruta ni se redispatchó.
+- **PR #3** continúa abierto como PR de la rama operativa hacia `main`; no se fusionó. Las PRs de Dependabot #7–#9 permanecen abiertas; no se tocaron.
+
+No se ejecutó ninguna acción externa ni se cambió estado de PR/Issue.
