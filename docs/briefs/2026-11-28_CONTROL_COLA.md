@@ -561,3 +561,36 @@ Los doce storyboards no cambiaron desde el último corte; se conservaron sus nar
 - Llantas permanece `NOT_DISPATCHABLE`: QA narrativo independiente PASS/90 y estructura estática completa; validador Python real pendiente, estado Grok 404, sin entrada plana. Main reserva el mismo slot 23:30 para Animal-Tama, con render.log 85.11 s y QA audiovisual PASS; el MP4 local referenciado no existe en el árbol GitHub. No se promovió ni redispatchó.
 - Relectura de programación: Mareo conserva `fcSNbU809ao` en el plan del 28-nov 17:00 con `publishAt=2026-11-28T23:00:00Z`; `data/publicaciones.json` no contiene ese ID y no existe `data/historial_youtube.json` ni `data/programacion.json` en main. No se afirma lectura actual de YouTube Studio; no se canceló ni alteró la programación.
 - No se modificaron `data/*.json`, storyboards, narraciones, claims, cola, estados Grok, workflow, secretos, permisos ni main. No se generaron medios ni se consumieron créditos.
+
+## Corte incremental — 2026-11-28 17:56 CDMX
+Esta sección supersede las conclusiones anteriores que describían el slot 23:30 como libre.
+
+### Llantas — estado de preproducción
+- proyectos/2026-11-28_llantas-hielo-albedo/storyboard.json permanece en proyectos; no existe copia plana en cola/entrada ni estado individual en cola/estado (404). Clasificación: NOT_DISPATCHABLE y RECEPCION_GROK_NO_CONFIRMADA.
+- narrative_qa: PASS/90, review_basis=lectura_en_frio_solo_narracion, siete checks verdaderos y critical_flags=[]; no se repitió la auditoría narrativa porque la narración no cambió.
+- Recuento con la expresión de palabras del validador: 234; siete escenas; 78 s de escenas + cortinilla de 6 s = 84 s. Voz es-MX-JorgeNeural, +7 %, pitch -2 Hz. Prompt base coincide con el catálogo; ambiente y SFX presentes por escena.
+- Hallazgo estructural independiente: arco.hook_medias_res tiene ocho palabras, por encima del máximo de seis. La capa de mapa usa el bounding box global [-90, -180, 90, 180] con fuente; la escena de dato contiene 0.19 ± 0.14 mm w.e./día. No se reescribió narración ni se inventaron coordenadas.
+- approved_assets=[]; export.render_status=NOT_GENERATED; sin rutas ni nombres de medios; publicacion.status=PENDIENTE_DECISION_GROK. El validador estructural real no se ejecutó en este run; el recuento manual no lo sustituye. Los estados de DOI guardados en el JSON no se trataron como una nueva verificación Crossref.
+
+### Ocupación de main — 28 de noviembre
+- 17:00: el plan semanal de main registra Mareo con video_id fcSNbU809ao y publishAt=2026-11-28T23:00:00Z (17:00 CDMX).
+- 17:15: proyectos/2026-11-28_magnetismo-p-wave-eusi/programacion.json registra estado=programado_paquete y publish_at=2026-11-28T23:15:00Z. El storyboard referencia capsula.mp4 y frames que no aparecen en el árbol GitHub: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. Ambos registros caen en la ventana 16:30–18:00; no se agregó un tercer contenido ni se canceló ninguno.
+- 23:30: proyectos/2026-11-23_animal-tama/metadata.json conserva hueco=2026-11-28 23:30. render.log registra RENDER_OK de 85.11 s y qa_es.json registra 89.57 s. publishAt_utc y video_id están vacíos, pero el render preexistente basta para impedir redispatch. capsula.mp4 se referencia fuera del árbol GitHub: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO.
+- Por tanto, Llantas y Tama ocupan el mismo fecha_objetivo + slot_local 23:30 entre ramas: CONFLICTO_DE_SLOT_ENTRE_RAMAS y PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. No promover ni duplicar.
+
+### Backlog y lote histórico
+- PAV1 (27 nov, 07:00): narrative_qa PASS/90; main ya tiene Microondas a las 07:00 con video_id nd0rs6iVy8E. Conflicto de slot entre ramas; fecha pasada; no promover.
+- Registros intermareales (27 nov, 23:30): narrative_qa PASS/90; fecha pasada y sin entrada Grok confirmada; no promover.
+- Líquen/cereales (30 nov, 17:00): narrative_qa PASS/93; lunes no preferido y sin validación estructural/DOI ejecutada en este run; NOT_DISPATCHABLE.
+- Rapaces/clima (30 nov, 07:00): FAIL/82, critical flag GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO; no promover.
+- Elefantes huérfanos (1 dic, 07:00): FAIL/0, critical flag REVISION_INDEPENDIENTE_AUSENTE; no promover.
+- Los doce IDs del lote 5–7 nov mantienen sus storyboards históricos; los doce estados individuales consultados devuelven 404. El último QA independiente registrado fue 2 PASS / 10 FAIL; no se repitió PASS ni se promovieron copias. No se encontraron entradas nuevas para esos IDs.
+- cola/entrada conserva solo .gitkeep y la entrada anidada histórica del 9 nov; cola/bloqueados tiene 47 entradas y salidas 59. Ningún proyecto de este corte aparece en una salida nueva.
+
+### Workflows, registros y límites de ejecución
+- Trabajador de cola, run 46201806951: SUCCESS; log: “Cola vacía: sin trabajo”. No procesó proyectos.
+- Runs de validación Kuroshio 46192743138 y 46192756148: SUCCESS, pero el log no contiene --check-doi; solo comprueba archivos, modo storyboard-only, approved_assets=[] y render_status=NOT_GENERATED. No acreditan DOI ni validan Llantas.
+- capcot-grok-dispatch.yml sigue escuchando pushes a cola/entrada/*.json (profundidad plana) y workflow_dispatch; no se disparó. La lista de nombres de secretos no pudo consultarse; no se declara que GROK_WEBHOOK_URL o GROK_WEBHOOK_TOKEN falten y no se leyeron valores.
+- data/horarios.json de main es la referencia vigente (actualizado 23 nov: ventanas activas 06:30–07:30 y 16:30–18:00, prueba 13:00–14:30 y slot fijo 23:30). La copia de feature está fechada 9 nov. En feature, publicaciones/rotación llegan a 31 oct y temas_del_dia a 28 oct; en main, publicaciones llega a 24 nov y rotación a 21 nov. No se modificó ningún data/*.json. El reconciliador registro_editorial.py se inspeccionó, pero no se ejecutó localmente por la limitación de DNS del entorno.
+- El head de main avanzó a 289bf3677fce; contiene 22 propuestas futuras de parapsicología para 7–24 dic (00:30/01:30). Se mantienen como propuestas de main, no seleccionadas ni producidas por este operador; no afectan los slots del 28 nov.
+- Issue CAPCOT #16 sigue abierto para 17 MP4, diez resubidas TikTok y Pancho EN. No se generaron medios ni se hicieron publicaciones, reenvíos o mensajes externos.
