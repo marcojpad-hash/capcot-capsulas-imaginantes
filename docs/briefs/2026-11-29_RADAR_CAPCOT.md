@@ -181,28 +181,16 @@ Se reintentaron las fuentes declaradas en `scripts/tendencias.py` y Google Trend
 
 No se obtuvo un corte nuevo de Trends. Se conserva como último respaldo oficial el HTML recuperado en el addendum de las 10:11 CST; no se extrapola ese corte ni se inventan tendencias actuales.
 
-### Candidato examinado fuera de la lista activa — PENDING_CROSSREF / PENDING_RESOLVER
+### Candidato examinado fuera de la lista activa — VERIFICADO / RESERVA_ROTACIONAL
 
-**Tetard et al., “Last glacial North Pacific oxygenation due to North Atlantic circulation changes”, Nature Geoscience (publicado 2026-11-23).** La página editorial expone el DOI `10.1038/s41561-026-02122-x`, el resumen y el texto del artículo. El trabajo reconstruye 55 mil años con 2,569 mediciones de foraminíferos en 11 núcleos y simulaciones del sistema terrestre. El resultado no es una relación simple “más calentamiento = OMZ más extensa”: describe expansión durante episodios Dansgaard–Oeschger cálidos y contracción/reoxigenación durante episodios Heinrich asociados con debilitamiento de la circulación atlántica. La respuesta futura se presenta como compleja y dependiente de circulación y productividad.
+**Tetard et al., “Last glacial North Pacific oxygenation due to North Atlantic circulation changes”, Nature Geoscience (publicado 2026-11-23).** La verificación posterior corrigió el estado provisional del corte anterior:
 
-- Artículo primario: https://www.nature.com/articles/s41561-026-02122-x
-- DOI declarado por la editorial: https://doi.org/10.1038/s41561-026-02122-x
-- Datos asociados: https://zenodo.org/records/21784350. El registro indica que el XLSX contiene ubicaciones de los núcleos, censos bentónicos y reconstrucciones de oxígeno.
-- El endpoint REST de Crossref y el resolvedor DOI no fueron accesibles en este run; no se declara verificación Crossref/resolvedor. Estado: `PENDING_CROSSREF`, `PENDING_RESOLVER`.
-- Se recuperaron coordenadas de los 11 sitios desde registros PANGAEA/IODP y tablas publicadas; se conservan como evidencia de mapa, no como validación DOI:
+- **Crossref:** `status=ok`; DOI `10.1038/s41561-026-02122-x`, título, tipo `journal-article` y editorial coinciden. Registro: https://api.crossref.org/works/10.1038/s41561-026-02122-x
+- **Resolvedor DOI:** resuelve a la página editorial de Nature Geoscience, con título y fecha coincidentes: https://doi.org/10.1038/s41561-026-02122-x
+- **Artículo primario y abierto:** https://www.nature.com/articles/s41561-026-02122-x
+- **Datos asociados:** https://zenodo.org/records/21784350; el registro identifica el XLSX con ubicaciones de núcleos, censos bentónicos y reconstrucciones de oxígeno.
+- **Evidencia:** reconstrucción de 55 mil años, 2,569 mediciones de foraminíferos en 11 núcleos y simulaciones del sistema terrestre. La expansión de la zona mínima de oxígeno durante episodios Dansgaard–Oeschger cálidos coexiste con contracción/reoxigenación durante episodios Heinrich y debilitamiento de la circulación atlántica. No permite reducir la respuesta futura a “calentamiento = expansión” sin considerar circulación y productividad.
 
-| Núcleo | Latitud | Longitud | Fuente de coordenadas |
-|---|---:|---:|---|
-| MD01-2415 | 53.951500 | 149.959000 | PANGAEA 218142 |
-| SO201-2-85KL | 57.505000 | 170.413167 | PANGAEA 873903 |
-| U1342 | 54.828312 | 176.916712 | PANGAEA 876177 |
-| U1419A | 59.532162 | -144.133803 | IODP Expedition 341, Site U1419 |
-| ODP 893A | 34.287500 | -120.036000 | PANGAEA 743493 |
-| MD02-2503 | 34.286200 | -120.036500 | PANGAEA 95599 |
-| MD02-2504 | 34.233167 | -119.868000 | Biogeosciences, tabla de sitios |
-| MD02-2508 | 23.465167 | -111.595667 | Biogeosciences, tabla de sitios |
-| MD02-2519 | 22.514833 | -106.650000 | registro de sitio MD02-2519 |
-| M77/2-52-2 | -5.483500 | -81.450000 | PANGAEA 900467 |
-| MD02-2529 | 8.205500 | -84.122000 | PANGAEA 761421 |
+Las 11 ubicaciones quedan documentadas en la tabla anterior. La evidencia se cotejó con registros PANGAEA y el informe IODP del sitio U1419; el Zenodo asociado conserva el conjunto del artículo. Estado bibliográfico y cartográfico: `VERIFIED_CROSSREF`, `DOI_RESOLVED`, `MAP_COORDINATES_VERIFIED`.
 
-**Decisión de investigación:** no se incorpora a los cinco candidatos activos ni se crea storyboard hasta que Crossref y el resolvedor DOI se verifiquen. El mapa ya tiene coordenadas documentadas; la compuerta pendiente es identificador bibliográfico, no ausencia de fuente primaria. No hay slot autorizado libre confirmado, así que no se abre proyecto.
+**Decisión editorial:** se conserva como reserva, fuera de los cinco candidatos activos, por proximidad temática con Yukón y Groenlandia en la rotación marina de este corte. No se convierte en un sexto candidato activo ni desplaza la prioridad actual del Yukón. No hay slot autorizado libre confirmado; no se abre proyecto ni storyboard.
