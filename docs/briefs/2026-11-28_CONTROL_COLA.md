@@ -608,3 +608,14 @@ Esta sección supersede las conclusiones anteriores que describían el slot 23:3
 - **No duplicar:** Llantas sigue en conflicto con la producción preexistente de Tama en main para 28-nov 23:30; no se redispatchó. Liquen conserva QA PASS/93, pero `sources[0].verification_status=VERIFICADO_CROSSREF` y `trend_source.status=PENDING_CROSSREF` son campos inconsistentes que requieren reconciliación documental; no se promovió. Rapaces sigue FAIL/82 y Elefantes FAIL/0.
 - **Límites:** no se modificaron `data/*.json`, main, cola, estados Grok, secretos, permisos, publicaciones ni medios.
 
+
+
+## Semgrep — verificación de CI posterior al corte
+
+- Run `46211844205`, job `141187089840`, sobre main `1ea484a22588fb148e0a90c3bcabf7096fe255db`: **FAIL por findings**, no por indisponibilidad del runner.
+- Comando: `semgrep scan --config p/default --config p/python --sarif --output semgrep.sarif --error`.
+- Resultado del log: 1,539 archivos rastreados, 361 reglas, 37 archivos mayores de 1 MB omitidos y **39 findings bloqueantes**; el proceso terminó con código 1.
+- El paso de carga SARIF quedó `skipped`; no se obtuvo artefacto SARIF de ese run. No se modificó main ni se intentó eludir los findings.
+- PR #3 continúa `open`, draft=true, mergeable=false; no se fusionó.
+- Cabeza actual de feature tras este run: `459aee340d42a20042c51ce531158593ebbcb109`. Borrador `2026-12-02_mineria-pm25-regional` creado en commit `undefined`. El registro de control y radar también fueron actualizados en feature y leídos de vuelta.
+
