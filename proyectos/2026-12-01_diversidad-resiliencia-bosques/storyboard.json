@@ -377,23 +377,24 @@
   ],
   "narrative_qa": {
     "status": "FAIL",
-    "score": 0,
+    "score": 78,
     "review_basis": "lectura_en_frio_solo_narracion",
     "checks": {
-      "pregunta_central_reconstruible": false,
-      "apertura_in_medias_res": false,
-      "progresion_por_escena": false,
-      "transiciones_causales": false,
+      "pregunta_central_reconstruible": true,
+      "apertura_in_medias_res": true,
+      "progresion_por_escena": true,
+      "transiciones_causales": true,
       "giro_cientifico_explicado": false,
-      "limite_evidencia_explicito": false,
-      "payoff_cierre_apertura": false
+      "limite_evidencia_explicito": true,
+      "payoff_cierre_apertura": true
     },
     "critical_flags": [
-      "REVISION_INDEPENDIENTE_AUSENTE"
+      "GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO",
+      "STAKES_INSUFICIENTES"
     ],
     "reviewer_role": "auditor_capcot_independiente",
     "reviewer_model": "GPT-6",
-    "reviewed_at": "2026-11-29T00:17:00-06:00",
-    "reviewer_note": "No existe evidencia de una revisión verdaderamente separada posterior por otro auditor. Por contrato se registra FAIL/0; no se reescribió la narración ni los claims."
+    "reviewed_at": "2026-11-29T02:00:00-06:00",
+    "reviewer_note": "Pasada independiente posterior: se leyó únicamente la narración concatenada, sin título, resumen, arco, notas ni narrative_contract. El contraste 51.5/48.5 y las variables climáticas se nombran, pero no se explica por qué la diversidad cambia de asociación con la resiliencia ni qué consecuencia concreta está en juego."
   }
 }
