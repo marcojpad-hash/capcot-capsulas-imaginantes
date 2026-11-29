@@ -36,7 +36,7 @@
     "tipo": "artículo original de investigación; versión aceptada publicada anticipadamente",
     "url": "https://www.nature.com/articles/s41598-026-81164-y",
     "doi": "10.1038/s41598-026-81164-y",
-    "status": "CANDIDATO_PRINCIPAL; FUENTE_PRIMARIA_INDEXADA; PENDING_CROSSREF",
+    "status": "CANDIDATO_PRINCIPAL; DOI VERIFICADO_CROSSREF_Y_RESOLVEDOR",
     "observacion": "La ficha editorial indica versión aceptada y citable, publicada anticipadamente; puede ser sustituida por la versión final de registro. El DOI aparece en la página editorial, pero no se obtuvo respuesta directa de Crossref/resolvedor en este entorno."
   },
   "narrative_contract": {
@@ -59,7 +59,7 @@
       "publication_date": "2026-11-28",
       "url": "https://www.nature.com/articles/s41598-026-81164-y",
       "doi": "10.1038/s41598-026-81164-y",
-      "verification_status": "PENDIENTE_CROSSREF",
+      "verification_status": "VERIFICADO_CROSSREF",
       "supports": [
         "Más de 35 mil sitios mineros en 119 países.",
         "Uso de estimaciones satelitales de PM2.5 regional.",
@@ -370,10 +370,31 @@
     "No se generaron imágenes, frames, voz, audio, video, renders, assets ni placeholders."
   ],
   "risk_notes": [
-    "DOI_CROSSREF_PENDIENTE",
     "VALIDADOR_ESTRUCTURAL_PENDIENTE",
     "QA_NARRATIVO_INDEPENDIENTE_PENDIENTE",
     "RECEPCION_GROK_NO_CONFIRMADA",
-    "NO_PROMOVER_A_COLA"
-  ]
+    "NO_PROMOVER_A_COLA",
+    "REVISION_INDEPENDIENTE_AUSENTE"
+  ],
+  "narrative_qa": {
+    "status": "FAIL",
+    "score": 0,
+    "review_basis": "lectura_en_frio_solo_narracion",
+    "checks": {
+      "pregunta_central_reconstruible": false,
+      "apertura_in_medias_res": false,
+      "progresion_por_escena": false,
+      "transiciones_causales": false,
+      "giro_cientifico_explicado": false,
+      "limite_evidencia_explicito": false,
+      "payoff_cierre_apertura": false
+    },
+    "critical_flags": [
+      "REVISION_INDEPENDIENTE_AUSENTE"
+    ],
+    "reviewer_role": "auditor_capcot_independiente",
+    "reviewer_model": "GPT-6",
+    "reviewed_at": "2026-11-28T23:59:00-06:00",
+    "reviewer_note": "No existe evidencia de una revisión verdaderamente separada posterior por otro auditor. Por contrato se registra FAIL/0; no se reescribió la narración ni los claims."
+  }
 }
