@@ -29,7 +29,7 @@ En la vista recuperada apareció, entre otras búsquedas, «el niño 2026-2027»
 
 ## 2. Candidatos recientes
 
-Se comprobaron los nueve DOI siguientes mediante Crossref y el resolvedor DOI: respuesta de registro `status=ok`, DOI coincidente y página de destino resuelta. La verificación bibliográfica no sustituye la lectura del artículo primario ni la compuerta narrativa.
+Se comprobaron los DOI de los cinco candidatos mediante Crossref y el resolvedor DOI: respuesta de registro `status=ok`, DOI coincidente y página de destino resuelta. La verificación bibliográfica no sustituye la lectura del artículo primario ni la compuerta narrativa.
 
 ### Candidato 1 — Mercurio en la cuenca del Yukón
 
@@ -79,9 +79,9 @@ Se comprobaron los nueve DOI siguientes mediante Crossref y el resolvedor DOI: r
 - **Límite:** no se verificó el texto completo ni todos los datos de ubicación.
 - **Estado:** `PENDING_SOURCE`; no storyboard.
 
-### Candidato 5 — Predicción de interacciones ARN-proteína y sitios de modificación
+### Candidato 5 — Interacciones m6A–proteína de unión al ARN
 
-- **Artículo primario:** estudio TransRBP, *Nature Communications*, 28-nov-2026.
+- **Artículo primario:** “TransRBP unravels m6A-RBP interaction and reveals its disease implications”, *Nature Communications*, 28-nov-2026.
 - **DOI:** https://doi.org/10.1038/s41467-026-79776-z
 - **Crossref:** https://api.crossref.org/works/10.1038/s41467-026-79776-z — verificado.
 - **Texto primario:** https://www.nature.com/articles/s41467-026-79776-z
