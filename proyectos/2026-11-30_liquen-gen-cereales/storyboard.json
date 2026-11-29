@@ -30,7 +30,7 @@
     "termino": "gen de hongo formador de liquen mejora respuesta a sequía y rendimiento de cereales",
     "medio": "Nature",
     "fecha_publicacion": "2026-11-25",
-    "fecha_consulta": "2026-11-28",
+    "fecha_consulta": "2026-11-29",
     "tipo": "artículo original de investigación",
     "url": "https://www.nature.com/articles/s41586-026-11151-w.pdf",
     "doi": "10.1038/s41586-026-11151-w",
@@ -376,7 +376,7 @@
     "review_basis": "lectura_en_frio_solo_narracion",
     "reviewer_role": "auditor_capcot_independiente",
     "reviewer_model": "GPT-6",
-    "reviewed_at": "2026-11-27T12:32:34-06:00",
+    "reviewed_at": "2026-11-29T00:17:00-06:00",
     "checks": {
       "pregunta_central_reconstruible": true,
       "apertura_in_medias_res": true,
