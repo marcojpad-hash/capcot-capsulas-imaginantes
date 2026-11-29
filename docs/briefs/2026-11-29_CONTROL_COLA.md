@@ -151,3 +151,65 @@ Se leyó `planes/2026-11-29_semana.md`, `data/horarios.json`, `data/rotacion.jso
 - **PR #3** continúa abierto como PR de la rama operativa hacia `main`; no se fusionó. Las PRs de Dependabot #7–#9 permanecen abiertas; no se tocaron.
 
 No se ejecutó ninguna acción externa ni se cambió estado de PR/Issue.
+
+## Addendum 2026-11-29 04:21 CST — reconciliación posterior
+
+Este addendum prevalece sobre los conteos puntuales anteriores cuando difieran. HEAD observado antes del registro: `08c8a1df534dddb7dfb97aa9c5dbae825d046612`.
+
+### Ocho proyectos activos
+
+| ID | Slot | QA | Escenas | Palabras |
+|---|---:|---:|---:|---:|
+| `2026-11-27_dato-pav1-bacteriofago` | 07:00 | PASS/90 | 8 | 187 |
+| `2026-11-27_dato-registros-intermareales-1950s` | 23:30 | PASS/90 | 8 | 173 |
+| `2026-11-28_llantas-hielo-albedo` | 23:30 | PASS/90 | 7 | 229 |
+| `2026-11-30_liquen-gen-cereales` | 17:00 | PASS/93 | 8 | 199 |
+| `2026-11-30_rapaces-clima-reino-unido` | 07:00 | FAIL/82 | 8 | 182 |
+| `2026-12-01_diversidad-resiliencia-bosques` | 17:00 | FAIL/78 | 8 | 196 |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | 07:00 | PASS/88 | 8 | 189 |
+| `2026-12-02_mineria-pm25-regional` | 07:00 | FAIL/78 | 8 | 188 |
+
+Resultado: 5 PASS, 3 FAIL. La auditoría independiente posterior del 29-nov a las 02:08 CST actualizó Bosques a FAIL/78, Elefantes a PASS/88 y Minería a FAIL/78; no repetí esa revisión. Los ocho directorios no tienen `ESTADO_EJECUCION.md`; no había estados PREPARADO que corregir.
+
+Un prechequeo programático parcial de voz, estilo, escenas, duración, palabras, mapas/coordenadas, capa de dato, fuentes, cierre, assets y exportación dio cero errores en esos controles. **No es el validador oficial**. El script Python no se ejecutó sobre estos ocho; no hay PASS estructural oficial ni verificación DOI/Crossref en este corte.
+
+### Doce IDs del lote 5–7 nov
+
+| ID | QA |
+|---|---:|
+| `2026-11-05_comida-palomitas` | FAIL/82 |
+| `2026-11-05_inter-arboles-se-comunican` | FAIL/78 |
+| `2026-11-05_inter-rayo-globular` | FAIL/81 |
+| `2026-11-05_kids-dia-en-venus` | PASS/88 |
+| `2026-11-06_comida-aguacate-negro` | FAIL/79 |
+| `2026-11-06_inter-arena-cantante` | PASS/94 |
+| `2026-11-06_inter-ranas-congeladas` | FAIL/83 |
+| `2026-11-06_kids-ballena-azul-corazon` | FAIL/80 |
+| `2026-11-07_comida-hielo-caliente` | FAIL/81 |
+| `2026-11-07_inter-nubes-pesan` | FAIL/78 |
+| `2026-11-07_inter-pulpo-suenos` | FAIL/72 |
+| `2026-11-07_kids-huesos-bebe` | FAIL/82 |
+
+Resultado: 2 PASS, 10 FAIL. `cola/estado/` devuelve 404: no hay estado individual de Grok para los 20 proyectos. `cola/bloqueados/` contiene 47 entradas, incluidas 12 copias JSON planas y 11 directorios del lote histórico; hay alias de slug y no se demostró una relación 1:1. No moví ni borré copias.
+
+### Cola y producción preexistente
+
+- La rama de trabajo no tiene JSON plano en `cola/entrada/`; conserva un paquete anidado del 9-nov. Su estado dice `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` y `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`; `frames/` contiene solo `.gitkeep`. El YouTube ID `ZG4iQgmWrLI` tenía `publishAt` 2026-11-21 19:00 CST, ya pasado; el estado externo actual no está revalidado. El paquete anidado no coincide con el selector de primer nivel de `capcot-grok-dispatch.yml`.
+- `handoffs/grok_inbox/` conserva un marcador `pending` para ese paquete con `receipt_confirmed=false`; no es recibo de Grok.
+- En `main` hay paquetes anidados de Arboles (7-nov), Hielo caliente (7-nov) y Hielo sucio/Beta Pictoris (18-nov). `main/salidas/` contiene salidas de Arboles y Hielo caliente; `data/publicaciones.json` registra además Arboles (13-nov), Hielo (11-nov) y Nubes (12-nov). No redispatchar.
+- Siete proyectos históricos conservan sidecars TikTok/Facebook. Arena conserva el YouTube ID `ztIkYcXB91U` con `publishAt` histórico 2026-11-07 19:00 CST; su estado actual en Studio no está verificado. No cancelar ni volver a programar.
+- `data/publicaciones.json` de main tiene 62 registros; `data/vistas_historico.json`, 111 registros, con último snapshot 28-nov 13:59 CST. No existe `historial_youtube` en el árbol; el snapshot no sustituye una lectura actual de Studio.
+- `main` ya contiene producción/programación para 3–7 dic: Xin Xin 12:00 y Milgram 18:00 (3-dic); Balto 12:00 y Stanford 18:00 (4-dic); Dian Fossey 12:00 y Asch 18:00 (5-dic); Koko 12:00 y Genovese 18:00 (6-dic); Tsavo 12:00 (7-dic). Pagano/Aldeano ya tiene `storyboard_montaje.json`, sin horario confirmado. El plan semanal no refleja todos esos slots.
+- El plan de main para 29-nov contiene seis publicaciones de YouTube, una sobre el máximo diario de cinco. No cancelé ni reprogramé.
+
+### CI, automatizaciones y PRs
+
+- `capcot-grok-dispatch.yml` selecciona JSON de primer nivel en `cola/entrada/`; no lo disparé. El endpoint de metadatos de secretos no está disponible mediante el conector; no declaré `GROK_WEBHOOK_URL` ni `GROK_WEBHOOK_TOKEN` como faltantes ni consulté valores.
+- `Trabajador de cola` #46234442286 terminó con éxito; el endpoint de logs no devolvió contenido. El código consulta Issues abiertos con etiqueta `cola`; la lista actual no muestra ninguno, así que se espera salida temprana sin llamada a Groq, pero no afirmo esa línea sin log.
+- El callback corre cada hora y solo crea Issues para delegaciones PENDIENTES dirigidas a Copilot. El tablero CAPCOT de main tiene pendientes para Imaginantes, Pecas o Marco, no para Copilot. No disparé el workflow.
+- El orquestador corre a las 13:00 UTC y usa `GROQ_API_KEY`; `tools/orquestador/reporte.md` sigue fechado 28-nov 20:46 y desactualizado. No lo ejecuté.
+- El último CI de la rama es Kuroshio #46192756148, exitoso sobre SHA anterior `589b00a`; el workflow invoca `validar_storyboard.py` sin `--check-doi`. No valida estos ocho ni DOI. No hay CI posterior al HEAD `08c8a1df`.
+- PR #3 sigue DRAFT/OPEN y su diff incluye cambios en `data/*.json`, que son de solo lectura; no fusionar. PR #15 sigue OPEN con 27 hallazgos Semgrep reportados y pruebas pendientes. PR #4, #6, #13 y #14 siguen abiertos; no hubo merges.
+- El ledger y `ajustes_entre_modelos/DELEGACIONES.md` de CAPCOT en `main` son el bus CAPCOT, distinto del tablero U6; sus registros son antiguos y no se modificaron.
+
+No se creó storyboard nuevo, no se promovió ninguno, no se generaron medios, no se dispararon workflows, no se enviaron payloads y no se canceló ni reprogramó contenido.
