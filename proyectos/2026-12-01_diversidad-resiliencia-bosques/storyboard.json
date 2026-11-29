@@ -369,6 +369,31 @@
     "Los porcentajes describen la relación observada en los bosques del estudio, no la proporción de superficie forestal mundial.",
     "Los escenarios hasta 2100 son proyecciones condicionadas, no pronósticos deterministas.",
     "El enriquecimiento de plantaciones es una simulación, no una intervención probada.",
-    "No se generaron imágenes, audio, video, renders ni placeholders."
-  ]
+    "No se generaron imágenes, audio, video, renders ni placeholders.",
+    "REVISION_INDEPENDIENTE_AUSENTE",
+    "RECEPCION_GROK_NO_CONFIRMADA",
+    "VALIDADOR_ESTRUCTURAL_PENDIENTE",
+    "NO_PROMOVER_A_COLA"
+  ],
+  "narrative_qa": {
+    "status": "FAIL",
+    "score": 0,
+    "review_basis": "lectura_en_frio_solo_narracion",
+    "checks": {
+      "pregunta_central_reconstruible": false,
+      "apertura_in_medias_res": false,
+      "progresion_por_escena": false,
+      "transiciones_causales": false,
+      "giro_cientifico_explicado": false,
+      "limite_evidencia_explicito": false,
+      "payoff_cierre_apertura": false
+    },
+    "critical_flags": [
+      "REVISION_INDEPENDIENTE_AUSENTE"
+    ],
+    "reviewer_role": "auditor_capcot_independiente",
+    "reviewer_model": "GPT-6",
+    "reviewed_at": "2026-11-28T23:59:00-06:00",
+    "reviewer_note": "No existe evidencia de una revisión verdaderamente separada posterior por otro auditor. Por contrato se registra FAIL/0; no se reescribió la narración ni los claims."
+  }
 }
