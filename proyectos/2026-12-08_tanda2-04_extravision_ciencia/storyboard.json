@@ -1,0 +1,181 @@
+{
+ "project_id": "2026-12-08_tanda2-04_extravision_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Qué encontró la UNAM sobre la visión sin ojos?",
+ "titulo": "¿Qué encontró la UNAM sobre la visión sin ojos?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Mercado, Bruner y Vázquez, «Visión extraocular: evidencia en contra», Acta Psicológica Mexicana, 1987.",
+   "url": "http://elespaciodeldebunker.blogspot.com/2012/10/cuando-la-dermovision-se-puso-prueba-en.html",
+   "ref_display": "elespaciodeldebunker.blogspot.com"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "20minutos, 25-may-2025: visión extraocular.",
+   "url": "https://www.20minutos.es/noticia/5713985/0/vision-extraocular-pseudoterapia-que-entrena-ninos-para-ver-con-los-ojos-tapados-es-pura-fantasia-sin-fundamento/",
+   "ref_display": "20minutos.es"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En 1982, tres psicólogos de la UNAM, Serafín Mercado, Carlos Bruner y Víctor Vázquez, quisieron comprobar la «visión extraocular». En la primera demostración, dos niños con los ojos vendados describieron revistas y fotografías.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Facultad de Psicología UNAM. C.U. México, conmemoración 2 de octubre. Bague-sol. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Facultad_de_Psicolog%C3%ADa_UNAM._C.U._M%C3%A9xico,_conmemoraci%C3%B3n_2_de_octubre.jpg",
+   "visual_description": "File:Facultad de Psicología UNAM. C.U. México, conmemoración 2 de octubre.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Pero los niños hacían muecas que despegaban la cinta junto a la nariz, y uno de los autores, con un antifaz puesto, logró ver por una rendija diminuta.",
+   "on_screen_text": "Muecas y rendijas",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Blindfold (PSF). Pearson Scott Foresman. Public domain. https://commons.wikimedia.org/wiki/File:Blindfold_(PSF).png",
+   "visual_description": "File:Blindfold (PSF).png"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El 29 de octubre de 1982, el escéptico James Randi filmó pruebas con los autores como testigos.",
+   "on_screen_text": "29-oct-1982: Randi",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Randi 1983. Robert Sheaffer. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Randi_1983.jpg",
+   "visual_description": "File:Randi 1983.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Si el material se colocaba a la altura de los ojos o sobre la cabeza, los niños levantaban la cabeza para leerlo. Con cinta sobre las rendijas, no pudieron leer.",
+   "on_screen_text": "Cinta sobre las rendijas",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Blindfold (PSF). Pearson Scott Foresman. Public domain. https://commons.wikimedia.org/wiki/File:Blindfold_(PSF).png",
+   "visual_description": "File:Blindfold (PSF).png"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Con pequeños parches directamente sobre los párpados, tampoco. Y un joven ciego, entrenado para detectar colores con el tacto, acertó igual o menos que el azar.",
+   "on_screen_text": "Parches en los párpados",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Redon, Closed Eyes, c. 1899. Odilon Redon. Public domain. https://commons.wikimedia.org/wiki/File:Redon,_Closed_Eyes,_c._1899.jpg",
+   "visual_description": "File:Redon, Closed Eyes, c. 1899.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Otros investigadores de la UNAM, Héctor Burst y Carolina Téllez, observaron a una niña entrenada por Grinberg: con lentes sellados, su acierto cayó a menos de la mitad con objetos conocidos y casi a cero con objetos desconocidos.",
+   "on_screen_text": "Lentes sellados",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Torre de Rectoría de la UNAM al amanecer 06. Luis Alvaz. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Torre_de_Rector%C3%ADa_de_la_UNAM_al_amanecer_06.jpg",
+   "visual_description": "File:Torre de Rectoría de la UNAM al amanecer 06.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Los autores publicaron su trabajo en Acta Psicológica Mexicana, en 1987, como «Visión extraocular: evidencia en contra». Antes de invocar la física cuántica, había que cerrar las rendijas. ¿Qué control habrías pedido tú?",
+   "on_screen_text": "Había que cerrar las rendijas",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Biblioteca Central UNAM Campus CU. Ritmodelalluvia. CC0. https://commons.wikimedia.org/wiki/File:Biblioteca_Central_UNAM_Campus_CU.jpg",
+   "visual_description": "File:Biblioteca Central UNAM Campus CU.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

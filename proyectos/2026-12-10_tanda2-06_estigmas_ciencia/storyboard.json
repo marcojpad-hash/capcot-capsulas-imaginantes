@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-10_tanda2-06_estigmas_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Pueden los médicos explicar los estigmas?",
+ "titulo": "¿Pueden los médicos explicar los estigmas?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Kechichian et al. (2018), Int. J. Dermatology.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29624652/",
+   "ref_display": "PMID 29624652"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Warlomont (1875), Louise Lateau. Rapport médical.",
+   "url": "https://wellcomecollection.org/works/pw2mnruz",
+   "ref_display": "wellcomecollection.org"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "K. Wils (2026), Catholic Engagement with Animal Magnetism… in Belgium.",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/14787318.2026.2617099",
+   "ref_display": "doi.org/10.1080/14787318.2026.2617099"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Simpson (1984), BMJ 289:1746.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1444757/",
+   "ref_display": "PMC1444757"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "El año jubilar por los ochocientos años de la muerte de san Francisco de Asís termina el 10 de enero. Francisco fue el primer santo reconocido con estigmas, en 1224.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris. Giotto. Public domain. https://commons.wikimedia.org/wiki/File:Giotto._Stigmatization_of_St_Francis._1295-1300._314x162cm._Louvre,_Paris.jpg",
+   "visual_description": "File:Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Pero ¿qué dice la medicina de estas heridas? En 1868, en Bois-d'Haine, Bélgica, una joven llamada Louise Lateau empezó a sangrar un viernes.",
+   "on_screen_text": "Louise Lateau, 1868",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Louise Lateau (1875). Paul Richer (1849–1933). Public domain. https://commons.wikimedia.org/wiki/File:Louise_Lateau_(1875).jpg",
+   "visual_description": "File:Louise Lateau (1875).jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Siguió cada viernes hasta su muerte, en 1883. En 1875, la Real Academia de Medicina de Bélgica publicó un informe médico de 194 páginas, firmado por Évariste Warlomont, sobre su caso.",
+   "on_screen_text": "Informe de 194 páginas",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Louise Lateau. Anonymous Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:Louise_Lateau.jpg",
+   "visual_description": "File:Louise Lateau.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Antes, otro médico, Ferdinand Lefèbvre, había descartado fraude y enfermedad. En la Academia, la mayoría atribuyó su estado a causas fisiológicas, pero no hubo consenso.",
+   "on_screen_text": "Sin consenso",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Tombe de Louise Lateau. Lordi59. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Tombe_de_Louise_Lateau.jpg",
+   "visual_description": "File:Tombe de Louise Lateau.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Hoy, una revisión de 2018 en el International Journal of Dermatology reunió unos trescientos casos descritos desde el siglo trece. Muchos coincidían con emociones intensas o estrés.",
+   "on_screen_text": "300 casos desde el siglo XIII",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris. Giotto. Public domain. https://commons.wikimedia.org/wiki/File:Giotto._Stigmatization_of_St_Francis._1295-1300._314x162cm._Louvre,_Paris.jpg",
+   "visual_description": "File:Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Otros resultaron simulación, trastorno facticio o trastorno de conversión, en el que un conflicto psicológico se expresa en el cuerpo. Y algunas enfermedades de la piel causan sangrados parecidos.",
+   "on_screen_text": "Simulación o conversión",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Louise Lateau. Anonymous Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:Louise_Lateau.jpg",
+   "visual_description": "File:Louise Lateau.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Los propios autores siguen llamando a los estigmas un enigma médico, sean genuinos o fabricados. La ciencia no juzga la fe de nadie: estudia qué le ocurre al cuerpo. ¿Qué papel le das a la mente?",
+   "on_screen_text": "¿Qué papel le das a la mente?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris. Giotto. Public domain. https://commons.wikimedia.org/wiki/File:Giotto._Stigmatization_of_St_Francis._1295-1300._314x162cm._Louvre,_Paris.jpg",
+   "visual_description": "File:Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

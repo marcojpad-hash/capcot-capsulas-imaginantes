@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-16_tanda2-12_bilocacion_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Puede tu cerebro poner tu cuerpo en dos lugares?",
+ "titulo": "¿Puede tu cerebro poner tu cuerpo en dos lugares?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Botvinick y Cohen (1998), Nature 391:756.",
+   "url": "https://doi.org/10.1038/35784",
+   "ref_display": "doi.org/10.1038/35784"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Lenggenhager et al. (2007), Science.",
+   "url": "https://doi.org/10.1126/science.1143439",
+   "ref_display": "doi.org/10.1126/science.1143439"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Ehrsson (2007), Science.",
+   "url": "https://doi.org/10.1126/science.1142175",
+   "ref_display": "doi.org/10.1126/science.1142175"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Liang et al. (2025), iScience.",
+   "url": "https://doi.org/10.1016/j.isci.2025.113819",
+   "ref_display": "doi.org/10.1016/j.isci.2025.113819"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En 1998, la revista Nature publicó una página con un título sencillo: las manos de goma sienten lo que ven los ojos.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rubber hand illusion. Laura E Downey, Phillip Fletcher, Hannah L Golden, Colin J Mahoney, Jennifer L Agustus, Jo. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Rubber_hand_illusion.png",
+   "visual_description": "File:Rubber hand illusion.png"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Matthew Botvinick y Jonathan Cohen escondían la mano de una persona, ponían una de goma a la vista y acariciaban ambas a la vez.",
+   "on_screen_text": "Botvinick y Cohen",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rubber hand illusion. Laura E Downey, Phillip Fletcher, Hannah L Golden, Colin J Mahoney, Jennifer L Agustus, Jo. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Rubber_hand_illusion.png",
+   "visual_description": "File:Rubber hand illusion.png"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Muchos sentían la mano de goma como propia: para el cerebro, bastaba que lo que veían y lo que sentían coincidiera. En 2007, dos estudios en Science dieron un paso más.",
+   "on_screen_text": "La mano de goma, propia",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Virtual reality headset. FloppaIngénieur. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg",
+   "visual_description": "File:Virtual reality headset.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En uno, un equipo con Bigna Lenggenhager y Olaf Blanke hizo que los participantes vieran, en realidad virtual, un cuerpo frente a ellos. Con las caricias sincronizadas, lo sintieron como suyo y se ubicaron hacia él, fuera de sus propios límites.",
+   "on_screen_text": "Lenggenhager y Blanke",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "InclusiveGameLab Person-Playing-Virtual-Reality 9 CC-BY-SA. InclusiveGameLab. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_9_CC-BY-SA.jpg",
+   "visual_description": "File:InclusiveGameLab Person-Playing-Virtual-Reality 9 CC-BY-SA.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En el otro, Henrik Ehrsson indujo la sensación de estar fuera del cuerpo, mirándolo desde otra perspectiva. En 2025, el equipo de Liang, en Taiwán, publicó en iScience cinco experimentos, de unas cuarenta personas cada uno.",
+   "on_screen_text": "Ehrsson, 2007",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Virtual reality headset. FloppaIngénieur. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg",
+   "visual_description": "File:Virtual reality headset.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Se balanceaban sobre una pelota de equilibrio mientras veían a dos avatares idénticos hacer lo mismo. Sintieron como propios los dos cuerpos virtuales a la vez, en dos ubicaciones, pero no sintieron dos yoes.",
+   "on_screen_text": "Liang, 2025: dos cuerpos",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "InclusiveGameLab Person-Playing-Virtual-Reality 9 CC-BY-SA. InclusiveGameLab. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_9_CC-BY-SA.jpg",
+   "visual_description": "File:InclusiveGameLab Person-Playing-Virtual-Reality 9 CC-BY-SA.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Esto no demuestra que un cuerpo físico pueda estar en dos lugares. Muestra que el cerebro construye el «dónde estoy» con los sentidos, y que se puede engañar. ¿Qué tan seguro estás de dónde estás?",
+   "on_screen_text": "¿Qué tan seguro estás?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rubber hand illusion. Laura E Downey, Phillip Fletcher, Hannah L Golden, Colin J Mahoney, Jennifer L Agustus, Jo. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Rubber_hand_illusion.png",
+   "visual_description": "File:Rubber hand illusion.png"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

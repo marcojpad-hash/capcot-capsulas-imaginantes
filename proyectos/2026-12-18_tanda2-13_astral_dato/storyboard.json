@@ -1,0 +1,181 @@
+{
+ "project_id": "2026-12-18_tanda2-13_astral_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Estudió el Ejército de EE. UU. el viaje astral?",
+ "titulo": "¿Estudió el Ejército de EE. UU. el viaje astral?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "W. McDonnell, «Analysis and Assessment of Gateway Process», 9-jun-1983 (CIA-RDP96-00788R001700210016-5).",
+   "url": "https://archive.org/details/CIA-RDP96-00788R001700210016-5",
+   "ref_display": "archive.org/details/CIA-RDP96-00788R001700210016-5"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Marvel.com: estreno de Avengers: Doomsday, 18-dic-2026.",
+   "url": "https://www.marvel.com/movies/avengers-doomsday",
+   "ref_display": "marvel.com"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Hoy se estrena Avengers: Doomsday. El cine ha hecho famoso el «viaje astral», salir del cuerpo y verlo desde fuera. Pero ¿alguien se lo tomó en serio? Sí: el ejército de Estados Unidos.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "The Flammarion Engraving (ca. 1888). Camille Flammarion. Public domain. https://commons.wikimedia.org/wiki/File:The_Flammarion_Engraving_(ca._1888).jpg",
+   "visual_description": "File:The Flammarion Engraving (ca. 1888).jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El 9 de junio de 1983, el teniente coronel Wayne McDonnell, del Comando de Inteligencia y Seguridad del Ejército, firmó, en Fort Meade, Maryland, un análisis sobre el Gateway Experience, que él mismo había tomado, junto con un médico, y le habían pedido evaluar en validez y utilidad práctica.",
+   "on_screen_text": "9 de junio de 1983",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Nhb-exterior-020. Central Intelligence Agency/Agencia Central de Inteligencia Jeric godino Adapon. Public domain. https://commons.wikimedia.org/wiki/File:Nhb-exterior-020.jpg",
+   "visual_description": "File:Nhb-exterior-020.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Era un programa de entrenamiento del Instituto Monroe, con audio, para alcanzar estados de salida del cuerpo. La técnica, llamada Hemi-Sync, busca sincronizar los hemisferios del cerebro.",
+   "on_screen_text": "Hemi-Sync",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Closed eyes, Hypnosis, Daydreaming, Rostov-on-Don, Russia. Vyacheslav Argenberg. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Closed_eyes,_Hypnosis,_Daydreaming,_Rostov-on-Don,_Russia.jpg",
+   "visual_description": "File:Closed eyes, Hypnosis, Daydreaming, Rostov-on-Don, Russia.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Para explicarlo, McDonnell recurrió a modelos biomédicos y a la física cuántica, y lo comparó con la hipnosis y la meditación trascendental.",
+   "on_screen_text": "Física cuántica y medicina",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia. Carol M. Highsmith. Public domain. https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Central_Intelligence_Agency_headquarters,_Langley,_Virginia_-_Corrected_and_Cropped.jpg",
+   "visual_description": "File:Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Su memorándum dice que buscó traducir el fenómeno «al lenguaje de la ciencia física» para quitarle «el estigma de sus connotaciones ocultas».",
+   "on_screen_text": "«Quitar el estigma»",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "The Flammarion Engraving (ca. 1888). Camille Flammarion. Public domain. https://commons.wikimedia.org/wiki/File:The_Flammarion_Engraving_(ca._1888).jpg",
+   "visual_description": "File:The Flammarion Engraving (ca. 1888).jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "La CIA lo hizo público en 2003 entre sus documentos desclasificados. Ojo: no es un experimento controlado ni una prueba de que alguien salga de su cuerpo.",
+   "on_screen_text": "Desclasificado en 2003",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Nhb-exterior-020. Central Intelligence Agency/Agencia Central de Inteligencia Jeric godino Adapon. Public domain. https://commons.wikimedia.org/wiki/File:Nhb-exterior-020.jpg",
+   "visual_description": "File:Nhb-exterior-020.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Es un análisis escrito por un oficial, con modelos teóricos. ¿Se ha probado en un laboratorio? En la siguiente cápsula, qué pasa en el cerebro.",
+   "on_screen_text": "No es una prueba",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia. Carol M. Highsmith. Public domain. https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Central_Intelligence_Agency_headquarters,_Langley,_Virginia_-_Corrected_and_Cropped.jpg",
+   "visual_description": "File:Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

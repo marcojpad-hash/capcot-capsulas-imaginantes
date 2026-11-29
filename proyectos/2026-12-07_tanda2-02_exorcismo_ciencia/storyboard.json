@@ -1,0 +1,189 @@
+{
+ "project_id": "2026-12-07_tanda2-02_exorcismo_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Qué dice la psiquiatría de las posesiones?",
+ "titulo": "¿Qué dice la psiquiatría de las posesiones?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "APA, DSM-5: trastorno de identidad disociativo.",
+   "url": "https://doi.org/10.1176/appi.books.9781585625048.gg24",
+   "ref_display": "doi.org/10.1176/appi.books.9781585625048.gg24"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Skeptical Inquirer, 2021, A. Sword.",
+   "url": "https://skepticalinquirer.org/exclusive/seized-by-the-spirit-temporal-lobe-epilepsy-and-the-exorcism-of-anneliese-michel/",
+   "ref_display": "skepticalinquirer.org"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Wikipedia, «Anneliese Michel».",
+   "url": "https://en.wikipedia.org/wiki/Anneliese_Michel",
+   "ref_display": "Wikipedia: Anneliese Michel"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Cuando alguien dice estar poseído, ¿qué hace la medicina? Primero, descartar enfermedades. En el caso de Anneliese Michel, sus médicos habían diagnosticado epilepsia del lóbulo temporal, una forma de epilepsia que puede causar alucinaciones, olores extraños y estados de trance.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Human brain lateral view description. John A Beal, PhD Dep't. of Cellular Biology &amp; Anatomy, Louisiana State University Heal. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Human_brain_lateral_view_description.JPG",
+   "visual_description": "File:Human brain lateral view description.JPG"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2021, la revista Skeptical Inquirer argumentó que su cuadro encaja con ese diagnóstico. Su primer electroencefalograma, en 1969, fue normal, pero el neurólogo concluyó, por la descripción, que eran convulsiones de tipo gran mal.",
+   "on_screen_text": "Epilepsia del lóbulo temporal",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Human brain lateral view description. John A Beal, PhD Dep't. of Cellular Biology &amp; Anatomy, Louisiana State University Heal. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Human_brain_lateral_view_description.JPG",
+   "visual_description": "File:Human brain lateral view description.JPG"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Segundo, la psiquiatría. El manual DSM-5 describe el trastorno de identidad disociativo como una alteración de la identidad que, en algunas culturas, se describe como una experiencia de posesión.",
+   "on_screen_text": "EEG de 1969: normal",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "EEG Recording Cap. Chris Hope. CC BY 2.0. https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
+   "visual_description": "File:EEG Recording Cap.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Pero pide que no sea parte de una práctica cultural o religiosa aceptada, y que no se deba a otra condición médica, como las convulsiones parciales complejas.",
+   "on_screen_text": "DSM-5",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rituale Romano, Rito degli Esorcismi. MICHI abba. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rituale_Romano,_Rito_degli_Esorcismi.jpg",
+   "visual_description": "File:Rituale Romano, Rito degli Esorcismi.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En el juicio, un perito concluyó que su muerte se pudo evitar con atención médica. Esto no prueba que cada caso sea una enfermedad.",
+   "on_screen_text": "Descartar causa médica",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Vertex waves EEG. Argarrett. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Vertex_waves_EEG.png",
+   "visual_description": "File:Vertex waves EEG.png"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "La ciencia no puede medir demonios ni demostrar que no existan. Lo que sí puede hacer es buscar una causa médica tratable antes de que ocurra una tragedia como la de 1976.",
+   "on_screen_text": "Lo que sí se puede medir",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Archangel Michael defeats Satan label QS:Lfr,\"Saint Michel Archange terrassant le démon\" label QS:Len,\"Archangel Michael defeats Satan\" label QS:Leu,\"Mikel goiaingerua Satanas garaitzen (Guido Reni)\" label QS:Lde,\"Erzengel Michael besiegt den Satan\" label QS:Lit,\"San Michele Arcangelo sconfigge Satana\". Guido Reni. Public domain. https://commons.wikimedia.org/wiki/File:GuidoReni_MichaelDefeatsSatan.jpg",
+   "visual_description": "File:GuidoReni MichaelDefeatsSatan.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Por eso, cuando algo parece sobrenatural, conviene descartar primero lo que sí se puede medir. ¿Tú qué descartarías primero?",
+   "on_screen_text": "¿Qué descartarías primero?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "EEG Recording Cap. Chris Hope. CC BY 2.0. https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
+   "visual_description": "File:EEG Recording Cap.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

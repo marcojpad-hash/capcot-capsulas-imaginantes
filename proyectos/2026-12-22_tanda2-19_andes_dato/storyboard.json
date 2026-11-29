@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-22_tanda2-19_andes_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Un vidente holandés buscó a los sobrevivientes de los Andes?",
+ "titulo": "¿Un vidente holandés buscó a los sobrevivientes de los Andes?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Caras y Caretas, «La tragedia de los Andes y el médium neerlandés».",
+   "url": "https://www.carasycaretas.com.uy/sociedad/la-tragedia-los-andes-y-el-medium-neerlandes-n56384",
+   "ref_display": "carasycaretas.com.uy"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Sociedad de la Nieve, «La búsqueda de las familias».",
+   "url": "https://sociedaddelanieve.com/la-busqueda-de-las-familias-de-los-rugbistas-uruguayos/",
+   "ref_display": "sociedaddelanieve.com"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Clarín: el vidente holandés que «ayudó».",
+   "url": "https://www.clarin.com/internacional/tragedia-andes-historia-misterioso-vidente-holandes-ayudo-rescate_0_8K0nr3zUvM.html",
+   "ref_display": "clarin.com"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Wikipedia: Uruguayan Air Force Flight 571.",
+   "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+   "ref_display": "Wikipedia"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Hoy se cumplen cincuenta y cuatro años del rescate de los sobrevivientes de los Andes.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "ISS-64 Andes Mountains, Chile. NASA. Public domain. https://commons.wikimedia.org/wiki/File:ISS-64_Andes_Mountains,_Chile.jpg",
+   "visual_description": "File:ISS-64 Andes Mountains, Chile.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Un avión de la Fuerza Aérea Uruguaya, con un equipo de rugby, iba de Montevideo a Santiago de Chile y se estrelló en la cordillera de los Andes, en la frontera entre Argentina y Chile, el 13 de octubre de 1972.",
+   "on_screen_text": "13 de octubre de 1972",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "FokkerAnde1972. Pedro Escobal. Public domain. https://commons.wikimedia.org/wiki/File:FokkerAnde1972.jpg",
+   "visual_description": "File:FokkerAnde1972.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Iban cuarenta y cinco personas a bordo. A los ocho días, la búsqueda oficial se suspendió. Pasaron setenta y dos días antes del rescate. Algunas familias no se rindieron y consultaron a videntes.",
+   "on_screen_text": "72 días en la montaña",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Museo Andes 1972 00. Mevrob. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Museo_Andes_1972_00.jpg",
+   "visual_description": "File:Museo Andes 1972 00.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Madelón Rodríguez, madre de Carlos Páez, contactó al holandés Gérard Croiset, con fama de encontrar desaparecidos. Croiset estaba en el hospital, y atendió su hijo, Gérard Croiset Jr.",
+   "on_screen_text": "Gérard Croiset Jr.",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Gerard Croiset (1976). Rob Bogaerts for Anefo. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Gerard_Croiset_(1976).jpg",
+   "visual_description": "File:Gerard Croiset (1976).jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Dijo que el avión había caído junto a un lago, a unos sesenta y cinco kilómetros del Paso del Planchón, y que había sobrevivientes. Envió un dibujo y una cinta.",
+   "on_screen_text": "«Junto a un lago»",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Laguna del Diamante desde el aire. Diode. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Laguna_del_Diamante_desde_el_aire.jpg",
+   "visual_description": "File:Laguna del Diamante desde el aire.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Siguiendo sus pistas se buscó en dos zonas de Chile, y no se encontró nada. Según Caras y Caretas, poco después Croiset hijo dijo a un colaborador de las familias: «Yo creo que ahora están muertos». Pero estaban vivos.",
+   "on_screen_text": "Sin resultados",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Snow-capped Andes peak seen from Santiago. AndesInvierno. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Snow-capped_Andes_peak_seen_from_Santiago.jpg",
+   "visual_description": "File:Snow-capped Andes peak seen from Santiago.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "El 22 y 23 de diciembre, helicópteros rescataron a los catorce que quedaban en la montaña, después de que dos compañeros caminaran hasta encontrar a un arriero. ¿Qué dice la ciencia de los videntes que buscan desaparecidos? Lo vemos en la siguiente cápsula.",
+   "on_screen_text": "22 y 23 de diciembre",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Museo Andes 1972 04. Mevrob. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Museo_Andes_1972_04.jpg",
+   "visual_description": "File:Museo Andes 1972 04.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

@@ -1,0 +1,181 @@
+{
+ "project_id": "2026-12-20_tanda2-16_pareidolia_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Por qué tu cerebro ve caras donde no las hay?",
+ "titulo": "¿Por qué tu cerebro ve caras donde no las hay?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Liu et al. (2014), «Seeing Jesus in toast», Cortex 53:60-77.",
+   "url": "https://doi.org/10.1016/j.cortex.2014.01.013",
+   "ref_display": "doi.org/10.1016/j.cortex.2014.01.013"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Hadjikhani et al. (2009), activación M170 por objetos con forma de cara.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hadjikhani+Early+M170+face-like+objects",
+   "ref_display": "PubMed"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Ver caras donde no las hay se llama pareidolia, del griego para, junto a, y eidolon, imagen. Y no es un error raro: reconocer caras es vital, y el cerebro lo hace incluso con muy pocas pistas.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Camara de Lobos Pareidolia 3. TeWeBs. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_3.JPG",
+   "visual_description": "File:Camara de Lobos Pareidolia 3.JPG"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2014, en un estudio llamado «Ver a Jesús en una tostada», publicado en Cortex, un equipo con investigadores de Canadá y China mostró a voluntarios imágenes de puro ruido y les dijo que la mitad contenía caras.",
+   "on_screen_text": "«Ver a Jesús en una tostada»",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Potato pareidolia (sad) 2025-04-04 - Andy Mabbett. Andy Mabbett. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Potato_pareidolia_(sad)_2025-04-04_-_Andy_Mabbett.jpg",
+   "visual_description": "File:Potato pareidolia (sad) 2025-04-04 - Andy Mabbett.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Dijeron ver una cara el treinta y cuatro por ciento de las veces, aunque no había ninguna.",
+   "on_screen_text": "34 % veía caras en el ruido",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "A face can be seen in a stone fence post. Jemimah15. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:A_face_can_be_seen_in_a_stone_fence_post.jpg",
+   "visual_description": "File:A face can be seen in a stone fence post.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El área facial del lado derecho del cerebro, la corteza fusiforme, respondió de forma específica cuando «veían» una cara, y no cuando «veían» una letra. Y al promediar sus respuestas, la imagen resultante parecía una cara.",
+   "on_screen_text": "Corteza fusiforme",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Fusiform face area face recognition. NIH. Public domain. https://commons.wikimedia.org/wiki/File:Fusiform_face_area_face_recognition.jpg",
+   "visual_description": "File:Fusiform face area face recognition.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2009, otro equipo, con magnetoencefalografía, mostró que objetos vistos como caras activan esa región a los ciento sesenta y cinco milisegundos, casi igual que una cara real.",
+   "on_screen_text": "165 milisegundos",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "NIMH MEG. Unknown NIMH author. Public domain. https://commons.wikimedia.org/wiki/File:NIMH_MEG.jpg",
+   "visual_description": "File:NIMH MEG.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "No es una reinterpretación tardía: es percepción temprana. El cerebro no corrige después; se adelanta desde el principio. Una explicación habitual es que al cerebro le conviene ver una cara de más antes que perderse una.",
+   "on_screen_text": "Percepción temprana",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Camara de Lobos Pareidolia 3. TeWeBs. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_3.JPG",
+   "visual_description": "File:Camara de Lobos Pareidolia 3.JPG"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "En otras palabras, tu cerebro ve primero y duda después. Por eso hay caras en los enchufes, en las nubes y hasta en una tostada. ¿Cuál es la pareidolia más rara que has visto?",
+   "on_screen_text": "¿Cuál es la más rara?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Potato pareidolia (sad) 2025-04-04 - Andy Mabbett. Andy Mabbett. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Potato_pareidolia_(sad)_2025-04-04_-_Andy_Mabbett.jpg",
+   "visual_description": "File:Potato pareidolia (sad) 2025-04-04 - Andy Mabbett.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-24_tanda2-21_faquires_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "Mirin Dajo, el hombre al que atravesaban con espadas",
+ "titulo": "Mirin Dajo, el hombre al que atravesaban con espadas",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Tages-Anzeiger, 2-jun-1947 (reproducido por Ortsmuseum Wallisellen).",
+   "url": "https://zop.zb.uzh.ch/server/api/core/bitstreams/2718cf4f-48ae-44b2-b9f7-fe2b41caaed9/content",
+   "ref_display": "zop.zb.uzh.ch"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "L. Bürgin, «Unverletzbar! Mirin Dajo und seine Wunder».",
+   "url": "https://www.bpv.ch/blog/mirin-dajo/",
+   "ref_display": "bpv.ch/blog/mirin-dajo"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "TIME, «Switzerland: Miracle Man», 23-jun-1947.",
+   "url": "https://time.com/archive/6600342/switzerland-miracle-man/",
+   "ref_display": "time.com"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Focus Taiwan, 1-nov-2026.",
+   "url": "https://focustaiwan.tw/society/202611010011",
+   "ref_display": "focustaiwan.tw"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "El 1 de noviembre de 2026, en un templo de Taiwán, veinte personas, según Focus Taiwan, necesitaron atención médica por quemaduras después de caminar descalzas sobre brasas.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Walking on fire bare feet. Tarr Bence László. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Walking_on_fire_bare_feet.jpg",
+   "visual_description": "File:Walking on fire bare feet.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Caminar sobre fuego, acostarse sobre clavos o tragar espadas se asocia con los fakires. Pero un caso famoso en Europa fue el de un holandés, Arnold Henskes, «Mirin Dajo».",
+   "on_screen_text": "Mirin Dajo",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Fakir on bed of nails Benares India 1907. Herbert Ponting. Public domain. https://commons.wikimedia.org/wiki/File:Fakir_on_bed_of_nails_Benares_India_1907.jpg",
+   "visual_description": "File:Fakir on bed of nails Benares India 1907.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El 31 de mayo de 1947, en el Hospital Cantonal de Zúrich, en Suiza, un asistente le atravesó el torso con un florete de unos setenta centímetros, delante de médicos y estudiantes.",
+   "on_screen_text": "31 de mayo de 1947",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "ETH-BIB Com M01-1081-0036 Zuerich Central 1947. Comet Photo AG (Zürich). CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:ETH-BIB_Com_M01-1081-0036_Zuerich_Central_1947.jpg",
+   "visual_description": "File:ETH-BIB Com M01-1081-0036 Zuerich Central 1947.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Según la prensa suiza, caminó con el arma dentro hasta la sala de rayos X, y las radiografías mostraron que atravesaba órganos. Al retirarla, veinte minutos después, no salió sangre.",
+   "on_screen_text": "Veinte minutos, sin sangre",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rapier. Federico Picinino. CC0. https://commons.wikimedia.org/wiki/File:Clevelandart_1916.695.jpg",
+   "visual_description": "File:Clevelandart 1916.695.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El jefe de cirugía, Alfred Brunner, dijo que estaba ante un enigma. La revista TIME lo llamó, en junio de 1947, «el hombre milagro». Mirin Dajo decía ser invulnerable.",
+   "on_screen_text": "«El hombre milagro»",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "A fakir on a bed of nails at Kalighat, Calcutta (c. 1920s). Unknown author Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:A_fakir_on_a_bed_of_nails_at_Kalighat,_Calcutta_(c._1920s).jpg",
+   "visual_description": "File:A fakir on a bed of nails at Kalighat, Calcutta (c. 1920s).jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En mayo de 1948 tragó una aguja de acero y tuvo que ser operado. Murió el 26 de mayo, en Winterthur, a los treinta y cinco años.",
+   "on_screen_text": "1948: la aguja de acero",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rapier. Federico Picinino. CC0. https://commons.wikimedia.org/wiki/File:Clevelandart_1916.695.jpg",
+   "visual_description": "File:Clevelandart 1916.695.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Las fuentes no coinciden en la causa exacta: hemorragia interna o ruptura de la aorta. ¿Era magia o entrenamiento? Lo vemos en la siguiente cápsula, con fuego, espadas y veneno.",
+   "on_screen_text": "¿Magia o entrenamiento?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Fakir on bed of nails Benares India 1907. Herbert Ponting. Public domain. https://commons.wikimedia.org/wiki/File:Fakir_on_bed_of_nails_Benares_India_1907.jpg",
+   "visual_description": "File:Fakir on bed of nails Benares India 1907.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

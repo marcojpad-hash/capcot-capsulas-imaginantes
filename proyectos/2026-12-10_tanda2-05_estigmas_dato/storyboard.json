@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-10_tanda2-05_estigmas_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Qué pasó con las llagas del Padre Pío?",
+ "titulo": "¿Qué pasó con las llagas del Padre Pío?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "The Independent, 25-oct-2007, P. Popham.",
+   "url": "https://www.independent.co.uk/news/world/europe/padre-pio-faked-his-stigmata-with-acid-397811.html",
+   "ref_display": "independent.co.uk"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Gargano TV, 23-nov-2026.",
+   "url": "https://www.garganotv.com/2026/11/23/padre-pio-spoglie-tornano-antica-cripta/",
+   "ref_display": "garganotv.com"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Excélsior, 25-nov-2026.",
+   "url": "https://www.excelsior.com.mx/nacional/iglesia-gritos-san-pio-prudencia",
+   "ref_display": "excelsior.com.mx"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "S. Luzzatto, Padre Pio: Miracles and Politics in a Secular Age (2010).",
+   "url": "https://en.wikipedia.org/wiki/Padre_Pio",
+   "ref_display": "Metropolitan Books"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En noviembre, el santuario del Padre Pío, en Italia, volvió a las noticias: su urna regresó, como cada invierno, a la antigua cripta, y días antes, el diecisiete de noviembre, se oyeron unos gritos durante una oración.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "\"Bis zu sieben Millionen Pilger reisen jährlich nach San Giovanni Rotondo\" 19. Holger Uwe Schmitt. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%22Bis_zu_sieben_Millionen_Pilger_reisen_j%C3%A4hrlich_nach_San_Giovanni_Rotondo%22_19.jpg",
+   "visual_description": "File:\"Bis zu sieben Millionen Pilger reisen jährlich nach San Giovanni Rotondo\" 19.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "La Iglesia pide prudencia: nadie ha establecido su origen. Pero este fraile es famoso por otra cosa: las llagas.",
+   "on_screen_text": "Gritos en el santuario",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "\"Bis zu sieben Millionen Pilger reisen jährlich nach San Giovanni Rotondo\" 11. Holger Uwe Schmitt. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%22Bis_zu_sieben_Millionen_Pilger_reisen_j%C3%A4hrlich_nach_San_Giovanni_Rotondo%22_11.jpg",
+   "visual_description": "File:\"Bis zu sieben Millionen Pilger reisen jährlich nach San Giovanni Rotondo\" 11.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Francesco Forgione, capuchino de San Giovanni Rotondo, en Apulia, mostraba heridas en manos, pies y costado, como las de Cristo en la cruz.",
+   "on_screen_text": "Las llagas",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Padre-Pio-young. Placido Bux. Public domain. https://commons.wikimedia.org/wiki/File:Padre-Pio-young.jpg",
+   "visual_description": "File:Padre-Pio-young.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Se llaman estigmas. Las cubría con guantes sin dedos, y multitudes iban a verlo. Para sus devotos son señal de santidad.",
+   "on_screen_text": "Estigmas",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris. Giotto. Public domain. https://commons.wikimedia.org/wiki/File:Giotto._Stigmatization_of_St_Francis._1295-1300._314x162cm._Louvre,_Paris.jpg",
+   "visual_description": "File:Giotto. Stigmatization of St Francis. 1295-1300. 314x162cm. Louvre, Paris.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Murió el 23 de septiembre de 1968, a los ochenta y un años, y fue canonizado en 2002. Pero el caso siempre tuvo dudas.",
+   "on_screen_text": "Canonizado en 2002",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Padre Pio 1947 segnend2. presumably by Federico Abresch (d. 1969). Public domain. https://commons.wikimedia.org/wiki/File:Padre_Pio_1947_segnend2.jpg",
+   "visual_description": "File:Padre Pio 1947 segnend2.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2007, el historiador Sergio Luzzatto publicó documentos de archivos vaticanos: en 1919, el fraile pidió en secreto, por medio de una joven, doscientos o trescientos gramos de ácido carbólico, «para esterilizar», en una nota escrita con una letra más cuidada que la suya.",
+   "on_screen_text": "Ácido carbólico, 1919",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Padre-Pio-young. Placido Bux. Public domain. https://commons.wikimedia.org/wiki/File:Padre-Pio-young.jpg",
+   "visual_description": "File:Padre-Pio-young.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Un farmacéutico sospechó que serviría para irritar las heridas. Sus defensores rechazan la acusación. Un documento no cierra un caso. ¿Qué dice la medicina? Lo vemos en la siguiente cápsula.",
+   "on_screen_text": "¿Qué dice la medicina?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "\"Bis zu sieben Millionen Pilger reisen jährlich nach San Giovanni Rotondo\" 19. Holger Uwe Schmitt. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%22Bis_zu_sieben_Millionen_Pilger_reisen_j%C3%A4hrlich_nach_San_Giovanni_Rotondo%22_19.jpg",
+   "visual_description": "File:\"Bis zu sieben Millionen Pilger reisen jährlich nach San Giovanni Rotondo\" 19.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

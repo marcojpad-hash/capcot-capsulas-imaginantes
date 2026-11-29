@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-21_tanda2-18_ganzfeld_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Probó el ganzfeld la telepatía?",
+ "titulo": "¿Probó el ganzfeld la telepatía?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Bem y Honorton (1994), Psychological Bulletin.",
+   "url": "https://doi.org/10.1037/0033-2909.115.1.4",
+   "ref_display": "doi.org/10.1037/0033-2909.115.1.4"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Milton y Wiseman (1999), Psychological Bulletin.",
+   "url": "https://doi.org/10.1037/0033-2909.125.4.387",
+   "ref_display": "doi.org/10.1037/0033-2909.125.4.387"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Storm, Tressoldi y Di Risio (2010), Psychol. Bull.",
+   "url": "https://doi.org/10.1037/a0019527",
+   "ref_display": "doi.org/10.1037/a0019527"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Hyman (2010), comentario en Psychol. Bull.",
+   "url": "https://doi.org/10.1037/a0019211",
+   "ref_display": "doi.org/10.1037/a0019211"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En 1994, el psicólogo Daryl Bem y el parapsicólogo Charles Honorton publicaron en la revista Psychological Bulletin once estudios con una versión automatizada del ganzfeld.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "DarylBem. Robert Sheaffer. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:DarylBem.jpg",
+   "visual_description": "File:DarylBem.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En trescientas veintinueve sesiones del análisis principal, quien recibía el mensaje acertaba el treinta y dos por ciento de las veces, cuando el azar esperaba veinticinco.",
+   "on_screen_text": "32 % contra 25 % por azar",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Hyman LeeRoss DarylBem VictorBenassi. Robert Sheaffer. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hyman_LeeRoss_DarylBem_VictorBenassi.jpg",
+   "visual_description": "File:Hyman LeeRoss DarylBem VictorBenassi.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Parecía apoyar la telepatía. Pero un resultado así tiene que repetirse: la ciencia exige que otros laboratorios obtengan lo mismo.",
+   "on_screen_text": "Debe repetirse",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "DarylBem. Robert Sheaffer. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:DarylBem.jpg",
+   "visual_description": "File:DarylBem.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 1999, Julie Milton y Richard Wiseman reunieron treinta estudios de siete laboratorios con las mismas reglas. No confirmaron el efecto, que fue prácticamente cero: concluyeron que el ganzfeld no ofrecía un método replicable.",
+   "on_screen_text": "1999: casi cero",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Isolation tank helsinki. Trogain. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Isolation_tank_helsinki.jpg",
+   "visual_description": "File:Isolation tank helsinki.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2010, Lance Storm, Patrizio Tressoldi y Lorenzo Di Risio analizaron veintinueve estudios y sí encontraron un efecto pequeño, mayor con participantes seleccionados, como creyentes en lo paranormal o meditadores.",
+   "on_screen_text": "2010: efecto pequeño",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Float Lab Black Sensory Deprivation Chamber 2. FloatLab. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Float_Lab_Black_Sensory_Deprivation_Chamber_2.jpg",
+   "visual_description": "File:Float Lab Black Sensory Deprivation Chamber 2.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Ese mismo año, el psicólogo Ray Hyman respondió que su análisis eliminaba datos atípicos y combinaba bases de datos de forma arbitraria.",
+   "on_screen_text": "Hyman: datos atípicos",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Hyman LeeRoss DarylBem VictorBenassi. Robert Sheaffer. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hyman_LeeRoss_DarylBem_VictorBenassi.jpg",
+   "visual_description": "File:Hyman LeeRoss DarylBem VictorBenassi.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Y en 2008, Wackermann y colegas, que estudian el ganzfeld, concluyeron que su uso para buscar telepatía descansa en hipótesis sin apoyo. No hay consenso, y la telepatía no está demostrada. ¿Qué replicación te convencería a ti?",
+   "on_screen_text": "Sin consenso",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "DarylBem. Robert Sheaffer. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:DarylBem.jpg",
+   "visual_description": "File:DarylBem.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

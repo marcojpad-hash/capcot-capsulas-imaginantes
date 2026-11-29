@@ -1,0 +1,189 @@
+{
+ "project_id": "2026-12-08_tanda2-03_extravision_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "El científico mexicano que enseñó a «ver» sin ojos",
+ "titulo": "El científico mexicano que enseñó a «ver» sin ojos",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "J. Grinberg-Zylberbaum, La visión extraocular.",
+   "url": "https://navegantesdelcosmos.ec/repositorio/libros/La%20Visi%C3%B3n%20Extraocular%20-%20Jacobo%20Grinberg-Zylberbaum.pdf",
+   "ref_display": "navegantesdelcosmos.ec"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Psi Encyclopedia (SPR): J. Grinberg-Zylberbaum.",
+   "url": "https://psi-encyclopedia.spr.ac.uk/articles/jacobo-grinberg-zylberbaum/",
+   "ref_display": "psi-encyclopedia.spr.ac.uk"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Wikipedia (es): Jacobo Grinberg.",
+   "url": "https://es.wikipedia.org/wiki/Jacobo_Grinberg",
+   "ref_display": "es.wikipedia.org/wiki/Jacobo_Grinberg"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Hoy se cumplen treinta y dos años de la desaparición de Jacobo Grinberg. El 8 de diciembre de 1994, este neurofisiólogo mexicano, investigador de la UNAM, dejó de ser visto, y hasta hoy no se sabe qué le pasó.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Torre de Rectoría de la UNAM al amanecer 06. Luis Alvaz. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Torre_de_Rector%C3%ADa_de_la_UNAM_al_amanecer_06.jpg",
+   "visual_description": "File:Torre de Rectoría de la UNAM al amanecer 06.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Grinberg nació en 1946, estudió psicología en la UNAM y obtuvo un doctorado en fisiología. Escribió decenas de libros, fundó en 1987 el Instituto Nacional para el Estudio de la Conciencia y estudiaba el chamanismo y la telepatía.",
+   "on_screen_text": "Desaparecido desde 1994",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Facultad de Psicología UNAM. C.U. México, conmemoración 2 de octubre. Bague-sol. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Facultad_de_Psicolog%C3%ADa_UNAM._C.U._M%C3%A9xico,_conmemoraci%C3%B3n_2_de_octubre.jpg",
+   "visual_description": "File:Facultad de Psicología UNAM. C.U. México, conmemoración 2 de octubre.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 1982, Televisa lo invitó como testigo a un programa en vivo, donde niños con los ojos vendados describían fotografías con las palmas de las manos.",
+   "on_screen_text": "1982: Televisa",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Biblioteca Central UNAM Campus CU. Ritmodelalluvia. CC0. https://commons.wikimedia.org/wiki/File:Biblioteca_Central_UNAM_Campus_CU.jpg",
+   "visual_description": "File:Biblioteca Central UNAM Campus CU.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Él escribió: «no pude hallar ni errores, ni intentos de engaño», y se puso a estudiarlo. Ese año presentó, en el Congreso Mexicano de Psicología, el trabajo «Visión extraocular: evidencias experimentales».",
+   "on_screen_text": "«No pude hallar trampa»",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Blindfold (PSF). Pearson Scott Foresman. Public domain. https://commons.wikimedia.org/wiki/File:Blindfold_(PSF).png",
+   "visual_description": "File:Blindfold (PSF).png"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Hablaba de siete niños de entre cinco y trece años que, después de un entrenamiento, decían ver figuras, colores y texto impreso con los ojos vendados.",
+   "on_screen_text": "Siete niños, de 5 a 13 años",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Redon, Closed Eyes, c. 1899. Odilon Redon. Public domain. https://commons.wikimedia.org/wiki/File:Redon,_Closed_Eyes,_c._1899.jpg",
+   "visual_description": "File:Redon, Closed Eyes, c. 1899.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Para él no era hipersensibilidad de la piel: lo describía como «detección sutil y directa del campo cuántico».",
+   "on_screen_text": "«Campo cuántico»",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "UNAM ciudad universitaria Facultad de Psicología 20220318 164756. Isacdaavid. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:UNAM_ciudad_universitaria_Facultad_de_Psicolog%C3%ADa_20220318_164756.jpg",
+   "visual_description": "File:UNAM ciudad universitaria Facultad de Psicología 20220318 164756.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Pronto aparecieron escuelas que enseñaban la técnica. Pero ¿qué pasó cuando psicólogos de la propia UNAM revisaron esos vendajes? Lo vemos en la siguiente cápsula.",
+   "on_screen_text": "¿Qué encontró la UNAM?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Biblioteca Central UNAM Campus CU. Ritmodelalluvia. CC0. https://commons.wikimedia.org/wiki/File:Biblioteca_Central_UNAM_Campus_CU.jpg",
+   "visual_description": "File:Biblioteca Central UNAM Campus CU.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

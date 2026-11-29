@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-07_tanda2-01_exorcismo_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "El caso real detrás de «El exorcismo de Emily Rose»",
+ "titulo": "El caso real detrás de «El exorcismo de Emily Rose»",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Wikipedia, «Anneliese Michel».",
+   "url": "https://en.wikipedia.org/wiki/Anneliese_Michel",
+   "ref_display": "Wikipedia: Anneliese Michel"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "TIME, «Religion: A Phenomenon of Fear».",
+   "url": "https://time.com/archive/6852095/religion-a-phenomenon-of-fear/",
+   "ref_display": "TIME, 1976"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Sentencia de Aschaffenburg, 1978 (resumen).",
+   "url": "https://recordoflaw.in/the-state-prosecutor-v-anna-josef-michel-ernst-alt-arnold-renz/",
+   "ref_display": "recordoflaw.in"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Skeptical Inquirer, 2021, A. Sword.",
+   "url": "https://skepticalinquirer.org/exclusive/seized-by-the-spirit-temporal-lobe-epilepsy-and-the-exorcism-of-anneliese-michel/",
+   "ref_display": "skepticalinquirer.org"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En marzo de 2027, el director Mike Flanagan estrena una nueva película de «El Exorcista». Pero el caso real de exorcismo más famoso ocurrió en Baviera, Alemania, hace medio siglo.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rituale Romano, Rito degli Esorcismi. MICHI abba. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rituale_Romano,_Rito_degli_Esorcismi.jpg",
+   "visual_description": "File:Rituale Romano, Rito degli Esorcismi.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Anneliese Michel, estudiante de Klingenberg, tuvo su primera convulsión a los dieciséis años y fue tratada por epilepsia.",
+   "on_screen_text": "Anneliese Michel",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Klingenberg am Main 2. Salino01. Public domain. https://commons.wikimedia.org/wiki/File:Klingenberg_am_Main_2.jpg",
+   "visual_description": "File:Klingenberg am Main 2.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Años después oía voces, decía ver rostros demoníacos y rechazaba los objetos religiosos. Tomó medicamentos durante cinco años sin mejoría, y ella y su familia concluyeron que estaba poseída.",
+   "on_screen_text": "Cinco años de medicamentos",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Legend of St Francis, Exorcism of the Demons at Arezzo label QS:Len,\"Legend of St Francis, Exorcism of the Demons at Arezzo \". Giotto. Public domain. https://commons.wikimedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-10-_-_Exorcism_of_the_Demons_at_Arezzo.jpg",
+   "visual_description": "File:Giotto - Legend of St Francis - -10- - Exorcism of the Demons at Arezzo.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Con permiso del obispo Josef Stangl, de Wurzburgo, dos sacerdotes, Ernst Alt y Arnold Renz, hicieron sesenta y siete sesiones de exorcismo durante unos diez meses, y las grabaron en cintas.",
+   "on_screen_text": "67 sesiones de exorcismo",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rituale Romano, Rito degli Esorcismi. MICHI abba. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rituale_Romano,_Rito_degli_Esorcismi.jpg",
+   "visual_description": "File:Rituale Romano, Rito degli Esorcismi.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Según los sacerdotes, seis demonios se identificaron en ellas. Pero ella dejó de comer y murió el primero de julio de 1976, a los veintitrés años, de desnutrición y deshidratación.",
+   "on_screen_text": "Murió en 1976",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Archangel Michael defeats Satan label QS:Lfr,\"Saint Michel Archange terrassant le démon\" label QS:Len,\"Archangel Michael defeats Satan\" label QS:Leu,\"Mikel goiaingerua Satanas garaitzen (Guido Reni)\" label QS:Lde,\"Erzengel Michael besiegt den Satan\" label QS:Lit,\"San Michele Arcangelo sconfigge Satana\". Guido Reni. Public domain. https://commons.wikimedia.org/wiki/File:GuidoReni_MichaelDefeatsSatan.jpg",
+   "visual_description": "File:GuidoReni MichaelDefeatsSatan.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 1978, en el juicio de Aschaffenburg, sus padres y los dos sacerdotes fueron declarados culpables de homicidio por negligencia. Varios médicos declararon que no estaba poseída.",
+   "on_screen_text": "Culpables en 1978",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Legend of St Francis, Exorcism of the Demons at Arezzo label QS:Len,\"Legend of St Francis, Exorcism of the Demons at Arezzo \". Giotto. Public domain. https://commons.wikimedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-10-_-_Exorcism_of_the_Demons_at_Arezzo.jpg",
+   "visual_description": "File:Giotto - Legend of St Francis - -10- - Exorcism of the Demons at Arezzo.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Su historia inspiró la película «El exorcismo de Emily Rose», de 2005. Pero una tragedia no responde la pregunta de fondo: ¿qué dice la ciencia sobre las posesiones? Lo vemos en la siguiente cápsula.",
+   "on_screen_text": "¿Qué dice la ciencia?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Rituale Romano, Rito degli Esorcismi. MICHI abba. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rituale_Romano,_Rito_degli_Esorcismi.jpg",
+   "visual_description": "File:Rituale Romano, Rito degli Esorcismi.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

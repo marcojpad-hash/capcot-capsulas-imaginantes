@@ -1,0 +1,189 @@
+{
+ "project_id": "2026-12-18_tanda2-14_astral_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Qué hace tu cerebro cuando sales de tu cuerpo?",
+ "titulo": "¿Qué hace tu cerebro cuando sales de tu cuerpo?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Blanke et al. (2002), Nature.",
+   "url": "http://news.bbc.co.uk/2/hi/health/2266740.stm",
+   "ref_display": "BBC News, 2002"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Campillo-Ferrer et al. (2026), Consciousness and Cognition.",
+   "url": "https://doi.org/10.1016/j.concog.2026.104002",
+   "ref_display": "doi.org/10.1016/j.concog.2026.104002"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Weiler et al. (2026), Explore.",
+   "url": "https://doi.org/10.1016/j.explore.2026.103506",
+   "ref_display": "doi.org/10.1016/j.explore.2026.103506"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En 2002, en Ginebra, un equipo de neurólogos publicó en Nature un caso extraño. A una paciente con epilepsia, antes de operarla, le estimularon con electrodos una zona del lado derecho del cerebro, el giro angular, una zona entre los lóbulos parietal y temporal.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Human brain lateral view description. John A Beal, PhD Dep't. of Cellular Biology &amp; Anatomy, Louisiana State University Heal. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Human_brain_lateral_view_description.JPG",
+   "visual_description": "File:Human brain lateral view description.JPG"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Y sintió cosas: que se hundía en la cama, que caía desde una altura y, con más corriente, que se veía desde arriba, flotando cerca del techo.",
+   "on_screen_text": "Giro angular, 2002",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Human brain lateral view description. John A Beal, PhD Dep't. of Cellular Biology &amp; Anatomy, Louisiana State University Heal. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Human_brain_lateral_view_description.JPG",
+   "visual_description": "File:Human brain lateral view description.JPG"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Los autores concluyeron que estas experiencias pueden reflejar una falla del cerebro al integrar información del tacto, del cuerpo y del equilibrio.",
+   "on_screen_text": "«Se veía desde arriba»",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "EEG Recording Cap. Chris Hope. CC BY 2.0. https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
+   "visual_description": "File:EEG Recording Cap.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2026, un estudio de la Universidad Radboud, en Países Bajos, publicado en Consciousness and Cognition, registró con EEG a treinta y cinco voluntarios.",
+   "on_screen_text": "EEG con 35 voluntarios",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "EEG Recording Cap. Chris Hope. CC BY 2.0. https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
+   "visual_description": "File:EEG Recording Cap.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Veinte reportaron treinta y seis experiencias corporales inusuales, como flotar o salir del cuerpo, sobre todo durante la meditación, y también al despertar o durante el sueño. Y en noviembre, la revista Explore publicó una prueba con objetivos ocultos en otro cuarto.",
+   "on_screen_text": "36 experiencias",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Closed eyes, Hypnosis, Daydreaming, Rostov-on-Don, Russia. Vyacheslav Argenberg. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Closed_eyes,_Hypnosis,_Daydreaming,_Rostov-on-Don,_Russia.jpg",
+   "visual_description": "File:Closed eyes, Hypnosis, Daydreaming, Rostov-on-Don, Russia.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Participaron veintiuna personas de un instituto que entrena salidas del cuerpo, y diez dijeron haber salido. Trece descripciones, y ninguna coincidió con el objetivo por encima del azar.",
+   "on_screen_text": "Explore: ninguna sobre el azar",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "The Flammarion Engraving (ca. 1888). Camille Flammarion. Public domain. https://commons.wikimedia.org/wiki/File:The_Flammarion_Engraving_(ca._1888).jpg",
+   "visual_description": "File:The Flammarion Engraving (ca. 1888).jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Esto no niega que la vivencia sea real para quien la tiene. Explica dónde ocurre en el cerebro, y hasta ahora no hay prueba de que algo salga del cuerpo. ¿Y si el viaje era hacia adentro?",
+   "on_screen_text": "¿Un viaje hacia adentro?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Redon, Closed Eyes, c. 1899. Odilon Redon. Public domain. https://commons.wikimedia.org/wiki/File:Redon,_Closed_Eyes,_c._1899.jpg",
+   "visual_description": "File:Redon, Closed Eyes, c. 1899.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

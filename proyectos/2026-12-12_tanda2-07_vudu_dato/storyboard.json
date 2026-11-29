@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-12_tanda2-07_vudu_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "NO: el vudú no es magia negra",
+ "titulo": "NO: el vudú no es magia negra",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Hivos Eu SEE, 17-nov-2026.",
+   "url": "https://eusee.hivos.org/alert/allocation-of-50-million-gourdes-to-the-voodoo-sector-by-haitian-government/",
+   "ref_display": "eusee.hivos.org"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "BBC News, «Haiti makes voodoo official», 2003.",
+   "url": "http://news.bbc.co.uk/2/hi/americas/2985627.stm",
+   "ref_display": "news.bbc.co.uk"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Infobae/EFE, 2-nov-2026.",
+   "url": "https://www.infobae.com/america/agencias/2026/11/02/haitianos-celebran-en-cementerios-con-ritos-de-vudu-el-dia-de-difuntos-pese-a-la-violencia/",
+   "ref_display": "infobae.com"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "El Nacional (RD), 8-nov-2026.",
+   "url": "https://elnacional.com.do/mundo/representantes-vudu-haiti-denuncian-favoritismo-cristianismo-reclaman-rd-23-millones_585679.html",
+   "ref_display": "elnacional.com.do"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En Haití, el vudú recibió algo inédito: el gobierno anunció, a finales de octubre, un apoyo de cincuenta millones de gourdes para el sector. Es la primera vez que se le asigna presupuesto específico.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Street corner with a gingerbread house, Port-au-Prince, Haiti. Cristian Borquez. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Street_corner_with_a_gingerbread_house,_Port-au-Prince,_Haiti.jpg",
+   "visual_description": "File:Street corner with a gingerbread house, Port-au-Prince, Haiti.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Y ya hay disputa sobre quién debe administrarlo. Representantes del vudú denunciaron favoritismo hacia el cristianismo, según El Nacional, de República Dominicana. Porque el vudú no es magia negra de película.",
+   "on_screen_text": "50 millones de gourdes",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Haitian vodou altar to Petwo, Rada, and Gede spirits; November 5, 2010.. Calvin Hennick, for WBUR Boston. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Haitian_vodou_altar_to_Petwo,_Rada,_and_Gede_spirits;_November_5,_2010..jpg",
+   "visual_description": "File:Haitian vodou altar to Petwo, Rada, and Gede spirits; November 5, 2010..jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Es una religión, con sacerdotisas, las mambos, y sacerdotes, los ungans. Desde abril de 2003, un decreto del presidente Aristide la reconoce como religión, con matrimonios y funerales con validez legal.",
+   "on_screen_text": "Es una religión",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Haitian Vodou Asson. DKDHoungan. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Haitian_Vodou_Asson.jpg",
+   "visual_description": "File:Haitian Vodou Asson.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Según una sacerdotisa citada por la BBC, más del noventa por ciento de los haitianos la practican, y es común que también sean católicos. Cada primero y dos de noviembre se celebra Guédé, la fiesta de los difuntos.",
+   "on_screen_text": "Guédé: fiesta de los difuntos",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Trop Pou Te Haitian Vodou banners. Thom Quine. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Trop_Pou_Te_Haitian_Vodou_banners.jpg",
+   "visual_description": "File:Trop Pou Te Haitian Vodou banners.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Este año, las bandas armadas limitaron el acceso a varios cementerios de Puerto Príncipe. Aun así, en el de Kagouye, varios miles de practicantes llevaron ofrendas y pidieron protección.",
+   "on_screen_text": "Cementerios limitados",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Haitian vodou altar to Petwo, Rada, and Gede spirits; November 5, 2010.. Calvin Hennick, for WBUR Boston. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Haitian_vodou_altar_to_Petwo,_Rada,_and_Gede_spirits;_November_5,_2010..jpg",
+   "visual_description": "File:Haitian vodou altar to Petwo, Rada, and Gede spirits; November 5, 2010..jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Para el experto en Haití Leslie Griffiths, citado por la BBC, el noventa y cinco por ciento del vudú es invocar espíritus para sobrevivir una vida difícil.",
+   "on_screen_text": "«Sobrevivir una vida difícil»",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Antique Haitian Vodou ceremonial drum. Thom Quine. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Antique_Haitian_Vodou_ceremonial_drum.jpg",
+   "visual_description": "File:Antique Haitian Vodou ceremonial drum.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "La imagen de culto oscuro es, dice, «la visión de Hollywood». Entonces, ¿puede una maldición matar? Lo vemos en la siguiente cápsula.",
+   "on_screen_text": "«La visión de Hollywood»",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Haitian Vodou Asson. DKDHoungan. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Haitian_Vodou_Asson.jpg",
+   "visual_description": "File:Haitian Vodou Asson.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

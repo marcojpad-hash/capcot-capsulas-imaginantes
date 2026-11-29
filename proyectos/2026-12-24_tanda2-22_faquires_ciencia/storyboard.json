@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-24_tanda2-22_faquires_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Magia o entrenamiento? Fuego, espadas y veneno",
+ "titulo": "¿Magia o entrenamiento? Fuego, espadas y veneno",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Leikind y McCarthy (1988), Experientia 44:310.",
+   "url": "https://doi.org/10.1007/BF01961268",
+   "ref_display": "doi.org/10.1007/BF01961268"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Witcombe y Meyer (2006), BMJ 333:1285.",
+   "url": "https://doi.org/10.1136/bmj.39027.676690.55",
+   "ref_display": "doi.org/10.1136/bmj.39027.676690.55"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "The Washington Post, 18-jun-2011: Bill Haast.",
+   "url": "https://www.washingtonpost.com/local/obituaries/bill-haast-dies-at-100-florida-snake-man-provided-venom-for-snakebite-serum/2011/06/18/AGgZjfaH_story.html",
+   "ref_display": "washingtonpost.com"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "The New York Times, 18-jun-2011: Bill Haast.",
+   "url": "https://www.nytimes.com/2011/06/18/us/18haast.html",
+   "ref_display": "nytimes.com"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "¿Qué dice la ciencia de los fakires? Empecemos por el fuego. En 1988, Bernard Leikind y William McCarthy revisaron el caminar sobre brasas en la revista Experientia.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Walking into the Fire at a Firewalking ceremony. Tarr Bence László. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Walking_into_the_Fire_at_a_Firewalking_ceremony.jpg",
+   "visual_description": "File:Walking into the Fire at a Firewalking ceremony.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Concluyeron que bastan nociones de física y psicología: las brasas suelen tener baja capacidad calorífica y mala conductividad térmica, y a veces se usan aislantes. El trance no es necesario.",
+   "on_screen_text": "Brasas: física, no trance",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Walking on fire bare feet. Tarr Bence László. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Walking_on_fire_bare_feet.jpg",
+   "visual_description": "File:Walking on fire bare feet.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Las espadas. En 2006, Brian Witcombe y Dan Meyer encuestaron a tragaespadas de dieciséis países y publicaron en el BMJ las respuestas de cuarenta y seis.",
+   "on_screen_text": "46 tragaespadas, BMJ",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Sword-Swallower Johnny Fox. Jeff Kubina. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Sword-Swallower_Johnny_Fox.jpg",
+   "visual_description": "File:Sword-Swallower Johnny Fox.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Aprender lleva tiempo, el dolor de garganta es común, y las complicaciones graves ocurrían más cuando se distraían o tragaban varias espadas u objetos inusuales. Y el veneno.",
+   "on_screen_text": "Complicaciones por distracción",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Sword swallowing diagram. Walter B. Gibson. Public domain. https://commons.wikimedia.org/wiki/File:Sword_swallowing_diagram.png",
+   "visual_description": "File:Sword swallowing diagram.png"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Un caso documentado de inmunización con veneno es el de Bill Haast, de Miami, Florida. Desde 1948 se inyectaba dosis diluidas de veneno de cobra, para generar defensas poco a poco.",
+   "on_screen_text": "Inmunización con veneno",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Ophiophagus hannah 381373252. Max Tibby. CC0. https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg",
+   "visual_description": "File:Ophiophagus hannah 381373252.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Sufrió ciento setenta y dos mordeduras, y la de un krait, una serpiente de Asia, en 1954, lo llevó al hospital. Su sangre se usó para tratar a más de veinte víctimas de mordeduras.",
+   "on_screen_text": "172 mordeduras",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Banded Krait Bungarus fasciatus by Dr. Raju Kasambe DSCN7256 (2) 02. Dr. Raju Kasambe. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Banded_Krait_Bungarus_fasciatus_by_Dr._Raju_Kasambe_DSCN7256_(2)_02.jpg",
+   "visual_description": "File:Banded Krait Bungarus fasciatus by Dr. Raju Kasambe DSCN7256 (2) 02.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Entrenamiento, física y tolerancia gradual, con límites: eso explica mucho. No confirma que alguien sea invulnerable. ¿Tú te subirías a las brasas?",
+   "on_screen_text": "¿Te subirías a las brasas?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Venom extraction. autor no indicado. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Venom_extraction.jpg",
+   "visual_description": "File:Venom extraction.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-14_tanda2-09_combustion_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Se incendió sola Mary Reeser?",
+ "titulo": "¿Se incendió sola Mary Reeser?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Popular Mechanics, 29-abr-2026.",
+   "url": "https://www.popularmechanics.com/science/a71141494/mary-reeser-spontaneous-combustion/",
+   "ref_display": "popularmechanics.com"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Dickens, prefacio de Bleak House (1853).",
+   "url": "https://en.wikisource.org/wiki/Bleak_House_(1853)",
+   "ref_display": "en.wikisource.org"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "The Guardian, 23-sep-2011.",
+   "url": "https://www.theguardian.com/world/2011/sep/23/irish-pensioner-killed-spontaneous-combustion",
+   "ref_display": "theguardian.com"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "BBC News, sep-2011.",
+   "url": "https://www.bbc.com/news/world-europe-15032614",
+   "ref_display": "bbc.com/news/world-europe-15032614"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "En la mañana del 3 de julio de 1951, en St. Petersburg, Florida, una casera notó la manija de un departamento demasiado caliente. Adentro, de Mary Reeser, de sesenta y siete años, quedaban restos en un sillón quemado.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Gator Diner restaurant in St Petersburg, Florida - postcard. Unknown author Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:Gator_Diner_restaurant_in_St_Petersburg,_Florida_-_postcard.jpg",
+   "visual_description": "File:Gator Diner restaurant in St Petersburg, Florida - postcard.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Un pie sin quemar, un cráneo encogido y un departamento casi intacto. Los expertos calcularon que quemar así un cuerpo exigiría unos mil seiscientos grados durante tres o cuatro horas.",
+   "on_screen_text": "Un pie sin quemar",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Spa Beach in St. Petersburg, Florida. Florida Memory. Public domain. https://commons.wikimedia.org/wiki/File:Spa_Beach_in_St._Petersburg,_Florida.jpg",
+   "visual_description": "File:Spa Beach in St. Petersburg, Florida.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El jefe de policía escribió que era el caso más inusual de casi veinticinco años de trabajo, y envió muestras al FBI. Los federales descartaron un rayo y acelerantes como gasolina o alcohol.",
+   "on_screen_text": "Muestras al FBI",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Badge of a Federal Bureau of Investigation special agent. Federal Bureau of Investigation (FBI). Public domain. https://commons.wikimedia.org/wiki/File:Badge_of_a_Federal_Bureau_of_Investigation_special_agent.png",
+   "visual_description": "File:Badge of a Federal Bureau of Investigation special agent.png"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "La idea no era nueva. En Casa desolada, la novela de Charles Dickens publicada entre 1852 y 1853, el señor Krook muere por combustión espontánea.",
+   "on_screen_text": "«Casa desolada»",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Charles Dickens title QS:P1476,en:\"Charles Dickens \" label QS:Len,\"Charles Dickens \" label QS:Lbn,\"চার্লস ডিকেন্স\" label QS:Lhi,\"चार्ल्स डिकेन्स\". Daniel Maclise. Public domain. https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Daniel_Maclise.jpg",
+   "visual_description": "File:Charles Dickens by Daniel Maclise.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El crítico George Henry Lewes le escribió que eso no podía existir. En 1853, Dickens contestó en el prefacio que había investigado: unos treinta casos registrados.",
+   "on_screen_text": "Unos 30 casos, según Dickens",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Bleak House Découverte de Krook calciné. Hublot Knight Browne (Phiz) (1815-1882). Public domain. https://commons.wikimedia.org/wiki/File:Bleak_House_D%C3%A9couverte_de_Krook_calcin%C3%A9.jpg",
+   "visual_description": "File:Bleak House Découverte de Krook calciné.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Y en 2011, un forense del oeste de Irlanda dictaminó que Michael Faherty, de setenta y seis años, murió por combustión humana espontánea, al no encontrar otra fuente de ignición.",
+   "on_screen_text": "Irlanda, 2011",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Candle flame closeup. domdomegg. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
+   "visual_description": "File:Candle flame closeup.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Fue el primer caso de este tipo en Irlanda. ¿Puede un cuerpo prenderse solo? En la siguiente cápsula, lo que dice la ciencia.",
+   "on_screen_text": "¿Puede un cuerpo prenderse solo?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Gator Diner restaurant in St Petersburg, Florida - postcard. Unknown author Unknown author. Public domain. https://commons.wikimedia.org/wiki/File:Gator_Diner_restaurant_in_St_Petersburg,_Florida_-_postcard.jpg",
+   "visual_description": "File:Gator Diner restaurant in St Petersburg, Florida - postcard.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

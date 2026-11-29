@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-21_tanda2-17_ganzfeld_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Qué ve tu mente cuando no hay nada que ver?",
+ "titulo": "¿Qué ve tu mente cuando no hay nada que ver?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Merabet et al. (2004), Harvard, privación visual de 5 días.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Merabet+Visual+hallucinations+during+prolonged+blindfolding",
+   "ref_display": "PubMed"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Wackermann, Pütz y Allefeld (2008), Cortex 44(10).",
+   "url": "https://doi.org/10.1016/j.cortex.2007.05.001",
+   "ref_display": "doi.org/10.1016/j.cortex.2007.05.001"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Wang et al., bioRxiv 2026.08.28.747793 (preimpresión).",
+   "url": "https://www.biorxiv.org/content/10.1101/2026.08.28.747793v2",
+   "ref_display": "bioRxiv"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "El Universal, 26-nov-2026: solsticio.",
+   "url": "https://www.eluniversal.com.mx/tendencias/cuando-llega-el-invierno-a-mexico-posibles-efectos-de-el-nino-en-el-territorio-mexicano-segun-el-smn/",
+   "ref_display": "eluniversal.com.mx"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Hoy, a las 14:50 hora del centro de México, llega el solsticio de invierno. Esta noche será la más larga del año en el hemisferio norte.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Stonehenge winter solstice 2012 29. Photograph by Mike Peel ( www.mikepeel.net ).. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Stonehenge_winter_solstice_2012_29.jpg",
+   "visual_description": "File:Stonehenge winter solstice 2012 29.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Y la oscuridad es un buen momento para preguntar: ¿qué hace tu mente cuando casi no recibe estímulos? En 2004, Lotfi Merabet y colegas, de Harvard, vendaron los ojos de trece personas sanas durante cinco días seguidos.",
+   "on_screen_text": "Cinco días con los ojos vendados",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Float Lab Black Sensory Deprivation Chamber 2. FloatLab. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Float_Lab_Black_Sensory_Deprivation_Chamber_2.jpg",
+   "visual_description": "File:Float Lab Black Sensory Deprivation Chamber 2.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Ninguna tenía antecedentes psiquiátricos ni problemas en los ojos. Diez de ellas, el setenta y siete por ciento, tuvieron alucinaciones visuales, casi siempre después del primer día: desde puntos de luz hasta caras y paisajes.",
+   "on_screen_text": "77 % tuvo alucinaciones",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Redon, Closed Eyes, c. 1899. Odilon Redon. Public domain. https://commons.wikimedia.org/wiki/File:Redon,_Closed_Eyes,_c._1899.jpg",
+   "visual_description": "File:Redon, Closed Eyes, c. 1899.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Sabían que no eran reales. Hay una versión más suave: el ganzfeld, «campo entero» en alemán, que produce percepciones parecidas a alucinaciones en la mayoría de los observadores.",
+   "on_screen_text": "Ganzfeld: «campo entero»",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Isolation tank helsinki. Trogain. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Isolation_tank_helsinki.jpg",
+   "visual_description": "File:Isolation tank helsinki.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Se cubren los ojos con mitades de pelotas de ping-pong, se ilumina con luz uniforme y se escucha un ruido constante, como lluvia.",
+   "on_screen_text": "Pelotas de ping-pong y luz uniforme",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Closed eyes, Hypnosis, Daydreaming, Rostov-on-Don, Russia. Vyacheslav Argenberg. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Closed_eyes,_Hypnosis,_Daydreaming,_Rostov-on-Don,_Russia.jpg",
+   "visual_description": "File:Closed eyes, Hypnosis, Daydreaming, Rostov-on-Don, Russia.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Un estudio de este año, una preimpresión, es decir, todavía sin revisión de pares, con cincuenta y cuatro voluntarios, registró desde destellos hasta escenas complejas, y cuanto más complejas eran, más las creían reales.",
+   "on_screen_text": "54 voluntarios",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Stonehenge Winter Solstice 2011. Ethan Doyle White. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Stonehenge_Winter_Solstice_2011.jpg",
+   "visual_description": "File:Stonehenge Winter Solstice 2011.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "La mente no se queda quieta cuando falta información. Algunos parapsicólogos usaron el ganzfeld para buscar telepatía. ¿Qué encontraron? Lo vemos en la siguiente cápsula.",
+   "on_screen_text": "¿Y la telepatía?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Stonehenge winter solstice 2012 29. Photograph by Mike Peel ( www.mikepeel.net ).. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Stonehenge_winter_solstice_2012_29.jpg",
+   "visual_description": "File:Stonehenge winter solstice 2012 29.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

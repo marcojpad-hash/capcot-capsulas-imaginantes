@@ -1,0 +1,189 @@
+{
+ "project_id": "2026-12-16_tanda2-11_bilocacion_dato",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "¿Visitó Texas una monja sin salir de Ágreda?",
+ "titulo": "¿Visitó Texas una monja sin salir de Ágreda?",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "D. E. Chipman, Handbook of Texas Online: Agreda.",
+   "url": "https://www.tshaonline.org/handbook/entries/agreda-maria-de-jesus-de",
+   "ref_display": "tshaonline.org"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Twice Told, «The Lady in Blue and the Jumano».",
+   "url": "https://twicetold.org/lady-in-blue-jumano/",
+   "ref_display": "twicetold.org"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Benavides, Memorial (1630) y carta de 1631.",
+   "url": "https://escholarship.org/uc/item/17n5d70k",
+   "ref_display": "escholarship.org"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "Una monja española habría predicado en Texas y Nuevo México sin salir de su convento, en Ágreda, en Soria.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Agreda - Convento Concepcion 01. Zarateman. CC0. https://commons.wikimedia.org/wiki/File:Agreda_-_Convento_Concepcion_01.JPG",
+   "visual_description": "File:Agreda - Convento Concepcion 01.JPG"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Se llamaba María de Jesús de Ágreda, vivió de 1602 a 1665, y hoy se le conoce como la Dama Azul. Cayó en trances en la década de 1620 y soñaba que enseñaba el Evangelio en tierras lejanas.",
+   "on_screen_text": "La Dama Azul",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Spanish: Venerable madre María de Jesús de Ágreda label QS:Les,\"Venerable madre María de Jesús de Ágreda\". Unidentified painter. Public domain. https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_de_Jes%C3%BAs_de_%C3%81greda_(cropped).png",
+   "visual_description": "File:María de Jesús de Ágreda (cropped).png"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En julio de 1629, unos cincuenta indígenas jumanos llegaron a un convento franciscano cerca de la actual Albuquerque a pedir maestros de religión. Contaron que los había instruido la Mujer de Azul.",
+   "on_screen_text": "Julio de 1629: los jumanos",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Isleta mission - 1900. Bougnat87. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Isleta_mission_-_1900.jpg",
+   "visual_description": "File:Isleta mission - 1900.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Después, una expedición de fray Juan de Salas llegó al suroeste de Texas, y unos dos mil indígenas pidieron bautizarse. Dos años después, fray Alonso de Benavides viajó a España y la entrevistó.",
+   "on_screen_text": "Fray Alonso de Benavides",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Le Nouveau Mexique, avec la Partie Septentrionale de l'Ancien, ou de la Nouvelle Espagne.. Rigobert Bonne. Public domain. https://commons.wikimedia.org/wiki/File:1780_Bonne_Map_of_Texas,_Louisiana_%5E_New_Mexico_-_Geographicus_-_Texas2-bonne-1780.jpg",
+   "visual_description": "File:1780 Bonne Map of Texas, Louisiana ^ New Mexico - Geographicus - Texas2-bonne-1780.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Según el Handbook of Texas, ella dijo haber tenido unas quinientas bilocaciones, es decir, haber estado en dos lugares a la vez, y aceptó ser la Dama Azul.",
+   "on_screen_text": "Unas 500 bilocaciones",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Spanish: Aparición de la Virgen a Sor María de Jesús de Agreda. label QS:Les,\"Aparición de la Virgen a Sor María de Jesús de Agreda.\". Unidentified painter. Public domain. https://commons.wikimedia.org/wiki/File:Aparici%C3%B3n_de_la_Virgen_a_Sor_Mar%C3%ADa_de_Jes%C3%BAs_de_Agreda.png",
+   "visual_description": "File:Aparición de la Virgen a Sor María de Jesús de Agreda.png"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Ojo con un detalle: el memorial que Benavides imprimió en 1630 no menciona a Ágreda ni el color azul. Su nombre aparece en una carta de 1631 y en una versión revisada de 1634.",
+   "on_screen_text": "El memorial de 1630",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Maria de Jesus de Agreda - frontispiece. Cornelio and the widow of Henrico Verdussen. Public domain. https://commons.wikimedia.org/wiki/File:Maria_de_Jesus_de_Agreda_-_frontispiece.jpg",
+   "visual_description": "File:Maria de Jesus de Agreda - frontispiece.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Y lo que sabemos de lo que dijeron los jumanos nos llega a través de los frailes. Este año, el convento prepara ampliar su museo y abrir su celda al público. ¿Qué es historia, qué es memoria y qué es leyenda?",
+   "on_screen_text": "¿Historia, memoria o leyenda?",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Agreda - Convento Concepcion 05. Zarateman. CC0. https://commons.wikimedia.org/wiki/File:Agreda_-_Convento_Concepcion_05.JPG",
+   "visual_description": "File:Agreda - Convento Concepcion 05.JPG"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}

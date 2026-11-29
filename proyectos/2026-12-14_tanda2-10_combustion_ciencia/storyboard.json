@@ -1,0 +1,197 @@
+{
+ "project_id": "2026-12-14_tanda2-10_combustion_ciencia",
+ "serie": "Parapsicología (tanda 2)",
+ "title": "NO: el cuerpo no se prende solo",
+ "titulo": "NO: el cuerpo no se prende solo",
+ "titulo_estilo": {
+  "caja_rgb": [
+   255,
+   214,
+   10
+  ],
+  "texto_rgb": [
+   20,
+   18,
+   16
+  ],
+  "subrayado_rgb": [
+   214,
+   31,
+   31
+  ],
+  "size": 84
+ },
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "commons_pd_cc",
+ "estilo_visual": "imágenes de dominio público o licencia libre (Wikimedia Commons)",
+ "proveedor_imagenes": "Wikimedia Commons",
+ "parece_real": false,
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.35,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 92,
+  "music_lufs": -27,
+  "ambiente_lufs": -30
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "SRC-001",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "BBC News, 1998, «New light on human torch mystery».",
+   "url": "http://news.bbc.co.uk/2/hi/uk_news/158853.stm",
+   "ref_display": "news.bbc.co.uk"
+  },
+  {
+   "id": "SRC-002",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "DeHaan y Nurbakhsh (2001), J. Forensic Sci.",
+   "url": "https://doi.org/10.1520/jfs15101j",
+   "ref_display": "doi.org/10.1520/jfs15101j"
+  },
+  {
+   "id": "SRC-003",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Christensen (2002), J. Forensic Sci.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12051324/",
+   "ref_display": "PMID 12051324"
+  },
+  {
+   "id": "SRC-004",
+   "accessed": "2026-11-28",
+   "supports": [],
+   "cita_corta": "Petrone (2026), Rev. Colombiana de Cirugía.",
+   "url": "https://doi.org/10.30944/20117582.3218",
+   "ref_display": "doi.org/10.30944/20117582.3218"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "gancho",
+   "duration_seconds": 11,
+   "narration": "¿Y si no hizo falta que el cuerpo se prendiera solo? En 1998, el programa QED de la BBC reunió a expertos en incendios. Usaron un cerdo muerto, porque su grasa se parece a la humana.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Candle flame closeup. domdomegg. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
+   "visual_description": "File:Candle flame closeup.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Lo envolvieron en una cobija, le echaron un poco de gasolina y lo encendieron. Ardió con llamas pequeñas durante cinco horas. Al final, hasta los huesos se estaban destruyendo, como en algunos casos atribuidos a combustión espontánea.",
+   "on_screen_text": "Ardió cinco horas",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Charles Dickens title QS:P1476,en:\"Charles Dickens \" label QS:Len,\"Charles Dickens \" label QS:Lbn,\"চার্লস ডিকেন্স\" label QS:Lhi,\"चार्ल्स डिकेन्स\". Daniel Maclise. Public domain. https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Daniel_Maclise.jpg",
+   "visual_description": "File:Charles Dickens by Daniel Maclise.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "El experto John DeHaan lo llamó efecto mecha: la ropa o la cobija es la mecha, y la grasa del cuerpo es la cera de la vela.",
+   "on_screen_text": "Efecto mecha",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Candle flame - Macro photography. Maximilian Schönherr. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Candle_flame_-_Macro_photography.jpg",
+   "visual_description": "File:Candle flame - Macro photography.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Explica por qué el tronco se consume mientras a veces las piernas quedan intactas, y por qué el cuarto casi no se daña. Siempre hace falta una chispa: un cigarro, una vela, una chimenea.",
+   "on_screen_text": "Siempre hace falta una chispa",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Bleak House Découverte de Krook calciné. Hublot Knight Browne (Phiz) (1815-1882). Public domain. https://commons.wikimedia.org/wiki/File:Bleak_House_D%C3%A9couverte_de_Krook_calcin%C3%A9.jpg",
+   "visual_description": "File:Bleak House Découverte de Krook calciné.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "En 2001, el Journal of Forensic Sciences publicó un estudio de DeHaan y Nurbakhsh sobre la combustión sostenida de un cuerpo animal. En 2002, un estudio con tejido humano, en el Journal of Forensic Sciences, indicó que ese fuego difícilmente se propaga a lo que lo rodea.",
+   "on_screen_text": "Estudios de 2001 y 2002",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Candle flame closeup. domdomegg. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
+   "visual_description": "File:Candle flame closeup.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "desarrollo",
+   "duration_seconds": 11,
+   "narration": "Y una revisión de 2026, en la Revista Colombiana de Cirugía, concluye que la combustión humana espontánea no es una causa de muerte reconocida.",
+   "on_screen_text": "Revisión de 2026",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Candle flame - Macro photography. Maximilian Schönherr. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Candle_flame_-_Macro_photography.jpg",
+   "visual_description": "File:Candle flame - Macro photography.jpg"
+  },
+  {
+   "id": "scene_007",
+   "arc": "cierre",
+   "duration_seconds": 11,
+   "narration": "Lo difícil de ver no es una llama que se enciende sola, sino una llama pequeña que no se apaga. ¿Qué otro misterio solo necesitaba tiempo?",
+   "on_screen_text": "Una llama que no se apaga",
+   "asset_filename": "frames/scene_007.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "image_credit": "Charles Dickens title QS:P1476,en:\"Charles Dickens \" label QS:Len,\"Charles Dickens \" label QS:Lbn,\"চার্লস ডিকেন্স\" label QS:Lhi,\"चार्ल्स डिकेन्स\". Daniel Maclise. Public domain. https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Daniel_Maclise.jpg",
+   "visual_description": "File:Charles Dickens by Daniel Maclise.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o con licencia libre (Wikimedia Commons). Voz sintética. Audio sintetizado. Crédito: Marco Juárez.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0
+ },
+ "estructura": "arco_narrativo",
+ "hook_type": "afirmacion"
+}
