@@ -1,0 +1,374 @@
+{
+  "_schema": "CAPCOT_STORYBOARD_TEXT_V2",
+  "project_id": "2026-12-01_diversidad-resiliencia-bosques",
+  "serie": "Datos y ociosidades",
+  "fecha_objetivo": "2026-12-01",
+  "slot_local": "17:00",
+  "slot_timezone": "America/Mexico_City",
+  "title": "La diversidad forestal no garantiza resiliencia",
+  "titulo": "Más especies no siempre ayudan",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 84,
+  "estructura": "mito_vs_dato",
+  "audience": "Público general interesado en ciencia y naturaleza",
+  "occasion": "Cápsula de tarde sobre un hallazgo científico reciente",
+  "learning_objective": "Distinguir asociación observada de causalidad y entender por qué la relación entre diversidad arbórea y resiliencia cambia según el clima.",
+  "resumen": "Un análisis de más de 700 mil parcelas encuentra asociaciones positivas y negativas entre diversidad arbórea y resiliencia forestal; el contexto climático ayuda a explicar el contraste.",
+  "narrative_contract": {
+    "central_question": "¿La diversidad de árboles siempre aumenta la resiliencia de los bosques?",
+    "promise": "Entender por qué la relación cambia entre regiones y condiciones climáticas.",
+    "stakes": "Las decisiones de restauración no deberían tratar la diversidad como una receta universal.",
+    "scientific_turn": "La asociación fue positiva en 51.5% de los bosques y negativa en 48.5%, con patrones modulados por condiciones climáticas.",
+    "evidence_limit": "El estudio combina datos de parcelas, indicadores satelitales y modelos; reporta asociaciones y proyecciones, no una prueba causal de restauración.",
+    "payoff": "La diversidad puede acompañar la resiliencia en ciertos contextos, pero su efecto depende del bosque y del clima."
+  },
+  "trend_source": {
+    "termino": "Diversidad de árboles y resiliencia forestal",
+    "fecha_publicacion": "2026-11-27",
+    "url": "https://www.nature.com/articles/s41559-026-03254-4"
+  },
+  "editorial_status": "BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION",
+  "arco": {
+    "hook_medias_res": "En casi la mitad de los bosques, más especies se asocian con menos resiliencia.",
+    "desarrollo": "La comparación de más de 700 mil parcelas revela asociaciones opuestas y dependientes del clima.",
+    "cierre_historia": "Los escenarios futuros muestran que el contexto climático puede cambiar la relación.",
+    "reflexion_o_pregunta": "La diversidad no es una receta universal; importa el contexto de cada bosque."
+  },
+  "estilo_id": "cubismo_collage",
+  "estilo_visual": "Cubismo con collage de periódico",
+  "visual_identity": {
+    "style_id": "cubismo_collage",
+    "style_name": "Cubismo con collage de periódico",
+    "prompt_base": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text",
+    "palette": "ocre, azul pizarra y marrón",
+    "lighting": "luz lateral neutra, con sombras suaves entre planos",
+    "texture": "fragmentos de periódico y pintura al óleo texturizada",
+    "composition": "planos geométricos fragmentados; una idea visual por escena; mapas globales sin pines inventados",
+    "negative_prompt": "no text, no logos, no fabricated forest plot points, no invented ecoregion boundaries, no species labels, no photorealism",
+    "reference_assets": [],
+    "seed": null,
+    "seed_policy": "Sin semilla fija; mantener paleta, geometría y textura consistentes entre escenas."
+  },
+  "typography_identity": {
+    "font_family": "DejaVu Sans",
+    "font_weight": "700 para gancho; 400 para subtítulos",
+    "title_style": "Máximo seis palabras; presente desde frame 0 en postproducción",
+    "subtitle_style": "Bloques de máximo tres palabras; zona segura inferior",
+    "hierarchy": "Gancho > dato/etiqueta > subtítulos",
+    "animation": "Un movimiento por plano; tipografía en postproducción"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "language": "es-MX",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Hong et al. (2026), Tree species diversity shapes forest resilience across current and future climates, Nature Ecology & Evolution.",
+      "url": "https://www.nature.com/articles/s41559-026-03254-4",
+      "doi": "10.1038/s41559-026-03254-4",
+      "accessed": "2026-11-28",
+      "publication_date": "2026-11-27",
+      "supports": [
+        "Más de 0.7 millones de parcelas forestales y métricas satelitales de resiliencia.",
+        "Asociación positiva en 51.5% y negativa en 48.5% de los bosques.",
+        "Modulación por aridez, estacionalidad térmica y condiciones hidroclimáticas.",
+        "Proyecciones bajo cuatro escenarios SSP hasta 2100.",
+        "Simulación de enriquecimiento de plantaciones en biomas secos y pobres en especies."
+      ],
+      "verification_status": "VERIFICADO_CROSSREF"
+    },
+    {
+      "id": "SRC-002",
+      "cita_corta": "Natural Earth, datos cartográficos de base.",
+      "url": "https://www.naturalearthdata.com/",
+      "doi": null,
+      "accessed": "2026-11-28",
+      "publication_date": null,
+      "supports": [
+        "Base cartográfica para la extensión global del mapa; no respalda afirmaciones científicas."
+      ],
+      "verification_status": "VERIFICADO_URL"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 10,
+      "narration": "En casi la mitad de los bosques, más especies se asocian con menos resiliencia. La idea de que la diversidad siempre protege acaba de complicarse.",
+      "on_screen_text": "Más especies no siempre ayudan",
+      "visual_description": "Un bosque se fragmenta en dos planos geométricos: uno diverso y estable, otro diverso pero sometido a estrés, sin atribuir una región concreta.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Un bosque se fragmenta en dos planos geométricos: uno diverso y estable, otro diverso pero sometido a estrés, sin atribuir una región concreta.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "viento suave entre copas con una capa grave contenida",
+      "sfx": [
+        "golpe seco de papel",
+        "hojas agitadas"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "La asociación negativa aparece desde el primer plano y rompe la expectativa.",
+      "scene_function": "Abrir con la anomalía que la cápsula va a explicar.",
+      "causal_bridge_from_previous": "Apertura directa: el resultado contradice la regla intuitiva de que más diversidad siempre protege.",
+      "question_state": "Queda abierta la pregunta de cuándo la diversidad ayuda y cuándo no.",
+      "reason_to_continue": "La escala y el método explican por qué el resultado no es una anécdota.",
+      "new_information": "La relación entre diversidad y resiliencia no es universal."
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "El equipo reunió riqueza de árboles en más de setecientas mil parcelas y la comparó con una señal satelital de respuesta de la vegetación.",
+      "on_screen_text": "Más de 700 mil parcelas",
+      "visual_description": "Capas de fichas de campo se superponen con una imagen satelital abstracta; no se dibujan ubicaciones de parcelas.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Capas de fichas de campo se superponen con una imagen satelital abstracta; no se dibujan ubicaciones de parcelas.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "zumbido remoto de satélite sobre hojas",
+      "sfx": [
+        "paso de páginas",
+        "pulso electrónico breve"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "La investigación pasa de una intuición a una comparación de escala global.",
+      "scene_function": "Explicar el tamaño de la evidencia sin convertirlo en una medición local.",
+      "causal_bridge_from_previous": "Para saber si la anomalía se repite, el equipo compara muchos registros con una métrica satelital.",
+      "question_state": "Se conoce el tamaño del conjunto, pero aún no el resultado.",
+      "reason_to_continue": "La cobertura global permite comparar bosques con condiciones distintas.",
+      "new_information": "El análisis combina riqueza de especies en más de 0.7 millones de parcelas."
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "La comparación abarcó regiones forestales de todo el planeta. No fue una sola selva ni una sola estación: el patrón cambia según el lugar.",
+      "on_screen_text": "Una comparación global",
+      "visual_description": "Mapa mundial sobrio con la extensión global del análisis; sin pines, centroides ni polígonos de ecorregiones inventados.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Mapa mundial sobrio con la extensión global del análisis; sin pines, centroides ni polígonos de ecorregiones inventados.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "aire amplio y continuo, sin sonidos locales",
+      "sfx": [
+        "barrido cartográfico",
+        "clic suave"
+      ],
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "La historia deja de parecer un caso aislado y se convierte en una comparación planetaria.",
+      "scene_function": "Situar el alcance del análisis sin inventar puntos de muestreo.",
+      "causal_bridge_from_previous": "Las fichas y la señal satelital se organizan en una comparación entre regiones forestales.",
+      "question_state": "La escala global está clara; falta entender por qué los resultados se separan.",
+      "reason_to_continue": "El dato dividido revela que la relación cambia entre regiones.",
+      "new_information": "El estudio compara regiones forestales globales y no una única selva.",
+      "capa": {
+        "tipo": "mapa",
+        "region": [
+          -60,
+          -180,
+          85,
+          180
+        ],
+        "puntos": [],
+        "areas": [
+          {
+            "id": "global_extent",
+            "label": "Extensión cartográfica global del estudio",
+            "bounds": [
+              -60,
+              -180,
+              85,
+              180
+            ],
+            "bounds_label": "Marco global del mapa; no representa parcelas individuales ni áreas de impacto uniforme."
+          }
+        ],
+        "titulo": "Bosques del planeta",
+        "fuente": "Hong et al., Nature Ecology & Evolution (2026), figuras 1–3; base cartográfica Natural Earth.",
+        "precision_note": "Solo se representa la extensión geográfica global. No se añaden pines, parcelas, centroides ni límites de ecorregiones no reproducidos desde la fuente."
+      }
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "El resultado se dividió: en 51.5 por ciento de los bosques, la asociación fue positiva; en 48.5 por ciento, negativa.",
+      "on_screen_text": "51.5% / 48.5%",
+      "visual_description": "Gráfico de dos segmentos casi iguales, etiquetados como asociación positiva y negativa; sin presentar porcentajes como superficie forestal.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Gráfico de dos segmentos casi iguales, etiquetados como asociación positiva y negativa; sin presentar porcentajes como superficie forestal.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "pulso rítmico discreto que se divide en dos",
+      "sfx": [
+        "dos golpes secos",
+        "corte breve"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "La proporción casi equilibrada impide una conclusión universal.",
+      "scene_function": "Mostrar el giro cuantitativo que responde la pregunta central.",
+      "causal_bridge_from_previous": "La comparación global produce dos patrones opuestos, no una sola tendencia.",
+      "question_state": "La asociación positiva y negativa aparece en proporciones similares.",
+      "reason_to_continue": "El clima ayuda a explicar por qué cambia el signo de la relación.",
+      "new_information": "La asociación fue positiva en 51.5% y negativa en 48.5% de los bosques.",
+      "capa": {
+        "tipo": "dato",
+        "valor": "51.5% / 48.5%",
+        "unidad": "porcentaje de bosques",
+        "etiqueta": "Asociación positiva / negativa entre diversidad arbórea y resiliencia",
+        "fuente": "Hong et al., Nature Ecology & Evolution (2026), resumen y figura 2; DOI 10.1038/s41559-026-03254-4."
+      }
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "La diferencia apareció con el clima. Aridez, temperatura estacional y agua disponible en los periodos más cálidos y secos ayudaron a explicar el contraste.",
+      "on_screen_text": "El clima cambia la relación",
+      "visual_description": "Dos composiciones forestales contrastan condiciones áridas y húmedas, sin asignar porcentajes locales ni especies concretas.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Dos composiciones forestales contrastan condiciones áridas y húmedas, sin asignar porcentajes locales ni especies concretas.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "viento seco que transiciona a lluvia ligera",
+      "sfx": [
+        "ráfaga seca",
+        "gotas breves"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "La explicación pasa de contar especies a mirar las condiciones del bosque.",
+      "scene_function": "Introducir los factores climáticos que modulan la asociación.",
+      "causal_bridge_from_previous": "La división estadística exige explicar qué condiciones acompañan cada patrón.",
+      "question_state": "El contexto climático aparece como modulador, no como una causa única.",
+      "reason_to_continue": "La audiencia necesita saber qué cambia al trasladar el análisis al futuro.",
+      "new_information": "La aridez, la estacionalidad térmica y la disponibilidad de agua figuran entre los factores relevantes."
+    },
+    {
+      "id": "scene_006",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Así cambia la pregunta: no basta contar especies. Importa qué condiciones enfrenta cada bosque y cómo responde su vegetación ante el estrés.",
+      "on_screen_text": "No basta contar especies",
+      "visual_description": "Un contador de especies se transforma en una matriz de clima, agua y vegetación; los elementos son esquemáticos, no mediciones nuevas.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Un contador de especies se transforma en una matriz de clima, agua y vegetación; los elementos son esquemáticos, no mediciones nuevas.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "capa de hojas con una nota grave sostenida",
+      "sfx": [
+        "clic de piezas geométricas",
+        "pulso bajo"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "La pregunta inicial se redefine con el contexto climático.",
+      "scene_function": "Traducir el hallazgo a una idea comprensible sin simplificarlo a causalidad.",
+      "causal_bridge_from_previous": "Los factores climáticos explican por qué la diversidad no se relaciona igual en todos los bosques.",
+      "question_state": "La relación depende del contexto; falta ver cómo podría cambiar.",
+      "reason_to_continue": "Las proyecciones muestran que el patrón tampoco es estático.",
+      "new_information": "La riqueza de especies por sí sola no determina la resiliencia."
+    },
+    {
+      "id": "scene_007",
+      "arc": "cierre_historia",
+      "duration_seconds": 9,
+      "narration": "Al proyectar cuatro escenarios hasta 2100, los modelos estiman que el efecto puede mejorar donde se alivian límites de frío o agua, y debilitarse cerca de umbrales climáticos.",
+      "on_screen_text": "Cuatro escenarios hasta 2100",
+      "visual_description": "Cuatro paneles geométricos muestran futuros posibles, sin colorear países ni asignar pronósticos locales no publicados.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Cuatro paneles geométricos muestran futuros posibles, sin colorear países ni asignar pronósticos locales no publicados.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "viento que cambia de intensidad entre paneles",
+      "sfx": [
+        "cuatro pulsos suaves",
+        "transición de aire"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "El patrón se proyecta hacia futuros distintos, no hacia una predicción única.",
+      "scene_function": "Presentar el resultado de escenarios climáticos como proyección condicionada.",
+      "causal_bridge_from_previous": "Si el contexto controla la asociación actual, los cambios del clima pueden modificarla en el futuro.",
+      "question_state": "Se conocen tendencias modeladas bajo escenarios, no un destino inevitable.",
+      "reason_to_continue": "El cierre debe separar simulación de evidencia observada.",
+      "new_information": "Cuatro escenarios hasta 2100 muestran cambios distintos según los límites climáticos."
+    },
+    {
+      "id": "scene_008",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 9,
+      "narration": "Los autores simularon beneficios al enriquecer plantaciones en biomas secos y pobres en especies; no probaron una restauración real. Diversidad no es receta universal. Esto fue Datos y ociosidades.",
+      "on_screen_text": "Contexto antes que receta",
+      "visual_description": "Una plantación esquemática se abre en varias composiciones posibles; el último plano regresa a los dos bosques del inicio.",
+      "image_prompt": "analytical cubism painting with newspaper collage fragments, fragmented geometric planes, ochre, slate blue and brown palette, textured oil paint, vertical 9:16, no text; Una plantación esquemática se abre en varias composiciones posibles; el último plano regresa a los dos bosques del inicio.; no text, no logos, no fabricated sampling points.",
+      "ambiente": "viento entre copas que se apaga con suavidad",
+      "sfx": [
+        "papel que se pliega",
+        "cierre seco"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "style_id": "cubismo_collage",
+      "dramatic_beat": "El cierre paga la anomalía inicial y evita convertir una simulación en receta.",
+      "scene_function": "Cerrar con el límite de evidencia y devolver la pregunta al contexto de cada bosque.",
+      "causal_bridge_from_previous": "Las proyecciones y simulaciones se interpretan dentro de sus límites metodológicos.",
+      "question_state": "La respuesta es contextual: la diversidad no garantiza el mismo efecto en todos los bosques.",
+      "reason_to_continue": "La cápsula termina al resolver la promesa inicial.",
+      "new_information": "El enriquecimiento de plantaciones es una simulación, no una intervención probada."
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Fuentes citadas; no se generó material audiovisual.",
+    "firma": "Datos y ociosidades",
+    "source_ids": [
+      "SRC-001",
+      "SRC-002"
+    ]
+  },
+  "audio": {
+    "music_asset": null,
+    "music_plan": "Cama instrumental discreta, pendiente de decisión en producción.",
+    "music_license": null
+  },
+  "export": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "render_status": "NOT_GENERATED"
+  },
+  "publicacion": {
+    "status": "PENDIENTE_DECISION_GROK",
+    "platforms": [
+      "YouTube Shorts",
+      "TikTok",
+      "Facebook Reels"
+    ],
+    "note": "No publicar ni programar desde preproducción textual."
+  },
+  "estado": "BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION",
+  "production_mode": "storyboard_only",
+  "validation_notes": [
+    "QA narrativo independiente pendiente; el investigador no registra narrative_qa.",
+    "Validación estructural local pendiente de lectura de vuelta desde GitHub.",
+    "DOI previamente verificado en el radar 2026-11-28; la revalidación de red de este run no está disponible en el entorno local.",
+    "Slot 2026-12-01 17:00 CDMX: no aparece ocupado en main ni en la cola inspeccionada; la parrilla de main contiene 07:00 y 18:00, no 17:00."
+  ],
+  "linea_tematica_provisional": "Naturaleza y ecología: biodiversidad y resiliencia forestal.",
+  "approved_assets": [],
+  "risk_notes": [
+    "Asociación estadística no equivale a causalidad.",
+    "Los porcentajes describen la relación observada en los bosques del estudio, no la proporción de superficie forestal mundial.",
+    "Los escenarios hasta 2100 son proyecciones condicionadas, no pronósticos deterministas.",
+    "El enriquecimiento de plantaciones es una simulación, no una intervención probada.",
+    "No se generaron imágenes, audio, video, renders ni placeholders."
+  ]
+}
