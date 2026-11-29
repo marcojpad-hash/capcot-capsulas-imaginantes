@@ -1,43 +1,29 @@
-# Paquete de revisión — Serie «Tiempo cíclico» (7–13 dic 2026)
+# Paquete de revisión — Serie «Tiempo cíclico» (9–14 dic 2026)
 
 **Para:** Pecas · **Canal:** Datos y ociosidades (@datosyociosidades) y versión EN (@datosyociosidadesEN)
 **Preparado:** sábado 28-nov-2026 (hora de la Ciudad de México, CST) · **Estado: PROPUESTA — nada está montado, renderizado, subido ni programado.**
 
 **Regla de guion (la de Pecas):** unas 200 palabras como referencia, sin relleno; si el tema pide más, el vídeo se alarga; el cierre dura 6 s como máximo.
-**Hashtags:** todos son PROPUESTA para que Pecas los verifique (volumen no verificado). YouTube: 3–5 del tema + #sabiasque (#didyouknow en EN) + #Shorts. TikTok: 4–5, sin #Shorts.
+**Hashtags:** bloques verificados por Pecas (t651u) en best-hashtags.com; se usan tal cual. YouTube: #DatosYOciosidades + 7-8 del tema + #Shorts. TikTok: máximo 5, sin #Shorts.
 **Voz:** es-MX-JorgeNeural +7 % (ES) · Kokoro am_adam (EN, firma «That was Datos y ociosidades.») · cortinilla de fuentes de 6 s. Todas las imágenes son de Wikimedia Commons (dominio público, CC0 o CC BY/BY-SA con crédito); ninguna es de IA; la voz sí es sintética (`contenido_sintetico: true`).
 **Crédito a Marco Juárez:** ninguna de las cinco cápsulas usa tesis ni libros de Marco Juárez.
 
-## 1. Calendario de Pecas (12:00 CDMX) y choques verificados
-Verificado el 28-nov-2026 con la API de YouTube Data v3 **en solo lectura** (`channels.list`, `playlistItems.list`, `videos.list` sobre la lista de subidas del canal ES; 274 vídeos, 70 de ellos privados). Se leyó el calendario programado; no se cambió nada.
+## 1. Calendario confirmado (opción B, t651u)
+Pecas eligió la **opción B**. Español e inglés a la misma hora (12:00 CDMX, UTC−6). Nada está montado ni programado.
 
-| Cap. | Tema | Día y hora de Pecas | Estado del hueco | Alternativas libres (verificadas en el canal ES) |
+| Cap. | Tema | Día y hora (CDMX) | `publishAt_propuesta` | Estado del hueco |
 |---|---|---|---|---|
-| 1 | Paganus | lunes 7-dic-2026, 12:00 | OCUPADO: «¿Cuántos mataron los leones de Tsavo?» (-CueX5o0wHU), 12:00, privado/programado | A: lun 7-dic 11:00 (libre). B: mié 9-dic 12:00 (libre). |
-| 2 | Eliade | martes 8-dic-2026, 12:00 | OCUPADO: «¿Por qué Tilikum mató a su entrenadora?» (2zOR98_z3k8), 12:00, privado/programado | A: mar 8-dic 13:30 (libre). B: jue 10-dic 12:00 (libre). |
-| 3 | Frazer / Baldr | miércoles 9-dic-2026, 12:00 | Sin choque: 12:00 libre en el canal ES (solo hay 18:00 ese día) | A: se queda mié 9 12:00. B: vie 11-dic 12:00 (libre). |
-| 4 | Lang | jueves 10-dic-2026, 12:00 | Sin choque: 12:00 libre en el canal ES (solo 00:30, 01:30 y 18:00 ese día) | A: se queda jue 10 12:00. B: dom 13-dic 12:00 (libre; el pico de las Gemínidas es esa noche). |
-| 5 | Bernabé / orfismo | sábado 12-dic-2026, 12:00 | OCUPADO: «¿Funcionó liberar a Keiko?» (x2jy9addTa0), 12:00, privado/programado | A: sáb 12-dic 13:30 (libre). B: lun 14-dic 12:00 (libre). C: si se quiere el gancho Bodhi Day vivo, mar 8-dic 13:30 (libre) con la escena 1 en presente. |
+| 1 | Paganus | miércoles 9-dic-2026, 12:00 | `2026-12-09T12:00:00-06:00` / 2026-12-09T18:00:00Z | Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día solo hay 18:00). Pecas confirma (t651u) que el canal EN también está libre a las 12:00. |
+| 2 | Eliade | jueves 10-dic-2026, 12:00 | `2026-12-10T12:00:00-06:00` / 2026-12-10T18:00:00Z | Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día 00:30, 01:30 y 18:00). Pecas confirma el EN libre a las 12:00. |
+| 3 | Frazer / Baldr | viernes 11-dic-2026, 12:00 | `2026-12-11T12:00:00-06:00` / 2026-12-11T18:00:00Z | Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día solo hay 18:00). Pecas confirma el EN libre a las 12:00. |
+| 4 | Lang | domingo 13-dic-2026, 12:00 | `2026-12-13T12:00:00-06:00` / 2026-12-13T18:00:00Z | Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día 09:00, 17:00, 18:00 y 19:00). Pecas confirma el EN libre a las 12:00. Esa noche es el pico de las Gemínidas. |
+| 5 | Bernabé / orfismo | lunes 14-dic-2026, 12:00 | `2026-12-14T12:00:00-06:00` / 2026-12-14T18:00:00Z | Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día 00:30 y 01:30). Pecas confirma el EN libre a las 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado. |
 
-**Choques confirmados en las 12:00 (canal ES):** lun 7 → Tsavo (`-CueX5o0wHU`); mar 8 → Tilikum (`2zOR98_z3k8`); sáb 12 → Keiko (`x2jy9addTa0`). Las 12:00 del 9 y del 10 están libres.
+Este calendario evita los choques de las 12:00 del 7 (Tsavo, `-CueX5o0wHU`), del 8 (Tilikum, `2zOR98_z3k8`) y del 12 (Keiko, `x2jy9addTa0`). Las 12:00 del 9, 10, 11, 13 y 14 estaban libres en el canal ES (API de YouTube, solo lectura, 28-nov-2026). Pecas confirma (t651u) que el canal EN está libre a las 12:00 todos esos días (el token EN sigue vencido y no se releyó).
 
-**Lo que muestra la API alrededor (CDMX):**
-- Lun 7: 00:30, 01:30, **12:00 Tsavo**, **13:30** «No te metas con un cuervo» (`RyBK-LES0lk`), **17:00** «Socios inesperados: lobos y cuervos» (`XXtz7Vg7ZHw`).
-- Mar 8: 00:30, 01:30, **12:00 Tilikum**, 18:00 «Tercera Ola» (`n3Ku3CdpHUA`).
-- Mié 9: solo 18:00. Jue 10: 00:30, 01:30, 18:00. Vie 11: solo 18:00.
-- Sáb 12: 00:30, 01:30, **12:00 Keiko**, 18:00. Dom 13: 09:00, 17:00, 18:00, 19:00. Lun 14: 00:30, 01:30.
-- Libres a las 12:00 en los próximos días: mié 9, jue 10, vie 11, dom 13, lun 14, y todo del 15 al 20 (solo hay 00:30/01:30 en algunos).
+Pecas descartó la A (las 13:30 son hueco regular de la parrilla) y la C (desordena la serie). El cap. 5 se queda en pasado: el Bodhi Day fue el 8-dic y la voz dice «se recordó». El cap. 4, al publicarse el domingo 13 (pico de las Gemínidas), dice «Esta noche» / “Tonight”.
 
-**Alternativas propuestas (decide Pecas):**
-- **Opción A (recomendada): mismos días, otra hora.** Cap. 1 lun 7 **11:00**; cap. 2 mar 8 **13:30**; cap. 5 sáb 12 **13:30**; los caps. 3 y 4 se quedan a las 12:00. Mantiene el orden y los días acordados; los ganchos no cambian (salvo la nota del cap. 5, abajo). El 13:30 del lunes 7 ya está ocupado por el cuervo, por eso el cap. 1 va a las 11:00.
-- **Opción B: mismas 12:00, otros días (se extiende la semana).** Cap. 1 mié 9; cap. 2 jue 10; cap. 3 vie 11; cap. 4 **dom 13** (esa noche es el pico de las Gemínidas: el gancho mejora); cap. 5 lun 14. Pierde el gancho Bodhi Day del cap. 5 (queda 6 días atrás).
-- **Opción C (solo cap. 5, para conservar el gancho vivo):** publicar el cap. 5 el **mar 8-dic a las 13:30** (libre) y reabrir la escena 1 en presente («Hoy, 8 de diciembre, se recuerda el despertar del Buda…»). Obliga a reordenar: Eliade (cap. 2) tendría que pasar a otro hueco (p. ej. sáb 12 a las 13:30).
-
-**Límites de esta verificación:**
-- Solo está verificado el canal ES (UCU2ZI…). El token del canal EN (@datosyociosidadesEN) está vencido (`invalid_grant`): **el calendario EN no se verificó**. Pecas dice que a las 17:00 del 8 al 12 hay subidas de lobos, orcas y albur: **no aparecen en la API** (probablemente aún no subidas); por eso las 17:00 de esos días no las doy por libres ni por ocupadas.
-- Las horas alternativas están libres hoy; si Pecas sube otros vídeos antes, hay que re-verificar el día de programar.
-- Los 07:00 del 7–13 que el repo marca para la serie «Ceguera y saber» aparecen **sin vídeo programado** en YouTube (no hay subidas de esa serie programadas para esos días); no los usé.
-- Las carpetas de `proyectos/` conservan el prefijo de fecha original (`2026-12-07_…` a `2026-12-12_…`); **no coincide con el nuevo calendario**. La fecha vigente está en `metadata.json → publishAt_propuesta`. No renombré carpetas para no romper referencias; si Pecas quiere, se renombran antes de montar.
+Las carpetas de `proyectos/` conservan el prefijo de fecha original (`2026-12-07_…` a `2026-12-12_…`); **no coincide con este calendario**. La fecha vigente está en `metadata.json → publishAt_propuesta` (`iso_cdmx` con offset −06:00). No renombré carpetas.
 
 ## 2. Verificaciones pendientes (estado al 28-nov-2026)
 
@@ -52,9 +38,9 @@ Verificado el 28-nov-2026 con la API de YouTube Data v3 **en solo lectura** (`ch
 
 Otras pendientes que ya estaban abiertas (siguen abiertas):
 - Spotify Wrapped (alterno del cap. 2): fecha no confirmada; re-verificar después del 2-dic.
-- Cap. 1: la palabra «despectivo» del título es de Pecas; el guion presenta **una hipótesis** (O'Donnell) de que «paganus» se usó como burla, no un hecho comprobado. Falta una fuente que fije cuándo «pagano» pasó a sentirse despectivo en el uso moderno (no la inventé).
-- Cap. 2: la nota sobre las simpatías de Eliade con la Guardia de Hierro no está en la voz y falta citar una fuente precisa.
-- Hashtags: todos sin verificar (Pecas los verifica).
+- Cap. 1: el artículo de Salzman en el OCD está detrás de pago; se usó el resumen de oxfordre. Cameron se leyó en vista previa del cap. 1, no el libro entero. La voz no fija cuándo «pagano» se volvió despectivo («Con el tiempo»).
+- Cap. 2: la nota sobre las simpatías de Eliade con la Guardia de Hierro no está en la voz y falta citar una fuente precisa. La cita del Akitu se queda como paráfrasis (sin cotejar en el libro).
+- La entrada «Paganalia» del OCD ya no es fuente del cap. 1; el DOI sigue sin abrirse desde la caja.
 
 
 ---
@@ -64,134 +50,114 @@ Otras pendientes que ya estaban abiertas (siguen abiertas):
 - **Título ES:** ¿Por qué «pagano» se volvió despectivo?
 - **Title EN:** Why did “pagan” become derogatory?
 - **Portada (primer fotograma):** «¿POR QUÉ «PAGANO» SE VOLVIÓ DESPECTIVO?» / “WHY DID “PAGAN” BECOME DEROGATORY?”
-- **Fecha de Pecas:** lunes 7-dic-2026, 12:00 CDMX · OCUPADO: «¿Cuántos mataron los leones de Tsavo?» (-CueX5o0wHU), 12:00, privado/programado
-- **Alternativas:** A: lun 7-dic 11:00 (libre). B: mié 9-dic 12:00 (libre).
+- **Fecha de Pecas:** miércoles 9-dic-2026, 12:00 CDMX · Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día solo hay 18:00). Pecas confirma (t651u) que el canal EN también está libre a las 12:00.
+- **Alternativas:** Calendario confirmado: opción B (t651u).
 - **Carpeta en el repo:** `proyectos/2026-12-07_pagano-aldeano/` (guion.md, storyboard.json, metadata.json, licencias.json)
 - **Gancho actual:** Las posadas empiezan el 16 de diciembre (hasta el 24) y con la Navidad vuelve la pregunta de qué es «pagano». Se usa la fecha como gancho; la voz no afirma que sea tendencia.
   - Fuente: UnoTV, 26-nov-2026: «Posadas 2026: cuándo comienzan, cuándo terminan y cuál es su origen». <https://www.unotv.com/cultura/posadas-2026-cuando-comienzan-cuando-terminan-y-cual-es-su-origen/>
   - Verificado: 2026-11-28. Fecha verificada (miércoles 16-dic a jueves 24-dic). Gancho débil: no hay tendencia medida de «pagano»; se declara.
-- **Duración:** ES 193 palabras ≈ 76 s de voz + 6 s de cortinilla = 82 s · EN 194 palabras ≈ 74 s + 6 s ≈ 80 s
-- **Cierre (última escena):** ES 13 palabras ≈ 4.9 s · EN 13 palabras ≈ 4.8 s (límite 6 s) ✔
+- **Duración:** ES 209 palabras ≈ 82 s de voz + 6 s de cortinilla = 88 s · EN 222 palabras ≈ 86 s + 6 s ≈ 92 s
+- **Cierre (pregunta final + firma):** ES 13 palabras («¿Quién decide cuándo un nombre se vuelve desprecio? Esto fue Datos y ociosidades.») ≈ 4.9 s · EN 12 palabras («Who decides when a name becomes scorn? That was Datos y ociosidades.») ≈ 4.4 s (límite 6 s)
 
 ### Guion ES
 
-«Pagano» viene del latín paganus, que significaba aldeano. ¿Cómo acabó siendo una palabra despectiva?
+Esta azada representa paganus: aldeano en latín.
 
-Paganus deriva de pagus: el distrito rural, la aldea. Ya aparece en inscripciones romanas.
+¿Verdad que esa palabra siempre fue un insulto contra quienes no eran cristianos? No exactamente. En latín, paganus podía nombrar a una persona del campo, de una aldea o distrito rural. Procedía de pagus, término para una comarca. También significaba civil: alguien ajeno al ejército.
 
-Esos aldeanos vivían al ritmo del campo: siembra, cosecha, otra vez siembra. Tenían su fiesta, las Paganalia, que cada comunidad rural celebraba en sus propios campos.
+El sentido religioso apareció siglos después. Al principio, los cristianos usaban otras palabras para quienes seguían los cultos tradicionales. Hacia el siglo cuarto, paganus empezó a identificar a quienes no eran cristianos. ¿Por qué? Se discuten dos posibilidades: la asociación rural y el contraste entre el soldado de Cristo y quien permanecía como civil, fuera de ese ejército espiritual.
 
-Con el Imperio, paganus tomó otro sentido: civil, alguien que no era soldado. Tertuliano lo usa así a comienzos del siglo tercero.
+¿Significa eso que los cristianos llamaban aldeanos a sus rivales para humillarlos? No podemos afirmarlo. Esa explicación es conocida, pero no está demostrada. Los cultos tradicionales tampoco estaban confinados al campo: tenían templos y seguidores en las ciudades del Imperio romano.
 
-Hacia el año 360, autores cristianos ya lo usan para quien no era cristiano; en 370 lo recoge una ley imperial.
+Con el tiempo, la palabra adquirió una carga despectiva. Pero su historia no prueba que todos los pueblos agrarios fueran considerados inferiores, ni que el desprecio naciera simplemente de vivir lejos de la ciudad.
 
-¿Por qué «aldeano»? Se discute. Los escritores de entonces creían que los cultos antiguos resistían más en el campo. Otros proponen «civil», quien no era soldado de Cristo. Otros, simplemente «el de fuera». Ninguna teoría ha ganado.
-
-El historiador James O'Donnell propone, como hipótesis, otra cosa: una burla, lanzada incluso a senadores de ciudad. Una pista: autores como Agustín casi evitaban la palabra al tratar de convencer a los no cristianos. Llamar «paleto» a un senador era gracioso e hiriente a la vez.
-
-¿Quién decide cuándo un nombre se vuelve insulto? Esto fue Datos y ociosidades.
+Una palabra puede guardar la huella de una disputa antigua. ¿Quién decide cuándo un nombre se vuelve desprecio? Esto fue Datos y ociosidades.
 
 ### Script EN
 
-“Pagan” comes from the Latin paganus, which meant villager. How did it end up a derogatory word?
+This hoe represents paganus: villager in Latin.
 
-Paganus derives from pagus: the rural district, the village. It already appears in Roman inscriptions.
+Is it true that this word was always an insult against those who were not Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.
 
-Those villagers lived by the rhythm of the fields: sowing, harvest, sowing again. They had their own festival, the Paganalia, which each rural community held in its own fields.
+The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. Toward the fourth century, paganus began to identify those who were not Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.
 
-Under the Empire, paganus took another meaning: civilian, someone who was not a soldier. Tertullian uses it that way in the early third century.
+Does that mean Christians called their rivals villagers in order to humiliate them? We cannot say so. That explanation is well known, but it has not been proved. The traditional cults were not confined to the countryside either: they had temples and followers in the cities of the Roman Empire.
 
-Around the year 360, Christian authors already use it for non-Christians; in 370 an imperial law picks it up.
+In time, the word took on a derogatory charge. But its history does not prove that all agrarian peoples were considered inferior, nor that the scorn simply sprang from living far from the city.
 
-Why “villager”? It's debated. Writers of the time believed the old cults held out longest in the countryside. Others propose “civilian”: someone who was not a soldier of Christ. Others, simply “outsider”. No theory has won.
-
-Historian James O'Donnell proposes, as a hypothesis, something else: a jibe, thrown even at city senators. One clue: authors like Augustine almost avoided the word when trying to persuade non-Christians. Calling a senator a “hick” was funny and cutting at once.
-
-Who decides when a name becomes an insult? That was Datos y ociosidades.
+A word can keep the mark of an ancient dispute. Who decides when a name becomes scorn? That was Datos y ociosidades.
 
 ### Storyboard por escenas
 
-**Escena 1** · hook_medias_res · 5.5 s (EN 6.5 s) · fuentes: SRC-001
-- Texto en pantalla: «Paganus = aldeano» / “Paganus = villager”
-- Imagen: File:Les Très Riches Heures du duc de Berry octobre.jpg — Siembra de otoño, Les Très Riches Heures du duc de Berry (c. 1412-1416, mes de octubre).
-- Crédito: Les Très Riches Heures du duc de Berry octobre. Limbourg brothers / Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg
-- Producción: NO IA: archivo de Wikimedia Commons «Les Très Riches Heures du duc de Berry octobre.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
+**Escena 1** · hook_medias_res · 4 s (EN 4 s) · fuentes: SRC-001, SRC-003
+- Texto en pantalla: «Paganus: aldeano en latín» / “Paganus: villager in Latin”
+- Imagen: File:Millet, Jean-François - Man with a Hoe - Google Art Project.jpg — El hombre de la azada (L'Homme à la houe), Jean-François Millet (c. 1860-1862). Pintura del siglo XIX: se ve una azada; no es una escena romana.
+- Crédito: Millet, Jean-François - Man with a Hoe - Google Art Project. Jean-François Millet. Public domain. https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg
+- Producción: NO IA: archivo de Wikimedia Commons «Millet, Jean-François - Man with a Hoe - Google Art Project.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 2** · desarrollo · 5.5 s (EN 6 s) · fuentes: SRC-001, SRC-002
-- Texto en pantalla: «Pagus: la aldea» / “Pagus: the village”
+**Escena 2** · desarrollo · 17.5 s (EN 19.5 s) · fuentes: SRC-001, SRC-003
+- Texto en pantalla: «Pagus: la comarca» / “Pagus: a country district”
 - Imagen: File:Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720.jpg — Inscripción romana que menciona un pagus (pagus Condrustis), Museo del Cincuentenario, Bruselas.
 - Crédito: Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720. Daderot. Public domain. https://commons.wikimedia.org/wiki/File:Inscription_evoking_the_pagus_Condrustis,_found_in_Hoeilaart,_Brabant,_sandstone_-_Cinquantenaire_Museum_-_Brussels,_Belgium_-_DSC08720.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 3** · desarrollo · 10 s (EN 11 s) · fuentes: SRC-003
-- Texto en pantalla: «Siembra, cosecha, siembra» / “Sow, harvest, sow again”
-- Imagen: File:Les Très Riches Heures du duc de Berry juin.jpg — Trabajos del campo, Les Très Riches Heures du duc de Berry (mes de junio). Imagen medieval como evocación del año agrario.
-- Crédito: Les Très Riches Heures du duc de Berry juin. Limbourg brothers / Barthélemy d'Eyck / Jean Colombe. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg
-- Producción: NO IA: archivo de Wikimedia Commons «Les Très Riches Heures du duc de Berry juin.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
-
-**Escena 4** · desarrollo · 8.5 s (EN 9.5 s) · fuentes: SRC-001, SRC-002
-- Texto en pantalla: «Paganus: el civil» / “Paganus: the civilian”
-- Imagen: File:Trajan's Column - NMR - panel 057 A.jpg — Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía.
+**Escena 3** · desarrollo · 22.5 s (EN 21.5 s) · fuentes: SRC-001, SRC-002, SRC-003
+- Texto en pantalla: «Siglo IV: sentido religioso» / “Fourth century: religious sense”
+- Imagen: File:Trajan's Column - NMR - panel 057 A.jpg — Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía. Ilustra el contraste militar/civil, no el «soldado de Cristo».
 - Crédito: Trajan's Column - NMR - panel 057 A. Joe Mabel. Public domain. https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_-_NMR_-_panel_057_A.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Trajan's Column - NMR - panel 057 A.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 5** · desarrollo · 8.5 s (EN 7.5 s) · fuentes: SRC-001
-- Texto en pantalla: «Hacia el 360, ya es cristiano» / “By 360, a Christian term”
-- Imagen: File:SIR PETER PAUL RUBENS SIEGEN 1577 - 1640 ANTWERP CONSTANTINE PRESENTING THE LABARUM TO HIS TROOPS.jpg — Constantino presenta el lábaro a sus tropas, Rubens (c. 1622). Obra posterior, solo ilustra el mundo cristiano del imperio.
-- Crédito: SIR PETER PAUL RUBENS SIEGEN 1577 - 1640 ANTWERP CONSTANTINE PRESENTING THE LABARUM TO HIS TROOPS. Peter Paul Rubens. Public domain. https://commons.wikimedia.org/wiki/File:SIR_PETER_PAUL_RUBENS_SIEGEN_1577_-_1640_ANTWERP_CONSTANTINE_PRESENTING_THE_LABARUM_TO_HIS_TROOPS.jpg
-- Producción: NO IA: archivo de Wikimedia Commons «SIR PETER PAUL RUBENS SIEGEN 1577 - 1640 ANTWERP CONSTANTINE PRESENTING THE LABARUM TO HIS TROOPS.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
+**Escena 4** · desarrollo · 16 s (EN 19 s) · fuentes: SRC-001, SRC-003
+- Texto en pantalla: «No está demostrado» / “It is not proved”
+- Imagen: File:Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg — Interior del Panteón de Roma, Giovanni Paolo Panini (c. 1734). Pintura posterior; evoca un templo urbano del Imperio.
+- Crédito: Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project. Giovanni Paolo Panini. Public domain. https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg
+- Producción: NO IA: archivo de Wikimedia Commons «Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 6** · desarrollo · 14.5 s (EN 13.5 s) · fuentes: SRC-001, SRC-002
-- Texto en pantalla: «¿Aldeano, civil o de fuera?» / “Villager, civilian or outsider?”
-- Imagen: File:Tertullian2.png — Tertuliano, grabado de André Thevet (siglo XVI).
+**Escena 5** · cierre_historia · 13 s (EN 13 s) · fuentes: SRC-001
+- Texto en pantalla: «Carga despectiva, más tarde» / “A later derogatory charge”
+- Imagen: File:Tertullian2.png — Tertuliano, grabado de André Thevet (siglo XVI). Autor cristiano temprano; evoca el debate posterior sobre el término, no una escena del siglo IV.
 - Crédito: Tertullian2. André Thevet. Public domain. https://commons.wikimedia.org/wiki/File:Tertullian2.png
 - Producción: NO IA: archivo de Wikimedia Commons «Tertullian2.png» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 7** · cierre_historia · 18 s (EN 15.5 s) · fuentes: SRC-001
-- Texto en pantalla: «Una burla, incluso a senadores» / “A jibe, even at senators”
-- Imagen: File:Diptych NicoSym engraving.jpg — Díptico de los Símacos y los Nicómacos (c. 400), grabado antiguo. Familias senatoriales romanas.
-- Crédito: Diptych NicoSym engraving. Autor desconocido. Public domain. https://commons.wikimedia.org/wiki/File:Diptych_NicoSym_engraving.jpg
-- Producción: NO IA: archivo de Wikimedia Commons «Diptych NicoSym engraving.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
-
-**Escena 8** · reflexion_o_pregunta · 5.5 s (EN 5 s) · fuentes: SRC-001
+**Escena 6** · reflexion_o_pregunta · 9 s (EN 8.5 s) · fuentes: SRC-001
 - Texto en pantalla: «Serie: tiempo cíclico» / “Series: cyclical time”
 - Imagen: File:Labors of the months in Tres Riches Heures du Duc de Berry1.jpg — Trabajos de los meses, Les Très Riches Heures du duc de Berry (composición).
 - Crédito: Labors of the months in Tres Riches Heures du Duc de Berry1. Limbourg brothers and others. Public domain. https://commons.wikimedia.org/wiki/File:Labors_of_the_months_in_Tres_Riches_Heures_du_Duc_de_Berry1.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Labors of the months in Tres Riches Heures du Duc de Berry1.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-### Hashtags — PROPUESTA (verifica Pecas)
+### Hashtags — verificados por Pecas (t651u); usar tal cual
 
-- **YouTube ES:** #etimología #roma #historia #palabras #sabiasque #Shorts
-- **TikTok ES:** #etimologia #roma #historia #palabras #navidad
-- **YouTube EN (@datosyociosidadesEN):** #etymology #rome #history #words #didyouknow #Shorts
-- **TikTok EN (@datosyociosidadesEN):** #etymology #rome #history #words #christmas
+- **YouTube ES:** #DatosYOciosidades #roma #latin #palabras #navidad #religion #mitologia #historia #Shorts
+- **TikTok ES:** #roma #latin #palabras #navidad #religion
+- **YouTube EN (@datosyociosidadesEN):** #DatosYOciosidades #pagan #rome #history #words #christmas #mythology #religion #Shorts
+- **TikTok EN (@datosyociosidadesEN):** #pagan #rome #words #christmas #religion
 
 ### Fuentes
 
-- [SRC-001] James J. O'Donnell, «Paganus», Classical Folia 31 (1977), pp. 163-169. <https://faculty.georgetown.edu/jod/paganus.html>
-- [SRC-002] Wordorigins.org, «pagan» (2-feb-2022); cita Lewis & Short, A Latin Dictionary (1879) y OED. <https://www.wordorigins.org/big-list-entries/pagan>
-- [SRC-003] C. Robert Phillips, «Paganalia», Oxford Classical Dictionary (2016). <https://doi.org/10.1093/acrefore/9780199381135.013.4649>
+- [SRC-001] Michele Renee Salzman, «pagan, paganism», Oxford Classical Dictionary (rev. 21-dic-2022; en línea 22-dic-2015). <https://doi.org/10.1093/acrefore/9780199381135.013.4648>
+- [SRC-002] Mattias Gassman, «Christianity and Graeco-Roman Paganism», St Andrews Encyclopaedia of Theology, 2022. <https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism>
+- [SRC-003] Alan Cameron, The Last Pagans of Rome, Oxford University Press, 2011, cap. 1 «Pagans and Polytheists». <https://doi.org/10.1093/acprof:oso/9780199747276.003.0002>
 
 ### Imágenes y licencias
 
-- Les Très Riches Heures du duc de Berry octobre — Limbourg brothers / Barthélemy d'Eyck — Public domain — <https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg>
+- Millet, Jean-François - Man with a Hoe - Google Art Project — Jean-François Millet — Public domain — <https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg>
 - Inscription evoking the pagus Condrustis, found in Hoeilaart, Brabant, sandstone - Cinquantenaire Museum - Brussels, Belgium - DSC08720 — Daderot — Public domain — <https://commons.wikimedia.org/wiki/File:Inscription_evoking_the_pagus_Condrustis,_found_in_Hoeilaart,_Brabant,_sandstone_-_Cinquantenaire_Museum_-_Brussels,_Belgium_-_DSC08720.jpg>
-- Les Très Riches Heures du duc de Berry juin — Limbourg brothers / Barthélemy d'Eyck / Jean Colombe — Public domain — <https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg>
 - Trajan's Column - NMR - panel 057 A — Joe Mabel — Public domain — <https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_-_NMR_-_panel_057_A.jpg>
-- SIR PETER PAUL RUBENS SIEGEN 1577 - 1640 ANTWERP CONSTANTINE PRESENTING THE LABARUM TO HIS TROOPS — Peter Paul Rubens — Public domain — <https://commons.wikimedia.org/wiki/File:SIR_PETER_PAUL_RUBENS_SIEGEN_1577_-_1640_ANTWERP_CONSTANTINE_PRESENTING_THE_LABARUM_TO_HIS_TROOPS.jpg>
+- Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project — Giovanni Paolo Panini — Public domain — <https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg>
 - Tertullian2 — André Thevet — Public domain — <https://commons.wikimedia.org/wiki/File:Tertullian2.png>
-- Diptych NicoSym engraving — Autor desconocido — Public domain — <https://commons.wikimedia.org/wiki/File:Diptych_NicoSym_engraving.jpg>
 - Labors of the months in Tres Riches Heures du Duc de Berry1 — Limbourg brothers and others — Public domain — <https://commons.wikimedia.org/wiki/File:Labors_of_the_months_in_Tres_Riches_Heures_du_Duc_de_Berry1.jpg>
 
 ### Notas de rigor y dudas
 
+- Guion ES: texto exacto de ChatGPT (209 palabras), verificado por Pecas (t651u). No se altera una coma. «Paganus» queda explicado solo dentro del guion (escena 1); el título y la portada dicen «pagano».
+- Traducción EN: de ESTE guion, no del anterior. Cierre: «Who decides when a name becomes scorn? That was Datos y ociosidades.» (12 palabras, ≤6 s).
 - Hook (gancho actual): posadas 16-24 dic 2026 (UnoTV, 26-nov-2026). Lo único que se afirma es la fecha; no se afirma que «pagano» sea tendencia.
-- REGLA DE LENGUAJE (idea de Mj, 23-nov): no usar «paganismo»; decir «pueblos agrarios»/«cultos antiguos». Aquí «pagano» solo aparece como la palabra estudiada, entre comillas. Si Mj prefiere no usarla ni en el título, alternativa: «¿Por qué un aldeano dio nombre a los cultos antiguos?».
-- OJO con la tesis popular «paganus = campesino, por eso se llamó así a los no cristianos»: es la explicación que daban los autores del siglo IV (Orosio, Historiae adversus paganos, prólogo 9, hacia 417), pero O'Donnell la considera probable etimología errónea y el origen del sentido cristiano es discutido (tres teorías: rural, civil/miles Christi, «el de fuera»). La cápsula lo dice así; no afirma el origen rural como hecho.
-- Tertuliano (De corona, c. 211): paganus como «civil» frente a miles; O'Donnell lo da como plausible pero no seguro para la derivación cristiana. Se dice solo que lo usa en sentido de «civil».
-- Cifra «hacia 360 / 370»: O'Donnell (Mario Victorino, convertido c. 355, m. 361; ley del 370 en el Código Teodosiano).
-- Imágenes medievales (Très Riches Heures) y barrocas (Rubens) solo evocan; los pies de imagen lo dicen.
-- **Comparación con el guion de Pecas (ChatGPT, 209 palabras):** no tengo ese texto en el repo ni en lo recibido; no lo comparé. El de arriba es el mío (193 palabras) y no se monta hasta que Pecas lo revise. «Paganus» queda explicado solo dentro del guion (escena 1); el título y la portada dicen «pagano».
+- Imagen de la escena 1: Jean-François Millet, El hombre de la azada (L'Homme à la houe, c. 1860-1862), Wikimedia Commons, dominio público. Se ve con claridad una azada. Es pintura del siglo XIX, no romana; el pie lo dice. Crédito: El hombre de la azada. Jean-François Millet. Public domain. https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg
+- Fuentes pedidas por Pecas: Salzman (OCD, «pagan, paganism»; se leyó el resumen de oxfordre, el artículo completo está detrás de pago); Gassman (SAET, texto completo abierto); Cameron, The Last Pagans of Rome, cap. 1 (se leyó el inicio del capítulo en una vista previa y el resumen del DOI).
+- La voz no afirma que «paganus» naciera como insulto ni fija una fecha para la carga despectiva («Con el tiempo»). Salzman anota que algunos discuten si el término ya era despectivo en el siglo IV. Cameron rechaza la explicación del «paleto».
+- REGLA DE LENGUAJE: «pagano» solo aparece en el título (palabra conocida, decisión de Pecas) y, en el guion, al estudiar la palabra; el resto dice «cultos tradicionales» y «pueblos agrarios».
+- No se usa O'Donnell en esta versión (queda fuera: no está entre las fuentes pedidas). No se usa ninguna tesis ni libro de Marco Juárez.
+- **Guion ES:** texto exacto de ChatGPT (209 palabras), verificado por Pecas. Conteos por palabras separadas por espacios: ES 209, EN 222 (traducción de este mismo guion).
 
 ---
 
@@ -200,20 +166,20 @@ Who decides when a name becomes an insult? That was Datos y ociosidades.
 - **Título ES:** ¿El Año Nuevo volvía a crear el mundo?
 - **Title EN:** Did New Year create the world again?
 - **Portada (primer fotograma):** «¿EL AÑO NUEVO VOLVÍA A CREAR EL MUNDO?» / “DID NEW YEAR CREATE THE WORLD AGAIN?”
-- **Fecha de Pecas:** martes 8-dic-2026, 12:00 CDMX · OCUPADO: «¿Por qué Tilikum mató a su entrenadora?» (2zOR98_z3k8), 12:00, privado/programado
-- **Alternativas:** A: mar 8-dic 13:30 (libre). B: jue 10-dic 12:00 (libre).
+- **Fecha de Pecas:** jueves 10-dic-2026, 12:00 CDMX · Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día 00:30, 01:30 y 18:00). Pecas confirma el EN libre a las 12:00.
+- **Alternativas:** Calendario confirmado: opción B (t651u).
 - **Carpeta en el repo:** `proyectos/2026-12-09_eliade-ano-nuevo-crea-mundo/` (guion.md, storyboard.json, metadata.json, licencias.json)
 - **Gancho actual:** El Adviento empezó el domingo 29-nov-2026: para la Iglesia católica comienza el año litúrgico. Ejemplo vivo de «año nuevo» fuera de enero, a unas semanas del 31 de diciembre.
   - Fuente: USCCB, «What is Advent?» (domingo 29-nov a jueves 24-dic de 2026; «Beginning the Church's liturgical year»). <https://www.usccb.org/prayer-worship/liturgical-year/advent>
   - Verificado: 2026-11-28. Verificado en la página de la USCCB. Gancho alterno si Pecas lo prefiere: Spotify Wrapped (fecha NO confirmada por Spotify el 28-nov; se esperaba el 2-dic, según Official Charts). Re-verificar después del 2-dic antes de usarlo.
-- **Duración:** ES 188 palabras ≈ 74 s de voz + 6 s de cortinilla = 80 s · EN 179 palabras ≈ 70 s + 6 s ≈ 76 s
-- **Cierre (última escena):** ES 12 palabras ≈ 4.5 s · EN 12 palabras ≈ 4.4 s (límite 6 s) ✔
+- **Duración:** ES 190 palabras ≈ 74 s de voz + 6 s de cortinilla = 80 s · EN 190 palabras ≈ 73 s + 6 s ≈ 79 s
+- **Cierre (pregunta final + firma):** ES 12 palabras («¿Qué repites tú cada 31 de diciembre? Esto fue Datos y ociosidades.») ≈ 4.5 s · EN 12 palabras («What do you repeat every December 31? That was Datos y ociosidades.») ≈ 4.4 s (límite 6 s)
 
 ### Guion ES
 
 En Babilonia, cada Año Nuevo, el mundo se creaba otra vez.
 
-En el festival del Akitu, el cuarto día, el sacerdote recitaba ante la estatua de Marduk el poema de la creación: el Enuma Elish.
+En el festival del Akitu, el cuarto día, el sacerdote recitaba ante la estatua de Marduk el poema de la creación, llamado el Enuma Elish.
 
 Para el rumano Mircea Eliade, que lo analizó en El mito del eterno retorno, en 1949, aquello no era recordar: el combate, la victoria y la creación ocurrían en ese mismo momento.
 
@@ -221,7 +187,7 @@ Eliade sostuvo que, en muchas sociedades tradicionales, el año se medía por la
 
 Su idea: para ellas el tiempo no era una línea, sino un ritmo del cosmos que los ritos renovaban. Para el hombre moderno, de herencia judeocristiana, solo existe la historia.
 
-Este año, el Adviento empezó el 29 de noviembre: para la Iglesia católica, comenzó un año litúrgico nuevo.
+Este año, el Adviento empezó el domingo 29 de noviembre: para la Iglesia católica, comenzó un año litúrgico nuevo.
 
 Pero el antropólogo Edmund Leach objetó en 1966 que no todas las culturas piensan así, y que el cristianismo siempre convivió con el tiempo cíclico. El propio Eliade admitió que su título podía confundir.
 
@@ -229,43 +195,43 @@ Pero el antropólogo Edmund Leach objetó en 1966 que no todas las culturas pien
 
 ### Script EN
 
-In Babylon, every New Year, the world was created again.
+In Babylon, every New Year, the world was created again from the beginning.
 
-At the Akitu festival, on the fourth day, the priest recited the poem of creation before the statue of Marduk: the Enuma Elish.
+At the Babylonian Akitu festival, on the fourth day, the high priest recited the poem of creation before the statue of Marduk: the Enuma Elish.
 
-For the Romanian scholar Mircea Eliade, who analyzed it in The Myth of the Eternal Return in 1949, this was not remembering: the combat, the victory and the creation took place at that very moment.
+For the Romanian historian of religion Mircea Eliade, who analyzed it in The Myth of the Eternal Return in 1949, this was not remembering: the combat, the victory and the creation took place at that very moment.
 
-Eliade argued that in many traditional societies the year was measured by the harvest: New Year was the day the new grain could be eaten.
+Eliade argued that in many traditional societies the year was measured by the harvest: New Year was the day the new grain could first be eaten.
 
-His idea: for them time was not a line but a rhythm of the cosmos, which rituals renewed. For modern man, heir to Judeo-Christian tradition, only history exists.
+His idea: for them time was not a line but a rhythm of the cosmos, which rituals renewed. For modern man, heir to the Judeo-Christian tradition, only history exists.
 
-This year, Advent began on November 29: for the Catholic Church, a new liturgical year started.
+This year, Advent began on Sunday, November 29: for the Catholic Church, a new liturgical year started.
 
-But anthropologist Edmund Leach objected in 1966 that not all cultures think this way, and that Christianity always lived alongside cyclical time. Eliade himself admitted his title could be confusing.
+But the anthropologist Edmund Leach objected in 1966 that not all cultures think this way, and that Christianity always lived alongside cyclical time. Eliade himself admitted his title could be confusing.
 
 What do you repeat every December 31? That was Datos y ociosidades.
 
 ### Storyboard por escenas
 
-**Escena 1** · hook_medias_res · 4.5 s (EN 4 s) · fuentes: SRC-002
+**Escena 1** · hook_medias_res · 4.5 s (EN 5 s) · fuentes: SRC-002
 - Texto en pantalla: «Cada año, el mundo de nuevo» / “Every year, the world again”
 - Imagen: File:Glazed Brick Relief of Mushkhushshu Dragon from Ishtar Gate Babylon Istanbul Archaeology Museums.jpg — Dragón mušḫuššu, animal de Marduk, relieve de ladrillo vidriado de la Puerta de Ishtar (Babilonia, siglo VI a. C.), Museos Arqueológicos de Estambul.
 - Crédito: Glazed Brick Relief of Mushkhushshu Dragon from Ishtar Gate Babylon Istanbul Archaeology Museums. Ywpark2003. CC0. https://commons.wikimedia.org/wiki/File:Glazed_Brick_Relief_of_Mushkhushshu_Dragon_from_Ishtar_Gate_Babylon_Istanbul_Archaeology_Museums.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Glazed Brick Relief of Mushkhushshu Dragon from Ishtar Gate Babylon Istanbul Archaeology Museums.jpg» (CC0); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 2** · desarrollo · 9.5 s (EN 9 s) · fuentes: SRC-002, SRC-003
+**Escena 2** · desarrollo · 10 s (EN 9.5 s) · fuentes: SRC-002, SRC-003
 - Texto en pantalla: «Akitu: se recita la creación» / “Akitu: creation recited”
 - Imagen: File:Enuma elish AN1926.373.jpg — Tablilla con el Enuma Elish (AN1926.373).
 - Crédito: Enuma elish AN1926.373. Zunkir. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Enuma_elish_AN1926.373.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Enuma elish AN1926.373.jpg» (CC BY-SA 4.0); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 3** · desarrollo · 12.5 s (EN 13.5 s) · fuentes: SRC-001
+**Escena 3** · desarrollo · 12.5 s (EN 14 s) · fuentes: SRC-001
 - Texto en pantalla: «Ocurría en ese momento» / “It happened right then”
 - Imagen: File:Chaos Monster and Sun God.png — Dios y monstruo del caos, relieve asirio de Nimrud (dibujo de A. H. Layard). Ilustra el tema del combate divino; no se afirma que sea Marduk y Tiamat.
 - Crédito: Chaos Monster and Sun God. editor Austen Henry Layard , drawing by L. Gruner. Public domain. https://commons.wikimedia.org/wiki/File:Chaos_Monster_and_Sun_God.png
 - Producción: NO IA: archivo de Wikimedia Commons «Chaos Monster and Sun God.png» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 4** · desarrollo · 10.5 s (EN 9.5 s) · fuentes: SRC-001
+**Escena 4** · desarrollo · 10.5 s (EN 10 s) · fuentes: SRC-001
 - Texto en pantalla: «El año sigue la cosecha» / “The year follows the harvest”
 - Imagen: File:Mircea Eliade from Horia Photo 3 English (cropped).jpg — Mircea Eliade (fotografía de la familia Tănăsescu, CC BY-SA 4.0).
 - Crédito: Mircea Eliade from Horia Photo 3 English (cropped). TanasescuFamily. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mircea_Eliade_from_Horia_Photo_3_English_(cropped).jpg
@@ -277,13 +243,13 @@ What do you repeat every December 31? That was Datos y ociosidades.
 - Crédito: Les Très Riches Heures du duc de Berry septembre. Limbourg brothers / Barthélemy d'Eyck / Jean Colombe. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_septembre.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Les Très Riches Heures du duc de Berry septembre.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 6** · cierre_historia · 7 s (EN 6.5 s) · fuentes: SRC-004
+**Escena 6** · cierre_historia · 7.5 s (EN 6.5 s) · fuentes: SRC-004
 - Texto en pantalla: «29 de noviembre: año litúrgico nuevo» / “Nov. 29: a new liturgical year”
 - Imagen: File:Fra Angelico - The Annunciation - WGA0455.jpg — La Anunciación, Fra Angelico (c. 1425-1426), Museo del Prado.
 - Crédito: Fra Angelico - The Annunciation - WGA0455. Fra Angelico. Public domain. https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_The_Annunciation_-_WGA0455.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Fra Angelico - The Annunciation - WGA0455.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 7** · cierre_historia · 13 s (EN 11.5 s) · fuentes: SRC-005, SRC-001
+**Escena 7** · cierre_historia · 13 s (EN 12 s) · fuentes: SRC-005, SRC-001
 - Texto en pantalla: «Leach: no todos piensan así» / “Leach: not all cultures do”
 - Imagen: File:Les Très Riches Heures du duc de Berry mars.jpg — Labores de marzo, Les Très Riches Heures du duc de Berry.
 - Crédito: Les Très Riches Heures du duc de Berry mars. Limbourg brothers / Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg
@@ -295,12 +261,12 @@ What do you repeat every December 31? That was Datos y ociosidades.
 - Crédito: Les Très Riches Heures du duc de Berry - Janvier. Limbourg brothers. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_Janvier.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Les Très Riches Heures du duc de Berry - Janvier.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-### Hashtags — PROPUESTA (verifica Pecas)
+### Hashtags — verificados por Pecas (t651u); usar tal cual
 
-- **YouTube ES:** #eliade #babilonia #mitología #tiempo #sabiasque #Shorts
-- **TikTok ES:** #eliade #babilonia #mitologia #adviento #tiempo
-- **YouTube EN (@datosyociosidadesEN):** #eliade #babylon #mythology #time #didyouknow #Shorts
-- **TikTok EN (@datosyociosidadesEN):** #eliade #babylon #mythology #newyear #time
+- **YouTube ES:** #DatosYOciosidades #babilonia #mitologia #adviento #rito #religion #mito #tiempo #Shorts
+- **TikTok ES:** #babilonia #mitologia #adviento #rito #religion
+- **YouTube EN (@datosyociosidadesEN):** #DatosYOciosidades #babylon #mythology #newyear #advent #ritual #religion #myth #time #Shorts
+- **TikTok EN (@datosyociosidadesEN):** #babylon #mythology #newyear #advent #ritual
 
 ### Fuentes
 
@@ -337,14 +303,14 @@ What do you repeat every December 31? That was Datos y ociosidades.
 - **Título ES:** ¿Un muérdago mató a un dios?
 - **Title EN:** Did a mistletoe kill a god?
 - **Portada (primer fotograma):** «¿UN MUÉRDAGO MATÓ A UN DIOS?» / “DID A MISTLETOE KILL A GOD?”
-- **Fecha de Pecas:** miércoles 9-dic-2026, 12:00 CDMX · Sin choque: 12:00 libre en el canal ES (solo hay 18:00 ese día)
-- **Alternativas:** A: se queda mié 9 12:00. B: vie 11-dic 12:00 (libre).
+- **Fecha de Pecas:** viernes 11-dic-2026, 12:00 CDMX · Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día solo hay 18:00). Pecas confirma el EN libre a las 12:00.
+- **Alternativas:** Calendario confirmado: opción B (t651u).
 - **Carpeta en el repo:** `proyectos/2026-12-10_baldr-muerdago-frazer/` (guion.md, storyboard.json, metadata.json, licencias.json)
 - **Gancho actual:** Solsticio de invierno: lunes 21-dic-2026 a las 20:50 UTC (14:50 hora de la Ciudad de México); el muérdago adorna la Navidad. La voz solo afirma la fecha y la hora.
   - Fuente: U.S. Naval Observatory, «Earth's Seasons» 2026: solsticio 21-dic, 20:50 UT. <https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=true&tz_sign=1&year=2026>
   - Verificado: 2026-11-28. Verificado también con Royal Observatory Greenwich y timeanddate. Gancho moderado (fecha astronómica + decoración navideña), no una tendencia medida.
-- **Duración:** ES 206 palabras ≈ 81 s de voz + 6 s de cortinilla = 87 s · EN 187 palabras ≈ 72 s + 6 s ≈ 78 s
-- **Cierre (última escena):** ES 11 palabras ≈ 4.2 s · EN 13 palabras ≈ 4.8 s (límite 6 s) ✔
+- **Duración:** ES 206 palabras ≈ 81 s de voz + 6 s de cortinilla = 87 s · EN 190 palabras ≈ 74 s + 6 s ≈ 80 s
+- **Cierre (pregunta final + firma):** ES 11 palabras («¿Qué repites al colgar un muérdago? Esto fue Datos y ociosidades.») ≈ 4.2 s · EN 13 palabras («What do you repeat when you hang mistletoe? That was Datos y ociosidades.») ≈ 4.8 s (límite 6 s)
 
 ### Guion ES
 
@@ -378,7 +344,7 @@ In the poem Völuspá, when the world ends, green earth rises again from the sea
 
 But the Edda was written down in the thirteenth century, in Christian times, and Pliny never mentions Baldr. Joining the pieces is Frazer's reading, not a fact.
 
-On December 21, at 20:50 UTC, comes the winter solstice: the shortest day.
+On December 21, at 20:50 UTC, comes the winter solstice: the shortest day in the north.
 
 What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 
@@ -420,7 +386,7 @@ What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 - Crédito: AM 738 4to, 36v, BW Baldr. Autor desconocido. Public domain. https://commons.wikimedia.org/wiki/File:AM_738_4to,_36v,_BW_Baldr.jpeg
 - Producción: NO IA: archivo de Wikimedia Commons «AM 738 4to, 36v, BW Baldr.jpeg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-**Escena 7** · cierre_historia · 8.5 s (EN 5 s) · fuentes: SRC-005
+**Escena 7** · cierre_historia · 8.5 s (EN 6.5 s) · fuentes: SRC-005
 - Texto en pantalla: «21 dic: solsticio de invierno» / “Dec. 21: winter solstice”
 - Imagen: File:Viscum album - Köhler–s Medizinal-Pflanzen-281.jpg — Muérdago (Viscum album), lámina de Köhler's Medizinal-Pflanzen.
 - Crédito: Viscum album - Köhler–s Medizinal-Pflanzen-281. Walther Otto Müller. Public domain. https://commons.wikimedia.org/wiki/File:Viscum_album_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-281.jpg
@@ -432,11 +398,11 @@ What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 - Crédito: Les Très Riches Heures du duc de Berry décembre. Barthélemy d'Eyck. Public domain. https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_d%C3%A9cembre.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Les Très Riches Heures du duc de Berry décembre.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-### Hashtags — PROPUESTA (verifica Pecas)
+### Hashtags — verificados por Pecas (t651u); usar tal cual
 
-- **YouTube ES:** #muérdago #mitología #navidad #frazer #sabiasque #Shorts
-- **TikTok ES:** #muerdago #mitologia #navidad #solsticio #frazer
-- **YouTube EN (@datosyociosidadesEN):** #mistletoe #mythology #christmas #solstice #didyouknow #Shorts
+- **YouTube ES:** #DatosYOciosidades #odin #loki #mitologia #navidad #roble #vikingos #nordico #historia #Shorts
+- **TikTok ES:** #odin #loki #mitologia #navidad #vikingos
+- **YouTube EN (@datosyociosidadesEN):** #DatosYOciosidades #mistletoe #mythology #christmas #solstice #norse #odin #loki #vikings #Shorts
 - **TikTok EN (@datosyociosidadesEN):** #mistletoe #mythology #christmas #solstice #norse
 
 ### Fuentes
@@ -475,18 +441,18 @@ What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 - **Título ES:** ¿Todos los mitos hablan del Sol? NO
 - **Title EN:** Are all myths about the Sun? NO
 - **Portada (primer fotograma):** «¿TODOS LOS MITOS HABLAN DEL SOL? NO» / “ARE ALL MYTHS ABOUT THE SUN? NO”
-- **Fecha de Pecas:** jueves 10-dic-2026, 12:00 CDMX · Sin choque: 12:00 libre en el canal ES (solo 00:30, 01:30 y 18:00 ese día)
-- **Alternativas:** A: se queda jue 10 12:00. B: dom 13-dic 12:00 (libre; el pico de las Gemínidas es esa noche).
+- **Fecha de Pecas:** domingo 13-dic-2026, 12:00 CDMX · Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día 09:00, 17:00, 18:00 y 19:00). Pecas confirma el EN libre a las 12:00. Esa noche es el pico de las Gemínidas.
+- **Alternativas:** Calendario confirmado: opción B (t651u).
 - **Carpeta en el repo:** `proyectos/2026-12-12_lang-mitos-sol/` (guion.md, storyboard.json, metadata.json, licencias.json)
-- **Gancho actual:** Gemínidas: pico la noche del 13 al 14 de diciembre de 2026 (activas del 4 al 17); su cuerpo padre, el asteroide 3200 Phaethon, se llama como el hijo del dios Sol. Se publica el jueves 10 (cuatro días antes del pico), por eso la voz dice «la noche del 13 al 14», no «esta noche».
+- **Gancho actual:** Gemínidas: pico la noche del 13 al 14 de diciembre de 2026 (activas del 4 al 17); su cuerpo padre, el asteroide 3200 Phaethon, se llama como el hijo del dios Sol. Se publica el domingo 13, día del pico (IMO/NASA: noche del 13 al 14). La voz dice «Esta noche» / “Tonight”.
   - Fuente: NASA Science, «Geminids» (pico 13-14 dic 2026; origen 3200 Phaethon; nombrado por el personaje que condujo el carro de Helios). International Meteor Organization, calendario 2026/2027 (pico 13-14 dic; Luna 15 % iluminada). <https://science.nasa.gov/solar-system/meteors-meteorites/geminids/>
   - Verificado: 2026-11-28. Verificado en NASA e IMO; la Luna estará ~15 % iluminada (IMO). La observación depende del clima y del cielo local.
-- **Duración:** ES 209 palabras ≈ 82 s de voz + 6 s de cortinilla = 88 s · EN 204 palabras ≈ 79 s + 6 s ≈ 85 s
-- **Cierre (última escena):** ES 13 palabras ≈ 4.9 s · EN 16 palabras ≈ 5.9 s (límite 6 s) ✔
+- **Duración:** ES 203 palabras ≈ 80 s de voz + 6 s de cortinilla = 86 s · EN 197 palabras ≈ 76 s + 6 s ≈ 82 s
+- **Cierre (pregunta final + firma):** ES 13 palabras («¿Cuánto del cielo ves, y cuánto pones tú? Esto fue Datos y ociosidades.») ≈ 4.9 s · EN 16 palabras («How much sky do you see, how much do you add? That was Datos y ociosidades.») ≈ 5.9 s (límite 6 s)
 
 ### Guion ES
 
-La noche del 13 al 14 de diciembre llueven estrellas fugaces. Vienen de un asteroide llamado Faetón, como el hijo del Sol en el mito griego.
+Esta noche llueven estrellas fugaces. Vienen de un asteroide llamado Faetón, como el hijo del Sol en el mito griego.
 
 Faetón quiso conducir el carro de su padre, el Sol, y cayó. El asteroide recibió su nombre por acercarse tanto al Sol.
 
@@ -504,7 +470,7 @@ En 1870, R. F. Littledale se burló de la teoría: con el método de Müller, pr
 
 ### Script EN
 
-On the night of December 13 to 14, shooting stars rain down. They come from an asteroid named Phaethon, like the Sun's son in Greek myth.
+Tonight, shooting stars rain down. They come from an asteroid named Phaethon, like the Sun's son in Greek myth.
 
 Phaethon tried to drive his father's chariot, the Sun, and fell. The asteroid got his name for passing so close to the Sun.
 
@@ -522,7 +488,7 @@ How much sky do you see, how much do you add? That was Datos y ociosidades.
 
 ### Storyboard por escenas
 
-**Escena 1** · hook_medias_res · 10 s (EN 10 s) · fuentes: SRC-001
+**Escena 1** · hook_medias_res · 8 s (EN 7.5 s) · fuentes: SRC-001
 - Texto en pantalla: «Gemínidas: lluvia de estrellas» / “Geminids meteor shower”
 - Imagen: File:Geminids Over Kitt Peak National Observatory (iotw2352a).jpg — Gemínidas sobre el Observatorio Nacional de Kitt Peak (NOIRLab/NSF/AURA/R. Sparks, CC BY 4.0).
 - Crédito: Geminids Over Kitt Peak National Observatory (iotw2352a). KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab). CC BY 4.0. https://commons.wikimedia.org/wiki/File:Geminids_Over_Kitt_Peak_National_Observatory_(iotw2352a).jpg
@@ -570,12 +536,12 @@ How much sky do you see, how much do you add? That was Datos y ociosidades.
 - Crédito: Century Mag Andrew Lang at work. Drawing by Burne Murdock; engraving by J. F. Jungling.. Public domain. https://commons.wikimedia.org/wiki/File:Century_Mag_Andrew_Lang_at_work.png
 - Producción: NO IA: archivo de Wikimedia Commons «Century Mag Andrew Lang at work.png» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-### Hashtags — PROPUESTA (verifica Pecas)
+### Hashtags — verificados por Pecas (t651u); usar tal cual
 
-- **YouTube ES:** #mitología #gemínidas #sol #antropología #sabiasque #Shorts
-- **TikTok ES:** #geminidas #mitologia #sol #astronomia #antropologia
-- **YouTube EN (@datosyociosidadesEN):** #mythology #geminids #sun #anthropology #didyouknow #Shorts
-- **TikTok EN (@datosyociosidadesEN):** #geminids #mythology #sun #astronomy #anthropology
+- **YouTube ES:** #DatosYOciosidades #mitologia #sol #antropologia #astronomia #mito #estrellas #historia #Shorts
+- **TikTok ES:** #mitologia #sol #antropologia #astronomia #estrellas
+- **YouTube EN (@datosyociosidadesEN):** #DatosYOciosidades #mythology #sun #anthropology #astronomy #myth #stars #meteor #history #Shorts
+- **TikTok EN (@datosyociosidadesEN):** #mythology #sun #astronomy #stars #meteor
 
 ### Fuentes
 
@@ -597,7 +563,7 @@ How much sky do you see, how much do you add? That was Datos y ociosidades.
 
 ### Notas de rigor y dudas
 
-- Hook: Gemínidas, pico 13-14 dic 2026 (NASA, IMO); el asteroide 3200 Phaethon lleva el nombre del hijo de Helios (NASA). Con la publicación del jueves 10, la voz dice «la noche del 13 al 14». Si se mueve a domingo 13 (opción B del paquete), el gancho mejora: «esta noche».
+- Hook: Gemínidas, pico 13-14 dic 2026 (NASA, IMO); el asteroide 3200 Phaethon lleva el nombre del hijo de Helios (NASA). Publicación el domingo 13: la voz dice «Esta noche» / “Tonight”.
 - Eslabón cíclico: el MÁS DÉBIL de la serie. Müller leía los mitos como el ciclo del día (amanecer/atardecer); Lang discute eso. Si Mj quiere más tiempo cíclico explícito, alternativa para esta cápsula: Lang y el rito (el rito repite el mito cada año). No lo desarrollé por falta de fuente verificada en esta ronda.
 - Terminología: Lang usa «savage» y «savage state»; hoy es despectivo y su esquema evolutivo está superado. La voz dice «pueblos de todo el mundo» y «un modo de pensar donde todo tiene vida». Marcar en la descripción que es una teoría del siglo XIX.
 - Littledale: la parodia afirma que Müller es un mito solar; «Müller» = molinero (verificado en languagehat, que cita el texto). El significado de «Max» (chief/grande) NO se incluye en la voz por no tener fuente primaria abierta.
@@ -611,14 +577,14 @@ How much sky do you see, how much do you add? That was Datos y ociosidades.
 - **Título ES:** ¿Creían los griegos en una rueda de renacimientos?
 - **Title EN:** Did the Greeks believe in a wheel of rebirths?
 - **Portada (primer fotograma):** «¿CREÍAN LOS GRIEGOS EN UNA RUEDA DE RENACIMIENTOS?» / “DID THE GREEKS BELIEVE IN A WHEEL OF REBIRTHS?”
-- **Fecha de Pecas:** sábado 12-dic-2026, 12:00 CDMX · OCUPADO: «¿Funcionó liberar a Keiko?» (x2jy9addTa0), 12:00, privado/programado
-- **Alternativas:** A: sáb 12-dic 13:30 (libre). B: lun 14-dic 12:00 (libre). C: si se quiere el gancho Bodhi Day vivo, mar 8-dic 13:30 (libre) con la escena 1 en presente.
+- **Fecha de Pecas:** lunes 14-dic-2026, 12:00 CDMX · Sin choque a las 12:00 en el canal ES (API, 28-nov; ese día 00:30 y 01:30). Pecas confirma el EN libre a las 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado.
+- **Alternativas:** Calendario confirmado: opción B (t651u). El cap. 5 se queda en pasado.
 - **Carpeta en el repo:** `proyectos/2026-12-08_orfismo-rueda-nacimientos/` (guion.md, storyboard.json, metadata.json, licencias.json)
-- **Gancho actual:** Martes 8 de diciembre de 2026: Bodhi Day (Rohatsu), aniversario del despertar del Buda en la tradición del norte (en la del sur se celebra en Wesak). Con la publicación del sábado 12 el gancho ya pasó: la voz lo dice en pasado («se recordó»). HOOK DÉBIL en esta fecha; ver opción C del paquete (publicar el martes 8).
+- **Gancho actual:** Martes 8 de diciembre de 2026: Bodhi Day (Rohatsu), aniversario del despertar del Buda en la tradición del norte (en la del sur se celebra en Wesak). Con la publicación del lunes 14 el gancho (8-dic) ya pasó: la voz lo dice en pasado («se recordó»), como acordó Pecas (t651u, opción B).
   - Fuente: Harvard Divinity School, Multifaith Calendar: «Bodhi Day (Rohatsu), Tue., Dec. 8, 2026». <https://www.hds.harvard.edu/community-life/religious-and-spiritual-life/multifaith-calendar>
   - Verificado: 2026-11-28. Verificado en HDS. HDS advierte que las fechas y nombres de las celebraciones budistas varían mucho entre culturas y comunidades.
-- **Duración:** ES 211 palabras ≈ 82 s de voz + 6 s de cortinilla = 88 s · EN 200 palabras ≈ 77 s + 6 s ≈ 83 s
-- **Cierre (última escena):** ES 13 palabras ≈ 4.9 s · EN 14 palabras ≈ 5.2 s (límite 6 s) ✔
+- **Duración:** ES 209 palabras ≈ 82 s de voz + 6 s de cortinilla = 88 s · EN 200 palabras ≈ 77 s + 6 s ≈ 83 s
+- **Cierre (pregunta final + firma):** ES 13 palabras («¿La rueda era de vidas, o de dolor? Esto fue Datos y ociosidades.») ≈ 4.9 s · EN 14 palabras («Was the wheel one of lives, or of pain? That was Datos y ociosidades.») ≈ 5.2 s (límite 6 s)
 
 ### Guion ES
 
@@ -626,9 +592,9 @@ El martes 8 de diciembre se recordó el despertar del Buda. Para una parte del b
 
 En tumbas griegas del siglo cuarto antes de nuestra era aparecieron laminillas de oro con instrucciones para el alma. Una, de Turios, en el sur de Italia, dice: «Salí volando del círculo del pesado dolor».
 
-Para Alberto Bernabé y Ana Isabel Jiménez San Cristóbal, ese círculo es el ciclo de las reencarnaciones, una rueda de nacimientos. La recompensa de la iniciación sería salir de ella.
+Para Alberto Bernabé y Ana Isabel Jiménez San Cristóbal, ese círculo es el ciclo de reencarnaciones, una rueda de nacimientos. La recompensa de la iniciación sería salir de ella.
 
-Se apoyan en textos tardíos de Proclo y de Simplicio, que citan un verso atribuido a Orfeo sobre liberar a las almas humanas «del círculo» y darles respiro del mal.
+Se apoyan en textos tardíos de Proclo y Simplicio, que citan un verso atribuido a Orfeo sobre liberar a las almas humanas «del círculo» y darles respiro del mal.
 
 Píndaro, en el 476 antes de nuestra era, habla de almas que vivieron tres veces a cada lado de la muerte sin hacer daño, y llegan a las Islas de los Bienaventurados.
 
@@ -706,12 +672,12 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 - Crédito: Arnold Böcklin - The Isle of the Dead - WGA3029. Arnold Böcklin. Public domain. https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_The_Isle_of_the_Dead_-_WGA3029.jpg
 - Producción: NO IA: archivo de Wikimedia Commons «Arnold Böcklin - The Isle of the Dead - WGA3029.jpg» (Public domain); recorte vertical 9:16 con movimiento lento, sin generar imagen.
 
-### Hashtags — PROPUESTA (verifica Pecas)
+### Hashtags — verificados por Pecas (t651u); usar tal cual
 
-- **YouTube ES:** #orfismo #grecia #reencarnación #mitología #sabiasque #Shorts
-- **TikTok ES:** #orfismo #grecia #reencarnacion #budismo #mitologia
-- **YouTube EN (@datosyociosidadesEN):** #orphism #greece #reincarnation #mythology #didyouknow #Shorts
-- **TikTok EN (@datosyociosidadesEN):** #orphism #greece #reincarnation #bodhiday #mythology
+- **YouTube ES:** #DatosYOciosidades #grecia #budismo #mitologia #religion #misterio #filosofia #historia #Shorts
+- **TikTok ES:** #grecia #budismo #mitologia #religion #filosofia
+- **YouTube EN (@datosyociosidadesEN):** #DatosYOciosidades #greece #reincarnation #mythology #buddhism #religion #soul #mystery #history #Shorts
+- **TikTok EN (@datosyociosidadesEN):** #greece #reincarnation #mythology #buddhism #religion
 
 ### Fuentes
 
@@ -745,15 +711,16 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 - Proclo (siglo V) y Simplicio (siglo VI) son «siglos después» de las laminillas (siglo IV a. C.). El OF 348 de Bernabé = Proclo in Tim. III 296.7 según BMCR; Kern 230 = Simplicio in Cael. 377.12.
 - Píndaro: texto griego correcto pero la traducción de Wheelwright es libre; la voz traduce del griego. Que ese pasaje sea «órfico» o «pitagórico» es debatido; la voz no lo dice.
 - No se usó ninguna tesis ni libro de Marco Juárez en esta cápsula (no hace falta crédito a Marco Juárez).
-- Calendario de Pecas (t648u): sáb 12-dic 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado; la voz usa «se recordó». Si Pecas prefiere gancho vivo, ver opción C del paquete.
-- **Escena 1 si se elige la opción C (publicar el mar 8-dic):** «Hoy, 8 de diciembre, se recuerda el despertar del Buda. Para una parte del budismo, despertar es salir del ciclo de los renacimientos.» / “Today, December 8, the Buddha's awakening is remembered. For part of Buddhism, awakening means leaving the cycle of rebirths.”
+- Calendario de Pecas (t651u, opción B): lun 14-dic 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado; la voz usa «se recordó».
 
 ---
 
-## 3. Cambios respecto a la entrega anterior (commit 39f56be)
+## 3. Cambios respecto al paquete anterior (commit de31fbd / t651u)
 
-- Cap. 1: título nuevo «¿Por qué «pagano» se volvió despectivo?» / “Why did “pagan” become derogatory?”; la escena 1 explica «paganus» (aldeano) dentro del guion; la escena 2 queda como «Paganus deriva de pagus».
-- Cap. 4: la escena 1 pasó de «este fin de semana» a «la noche del 13 al 14 de diciembre» (publicación el jueves 10).
-- Cap. 5: la escena 1 pasó a pasado («El martes 8 de diciembre se recordó…») porque se publica el sábado 12; en EN la cita de la laminilla de Turios sigue la traducción de Edmonds («wearying heavy grief»). Se añadió la fuente Kern 229-230 (verificada) y la entrevista de Bernabé.
-- Calendario: todos los `publishAt_propuesta` pasaron a las 12:00 CDMX (18:00Z) de Pecas, con el choque y las alternativas.
-- La serie queda en el orden de Pecas: 1 Paganus, 2 Eliade, 3 Frazer/Baldr, 4 Lang, 5 Bernabé/orfismo.
+- Calendario: opción B confirmada. Cap. 1 mié 9, cap. 2 jue 10, cap. 3 vie 11, cap. 4 dom 13, cap. 5 lun 14, todos a las 12:00 CDMX (`iso_cdmx` con −06:00). ES y EN a la misma hora.
+- Cap. 1: se sustituyó el guion anterior (193 palabras) por el texto exacto de ChatGPT (209), verificado por Pecas. Storyboard nuevo de 6 escenas. Imagen de la escena 1: Millet, *El hombre de la azada*, dominio público (se ve una azada). Fuentes: Salzman (OCD), Gassman (SAET) y Cameron, *The Last Pagans of Rome*. Traducción EN de este mismo guion.
+- Cap. 2: ES 188→190 (se añadieron «llamado» y «domingo»); EN 179→190, sin tocar el cierre y sin convertir la paráfrasis del Akitu en cita textual.
+- Cap. 3: EN 187→190 («in the north» en la escena del solsticio). El ángulo no cambia (Frazer cap. 65, Baldr, sin Nemi).
+- Cap. 4: escena 1 en presente («Esta noche» / “Tonight”), porque se publica el domingo 13, pico de las Gemínidas. El resto del guion no se tocó. Conteos nuevos: ES 203, EN 197 (bajan porque la frase del 13-14 se acortó).
+- Cap. 5: ES recortado en 2 palabras respecto de mi conteo previo (211→209): «las» ante «reencarnaciones» y el segundo «de» ante Simplicio. Sigue en pasado. (Pecas había contado 212; con el método de palabras separadas por espacios el texto anterior daba 211.)
+- Hashtags: reemplazados por los bloques verificados por Pecas, tal cual.

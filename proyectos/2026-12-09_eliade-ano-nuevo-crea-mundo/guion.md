@@ -2,15 +2,15 @@
 
 **Título / portada (ES):** ¿El Año Nuevo volvía a crear el mundo?
 **Title / cover (EN):** Did New Year create the world again?
-**Publicación PROPUESTA:** martes 8-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
+**Publicación PROPUESTA:** jueves 10-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
 **Gancho actual:** El Adviento empezó el domingo 29-nov-2026: para la Iglesia católica comienza el año litúrgico. Ejemplo vivo de «año nuevo» fuera de enero, a unas semanas del 31 de diciembre.
 **Fuente del gancho (verificada 2026-11-28):** USCCB, «What is Advent?» (domingo 29-nov a jueves 24-dic de 2026; «Beginning the Church's liturgical year»). https://www.usccb.org/prayer-worship/liturgical-year/advent
 
-## Guion ES (188 palabras; ~74 s de voz + cortinilla 6 s)
+## Guion ES (190 palabras; ~74 s de voz + cortinilla 6 s)
 
 En Babilonia, cada Año Nuevo, el mundo se creaba otra vez.
 
-En el festival del Akitu, el cuarto día, el sacerdote recitaba ante la estatua de Marduk el poema de la creación: el Enuma Elish.
+En el festival del Akitu, el cuarto día, el sacerdote recitaba ante la estatua de Marduk el poema de la creación, llamado el Enuma Elish.
 
 Para el rumano Mircea Eliade, que lo analizó en El mito del eterno retorno, en 1949, aquello no era recordar: el combate, la victoria y la creación ocurrían en ese mismo momento.
 
@@ -18,27 +18,27 @@ Eliade sostuvo que, en muchas sociedades tradicionales, el año se medía por la
 
 Su idea: para ellas el tiempo no era una línea, sino un ritmo del cosmos que los ritos renovaban. Para el hombre moderno, de herencia judeocristiana, solo existe la historia.
 
-Este año, el Adviento empezó el 29 de noviembre: para la Iglesia católica, comenzó un año litúrgico nuevo.
+Este año, el Adviento empezó el domingo 29 de noviembre: para la Iglesia católica, comenzó un año litúrgico nuevo.
 
 Pero el antropólogo Edmund Leach objetó en 1966 que no todas las culturas piensan así, y que el cristianismo siempre convivió con el tiempo cíclico. El propio Eliade admitió que su título podía confundir.
 
 ¿Qué repites tú cada 31 de diciembre? Esto fue Datos y ociosidades.
 
-## Script EN (179 words; ~70 s of voice + 6 s sources card)
+## Script EN (190 words; ~73 s of voice + 6 s sources card)
 
-In Babylon, every New Year, the world was created again.
+In Babylon, every New Year, the world was created again from the beginning.
 
-At the Akitu festival, on the fourth day, the priest recited the poem of creation before the statue of Marduk: the Enuma Elish.
+At the Babylonian Akitu festival, on the fourth day, the high priest recited the poem of creation before the statue of Marduk: the Enuma Elish.
 
-For the Romanian scholar Mircea Eliade, who analyzed it in The Myth of the Eternal Return in 1949, this was not remembering: the combat, the victory and the creation took place at that very moment.
+For the Romanian historian of religion Mircea Eliade, who analyzed it in The Myth of the Eternal Return in 1949, this was not remembering: the combat, the victory and the creation took place at that very moment.
 
-Eliade argued that in many traditional societies the year was measured by the harvest: New Year was the day the new grain could be eaten.
+Eliade argued that in many traditional societies the year was measured by the harvest: New Year was the day the new grain could first be eaten.
 
-His idea: for them time was not a line but a rhythm of the cosmos, which rituals renewed. For modern man, heir to Judeo-Christian tradition, only history exists.
+His idea: for them time was not a line but a rhythm of the cosmos, which rituals renewed. For modern man, heir to the Judeo-Christian tradition, only history exists.
 
-This year, Advent began on November 29: for the Catholic Church, a new liturgical year started.
+This year, Advent began on Sunday, November 29: for the Catholic Church, a new liturgical year started.
 
-But anthropologist Edmund Leach objected in 1966 that not all cultures think this way, and that Christianity always lived alongside cyclical time. Eliade himself admitted his title could be confusing.
+But the anthropologist Edmund Leach objected in 1966 that not all cultures think this way, and that Christianity always lived alongside cyclical time. Eliade himself admitted his title could be confusing.
 
 What do you repeat every December 31? That was Datos y ociosidades.
 
@@ -72,7 +72,7 @@ What do you repeat every December 31? That was Datos y ociosidades.
 
 ## Hashtags — PROPUESTA (verifica Pecas)
 
-- YouTube ES: #eliade #babilonia #mitología #tiempo #sabiasque #Shorts
-- YouTube EN: #eliade #babylon #mythology #time #didyouknow #Shorts
-- TikTok ES: #eliade #babilonia #mitologia #adviento #tiempo
-- TikTok EN: #eliade #babylon #mythology #newyear #time
+- YouTube ES: #DatosYOciosidades #babilonia #mitologia #adviento #rito #religion #mito #tiempo #Shorts
+- YouTube EN: #DatosYOciosidades #babylon #mythology #newyear #advent #ritual #religion #myth #time #Shorts
+- TikTok ES: #babilonia #mitologia #adviento #rito #religion
+- TikTok EN: #babylon #mythology #newyear #advent #ritual

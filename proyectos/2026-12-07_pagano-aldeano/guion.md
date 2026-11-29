@@ -2,75 +2,67 @@
 
 **Título / portada (ES):** ¿Por qué «pagano» se volvió despectivo?
 **Title / cover (EN):** Why did “pagan” become derogatory?
-**Publicación PROPUESTA:** lunes 7-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
+**Publicación PROPUESTA:** miércoles 9-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
 **Gancho actual:** Las posadas empiezan el 16 de diciembre (hasta el 24) y con la Navidad vuelve la pregunta de qué es «pagano». Se usa la fecha como gancho; la voz no afirma que sea tendencia.
 **Fuente del gancho (verificada 2026-11-28):** UnoTV, 26-nov-2026: «Posadas 2026: cuándo comienzan, cuándo terminan y cuál es su origen». https://www.unotv.com/cultura/posadas-2026-cuando-comienzan-cuando-terminan-y-cual-es-su-origen/
 
-## Guion ES (193 palabras; ~76 s de voz + cortinilla 6 s)
+## Guion ES (209 palabras; ~82 s de voz + cortinilla 6 s)
 
-«Pagano» viene del latín paganus, que significaba aldeano. ¿Cómo acabó siendo una palabra despectiva?
+Esta azada representa paganus: aldeano en latín.
 
-Paganus deriva de pagus: el distrito rural, la aldea. Ya aparece en inscripciones romanas.
+¿Verdad que esa palabra siempre fue un insulto contra quienes no eran cristianos? No exactamente. En latín, paganus podía nombrar a una persona del campo, de una aldea o distrito rural. Procedía de pagus, término para una comarca. También significaba civil: alguien ajeno al ejército.
 
-Esos aldeanos vivían al ritmo del campo: siembra, cosecha, otra vez siembra. Tenían su fiesta, las Paganalia, que cada comunidad rural celebraba en sus propios campos.
+El sentido religioso apareció siglos después. Al principio, los cristianos usaban otras palabras para quienes seguían los cultos tradicionales. Hacia el siglo cuarto, paganus empezó a identificar a quienes no eran cristianos. ¿Por qué? Se discuten dos posibilidades: la asociación rural y el contraste entre el soldado de Cristo y quien permanecía como civil, fuera de ese ejército espiritual.
 
-Con el Imperio, paganus tomó otro sentido: civil, alguien que no era soldado. Tertuliano lo usa así a comienzos del siglo tercero.
+¿Significa eso que los cristianos llamaban aldeanos a sus rivales para humillarlos? No podemos afirmarlo. Esa explicación es conocida, pero no está demostrada. Los cultos tradicionales tampoco estaban confinados al campo: tenían templos y seguidores en las ciudades del Imperio romano.
 
-Hacia el año 360, autores cristianos ya lo usan para quien no era cristiano; en 370 lo recoge una ley imperial.
+Con el tiempo, la palabra adquirió una carga despectiva. Pero su historia no prueba que todos los pueblos agrarios fueran considerados inferiores, ni que el desprecio naciera simplemente de vivir lejos de la ciudad.
 
-¿Por qué «aldeano»? Se discute. Los escritores de entonces creían que los cultos antiguos resistían más en el campo. Otros proponen «civil», quien no era soldado de Cristo. Otros, simplemente «el de fuera». Ninguna teoría ha ganado.
+Una palabra puede guardar la huella de una disputa antigua. ¿Quién decide cuándo un nombre se vuelve desprecio? Esto fue Datos y ociosidades.
 
-El historiador James O'Donnell propone, como hipótesis, otra cosa: una burla, lanzada incluso a senadores de ciudad. Una pista: autores como Agustín casi evitaban la palabra al tratar de convencer a los no cristianos. Llamar «paleto» a un senador era gracioso e hiriente a la vez.
+## Script EN (222 words; ~86 s of voice + 6 s sources card)
 
-¿Quién decide cuándo un nombre se vuelve insulto? Esto fue Datos y ociosidades.
+This hoe represents paganus: villager in Latin.
 
-## Script EN (194 words; ~74 s of voice + 6 s sources card)
+Is it true that this word was always an insult against those who were not Christians? Not exactly. In Latin, paganus could name a person of the countryside, of a village or rural district. It came from pagus, a term for a country district. It also meant civilian: someone outside the army.
 
-“Pagan” comes from the Latin paganus, which meant villager. How did it end up a derogatory word?
+The religious sense appeared centuries later. At first, Christians used other words for those who followed the traditional cults. Toward the fourth century, paganus began to identify those who were not Christians. Why? Two possibilities are debated: the rural association, and the contrast between the soldier of Christ and whoever remained a civilian, outside that spiritual army.
 
-Paganus derives from pagus: the rural district, the village. It already appears in Roman inscriptions.
+Does that mean Christians called their rivals villagers in order to humiliate them? We cannot say so. That explanation is well known, but it has not been proved. The traditional cults were not confined to the countryside either: they had temples and followers in the cities of the Roman Empire.
 
-Those villagers lived by the rhythm of the fields: sowing, harvest, sowing again. They had their own festival, the Paganalia, which each rural community held in its own fields.
+In time, the word took on a derogatory charge. But its history does not prove that all agrarian peoples were considered inferior, nor that the scorn simply sprang from living far from the city.
 
-Under the Empire, paganus took another meaning: civilian, someone who was not a soldier. Tertullian uses it that way in the early third century.
-
-Around the year 360, Christian authors already use it for non-Christians; in 370 an imperial law picks it up.
-
-Why “villager”? It's debated. Writers of the time believed the old cults held out longest in the countryside. Others propose “civilian”: someone who was not a soldier of Christ. Others, simply “outsider”. No theory has won.
-
-Historian James O'Donnell proposes, as a hypothesis, something else: a jibe, thrown even at city senators. One clue: authors like Augustine almost avoided the word when trying to persuade non-Christians. Calling a senator a “hick” was funny and cutting at once.
-
-Who decides when a name becomes an insult? That was Datos y ociosidades.
+A word can keep the mark of an ancient dispute. Who decides when a name becomes scorn? That was Datos y ociosidades.
 
 ## Escenas (texto en pantalla · imagen)
 
-1. [hook_medias_res] «Paganus = aldeano» / “Paganus = villager” — Siembra de otoño, Les Très Riches Heures du duc de Berry (c. 1412-1416, mes de octubre). (Public domain)
-2. [desarrollo] «Pagus: la aldea» / “Pagus: the village” — Inscripción romana que menciona un pagus (pagus Condrustis), Museo del Cincuentenario, Bruselas. (Public domain)
-3. [desarrollo] «Siembra, cosecha, siembra» / “Sow, harvest, sow again” — Trabajos del campo, Les Très Riches Heures du duc de Berry (mes de junio). Imagen medieval como evocación del año agrario. (Public domain)
-4. [desarrollo] «Paganus: el civil» / “Paganus: the civilian” — Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía. (Public domain)
-5. [desarrollo] «Hacia el 360, ya es cristiano» / “By 360, a Christian term” — Constantino presenta el lábaro a sus tropas, Rubens (c. 1622). Obra posterior, solo ilustra el mundo cristiano del imperio. (Public domain)
-6. [desarrollo] «¿Aldeano, civil o de fuera?» / “Villager, civilian or outsider?” — Tertuliano, grabado de André Thevet (siglo XVI). (Public domain)
-7. [cierre_historia] «Una burla, incluso a senadores» / “A jibe, even at senators” — Díptico de los Símacos y los Nicómacos (c. 400), grabado antiguo. Familias senatoriales romanas. (Public domain)
-8. [reflexion_o_pregunta] «Serie: tiempo cíclico» / “Series: cyclical time” — Trabajos de los meses, Les Très Riches Heures du duc de Berry (composición). (Public domain)
+1. [hook_medias_res] «Paganus: aldeano en latín» / “Paganus: villager in Latin” — El hombre de la azada (L'Homme à la houe), Jean-François Millet (c. 1860-1862). Pintura del siglo XIX: se ve una azada; no es una escena romana. (Public domain)
+2. [desarrollo] «Pagus: la comarca» / “Pagus: a country district” — Inscripción romana que menciona un pagus (pagus Condrustis), Museo del Cincuentenario, Bruselas. (Public domain)
+3. [desarrollo] «Siglo IV: sentido religioso» / “Fourth century: religious sense” — Soldados romanos, réplica de la Columna de Trajano (original c. 113 d. C.), Museo Nacional de Historia de Rumanía. Ilustra el contraste militar/civil, no el «soldado de Cristo». (Public domain)
+4. [desarrollo] «No está demostrado» / “It is not proved” — Interior del Panteón de Roma, Giovanni Paolo Panini (c. 1734). Pintura posterior; evoca un templo urbano del Imperio. (Public domain)
+5. [cierre_historia] «Carga despectiva, más tarde» / “A later derogatory charge” — Tertuliano, grabado de André Thevet (siglo XVI). Autor cristiano temprano; evoca el debate posterior sobre el término, no una escena del siglo IV. (Public domain)
+6. [reflexion_o_pregunta] «Serie: tiempo cíclico» / “Series: cyclical time” — Trabajos de los meses, Les Très Riches Heures du duc de Berry (composición). (Public domain)
 
 ## Notas de rigor
 
+- Guion ES: texto exacto de ChatGPT (209 palabras), verificado por Pecas (t651u). No se altera una coma. «Paganus» queda explicado solo dentro del guion (escena 1); el título y la portada dicen «pagano».
+- Traducción EN: de ESTE guion, no del anterior. Cierre: «Who decides when a name becomes scorn? That was Datos y ociosidades.» (12 palabras, ≤6 s).
 - Hook (gancho actual): posadas 16-24 dic 2026 (UnoTV, 26-nov-2026). Lo único que se afirma es la fecha; no se afirma que «pagano» sea tendencia.
-- REGLA DE LENGUAJE (idea de Mj, 23-nov): no usar «paganismo»; decir «pueblos agrarios»/«cultos antiguos». Aquí «pagano» solo aparece como la palabra estudiada, entre comillas. Si Mj prefiere no usarla ni en el título, alternativa: «¿Por qué un aldeano dio nombre a los cultos antiguos?».
-- OJO con la tesis popular «paganus = campesino, por eso se llamó así a los no cristianos»: es la explicación que daban los autores del siglo IV (Orosio, Historiae adversus paganos, prólogo 9, hacia 417), pero O'Donnell la considera probable etimología errónea y el origen del sentido cristiano es discutido (tres teorías: rural, civil/miles Christi, «el de fuera»). La cápsula lo dice así; no afirma el origen rural como hecho.
-- Tertuliano (De corona, c. 211): paganus como «civil» frente a miles; O'Donnell lo da como plausible pero no seguro para la derivación cristiana. Se dice solo que lo usa en sentido de «civil».
-- Cifra «hacia 360 / 370»: O'Donnell (Mario Victorino, convertido c. 355, m. 361; ley del 370 en el Código Teodosiano).
-- Imágenes medievales (Très Riches Heures) y barrocas (Rubens) solo evocan; los pies de imagen lo dicen.
+- Imagen de la escena 1: Jean-François Millet, El hombre de la azada (L'Homme à la houe, c. 1860-1862), Wikimedia Commons, dominio público. Se ve con claridad una azada. Es pintura del siglo XIX, no romana; el pie lo dice. Crédito: El hombre de la azada. Jean-François Millet. Public domain. https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg
+- Fuentes pedidas por Pecas: Salzman (OCD, «pagan, paganism»; se leyó el resumen de oxfordre, el artículo completo está detrás de pago); Gassman (SAET, texto completo abierto); Cameron, The Last Pagans of Rome, cap. 1 (se leyó el inicio del capítulo en una vista previa y el resumen del DOI).
+- La voz no afirma que «paganus» naciera como insulto ni fija una fecha para la carga despectiva («Con el tiempo»). Salzman anota que algunos discuten si el término ya era despectivo en el siglo IV. Cameron rechaza la explicación del «paleto».
+- REGLA DE LENGUAJE: «pagano» solo aparece en el título (palabra conocida, decisión de Pecas) y, en el guion, al estudiar la palabra; el resto dice «cultos tradicionales» y «pueblos agrarios».
+- No se usa O'Donnell en esta versión (queda fuera: no está entre las fuentes pedidas). No se usa ninguna tesis ni libro de Marco Juárez.
 
 ## Fuentes
 
-- [SRC-001] James J. O'Donnell, «Paganus», Classical Folia 31 (1977), pp. 163-169. https://faculty.georgetown.edu/jod/paganus.html
-- [SRC-002] Wordorigins.org, «pagan» (2-feb-2022); cita Lewis & Short, A Latin Dictionary (1879) y OED. https://www.wordorigins.org/big-list-entries/pagan
-- [SRC-003] C. Robert Phillips, «Paganalia», Oxford Classical Dictionary (2016). https://doi.org/10.1093/acrefore/9780199381135.013.4649
+- [SRC-001] Michele Renee Salzman, «pagan, paganism», Oxford Classical Dictionary (rev. 21-dic-2022; en línea 22-dic-2015). https://doi.org/10.1093/acrefore/9780199381135.013.4648
+- [SRC-002] Mattias Gassman, «Christianity and Graeco-Roman Paganism», St Andrews Encyclopaedia of Theology, 2022. https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism
+- [SRC-003] Alan Cameron, The Last Pagans of Rome, Oxford University Press, 2011, cap. 1 «Pagans and Polytheists». https://doi.org/10.1093/acprof:oso/9780199747276.003.0002
 
 ## Hashtags — PROPUESTA (verifica Pecas)
 
-- YouTube ES: #etimología #roma #historia #palabras #sabiasque #Shorts
-- YouTube EN: #etymology #rome #history #words #didyouknow #Shorts
-- TikTok ES: #etimologia #roma #historia #palabras #navidad
-- TikTok EN: #etymology #rome #history #words #christmas
+- YouTube ES: #DatosYOciosidades #roma #latin #palabras #navidad #religion #mitologia #historia #Shorts
+- YouTube EN: #DatosYOciosidades #pagan #rome #history #words #christmas #mythology #religion #Shorts
+- TikTok ES: #roma #latin #palabras #navidad #religion
+- TikTok EN: #pagan #rome #words #christmas #religion

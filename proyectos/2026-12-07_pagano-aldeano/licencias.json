@@ -14,13 +14,13 @@
     "generada_por_ia": false,
     "archivos": [
       {
-        "file": "File:Les Très Riches Heures du duc de Berry octobre.jpg",
-        "titulo": "Les Très Riches Heures du duc de Berry octobre",
-        "autor": "Limbourg brothers / Barthélemy d'Eyck",
+        "file": "File:Millet, Jean-François - Man with a Hoe - Google Art Project.jpg",
+        "titulo": "Millet, Jean-François - Man with a Hoe - Google Art Project",
+        "autor": "Jean-François Millet",
         "licencia": "Public domain",
-        "url": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg",
-        "w": 1140,
-        "h": 1900,
+        "url": "https://commons.wikimedia.org/wiki/File:Millet,_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg",
+        "w": 4157,
+        "h": 3361,
         "accessed": "2026-11-28",
         "generada_por_ia": false,
         "requiere_credito": false
@@ -38,18 +38,6 @@
         "requiere_credito": false
       },
       {
-        "file": "File:Les Très Riches Heures du duc de Berry juin.jpg",
-        "titulo": "Les Très Riches Heures du duc de Berry juin",
-        "autor": "Limbourg brothers / Barthélemy d'Eyck / Jean Colombe",
-        "licencia": "Public domain",
-        "url": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg",
-        "w": 1167,
-        "h": 1884,
-        "accessed": "2026-11-28",
-        "generada_por_ia": false,
-        "requiere_credito": false
-      },
-      {
         "file": "File:Trajan's Column - NMR - panel 057 A.jpg",
         "titulo": "Trajan's Column - NMR - panel 057 A",
         "autor": "Joe Mabel",
@@ -62,13 +50,13 @@
         "requiere_credito": false
       },
       {
-        "file": "File:SIR PETER PAUL RUBENS SIEGEN 1577 - 1640 ANTWERP CONSTANTINE PRESENTING THE LABARUM TO HIS TROOPS.jpg",
-        "titulo": "SIR PETER PAUL RUBENS SIEGEN 1577 - 1640 ANTWERP CONSTANTINE PRESENTING THE LABARUM TO HIS TROOPS",
-        "autor": "Peter Paul Rubens",
+        "file": "File:Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg",
+        "titulo": "Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project",
+        "autor": "Giovanni Paolo Panini",
         "licencia": "Public domain",
-        "url": "https://commons.wikimedia.org/wiki/File:SIR_PETER_PAUL_RUBENS_SIEGEN_1577_-_1640_ANTWERP_CONSTANTINE_PRESENTING_THE_LABARUM_TO_HIS_TROOPS.jpg",
-        "w": 1570,
-        "h": 2000,
+        "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg",
+        "w": 5401,
+        "h": 7045,
         "accessed": "2026-11-28",
         "generada_por_ia": false,
         "requiere_credito": false
@@ -81,18 +69,6 @@
         "url": "https://commons.wikimedia.org/wiki/File:Tertullian2.png",
         "w": 1670,
         "h": 2041,
-        "accessed": "2026-11-28",
-        "generada_por_ia": false,
-        "requiere_credito": false
-      },
-      {
-        "file": "File:Diptych NicoSym engraving.jpg",
-        "titulo": "Diptych NicoSym engraving",
-        "autor": "Autor desconocido",
-        "licencia": "Public domain",
-        "url": "https://commons.wikimedia.org/wiki/File:Diptych_NicoSym_engraving.jpg",
-        "w": 1824,
-        "h": 2167,
         "accessed": "2026-11-28",
         "generada_por_ia": false,
         "requiere_credito": false
@@ -123,9 +99,9 @@
     "render": "matplotlib (propio)"
   },
   "fuentes_datos": [
-    "https://faculty.georgetown.edu/jod/paganus.html",
-    "https://www.wordorigins.org/big-list-entries/pagan",
-    "https://doi.org/10.1093/acrefore/9780199381135.013.4649",
+    "https://doi.org/10.1093/acrefore/9780199381135.013.4648",
+    "https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism",
+    "https://doi.org/10.1093/acprof:oso/9780199747276.003.0002",
     "https://www.unotv.com/cultura/posadas-2026-cuando-comienzan-cuando-terminan-y-cual-es-su-origen/"
   ],
   "verificacion": "Licencias leídas de la API de Wikimedia Commons el 2026-11-28; reconfirmar al renderizar."

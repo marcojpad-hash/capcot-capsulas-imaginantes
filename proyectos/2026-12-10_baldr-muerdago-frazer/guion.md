@@ -2,7 +2,7 @@
 
 **Título / portada (ES):** ¿Un muérdago mató a un dios?
 **Title / cover (EN):** Did a mistletoe kill a god?
-**Publicación PROPUESTA:** miércoles 9-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
+**Publicación PROPUESTA:** viernes 11-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
 **Gancho actual:** Solsticio de invierno: lunes 21-dic-2026 a las 20:50 UTC (14:50 hora de la Ciudad de México); el muérdago adorna la Navidad. La voz solo afirma la fecha y la hora.
 **Fuente del gancho (verificada 2026-11-28):** U.S. Naval Observatory, «Earth's Seasons» 2026: solsticio 21-dic, 20:50 UT. https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=true&tz_sign=1&year=2026
 
@@ -24,7 +24,7 @@ El 21 de diciembre, a las 14:50 en la Ciudad de México, llega el solsticio de i
 
 ¿Qué repites al colgar un muérdago? Esto fue Datos y ociosidades.
 
-## Script EN (187 words; ~72 s of voice + 6 s sources card)
+## Script EN (190 words; ~74 s of voice + 6 s sources card)
 
 A mistletoe killed a god. He was Baldr, son of Odin, whom nothing could harm.
 
@@ -38,7 +38,7 @@ In the poem Völuspá, when the world ends, green earth rises again from the sea
 
 But the Edda was written down in the thirteenth century, in Christian times, and Pliny never mentions Baldr. Joining the pieces is Frazer's reading, not a fact.
 
-On December 21, at 20:50 UTC, comes the winter solstice: the shortest day.
+On December 21, at 20:50 UTC, comes the winter solstice: the shortest day in the north.
 
 What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 
@@ -73,7 +73,7 @@ What do you repeat when you hang mistletoe? That was Datos y ociosidades.
 
 ## Hashtags — PROPUESTA (verifica Pecas)
 
-- YouTube ES: #muérdago #mitología #navidad #frazer #sabiasque #Shorts
-- YouTube EN: #mistletoe #mythology #christmas #solstice #didyouknow #Shorts
-- TikTok ES: #muerdago #mitologia #navidad #solsticio #frazer
+- YouTube ES: #DatosYOciosidades #odin #loki #mitologia #navidad #roble #vikingos #nordico #historia #Shorts
+- YouTube EN: #DatosYOciosidades #mistletoe #mythology #christmas #solstice #norse #odin #loki #vikings #Shorts
+- TikTok ES: #odin #loki #mitologia #navidad #vikingos
 - TikTok EN: #mistletoe #mythology #christmas #solstice #norse

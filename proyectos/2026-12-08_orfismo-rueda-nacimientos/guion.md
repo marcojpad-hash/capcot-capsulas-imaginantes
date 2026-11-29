@@ -2,19 +2,19 @@
 
 **Título / portada (ES):** ¿Creían los griegos en una rueda de renacimientos?
 **Title / cover (EN):** Did the Greeks believe in a wheel of rebirths?
-**Publicación PROPUESTA:** sábado 12-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
-**Gancho actual:** Martes 8 de diciembre de 2026: Bodhi Day (Rohatsu), aniversario del despertar del Buda en la tradición del norte (en la del sur se celebra en Wesak). Con la publicación del sábado 12 el gancho ya pasó: la voz lo dice en pasado («se recordó»). HOOK DÉBIL en esta fecha; ver opción C del paquete (publicar el martes 8).
+**Publicación PROPUESTA:** lunes 14-dic-2026, 12:00 (hora de la Ciudad de México) — sin render, sin programar
+**Gancho actual:** Martes 8 de diciembre de 2026: Bodhi Day (Rohatsu), aniversario del despertar del Buda en la tradición del norte (en la del sur se celebra en Wesak). Con la publicación del lunes 14 el gancho (8-dic) ya pasó: la voz lo dice en pasado («se recordó»), como acordó Pecas (t651u, opción B).
 **Fuente del gancho (verificada 2026-11-28):** Harvard Divinity School, Multifaith Calendar: «Bodhi Day (Rohatsu), Tue., Dec. 8, 2026». https://www.hds.harvard.edu/community-life/religious-and-spiritual-life/multifaith-calendar
 
-## Guion ES (211 palabras; ~82 s de voz + cortinilla 6 s)
+## Guion ES (209 palabras; ~82 s de voz + cortinilla 6 s)
 
 El martes 8 de diciembre se recordó el despertar del Buda. Para una parte del budismo, despertar es salir del ciclo de los renacimientos.
 
 En tumbas griegas del siglo cuarto antes de nuestra era aparecieron laminillas de oro con instrucciones para el alma. Una, de Turios, en el sur de Italia, dice: «Salí volando del círculo del pesado dolor».
 
-Para Alberto Bernabé y Ana Isabel Jiménez San Cristóbal, ese círculo es el ciclo de las reencarnaciones, una rueda de nacimientos. La recompensa de la iniciación sería salir de ella.
+Para Alberto Bernabé y Ana Isabel Jiménez San Cristóbal, ese círculo es el ciclo de reencarnaciones, una rueda de nacimientos. La recompensa de la iniciación sería salir de ella.
 
-Se apoyan en textos tardíos de Proclo y de Simplicio, que citan un verso atribuido a Orfeo sobre liberar a las almas humanas «del círculo» y darles respiro del mal.
+Se apoyan en textos tardíos de Proclo y Simplicio, que citan un verso atribuido a Orfeo sobre liberar a las almas humanas «del círculo» y darles respiro del mal.
 
 Píndaro, en el 476 antes de nuestra era, habla de almas que vivieron tres veces a cada lado de la muerte sin hacer daño, y llegan a las Islas de los Bienaventurados.
 
@@ -64,7 +64,7 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 - Proclo (siglo V) y Simplicio (siglo VI) son «siglos después» de las laminillas (siglo IV a. C.). El OF 348 de Bernabé = Proclo in Tim. III 296.7 según BMCR; Kern 230 = Simplicio in Cael. 377.12.
 - Píndaro: texto griego correcto pero la traducción de Wheelwright es libre; la voz traduce del griego. Que ese pasaje sea «órfico» o «pitagórico» es debatido; la voz no lo dice.
 - No se usó ninguna tesis ni libro de Marco Juárez en esta cápsula (no hace falta crédito a Marco Juárez).
-- Calendario de Pecas (t648u): sáb 12-dic 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado; la voz usa «se recordó». Si Pecas prefiere gancho vivo, ver opción C del paquete.
+- Calendario de Pecas (t651u, opción B): lun 14-dic 12:00. El gancho (Bodhi Day, 8-dic) queda en pasado; la voz usa «se recordó».
 
 ## Fuentes
 
@@ -78,7 +78,7 @@ Was the wheel one of lives, or of pain? That was Datos y ociosidades.
 
 ## Hashtags — PROPUESTA (verifica Pecas)
 
-- YouTube ES: #orfismo #grecia #reencarnación #mitología #sabiasque #Shorts
-- YouTube EN: #orphism #greece #reincarnation #mythology #didyouknow #Shorts
-- TikTok ES: #orfismo #grecia #reencarnacion #budismo #mitologia
-- TikTok EN: #orphism #greece #reincarnation #bodhiday #mythology
+- YouTube ES: #DatosYOciosidades #grecia #budismo #mitologia #religion #misterio #filosofia #historia #Shorts
+- YouTube EN: #DatosYOciosidades #greece #reincarnation #mythology #buddhism #religion #soul #mystery #history #Shorts
+- TikTok ES: #grecia #budismo #mitologia #religion #filosofia
+- TikTok EN: #greece #reincarnation #mythology #buddhism #religion
