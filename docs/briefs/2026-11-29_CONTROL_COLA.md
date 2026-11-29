@@ -576,7 +576,7 @@ Guardia de producción en main:
 No se creó storyboard, no se promovió entrada, no se movió ningún bloqueado, no se disparó workflow ni webhook, no se creó/alteró cola/estado, no se modificó data/*.json ni main, no se generaron medios ni se consumieron créditos. Únicas escrituras: actualización mecánica de ESTADO_EJECUCION.md de Kuroshio para registrar el run #28 y este control de auditoría.
 
 
-## Revalidación 2026-11-29 16:24 CST — run 3
+## Revalidación 2026-11-29 16:24 CDMX — run 3
 
 ### Corrección de inventario
 
