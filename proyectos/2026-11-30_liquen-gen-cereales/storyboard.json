@@ -30,11 +30,11 @@
     "termino": "gen de hongo formador de liquen mejora respuesta a sequía y rendimiento de cereales",
     "medio": "Nature",
     "fecha_publicacion": "2026-11-25",
-    "fecha_consulta": "2026-11-27",
+    "fecha_consulta": "2026-11-28",
     "tipo": "artículo original de investigación",
     "url": "https://www.nature.com/articles/s41586-026-11151-w.pdf",
     "doi": "10.1038/s41586-026-11151-w",
-    "status": "CANDIDATO_PRINCIPAL; URL PRIMARIA VERIFICADA; DOI PENDING_CROSSREF"
+    "status": "CANDIDATO_PRINCIPAL; URL PRIMARIA VERIFICADA; DOI VERIFICADO_CROSSREF_Y_RESOLVEDOR"
   },
   "narrative_contract": {
     "central_question": "¿Puede un gen de un hongo formador de líquenes ayudar a que los cereales mantengan su rendimiento cuando falta agua?",
@@ -367,8 +367,6 @@
     "Corrección estructural 2026-11-27: se añadió la capa mapa a S02 con las cuatro coordenadas de ensayos de trigo publicadas en Métodos; la extensión es solo ventana de visualización derivada. No cambia narración ni claims."
   ],
   "risk_notes": [
-    "DOI PENDING_CROSSREF",
-    "REVISION_INDEPENDIENTE_PENDIENTE",
     "RECEPCION_GROK_NO_CONFIRMADA",
     "NO_APTO_PARA_PROMOCION"
   ],
