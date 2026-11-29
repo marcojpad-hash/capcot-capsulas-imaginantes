@@ -358,7 +358,7 @@
   "production_mode": "storyboard_only",
   "validation_notes": [
     "QA narrativo independiente pendiente; el investigador no registra narrative_qa.",
-    "Validación estructural local pendiente de lectura de vuelta desde GitHub.",
+    "Validador estructural real no ejecutado; la lectura de vuelta desde GitHub sí está verificada. No promocionar hasta ejecutar scripts/validar_storyboard.py --structural-only y la compuerta DOI por separado.",
     "DOI previamente verificado en el radar 2026-11-28; la revalidación de red de este run no está disponible en el entorno local.",
     "Slot 2026-12-01 17:00 CDMX: no aparece ocupado en main ni en la cola inspeccionada; la parrilla de main contiene 07:00 y 18:00, no 17:00."
   ],
