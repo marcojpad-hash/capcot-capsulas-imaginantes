@@ -375,3 +375,12 @@ Resultado del prechequeo: **22/35 sin errores estáticos; 13/35 con errores estr
 ### Estados de ejecución heredados
 
 Se releen los únicos dos `ESTADO_EJECUCION.md` encontrados en este conjunto (Catorce campos y Kuroshio). Ambos ya están en `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`; no se modificaron. Kuroshio conserva validaciones CI históricas sin `--check-doi`, por lo que su DOI y recepción Grok siguen pendientes.
+
+
+## Addendum de cruce de ramas — 2026-11-29 12:04 CST
+
+Main avanzó después del corte anterior: commit `df44eb3d` (“Cola entrada paquete narval”). La nueva ubicación en `cola/entrada/` es una carpeta anidada con README, no un JSON plano de primer nivel; por tanto no coincide con el selector actual del dispatcher. El expediente asociado en `proyectos/` contiene programación preexistente, pero no se encontró `cola/estado/<project_id>.json` (404), `ESTADO_EJECUCION.md`, `publicacion.json` ni medio renderizado en el árbol.
+
+Clasificación de ese paquete: `NOT_DISPATCHABLE`, `RECEPCION_GROK_NO_CONFIRMADA`, `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` y `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. No hay un storyboard equivalente en feature que permita afirmar conflicto de rama para el mismo proyecto. No se escribe en main, no se promueve, no se redispatcha y no se altera su programación.
+
+Por la discrepancia persistente entre visibilidad pública y documentación de privacidad, este addendum omite el identificador, título y hora de publicación del paquete; la fuente de verdad permanece en main.
