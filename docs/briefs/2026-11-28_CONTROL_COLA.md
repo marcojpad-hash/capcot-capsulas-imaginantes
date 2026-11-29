@@ -617,7 +617,7 @@ Esta sección supersede las conclusiones anteriores que describían el slot 23:3
 - Resultado del log: 1,539 archivos rastreados, 361 reglas, 37 archivos mayores de 1 MB omitidos y **39 findings bloqueantes**; el proceso terminó con código 1.
 - El paso de carga SARIF quedó `skipped`; no se obtuvo artefacto SARIF de ese run. No se modificó main ni se intentó eludir los findings.
 - PR #3 continúa `open`, draft=true, mergeable=false; no se fusionó.
-- Cabeza actual de feature tras este run: `459aee340d42a20042c51ce531158593ebbcb109`. Borrador `2026-12-02_mineria-pm25-regional` creado en commit `undefined`. El registro de control y radar también fueron actualizados en feature y leídos de vuelta.
+- Cabeza de feature antes de esta corrección: `69bbd8b314bf0b51859033e4bc31fb144a361ddb`. Borrador `2026-12-02_mineria-pm25-regional` creado en commit `6d39e5ab756fe4608bba295c76c1d4cae05d8a00`. Esta corrección de bitácora se lee de vuelta en el commit actual. El registro de control y radar también fueron actualizados en feature y leídos de vuelta.
 
 
 
