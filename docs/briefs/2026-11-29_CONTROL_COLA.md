@@ -424,7 +424,7 @@ Por la discrepancia persistente entre visibilidad pública y documentación de p
 
 ## Addendum de auditoría — 2026-11-29 15:44 CDMX
 
-**Ramas releídas:** feature HEAD 4047735c67b21ea7c2d3974fc60d9db95618e223; main HEAD 1e13b817… (árbol  bd6a8ff2ed1190a16578780bc93b0a931b6d866a). No se escribió en main.
+**Ramas releídas:** feature HEAD 4047735c67b21ea7c2d3974fc60d9db95618e223; main HEAD 1e13b81732e2f30977a148f58b77fe647686e281 (árbol bd6a8ff2ed1190a16578780bc93b0a931b6d866a). No se escribió en main.
 
 ### Inventario y paquetes del 29-nov
 
