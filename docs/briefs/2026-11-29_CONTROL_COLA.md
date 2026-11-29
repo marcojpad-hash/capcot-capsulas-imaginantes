@@ -354,3 +354,24 @@ La rotación y el registro de temas están atrasados frente a los expedientes de
 ### Decisión de ejecución
 
 No hay storyboard nuevo ni promoción segura: los slots 29-nov a 2-dic están cubiertos por parrilla, conflicto o cupo diario; main ya contiene producción/programación 3–7-dic; no se encontró parrilla autorizada posterior al 5-dic. Se conserva el radar de cinco candidatos actualizado en el commit `8df235bb88aeee75fd7c7d9375ae41adad59c3e2`. No se tocaron `data/*.json`, main, cola/estado, workflows, secretos, permisos, publicaciones ni medios.
+
+
+## Addendum de QA/estructura — 2026-11-29 10:11 CST
+
+### Integridad de los registros de QA narrativo
+
+Se releen los 35 objetos `narrative_qa`. Todos usan `review_basis=lectura_en_frio_solo_narracion` y `reviewer_role=auditor_capcot_independiente`. Los 13 PASS cumplen score ≥85, siete checks verdaderos y `critical_flags=[]`; los 22 FAIL conservan sus scores y flags. No se repitió lectura narrativa de los PASS ni se reescribió narración.
+
+### Prechequeo estructural estático contra el código vigente
+
+Se compararon los JSON con las reglas visibles de `scripts/validar_storyboard.py` y `scripts/estilos.json`: campos requeridos, contrato narrativo, voz, catálogo/prompt_base, fuentes, arcos, metadatos por escena, source_ids, mapa (lat/lon o RA/Dec cuando corresponde), dato/gráfico, palabras, cortinilla, suma de duración, cierre y ausencia de assets/filename en storyboard_only. **Esto es una réplica estática de reglas, no la ejecución oficial del script ni una verificación DOI.**
+
+- 8 proyectos recientes: 8/8 sin errores en este prechequeo; 5 PASS narrativos y 3 FAIL.
+- 15 proyectos del backlog 18–23-nov: 14/15 sin errores; `2026-11-23_supersequias-722-eventos` conserva etiquetas de arco no admitidas por el validador (`hook/question/method/result/threshold/validation_examples/validation_limit/payoff`). No se remapearon porque eso decidiría la función narrativa de las escenas. Su fuente `SRC-001` carecía de `cita_corta`; se completó mecánicamente con los metadatos existentes como `Niu et al., Scientific Data (2026)`, commit `49b3f701570721069b9c1051cd944f8edb9fc27f`, lectura de vuelta confirmada. El DOI sigue `PENDIENTE_RESOLVEDOR` y el QA sigue FAIL/82 por stakes no explicados.
+- 12 IDs del lote 5–7-nov: 0/12 sin errores estructurales. Persisten faltantes de metadatos narrativos por escena, arcos no normalizados, mapa/dato en varios casos y una narración de 169 palabras. Dos tienen QA narrativo PASS, pero no pasan la estructura y no son promovibles. No se cambiaron porque varias correcciones requerirían decisiones narrativas, fuentes/coordenadas nuevas o tocar expedientes con procesamiento previo.
+
+Resultado del prechequeo: **22/35 sin errores estáticos; 13/35 con errores estructurales**. No equivale a PASS oficial. El validador real sigue sin ejecutarse sobre el lote actual y DOI/Crossref sigue siendo una compuerta independiente.
+
+### Estados de ejecución heredados
+
+Se releen los únicos dos `ESTADO_EJECUCION.md` encontrados en este conjunto (Catorce campos y Kuroshio). Ambos ya están en `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`; no se modificaron. Kuroshio conserva validaciones CI históricas sin `--check-doi`, por lo que su DOI y recepción Grok siguen pendientes.
