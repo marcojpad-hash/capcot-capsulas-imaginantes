@@ -231,3 +231,20 @@ No se modifican narración, claims, `data/*.json`, estado Grok ni decisión edit
 - `cola/estado/2026-11-18_dato-kuroshio-puente-atmosferico.json` sigue ausente: `RECEPCION_GROK_NO_CONFIRMADA`.
 - Estado sin cambio: `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. No copiar a cola ni emitir handoff mientras el DOI siga pendiente.
 
+
+
+## Revalidación CI posterior — 2026-11-28 (run #28)
+
+- Workflow: `CAPCOT — validar preproducción Kuroshio` (`.github/workflows/validar-kuroshio.yml`).
+- Run: [46192756148](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46192756148); job `141127085460`; conclusión GitHub: `success`.
+- Inicio: `2026-11-28T21:40:12Z` (15:40:12 CDMX).
+- Rama: `feature/capcot-video-discovery-continuity`.
+- Commit ejecutado: `589b00a1446cf148e117d9e2481a2e3603e3f088`.
+- Comando literal: `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json`.
+- Resultado literal del validador: `OK`, salida 0.
+- Comprobación adicional literal: `Expediente textual íntegro; medios no generados; publicación no autorizada.` El paso comprobó `production_mode=storyboard_only`, `approved_assets=[]` y `export.render_status=NOT_GENERATED`.
+- El comando **no** incluyó `--check-doi`; no acredita Crossref ni resolución independiente del DOI. Tampoco ejecutó la suite `tests/test_validar_storyboard_textual.py`.
+- Comparación entre el commit del run y el HEAD vigente `4047735c67b21ea7c2d3974fc60d9db95618e223`: no hay cambios en el storyboard de Kuroshio, `scripts/validar_storyboard.py` ni `.github/workflows/validar-kuroshio.yml`; el resultado estructural sigue aplicando al contenido actual.
+- El DOI `10.1038/s41561-026-02139-2` conserva `PENDIENTE_RESOLVEDOR` para la compuerta Crossref/doi.org. La marca de fuente primaria no sustituye esa verificación.
+- `cola/estado/2026-11-18_dato-kuroshio-puente-atmosferico.json` sigue ausente: `RECEPCION_GROK_NO_CONFIRMADA`.
+- El estado documental previo no reflejaba este run #28. Se actualiza esta bitácora; el estado permanece `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. No copiar a cola ni emitir handoff mientras el DOI siga pendiente.
