@@ -1,0 +1,62 @@
+{
+ "scene_001": {
+  "file": "File:Leonhard Seppala with dogs.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/82/Leonhard_Seppala_with_dogs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1536,
+  "h": 1920,
+  "artist": "Copyright: Copyright © Carrie McLain Museum / AlaskaStock",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Leonhard_Seppala_with_dogs.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_002": {
+  "file": "File:Dog sled serum delivery to Nome.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Dog_sled_serum_delivery_to_Nome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 2561,
+  "h": 1142,
+  "artist": "Rosenberg",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dog_sled_serum_delivery_to_Nome.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_003": {
+  "file": "File:Gunnar Kaasen with Balto.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Gunnar_Kaasen_with_Balto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 648,
+  "h": 800,
+  "artist": "Brown Brothers",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gunnar_Kaasen_with_Balto.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_004": {
+  "file": "File:View of Nome, Alaska with snow on ground.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/View_of_Nome%2C_Alaska_with_snow_on_ground.jpg/3840px-View_of_Nome%2C_Alaska_with_snow_on_ground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4825,
+  "h": 2856,
+  "artist": "Unknown authorUnknown author",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Nome%2C_Alaska_with_snow_on_ground.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_005": {
+  "file": "File:Balto memorial in Central Park.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Balto_memorial_in_Central_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Asylum7830",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_006": {
+  "file": "File:Balto CMNH Visitor Hall Display.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Balto_CMNH_Visitor_Hall_Display.jpg/3840px-Balto_CMNH_Visitor_Hall_Display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Nathan Obral",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Balto_CMNH_Visitor_Hall_Display.jpg",
+  "biblioteca": "Wikimedia Commons"
+ }
+}

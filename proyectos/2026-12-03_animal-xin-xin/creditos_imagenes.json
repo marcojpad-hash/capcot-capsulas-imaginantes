@@ -1,0 +1,62 @@
+{
+ "scene_001": {
+  "file": "File:Xin Xin 1.tif",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Xin_Xin_1.tif/lossy-page1-1920px-Xin_Xin_1.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "artist": "ProtoplasmaKid",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Xin_Xin_1.tif",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_002": {
+  "file": "File:Chapultepec Zoo - Giant panda.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chapultepec_Zoo_-_Giant_panda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 2387,
+  "h": 2454,
+  "artist": "Katie Chan",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chapultepec_Zoo_-_Giant_panda.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_003": {
+  "file": "File:Genealogical tree of Mexican Giant Pandas at the Chapultepec Zoo - Mexico 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Genealogical_tree_of_Mexican_Giant_Pandas_at_the_Chapultepec_Zoo_-_Mexico_2024.jpg/3840px-Genealogical_tree_of_Mexican_Giant_Pandas_at_the_Chapultepec_Zoo_-_Mexico_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "José Luiz",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Genealogical_tree_of_Mexican_Giant_Pandas_at_the_Chapultepec_Zoo_-_Mexico_2024.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_004": {
+  "file": "File:Panda-chapultepec.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Panda-chapultepec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1512,
+  "h": 1428,
+  "artist": "Hmaglione10",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panda-chapultepec.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_005": {
+  "file": "File:Xin Xin 2.tif",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Xin_Xin_2.tif/lossy-page1-1920px-Xin_Xin_2.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "artist": "ProtoplasmaKid",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Xin_Xin_2.tif",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_006": {
+  "file": "File:Panda En Zoológico de Chapultepec.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Panda_En_Zool%C3%B3gico_de_Chapultepec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Manuelsan1994",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panda_En_Zool%C3%B3gico_de_Chapultepec.jpg",
+  "biblioteca": "Wikimedia Commons"
+ }
+}

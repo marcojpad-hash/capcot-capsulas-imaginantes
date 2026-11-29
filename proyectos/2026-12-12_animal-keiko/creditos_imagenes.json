@@ -1,0 +1,62 @@
+{
+ "scene_001": {
+  "file": "File:KeikoOrcaFreeWillyDec98.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/KeikoOrcaFreeWillyDec98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 2778,
+  "h": 1863,
+  "artist": "Author unknown",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:KeikoOrcaFreeWillyDec98.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_002": {
+  "file": "File:Keiko-weighing.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Keiko-weighing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1012,
+  "h": 1524,
+  "artist": "",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Keiko-weighing.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_003": {
+  "file": "File:Keiko-airplane.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Keiko-airplane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1524,
+  "h": 1012,
+  "artist": "DoD photo by Master Sgt. Dave Nolan, U.S. Air Force.",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Keiko-airplane.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_004": {
+  "file": "File:Defense.gov News Photo 980909-F-5019K-053.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Defense.gov_News_Photo_980909-F-5019K-053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1524,
+  "h": 1012,
+  "artist": "Tech. Sgt. Lono Kollars, U.S. Air Force",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980909-F-5019K-053.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_005": {
+  "file": "File:Halsafjorden.JPG",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Halsafjorden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 3648,
+  "h": 2736,
+  "artist": "Øystein H. Brekke",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Halsafjorden.JPG",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_006": {
+  "file": "File:Defense.gov News Photo 980909-F-0000N-071.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Defense.gov_News_Photo_980909-F-0000N-071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1524,
+  "h": 1012,
+  "artist": "Master Sgt. Dave Nolan, U.S. Air Force",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980909-F-0000N-071.jpg",
+  "biblioteca": "Wikimedia Commons"
+ }
+}

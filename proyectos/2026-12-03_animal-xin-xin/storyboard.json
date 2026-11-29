@@ -1,0 +1,235 @@
+{
+ "project_id": "2026-12-03_animal-xin-xin",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "Xin Xin, la última panda de México",
+ "titulo": "XIN XIN, LA ÚLTIMA PANDA DE MÉXICO",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "panda",
+  "Xin Xin",
+  "Chapultepec",
+  "animales"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:marimba",
+  "cama_musical": "marimba",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "sedema",
+   "cita_corta": "Sedema CDMX (5-jul-2026): Xin Xin celebra 36 años; hija de Tohuí y Chia Chia, nacida en 1990.",
+   "url": "https://www.sedema.cdmx.gob.mx/comunicacion/nota/xin-xin-celebra-36-anos-y-sigue-rompiendo-records-como-la-panda-mexicana-mas-longeva"
+  },
+  {
+   "id": "excel",
+   "cita_corta": "Excélsior (24-nov-2026): Sheinbaum plantea a China prestar una pareja de pandas.",
+   "url": "https://www.excelsior.com.mx/nacional/sheinbaum-xi-jinping-programa-reproduccion-pandas-chapultepec-xin-xin"
+  },
+  {
+   "id": "elp",
+   "cita_corta": "El País México (28-jun-2025): Xin Xin, el único panda en el mundo que no pertenece a China.",
+   "url": "https://elpais.com/mexico/2025-06-28/la-osa-xin-xin-el-ultimo-panda-mexicano-cumple-35-anos.html"
+  },
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: Tohui (primer panda nacido fuera de China que llegó a adulto; regalo de China, 1975).",
+   "url": "https://en.wikipedia.org/wiki/Tohui"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "El 24 de noviembre, la presidenta Claudia Sheinbaum contó que le pidió un panda a Xi Jinping. Y que él la corrigió: Xin Xin no tiene 34 años, tiene 36.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "campanas"
+   ],
+   "source_ids": [
+    "excel",
+    "sedema"
+   ],
+   "image_credit": "Xin Xin 1. ProtoplasmaKid, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Xin_Xin_1.tif"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Xin Xin nació en el zoológico de Chapultepec el primero de julio de 1990. Su nombre significa «esperanza». Es hija de Tohuí, la panda que se volvió ídolo de México, y de Chia Chia, un macho que Londres prestó para que se reprodujeran.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "campanas"
+   ],
+   "source_ids": [
+    "sedema",
+    "wiki"
+   ],
+   "image_credit": "Chapultepec Zoo - Giant panda. Katie Chan, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chapultepec_Zoo_-_Giant_panda.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Todo empezó en 1975, cuando China regaló a México una pareja: Pe Pe y Ying Ying. Su hija Tohuí nació en 1981, y fue la primera panda nacida fuera de China que llegó a adulta.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "campanas"
+   ],
+   "source_ids": [
+    "wiki",
+    "excel"
+   ],
+   "image_credit": "Genealogical tree of Mexican Giant Pandas at the Chapultepec Zoo - Mexico 2024. José Luiz, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Genealogical_tree_of_Mexican_Giant_Pandas_at_the_Chapultepec_Zoo_-_Mexico_2024.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     -125,
+     125,
+     5,
+     60
+    ],
+    "puntos": [
+     {
+      "nombre": "Chapultepec",
+      "lon": -99.2,
+      "lat": 19.4
+     },
+     {
+      "nombre": "Pekín",
+      "lon": 116.4,
+      "lat": 39.9
+     }
+    ],
+    "flechas": [
+     [
+      116.4,
+      39.9,
+      -99.2,
+      19.4,
+      "1975"
+     ]
+    ],
+    "titulo": "De China a Chapultepec",
+    "fuente": "Wikipedia: Tohui"
+   }
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Hoy Xin Xin es la única panda gigante de América Latina, y la única en el mundo que no pertenece a China. Vive casi el doble de lo normal: un panda suele vivir entre 15 y 20 años.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "campanas"
+   ],
+   "source_ids": [
+    "elp",
+    "sedema"
+   ],
+   "image_credit": "Panda-chapultepec. Hmaglione10, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Panda-chapultepec.jpg",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "36 años",
+    "etiqueta": "edad de Xin Xin; un panda vive de 15 a 20",
+    "fuente": "Sedema CDMX, jul-2026"
+   }
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Por eso Sheinbaum pidió prestar un panda, o una pareja, en 2027, cuando se cumplen 55 años de relaciones con China. Xi dijo que lo revisaría. Y ella aclaró que China ya no regala pandas: ahora es un programa de conservación.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "campanas"
+   ],
+   "source_ids": [
+    "excel"
+   ],
+   "image_credit": "Xin Xin 2. ProtoplasmaKid, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Xin_Xin_2.tif"
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Todavía no hay respuesta. Mientras tanto, Xin Xin sigue en Chapultepec, y sus cuidadores le parten los tallos de bambú para que pueda masticarlos. ¿Volverán los pandas a Chapultepec?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "campanas"
+   ],
+   "source_ids": [
+    "sedema"
+   ],
+   "image_credit": "Panda En Zoológico de Chapultepec. Manuelsan1994, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Panda_En_Zool%C3%B3gico_de_Chapultepec.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA).",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "historia",
+ "hook_type": "animal_dato_del_dia"
+}

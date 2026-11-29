@@ -1,0 +1,62 @@
+{
+ "scene_001": {
+  "file": "File:Tilikum (orca) (Shamu).jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tilikum_%28orca%29_%28Shamu%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1024,
+  "h": 688,
+  "artist": "Milan Boers",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tilikum_%28orca%29_%28Shamu%29.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_002": {
+  "file": "File:Seaworld-Orlando-Shamu-1530.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Seaworld-Orlando-Shamu-1530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 2816,
+  "h": 1872,
+  "artist": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble). Email the author: David R. Tribble Also see my personal gallery at Google Photos",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seaworld-Orlando-Shamu-1530.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_003": {
+  "file": "File:Orca Breaching - SeaWorld San Diego.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Orca_Breaching_-_SeaWorld_San_Diego.jpg/3840px-Orca_Breaching_-_SeaWorld_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4272,
+  "h": 2848,
+  "artist": "Noah Wulf",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orca_Breaching_-_SeaWorld_San_Diego.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_004": {
+  "file": "File:Tilikum-observation-tank.JPG",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tilikum-observation-tank.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 2576,
+  "h": 1932,
+  "artist": "Sawblade5",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tilikum-observation-tank.JPG",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_005": {
+  "file": "File:TilikumOrca.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/TilikumOrca.JPG/3840px-TilikumOrca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3856,
+  "h": 2892,
+  "artist": "Own work by HordeFTL",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:TilikumOrca.JPG",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_006": {
+  "file": "File:Orca breaching.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Orca_breaching.jpg/3840px-Orca_breaching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4806,
+  "h": 2703,
+  "artist": "The Modern Polymath",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orca_breaching.jpg",
+  "biblioteca": "Wikimedia Commons"
+ }
+}

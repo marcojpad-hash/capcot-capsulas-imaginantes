@@ -1,0 +1,254 @@
+{
+ "project_id": "2026-12-12_animal-keiko",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "¿Funcionó liberar a Keiko?",
+ "titulo": "¿FUNCIONÓ LIBERAR A KEIKO?",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "Keiko",
+  "Liberen a Willy",
+  "orcas",
+  "animales"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:marimba",
+  "cama_musical": "marimba",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "dl",
+   "cita_corta": "Deadline (13-ago-2026): Netflix prepara un documental sobre Keiko; HBO Max y Sky, otro.",
+   "url": "https://deadline.com/2026/08/netflix-sets-keiko-free-willy-orca-documentary-mexico-1237032732/"
+  },
+  {
+   "id": "simon",
+   "cita_corta": "Simon et al., Marine Mammal Science (2009): An attempt to release Keiko the killer whale.",
+   "url": "https://doi.org/10.1111/j.1748-7692.2009.00287.x"
+  },
+  {
+   "id": "bbc",
+   "cita_corta": "BBC News (13-dic-2003): murió Keiko, la ballena de «Free Willy».",
+   "url": "http://news.bbc.co.uk/2/hi/entertainment/3315519.stm"
+  },
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: Keiko (orca); Ocean Futures Society: cronología de Keiko.",
+   "url": "https://en.wikipedia.org/wiki/Keiko_(orca)"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "Keiko, la orca de «Liberen a Willy», vivió años en Ciudad de México antes de volverse un símbolo mundial. Ahora Netflix y HBO Max preparan documentales sobre él. Pero ¿funcionó dejarlo libre?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "dl",
+    "wiki"
+   ],
+   "image_credit": "KeikoOrcaFreeWillyDec98. Author unknown, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:KeikoOrcaFreeWillyDec98.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Lo capturaron cerca de Islandia en 1979. En 1985 llegó a Reino Aventura, en Ciudad de México, y vivió en una alberca de agua tibia, pequeña para una orca. Ahí participó en «Liberen a Willy», estrenada en 1993.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Keiko-weighing. autor no indicado, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Keiko-weighing.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "La película provocó un movimiento para liberarlo. En 1996 un avión lo llevó de México a Oregón, y en 1998, a Islandia. Se calcula que el proyecto costó unos 20 millones de dólares.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Keiko-airplane. DoD photo by Master Sgt. Dave Nolan, U.S. Air Force., Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Keiko-airplane.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     -130,
+     25,
+     10,
+     70
+    ],
+    "puntos": [
+     {
+      "nombre": "CDMX",
+      "lon": -99.1,
+      "lat": 19.4
+     },
+     {
+      "nombre": "Oregón",
+      "lon": -124,
+      "lat": 44.6
+     },
+     {
+      "nombre": "Islandia",
+      "lon": -20.3,
+      "lat": 63.4
+     },
+     {
+      "nombre": "Noruega",
+      "lon": 8.2,
+      "lat": 63
+     }
+    ],
+    "flechas": [
+     [
+      -99.1,
+      19.4,
+      -124,
+      44.6,
+      "1996"
+     ],
+     [
+      -124,
+      44.6,
+      -20.3,
+      63.4,
+      "1998"
+     ]
+    ],
+    "titulo": "Del tanque al mar",
+    "fuente": "Wikipedia: Keiko (orca)"
+   }
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "En julio de 2002 quedó libre, y nadó unos 1500 kilómetros hasta Noruega. Se acercaba a orcas salvajes, pero se quedaba en la orilla del grupo, a cien o trescientos metros.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "simon",
+    "wiki"
+   ],
+   "image_credit": "Defense.gov News Photo 980909-F-5019K-053. Tech. Sgt. Lono Kollars, U.S. Air Force, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980909-F-5019K-053.jpg",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "1,500 km",
+    "etiqueta": "nadó de Islandia a Noruega en 2002",
+    "fuente": "Simon et al., Marine Mammal Science, 2009"
+   }
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Un estudio de 2009 concluyó que el intento fracasó. Capturado muy joven, sin tratar con otras orcas durante años, buscaba la compañía de las personas, y en Noruega, en sus últimos meses, sus cuidadores lo alimentaban a diario.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "simon",
+    "wiki"
+   ],
+   "image_credit": "Halsafjorden. Øystein H. Brekke, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Halsafjorden.JPG"
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Keiko murió de neumonía el 12 de diciembre de 2003, a los 27 años. Su fundación dijo que lo llevó de casi morir en México a nadar con orcas salvajes en Noruega. ¿Fracaso o libertad?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "bbc",
+    "wiki"
+   ],
+   "image_credit": "Defense.gov News Photo 980909-F-0000N-071. Master Sgt. Dave Nolan, U.S. Air Force, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980909-F-0000N-071.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA). La foto de Noruega es ilustrativa.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "pregunta",
+ "hook_type": "animal_dato_del_dia"
+}

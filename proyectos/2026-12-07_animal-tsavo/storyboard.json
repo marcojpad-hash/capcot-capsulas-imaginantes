@@ -1,0 +1,229 @@
+{
+ "project_id": "2026-12-07_animal-tsavo",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "¿Cuántos mataron los leones de Tsavo?",
+ "titulo": "¿CUÁNTOS MATARON LOS LEONES DE TSAVO?",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "leones",
+  "Tsavo",
+  "Kenia",
+  "historia"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:circuito_neural",
+  "cama_musical": "circuito_neural",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "fm",
+   "cita_corta": "Field Museum (2011): los leones devoradores de hombres comieron menos gente de la que se cree.",
+   "url": "https://www.fieldmuseum.org/blog/man-eating-lions-ate-fewer-people-believed"
+  },
+  {
+   "id": "pnas",
+   "cita_corta": "Yeakel et al., PNAS (2009): Cooperación e individualidad entre leones devoradores de hombres.",
+   "url": "https://www.pnas.org/doi/full/10.1073/pnas.0905309106"
+  },
+  {
+   "id": "sci",
+   "cita_corta": "Science (2009): «A body count for two man-eating lions».",
+   "url": "https://www.science.org/content/article/body-count-two-man-eating-lions"
+  },
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: Tsavo Man-Eaters (venta de las pieles al Field Museum en 1924).",
+   "url": "https://en.wikipedia.org/wiki/Tsavo_Man-Eaters"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "En 1898, dos leones aterrorizaron a los obreros de un ferrocarril en Kenia. La leyenda dice que mataron a 135 personas, y que inspiraron la película «The Ghost and the Darkness». Pero esa cifra la dio un solo hombre, años después.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "fm",
+    "sci"
+   ],
+   "image_credit": "Tsavo Maneaters Field Museum. Patterson, Lieut. Col. J.H., Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tsavo_Maneaters_Field_Museum.jpeg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Los leones atacaban cerca del río Tsavo, donde los británicos construían un puente para el ferrocarril de Uganda. Muchos de los obreros habían llegado desde la India, y trabajaban en campamentos repartidos a lo largo de varios kilómetros.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki",
+    "pnas"
+   ],
+   "image_credit": "Map of British East Africa, published in 'The Man Eaters of Tsavo' (1907), by Emery Walker. Emery Walker, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Map_of_British_East_Africa%2C_published_in_%27The_Man_Eaters_of_Tsavo%27_%281907%29%2C_by_Emery_Walker.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     28,
+     46,
+     -12,
+     6
+    ],
+    "puntos": [
+     {
+      "nombre": "Tsavo",
+      "lon": 38.5,
+      "lat": -3.0
+     },
+     {
+      "nombre": "Mombasa",
+      "lon": 39.7,
+      "lat": -4.0
+     }
+    ],
+    "flechas": [],
+    "titulo": "Tsavo, Kenia",
+    "fuente": "Wikipedia: Tsavo Man-Eaters"
+   }
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "La compañía del ferrocarril contó 28 trabajadores muertos. Años después, el ingeniero John Patterson, que cazó a los leones en diciembre de 1898, habló de 135, sumando a pobladores africanos.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "fm",
+    "sci"
+   ],
+   "image_credit": "Colonel Patterson with Tsavo-Lion. Field Museum, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Colonel_Patterson_with_Tsavo-Lion.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "En 2009, científicos analizaron los huesos y el pelo de los leones, que están en el Museo Field de Chicago. Calcularon que se comieron a unas 35 personas: uno, a 24, y el otro, a 11. Es un cálculo de personas comidas, no de muertes, y el límite alto llegaría a 75.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "fm",
+    "pnas"
+   ],
+   "image_credit": "Tsavo lion skulls. Superx308 Jeffrey Jung email: superx308 at gmail.com, CC BY 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tsavo_lion_skulls.jpg",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "≈ 35",
+    "etiqueta": "personas comidas, según isótopos (28 oficiales; 135 según Patterson)",
+    "fuente": "Field Museum / PNAS, 2009"
+   }
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Uno de los leones tenía la mandíbula desalineada y un colmillo roto, algo que pudo empujarlo a cazar humanos.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "pnas",
+    "fm"
+   ],
+   "image_credit": "Man Eaters of Tsavo Skulls. Belugaboy, CC0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Man_Eaters_of_Tsavo_Skulls.JPG"
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Patterson usó las pieles como alfombras durante 25 años. En 1924 las vendió al Museo Field por cinco mil dólares, y hoy están en Chicago. ¿Cuántas vidas costaron, de verdad?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki",
+    "fm"
+   ],
+   "image_credit": "Lions of Tsavo, Maneaters at Field Museum in Chicago. Spatms, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lions_of_Tsavo%2C_Maneaters_at_Field_Museum_in_Chicago.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA).",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "mito_vs_dato",
+ "hook_type": "animal_dato_del_dia"
+}

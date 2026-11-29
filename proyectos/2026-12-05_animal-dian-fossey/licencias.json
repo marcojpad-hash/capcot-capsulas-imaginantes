@@ -1,0 +1,44 @@
+{
+ "project_id": "2026-12-05_animal-dian-fossey",
+ "musica": {
+  "cama": "arpegio",
+  "origen": "síntesis propia (scripts/cama_sonora.py, numpy)",
+  "licencia": "obra propia de Datos y ociosidades",
+  "generada_por_ia": false
+ },
+ "sfx": {
+  "viento": {
+   "archivo": "viento.ogg",
+   "commons": "File:Howling wind.ogg",
+   "autor": "Tvabutzku1234",
+   "licencia": "CC0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Howling_wind.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Howling_wind.ogg",
+   "licencia_verificada": "CC0"
+  }
+ },
+ "imagenes": {
+  "origen": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+  "estilo": "foto_commons",
+  "realista": true
+ },
+ "voz": {
+  "motor": "Microsoft Edge TTS",
+  "voz": "es-MX-JorgeNeural",
+  "nota": "voz sintética; no imita a una persona real"
+ },
+ "capas_datos": {
+  "tipos": [
+   "mapa",
+   "dato"
+  ],
+  "mapa_base": "Natural Earth 110m (dominio público)",
+  "render": "matplotlib (propio)"
+ },
+ "fuentes_datos": [
+  "https://www.bbc.com/culture/article/20251205-the-mysterious-murder-of-gorilla-researcher-dian-fossey",
+  "https://www.latimes.com/archives/la-xpm-1986-12-19-mn-3576-story.html",
+  "https://en.wikipedia.org/wiki/Dian_Fossey",
+  "https://phys.org/news/2026-11-mountain-gorillas-survive-early-hardship.html"
+ ]
+}

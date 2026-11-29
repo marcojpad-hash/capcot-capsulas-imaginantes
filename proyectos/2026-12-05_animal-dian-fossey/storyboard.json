@@ -1,0 +1,223 @@
+{
+ "project_id": "2026-12-05_animal-dian-fossey",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "¿Quién mató a Dian Fossey?",
+ "titulo": "¿QUIÉN MATÓ A DIAN FOSSEY?",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "Dian Fossey",
+  "gorilas",
+  "Ruanda",
+  "misterio"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:arpegio",
+  "cama_musical": "arpegio",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "bbc",
+   "cita_corta": "BBC Culture (5-dic-2025): el misterioso asesinato de la investigadora de gorilas Dian Fossey.",
+   "url": "https://www.bbc.com/culture/article/20251205-the-mysterious-murder-of-gorilla-researcher-dian-fossey"
+  },
+  {
+   "id": "lat",
+   "cita_corta": "Los Angeles Times (19-dic-1986): culpable en ausencia por la muerte de Fossey.",
+   "url": "https://www.latimes.com/archives/la-xpm-1986-12-19-mn-3576-story.html"
+  },
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: Dian Fossey (Karisoke, Digit, sin consenso sobre el autor).",
+   "url": "https://en.wikipedia.org/wiki/Dian_Fossey"
+  },
+  {
+   "id": "phys",
+   "cita_corta": "Phys.org (25-nov-2026): gorilas de montaña que superan la adversidad temprana; Proc. R. Soc. B, DOI 10.1098/rspb.2026.1142.",
+   "url": "https://phys.org/news/2026-11-mountain-gorillas-survive-early-hardship.html"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "A fines de diciembre de 1985, Dian Fossey apareció muerta en su cabaña, en las montañas de Ruanda. Tenía 53 años, y la habían atacado con un machete. Casi cuarenta y un años después, sigue sin saberse con certeza quién fue.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "bbc",
+    "wiki"
+   ],
+   "image_credit": "Dian Fossey's cabin. Fanny Schertzer, CC BY 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dian_Fossey%27s_cabin.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Fossey llegó a Ruanda en 1967 y fundó Karisoke, un centro de investigación entre volcanes. Estudió a los gorilas de montaña y contó lo que vio en «Gorilas en la niebla», de 1983.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki"
+   ],
+   "image_credit": "Dian Fossey October 1968. Tribune Publishing, no photographer credited, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dian_Fossey_October_1968.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     18,
+     42,
+     -14,
+     6
+    ],
+    "puntos": [
+     {
+      "nombre": "Karisoke",
+      "lon": 29.5,
+      "lat": -1.5
+     }
+    ],
+    "flechas": [],
+    "titulo": "Montañas Virunga, Ruanda",
+    "fuente": "Wikipedia: Dian Fossey"
+   }
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "En 1977, cazadores furtivos mataron a Digit, el gorila que ella más quería. Desde entonces dedicó menos tiempo a investigar y más a perseguir a los cazadores. Y se hizo muchos enemigos.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Mountain gorilla (Gorilla beringei beringei) male head in hands. Charles J. Sharp, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mountain_gorilla_%28Gorilla_beringei_beringei%29_male_head_in_hands.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "En 1986, un tribunal de Ruanda declaró culpable a Wayne McGuire, su asistente estadounidense, y lo condenó a muerte en ausencia. Había vuelto a Estados Unidos. El juicio duró unos 40 minutos, y él siempre ha dicho que es inocente.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "lat",
+    "bbc"
+   ],
+   "image_credit": "Dian Fossey sitting, Santa Barbara News-Press 1981-05-06 25. Ray Borges / Santa Barbara News-Press, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dian_Fossey_sitting%2C_Santa_Barbara_News-Press_1981-05-06_25.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Otro acusado, un colaborador ruandés, murió en su celda ese año, según los reportes. Ian Redmond, que trabajó con ella, dice que Fossey estorbaba a quienes ganaban dinero.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "bbc",
+    "wiki"
+   ],
+   "image_credit": "Digit's and Dian Fossey's graves. Fanny Schertzer, CC BY 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Digit%27s_and_Dian_Fossey%27s_graves.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Fossey está enterrada junto a Digit. Y su fondo sigue trabajando: a fines de noviembre se difundió un estudio con más de 25 mil horas de observación de 122 gorilas. ¿Sabremos algún día quién la mató?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "phys",
+    "wiki"
+   ],
+   "image_credit": "Mountain gorilla (Gorilla beringei beringei) female with baby. Charles J. Sharp, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mountain_gorilla_%28Gorilla_beringei_beringei%29_female_with_baby.jpg",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "25 mil horas",
+    "etiqueta": "observando a 122 gorilas durante 17 años",
+    "fuente": "Phys.org, 25-nov-2026 (Proc. R. Soc. B)"
+   }
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA).",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "historia",
+ "hook_type": "animal_dato_del_dia"
+}

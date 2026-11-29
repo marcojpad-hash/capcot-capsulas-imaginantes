@@ -1,0 +1,224 @@
+{
+ "project_id": "2026-12-06_animal-koko",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "¿Koko hablaba con señas?",
+ "titulo": "¿KOKO HABLABA CON SEÑAS?",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "Koko",
+  "gorila",
+  "lenguaje",
+  "ciencia"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:pulso",
+  "cama_musical": "pulso",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "bbc",
+   "cita_corta": "BBC News (22-jun-2018): Koko, la muerte de la gorila reabre el debate sobre el lenguaje.",
+   "url": "https://www.bbc.com/news/world-us-canada-44576449"
+  },
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: Koko (gorila): vida, señas y críticas científicas.",
+   "url": "https://en.wikipedia.org/wiki/Koko_(gorilla)"
+  },
+  {
+   "id": "sn",
+   "cita_corta": "Science News: Koko the gorilla is gone, but she left a legacy.",
+   "url": "https://www.sciencenews.org/article/koko-gorilla-gone-she-left-legacy"
+  },
+  {
+   "id": "sp",
+   "cita_corta": "Seidenberg y Petitto (1981), «Ape signing: problems of method and interpretation», Ann. N. Y. Acad. Sci.",
+   "url": "https://laura-ann-petitto.com/images/assets/publications/Publications/1981_SeidenbergPetitto_ANYAS.pdf"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "Koko fue la gorila más famosa del mundo porque, decían, hablaba con señas. Pero muchos científicos se preguntan: ¿hablaba, o repetía lo que le pedían?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Western lowland gorilla (Gorilla gorilla gorilla) closeup eating. Jackhynes, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Western_lowland_gorilla_%28Gorilla_gorilla_gorilla%29_closeup_eating.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Koko nació en el zoológico de San Francisco el 4 de julio de 1971. Cuando tenía un año, la psicóloga Francine Patterson empezó a enseñarle una versión adaptada del lenguaje de señas estadounidense, que llamó lenguaje de señas de gorila.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Western Lowland Gorilla at Bronx Zoo 4. Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia), CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Western_Lowland_Gorilla_at_Bronx_Zoo_4.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     -135,
+     -100,
+     25,
+     50
+    ],
+    "puntos": [
+     {
+      "nombre": "San Francisco",
+      "lon": -122.4,
+      "lat": 37.8
+     }
+    ],
+    "flechas": [],
+    "titulo": "San Francisco, California",
+    "fuente": "Wikipedia: Koko"
+   }
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Según Patterson, Koko entendía unas 2 mil palabras del inglés hablado, y muchos obituarios dijeron que usaba más de mil señas. Patterson contó que, para nombrar un anillo, Koko juntó «dedo» y «pulsera».",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "bbc",
+    "wiki"
+   ],
+   "image_credit": "Gorilla-hand. David Ball / Mactographer at en.wikipedia, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gorilla-hand.jpg",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "2 mil palabras",
+    "etiqueta": "del inglés que Koko entendía, según Patterson",
+    "fuente": "BBC News, 2018"
+   }
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Pero en 1979, Herbert Terrace, que había intentado lo mismo con el chimpancé Nim Chimpsky, concluyó que Nim imitaba a sus entrenadores. Él y otros críticos dijeron que Koko podía responder, sin que nadie lo notara, a las señales de Patterson.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki",
+    "sp"
+   ],
+   "image_credit": "Nim-Chimpsky. Bob Ingersoll, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nim-Chimpsky.jpg"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Hoy el consenso científico es que Koko aprendió muchas señas, pero no mostró sintaxis ni gramática, que es lo que define a un lenguaje. Aun así, sí se comunicaba con sus cuidadores, y su fama ayudó a que más gente se interesara por los gorilas.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki",
+    "sn"
+   ],
+   "image_credit": "Male Gorilla gorilla gorilla Apenheul 2023. Tuxyso, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Male_Gorilla_gorilla_gorilla_Apenheul_2023.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Koko murió dormida el 19 de junio de 2018, a los 46 años. Su caso nos recuerda que a veces vemos en un animal lo que queremos ver. ¿Hablaba Koko, o la interpretábamos nosotros?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Gorilla gorilla gorilla - Loro Parque 01. H. Zell, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gorilla_gorilla_gorilla_-_Loro_Parque_01.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA). No hay fotos libres de Koko: los gorilas que se ven son ilustrativos.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "pregunta",
+ "hook_type": "animal_dato_del_dia"
+}

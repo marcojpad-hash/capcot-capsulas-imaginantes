@@ -1,0 +1,249 @@
+{
+ "project_id": "2026-12-08_animal-tilikum",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "¿Por qué Tilikum mató a su entrenadora?",
+ "titulo": "¿POR QUÉ TILIKUM MATÓ A DAWN?",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "Tilikum",
+  "orcas",
+  "SeaWorld",
+  "Blackfish"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:arpegio",
+  "cama_musical": "arpegio",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: Tilikum (orca) y Dawn Brancheau.",
+   "url": "https://en.wikipedia.org/wiki/Tilikum_(orca)"
+  },
+  {
+   "id": "bbc",
+   "cita_corta": "BBC News (6-ene-2017): murió Tilikum, la orca que mató a una entrenadora de SeaWorld.",
+   "url": "https://www.bbc.com/news/world-us-canada-38531967"
+  },
+  {
+   "id": "npr",
+   "cita_corta": "NPR (8-ene-2017): murió Tilikum, protagonista de «Blackfish».",
+   "url": "https://www.npr.org/2017/01/08/508765720/seaworlds-orca-tilikum-subject-of-blackfish-documentary-dies"
+  },
+  {
+   "id": "cb",
+   "cita_corta": "Ceta-Base: orcas actuales de SeaWorld Orlando.",
+   "url": "https://cetabase.org/orcensus/seaworld-orlando/"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "El 24 de febrero de 2010, la entrenadora Dawn Brancheau murió en SeaWorld Orlando, tras un espectáculo con Tilikum, la orca más grande que había en cautiverio. Y todavía se discute por qué pasó.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki",
+    "bbc"
+   ],
+   "image_credit": "Tilikum (orca) (Shamu). Milan Boers, CC BY 2.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tilikum_%28orca%29_%28Shamu%29.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Dawn tenía 40 años y trabajaba con orcas desde hacía quince. Al terminar el show «Dine with Shamu», acariciaba a Tilikum junto a la alberca cuando él la jaló al agua. Murió por ahogamiento y traumatismo.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki"
+   ],
+   "image_credit": "Seaworld-Orlando-Shamu-1530. Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble). Email the author: David R. Tribble Also see my personal gallery at Google Photos, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Seaworld-Orlando-Shamu-1530.jpg"
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "No era la primera vez. Tilikum estuvo implicado en tres muertes: la de la estudiante Keltie Byrne en 1991, en un parque de Canadá; la de un hombre que se quedó en el parque tras el cierre y apareció muerto en su alberca, en 1999; y la de Dawn. Lo habían capturado cerca de Islandia en 1983.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki",
+    "npr"
+   ],
+   "image_credit": "Orca Breaching - SeaWorld San Diego. Noah Wulf, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Orca_Breaching_-_SeaWorld_San_Diego.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     -130,
+     -10,
+     22,
+     70
+    ],
+    "puntos": [
+     {
+      "nombre": "Islandia",
+      "lon": -19,
+      "lat": 64.8
+     },
+     {
+      "nombre": "Victoria",
+      "lon": -123.4,
+      "lat": 48.4
+     },
+     {
+      "nombre": "Orlando",
+      "lon": -81.4,
+      "lat": 28.5
+     }
+    ],
+    "flechas": [
+     [
+      -19,
+      64.8,
+      -123.4,
+      48.4,
+      "1983"
+     ],
+     [
+      -123.4,
+      48.4,
+      -81.4,
+      28.5,
+      "1992"
+     ]
+    ],
+    "titulo": "La ruta de Tilikum",
+    "fuente": "Wikipedia: Tilikum"
+   }
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "En 2013, el documental «Blackfish» sostuvo que la vida en cautiverio daña a las orcas y las vuelve agresivas. La familia de Dawn respondió que «Blackfish no es la historia de Dawn».",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki",
+    "npr"
+   ],
+   "image_credit": "Tilikum-observation-tank. Sawblade5, CC BY-SA 3.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tilikum-observation-tank.JPG"
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Tras la muerte de Dawn, la agencia laboral estadounidense limitó el contacto cercano entre entrenadores y orcas. Y en 2016, SeaWorld dejó de criarlas. Tilikum murió el 6 de enero de 2017, con unos 35 años, por una infección bacteriana.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "wiki",
+    "npr",
+    "bbc"
+   ],
+   "image_credit": "TilikumOrca. Own work by HordeFTL, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:TilikumOrca.JPG",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "3 muertes",
+    "etiqueta": "en las que Tilikum estuvo implicado: 1991, 1999 y 2010",
+    "fuente": "Wikipedia / NPR"
+   }
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Hoy SeaWorld Orlando tiene cuatro orcas, y dos son hijos de Tilikum: Malia y Makaio. ¿Debería haber orcas en cautiverio?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "olas"
+   ],
+   "source_ids": [
+    "cb",
+    "npr"
+   ],
+   "image_credit": "Orca breaching. The Modern Polymath, CC BY-SA 4.0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Orca_breaching.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA). Las orcas de las imágenes son ilustrativas, salvo Tilikum en la primera.",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "historia",
+ "hook_type": "animal_dato_del_dia"
+}

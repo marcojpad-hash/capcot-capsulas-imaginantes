@@ -1,0 +1,62 @@
+{
+ "scene_001": {
+  "file": "File:Dian Fossey's cabin.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dian_Fossey%27s_cabin.jpg/3840px-Dian_Fossey%27s_cabin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Fanny Schertzer",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dian_Fossey%27s_cabin.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_002": {
+  "file": "File:Dian Fossey October 1968.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Dian_Fossey_October_1968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 740,
+  "h": 860,
+  "artist": "Tribune Publishing, no photographer credited",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dian_Fossey_October_1968.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_003": {
+  "file": "File:Mountain gorilla (Gorilla beringei beringei) male head in hands.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mountain_gorilla_%28Gorilla_beringei_beringei%29_male_head_in_hands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 3315,
+  "h": 3284,
+  "artist": "Charles J. Sharp",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_%28Gorilla_beringei_beringei%29_male_head_in_hands.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_004": {
+  "file": "File:Dian Fossey sitting, Santa Barbara News-Press 1981-05-06 25.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Dian_Fossey_sitting%2C_Santa_Barbara_News-Press_1981-05-06_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 584,
+  "h": 1020,
+  "artist": "Ray Borges / Santa Barbara News-Press",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dian_Fossey_sitting%2C_Santa_Barbara_News-Press_1981-05-06_25.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_005": {
+  "file": "File:Digit's and Dian Fossey's graves.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Digit%27s_and_Dian_Fossey%27s_graves.jpg/3840px-Digit%27s_and_Dian_Fossey%27s_graves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Fanny Schertzer",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Digit%27s_and_Dian_Fossey%27s_graves.jpg",
+  "biblioteca": "Wikimedia Commons"
+ },
+ "scene_006": {
+  "file": "File:Mountain gorilla (Gorilla beringei beringei) female with baby.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mountain_gorilla_%28Gorilla_beringei_beringei%29_female_with_baby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 3576,
+  "h": 3576,
+  "artist": "Charles J. Sharp",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_%28Gorilla_beringei_beringei%29_female_with_baby.jpg",
+  "biblioteca": "Wikimedia Commons"
+ }
+}

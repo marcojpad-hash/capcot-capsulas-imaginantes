@@ -1,0 +1,43 @@
+{
+ "project_id": "2026-12-04_animal-balto-togo",
+ "musica": {
+  "cama": "tambor",
+  "origen": "síntesis propia (scripts/cama_sonora.py, numpy)",
+  "licencia": "obra propia de Datos y ociosidades",
+  "generada_por_ia": false
+ },
+ "sfx": {
+  "viento_costa": {
+   "archivo": "viento_costa.ogg",
+   "commons": "File:Killiney Hill Storm Floris 20250804 1537.ogg",
+   "autor": "Karlunun",
+   "licencia": "CC0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Killiney_Hill_Storm_Floris_20250804_1537.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Killiney_Hill_Storm_Floris_20250804_1537.ogg",
+   "licencia_verificada": "CC0"
+  }
+ },
+ "imagenes": {
+  "origen": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+  "estilo": "foto_commons",
+  "realista": true
+ },
+ "voz": {
+  "motor": "Microsoft Edge TTS",
+  "voz": "es-MX-JorgeNeural",
+  "nota": "voz sintética; no imita a una persona real"
+ },
+ "capas_datos": {
+  "tipos": [
+   "mapa",
+   "dato"
+  ],
+  "mapa_base": "Natural Earth 110m (dominio público)",
+  "render": "matplotlib (propio)"
+ },
+ "fuentes_datos": [
+  "https://www.nps.gov/people/togo.htm",
+  "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+  "https://www.alaskasnewssource.com/2026/11/13/over-100-years-since-serum-run-hero-dog-made-name-himself-his-bones-have-been-returned-alaska/"
+ ]
+}

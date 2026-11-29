@@ -1,0 +1,230 @@
+{
+ "project_id": "2026-12-04_animal-balto-togo",
+ "serie": "Animales (tanda 28-nov)",
+ "title": "Balto NO hizo el tramo más largo",
+ "titulo": "BALTO NO HIZO EL TRAMO MÁS LARGO",
+ "language": "es-MX",
+ "aspect_ratio": "9:16",
+ "target_duration_seconds": 88,
+ "estilo_id": "foto_commons",
+ "estilo_visual": "fotografías de dominio público o licencia libre",
+ "proveedor_imagenes": "Wikimedia Commons (PD/CC, créditos en creditos_imagenes.json)",
+ "parece_real": true,
+ "keywords": [
+  "Balto",
+  "Togo",
+  "perros",
+  "historia"
+ ],
+ "titulo_estilo": {
+  "size": 96,
+  "caja_rgb": [
+   205,
+   25,
+   25
+  ],
+  "texto_rgb": [
+   255,
+   222,
+   0
+  ],
+  "subrayado_rgb": [
+   255,
+   222,
+   0
+  ]
+ },
+ "voice": {
+  "engine": "edge-tts",
+  "voice_id": "es-MX-JorgeNeural",
+  "rate": "+7%",
+  "pitch": "-2Hz",
+  "pad_seconds": 0.3,
+  "modo_pausas": "continuo"
+ },
+ "audio": {
+  "music_asset": "sintetico:tambor",
+  "cama_musical": "tambor",
+  "music_bpm": 96,
+  "music_lufs": -27,
+  "ambiente_lufs": -31
+ },
+ "canal": {
+  "nombre": "Datos y ociosidades",
+  "handle": "@datosyociosidades"
+ },
+ "sources": [
+  {
+   "id": "nps",
+   "cita_corta": "Servicio de Parques Nacionales de EE. UU.: Togo.",
+   "url": "https://www.nps.gov/people/togo.htm"
+  },
+  {
+   "id": "wiki",
+   "cita_corta": "Wikipedia: 1925 serum run to Nome (674 millas, 20 mushers, relevos).",
+   "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+  },
+  {
+   "id": "ktuu",
+   "cita_corta": "KTUU / Alaska's News Source (12-nov-2026): los huesos de Togo volvieron a Alaska.",
+   "url": "https://www.alaskasnewssource.com/2026/11/13/over-100-years-since-serum-run-hero-dog-made-name-himself-his-bones-have-been-returned-alaska/"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene_001",
+   "arc": "hook_medias_res",
+   "duration_seconds": 10,
+   "narration": "Este año Alaska recuperó los huesos de un perro héroe de 1925. No son los de Balto, el famoso. Son los de Togo, el que corrió casi cinco veces más.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_001.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "ktuu",
+    "nps"
+   ],
+   "image_credit": "Leonhard Seppala with dogs. Copyright: Copyright © Carrie McLain Museum / AlaskaStock, CC0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Leonhard_Seppala_with_dogs.jpg"
+  },
+  {
+   "id": "scene_002",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "En enero de 1925, la difteria amenazaba a Nome, un pueblo de Alaska incomunicado por el hielo. La medicina llegó en relevos de trineos: veinte conductores y unos 150 perros recorrieron más de mil kilómetros en cinco días y medio.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_002.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki",
+    "nps"
+   ],
+   "image_credit": "Dog sled serum delivery to Nome. Rosenberg, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dog_sled_serum_delivery_to_Nome.jpg",
+   "capa": {
+    "tipo": "mapa",
+    "plano": 2,
+    "region": [
+     -172,
+     -140,
+     58,
+     70
+    ],
+    "puntos": [
+     {
+      "nombre": "Nenana",
+      "lon": -149.1,
+      "lat": 64.6
+     },
+     {
+      "nombre": "Nome",
+      "lon": -165.4,
+      "lat": 64.5
+     }
+    ],
+    "flechas": [
+     [
+      -149.1,
+      64.6,
+      -165.4,
+      64.5,
+      "1925"
+     ]
+    ],
+    "titulo": "La carrera del suero",
+    "fuente": "Wikipedia: 1925 serum run"
+   }
+  },
+  {
+   "id": "scene_003",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Balto, de Gunnar Kaasen, guió el último tramo, unos 89 kilómetros, en plena tormenta. Entró a Nome con el suero, y los periódicos lo hicieron famoso.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_003.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki"
+   ],
+   "image_credit": "Gunnar Kaasen with Balto. Brown Brothers, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gunnar_Kaasen_with_Balto.jpg"
+  },
+  {
+   "id": "scene_004",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "Togo, el perro de Leonhard Seppala, corrió 420 kilómetros. Incluyó cruzar de noche el hielo abierto del estrecho de Norton, con el viento helado. Tenía doce años.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_004.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki",
+    "nps"
+   ],
+   "image_credit": "View of Nome, Alaska with snow on ground. Unknown authorUnknown author, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:View_of_Nome%2C_Alaska_with_snow_on_ground.jpg",
+   "capa": {
+    "tipo": "dato",
+    "plano": 3,
+    "valor": "420 km",
+    "etiqueta": "tramo de Togo; el de Balto fue de 89 km",
+    "fuente": "Wikipedia / Servicio de Parques Nacionales"
+   }
+  },
+  {
+   "id": "scene_005",
+   "arc": "desarrollo",
+   "duration_seconds": 10,
+   "narration": "La fama fue para Balto. Kaasen y sus perros recorrieron la costa oeste de Estados Unidos, y en diciembre de 1925 inauguraron su estatua en Central Park. Luego Balto acabó en un espectáculo de feria, hasta que niños de Cleveland juntaron dinero para rescatarlo.",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_005.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki"
+   ],
+   "image_credit": "Balto memorial in Central Park. Asylum7830, Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg"
+  },
+  {
+   "id": "scene_006",
+   "arc": "reflexion_o_pregunta",
+   "duration_seconds": 10,
+   "narration": "Balto murió en 1933, y está disecado en un museo de Cleveland. Togo murió en 1929, y su esqueleto pasó casi un siglo en Yale. En septiembre volvió a Alaska. ¿Conocías a Togo?",
+   "on_screen_text": "",
+   "asset_filename": "frames/scene_006.jpg",
+   "sfx": [
+    "viento_costa"
+   ],
+   "source_ids": [
+    "wiki",
+    "ktuu"
+   ],
+   "image_credit": "Balto CMNH Visitor Hall Display. Nathan Obral, CC0. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Balto_CMNH_Visitor_Hall_Display.jpg"
+  }
+ ],
+ "cortinilla_fuentes": {
+  "duration_seconds": 6,
+  "titulo": "Fuentes",
+  "aviso": "Imágenes de dominio público o licencia libre (Wikimedia Commons y archivos citados en la descripción). Voz sintética (IA).",
+  "firma": "Datos y ociosidades · @datosyociosidades",
+  "bg_rgb": [
+   18,
+   16,
+   14
+  ]
+ },
+ "export": {
+  "filename": "capsula.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14,
+  "plano_seconds": 4.0,
+  "subtitle_max_words": 3
+ },
+ "estructura": "mito_vs_dato",
+ "hook_type": "animal_dato_del_dia"
+}
