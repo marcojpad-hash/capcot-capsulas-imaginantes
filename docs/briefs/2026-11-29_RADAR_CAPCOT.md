@@ -239,3 +239,30 @@ Resultado: se mantienen los cinco candidatos ya documentados; la señal de El Ni
 - **Aislamiento social y longevidad de obreras de abejorro.** Biology Letters, 25-nov-2026, DOI 10.1098/rsbl.2026.0384. Crossref devolvió `status=ok` y la página primaria de Royal Society es accesible; el resolvedor `doi.org` devolvió `CRAWL_LIVECRAWL_TIMEOUT`. Estado `PENDING_RESOLVER`; no se incorpora a los cinco candidatos activos.
 
 Los cinco candidatos activos del radar anterior se conservan; estas tres investigaciones quedan como reservas, no como selección editorial. No hay slot libre confirmado y todavía falta cerrar coordenadas cartográficas respaldadas para cada reserva. No se creó storyboard ni se promovió nada a cola.
+
+
+## Addendum 2026-11-29 16:24 CDMX — reintento RSS y reserva bacteriana
+
+### Fuentes consultadas y errores de esta pasada
+
+La configuración vigente de `scripts/tendencias.py` define diez RSS científicos y el RSS de Google Trends México. El lector disponible no pudo consumir directamente cuatro endpoints reintentados:
+- Nature RSS: `400 Unsupported content-type: application/rss+xml`.
+- ScienceDaily science.xml: `400 Unsupported content-type: application/xml`.
+- Google Trends RSS México: `URL ... is not accessible via this tool`.
+- EurekAlert RSS: `URL ... is not accessible via this tool`.
+
+Respaldo oficial: la página HTML de Trending Now de Google Trends México sí fue localizada el 29-nov. Los términos visibles principales fueron «ciudad de méxico», «multa», «christian martinoli», «roma - monza» y «everton - liverpool»; ninguno ofrece un ángulo científico verificable. Se conservan como señal de demanda, no como evidencia ni como candidato editorial.
+
+### Nuevo candidato observado — RESERVA / PENDING_CROSSREF_RESOLVER
+
+**“Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies”**, Stephan Wimmi et al., *Nature Physics*, publicado el 27-nov-2026.
+
+- Página primaria identificada: https://www.nature.com/articles/s41567-026-03530-x
+- DOI declarado por la página primaria: https://doi.org/10.1038/s41567-026-03530-x
+- RSS/índice institucional que reproduce el registro de Nature Physics: https://www.physics.uoc.gr/en/rss-nature-physics
+- **Observación del artículo:** en colonias de *Neisseria gonorrhoeae*, el agotamiento local de oxígeno reduce la actividad de los motores de pili tipo IV; el núcleo pierde cohesión relativa frente a la cubierta y puede ocurrir una evaginación global que dispersa células. El modelo identifica una inestabilidad análoga a la capilar cuando la cubierta cohesiva cae bajo un espesor crítico.
+- **Límite de evidencia:** no extrapolar el mecanismo a todas las bacterias ni afirmar que el experimento demuestre transmisión o infección en humanos. El artículo indica que la dispersión podría favorecer la propagación; eso es una implicación potencial, no una medición clínica.
+- **Estado bibliográfico:** la página primaria y el DOI están identificados, pero el endpoint Crossref devolvió `URL ... is not accessible via this tool` y el resolvedor DOI también devolvió `URL ... is not accessible via this tool`. Por tanto, queda `PENDING_CROSSREF_RESOLVER`; no se declara DOI verificado en esta pasada.
+- **Estado editorial:** reserva nueva, no sustituye ninguno de los cinco candidatos activos. No se crea storyboard: no hay slot autorizado libre confirmado y falta cerrar Crossref/resolvedor.
+
+No se modifican `data/*.json`, calendario, proyectos, cola, estados Grok ni medios.
