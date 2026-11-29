@@ -162,3 +162,47 @@ El candidato de pérdida de bosques naturales se retira de la lista activa y que
 ### Slots
 
 La parrilla `planes/2026-11-29_semana.md` cubre 29-nov a 5-dic. Main ya contiene producción/programación del 6 al 7-dic. No se localizó una parrilla autorizada para 8–12-dic; la ausencia de esa parrilla no se interpreta como slot libre. Se conserva el candidato Yukón como prioridad futura, sujeto a slot autorizado y revisión editorial.
+
+
+## Addendum de investigación — 2026-11-29 12:04 CST
+
+### Reintento de RSS y Google Trends
+
+Se reintentaron las fuentes declaradas en `scripts/tendencias.py` y Google Trends México. El lector devolvió estos errores exactos:
+
+- ScienceDaily science.xml, health.xml y space_time.xml: `400 Unsupported content-type: application/xml`.
+- Phys.org RSS: `400 Unsupported content-type: text/xml`.
+- NASA News Release RSS: `400 Unsupported content-type: application/rss+xml`.
+- ESA Space Science RSS: `404 Not Found`.
+- Nature RSS: `500 Redirected to https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https://www.nature.com/articles/s41561-026-02122-x; destination not accessible`.
+- EurekAlert y SINC: `URL not accessible via this tool`.
+- UNAM Global RSS: `400 Unsupported content-type: application/rss+xml`.
+- Google Trends RSS México y página HTML de Trends: `URL not accessible via this tool`.
+
+No se obtuvo un corte nuevo de Trends. Se conserva como último respaldo oficial el HTML recuperado en el addendum de las 10:11 CST; no se extrapola ese corte ni se inventan tendencias actuales.
+
+### Candidato examinado fuera de la lista activa — PENDING_CROSSREF / PENDING_RESOLVER
+
+**Tetard et al., “Last glacial North Pacific oxygenation due to North Atlantic circulation changes”, Nature Geoscience (publicado 2026-11-23).** La página editorial expone el DOI `10.1038/s41561-026-02122-x`, el resumen y el texto del artículo. El trabajo reconstruye 55 mil años con 2,569 mediciones de foraminíferos en 11 núcleos y simulaciones del sistema terrestre. El resultado no es una relación simple “más calentamiento = OMZ más extensa”: describe expansión durante episodios Dansgaard–Oeschger cálidos y contracción/reoxigenación durante episodios Heinrich asociados con debilitamiento de la circulación atlántica. La respuesta futura se presenta como compleja y dependiente de circulación y productividad.
+
+- Artículo primario: https://www.nature.com/articles/s41561-026-02122-x
+- DOI declarado por la editorial: https://doi.org/10.1038/s41561-026-02122-x
+- Datos asociados: https://zenodo.org/records/21784350. El registro indica que el XLSX contiene ubicaciones de los núcleos, censos bentónicos y reconstrucciones de oxígeno.
+- El endpoint REST de Crossref y el resolvedor DOI no fueron accesibles en este run; no se declara verificación Crossref/resolvedor. Estado: `PENDING_CROSSREF`, `PENDING_RESOLVER`.
+- Se recuperaron coordenadas de los 11 sitios desde registros PANGAEA/IODP y tablas publicadas; se conservan como evidencia de mapa, no como validación DOI:
+
+| Núcleo | Latitud | Longitud | Fuente de coordenadas |
+|---|---:|---:|---|
+| MD01-2415 | 53.951500 | 149.959000 | PANGAEA 218142 |
+| SO201-2-85KL | 57.505000 | 170.413167 | PANGAEA 873903 |
+| U1342 | 54.828312 | 176.916712 | PANGAEA 876177 |
+| U1419A | 59.532162 | -144.133803 | IODP Expedition 341, Site U1419 |
+| ODP 893A | 34.287500 | -120.036000 | PANGAEA 743493 |
+| MD02-2503 | 34.286200 | -120.036500 | PANGAEA 95599 |
+| MD02-2504 | 34.233167 | -119.868000 | Biogeosciences, tabla de sitios |
+| MD02-2508 | 23.465167 | -111.595667 | Biogeosciences, tabla de sitios |
+| MD02-2519 | 22.514833 | -106.650000 | registro de sitio MD02-2519 |
+| M77/2-52-2 | -5.483500 | -81.450000 | PANGAEA 900467 |
+| MD02-2529 | 8.205500 | -84.122000 | PANGAEA 761421 |
+
+**Decisión de investigación:** no se incorpora a los cinco candidatos activos ni se crea storyboard hasta que Crossref y el resolvedor DOI se verifiquen. El mapa ya tiene coordenadas documentadas; la compuerta pendiente es identificador bibliográfico, no ausencia de fuente primaria. No hay slot autorizado libre confirmado, así que no se abre proyecto.
