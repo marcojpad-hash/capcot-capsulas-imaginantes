@@ -623,3 +623,10 @@ No se modificaron `main`, `data/*.json`, storyboards, cola, estados Grok, salida
 Los cuatro storyboards registran `review_basis=lectura_en_frio_solo_narracion`, `reviewer_role=auditor_capcot_independiente`, `reviewer_model=GPT-6` y los siete checks explícitos. Las tres revisiones FAIL conservan sus flags originales. Líquenes conserva el PASS/93 ya registrado y no se repitió la evaluación porque la narración no cambió.
 
 **Límite de verificación:** ninguno de los cuatro storyboards registra la identidad/modelo del redactor. Por ello, aunque hay una pasada posterior documentada, no puede certificarse con estos artefactos que GPT-6 fuera distinto del redactor, requisito de independencia intermodelo citado en el issue #11. Se conserva el resultado QA histórico sin falsificar ni recalcularlo; la independencia intermodelo queda `NO_VERIFICADA` y no se usa ese PASS como autorización suficiente para promoción.
+
+
+### CI y workflows revalidados — 16:43 CDMX
+
+- `validar-kuroshio`: run 46314590907, SUCCESS, 29-nov 15:52 CDMX. El log ejecutó `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json` **sin `--check-doi`**. Es una validación estructural de Kuroshio, no acredita DOI y no valida los cuatro borradores de 30-nov a 02-dic.
+- `semgrep` en **main**: run 46285353111, FAILURE, commit `df44eb3d`. El escaneo terminó técnicamente, pero devolvió **40 findings (40 blocking)** en 1,580 archivos con 361 reglas y exit code 1. El endpoint de alertas/SARIF no fue accesible por la conexión de lectura; no se atribuye una causa por archivo ni se modificó main.
+- En la primera página de 100 Actions recientes no aparece un run de `capcot-grok-dispatch.yml` ni de `capcot-descubrimiento.yml`. No se disparó ningún workflow ni webhook en esta ejecución.
