@@ -403,3 +403,19 @@ Por la discrepancia persistente entre visibilidad pública y documentación de p
 - No existe un archivo/ruta `historial_youtube` en el árbol de main. Se contrastaron `data/publicaciones.json` (62 registros; último fechado 24-nov), `data/vistas_historico.json` (111 registros; último corte 28-nov), `data/rotacion.json` (último registro 21-nov), `data/temas_del_dia.json` (último registro 28-oct) y la parrilla semanal 29-nov–5-dic. La parrilla semanal es la fuente vigente para los slots; los JSON de data permanecen solo lectura.
 - Los proyectos main del 3 al 12 de diciembre ya contienen `publicacion.json` con video IDs y `publishAt` futuros (uploads privados preexistentes). Se marcan `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no son candidatos nuevos. `data/publicaciones.json` no refleja todavía esos registros de publicación, por lo que hay una discrepancia de sincronización que no se corrige porque `data/*.json` es solo lectura.
 - `cola/entrada` de main conserva un paquete NBP del 26-nov con `publish_at` ya pasado y sin medio/video ID; no se trata como publicación futura. No se detectaron IDs antiguos con `publishAt` futuro fuera de los proyectos futuros ya identificados.
+
+
+## Addendum 2026-11-29 14:26 CDMX — desincronización de rotación y capacidad
+
+### Fuentes de rotación desincronizadas
+- En `feature/capcot-video-discovery-continuity`, `data/publicaciones.json` contiene 22 registros y llega a 2026-10-31; `data/rotacion.json` contiene 27 registros y también llega a 2026-10-31; `data/horarios.json` está actualizado a 2026-11-09.
+- En `main`, los equivalentes tienen 62 publicaciones hasta 2026-11-24, 39 registros de rotación hasta 2026-11-21 y `data/horarios.json` actualizado a 2026-11-23.
+- El plan vigente `planes/2026-11-29_semana.md` existe en `main`, pero la carpeta `planes/` no existe en la rama feature. `scripts/registro_editorial.py` recorre `data/horario_*.json`, `proyectos/`, `cola/entrada/` y `salidas/`; no lee `planes/*.md`. `scripts/rotacion.py` usa `registro_editorial.registros_dia` y fija `MAX_POR_DIA=5`. Por tanto, la compuerta automática de la rama feature trabaja con datos locales más antiguos y no ve el plan semanal de main. Es una brecha de integración confirmada; no se copiaron ni modificaron los `data/*.json`.
+
+### Capacidad y paquete preexistente del 29-nov
+- El plan semanal de main enumera seis cápsulas distintas en la columna YouTube para el 29-nov: 00:30, 01:30, 07:00, 10:00, 12:00 y 18:00. El límite duro de `rotacion.py` es cinco cápsulas por día.
+- Además, `proyectos/2026-11-29_narval-doble-helice/programacion.json` registra otro paquete para YouTube y TikTok a las 17:15 CDMX (`publish_at=2026-11-29T23:15:00Z`, `status=programado_paquete`, privacidad `private`) y anota que falta el montaje MP4. No aparece en el plan semanal. El conjunto documentado suma al menos siete paquetes/slots para un límite de cinco; no se corrigió el calendario ni se canceló nada.
+- No existe salida `salidas/2026-11-29_narval-doble-helice/` ni MP4 verificable en el árbol. El storyboard de main referencia `export.filename=capsula.mp4`, pero el archivo no está presente. El estado individual `cola/estado/2026-11-29_narval-doble-helice.json` no está disponible (404). Clasificación: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`, `RECEPCION_GROK_NO_CONFIRMADA`, `NOT_DISPATCHABLE`.
+
+### Siguiente paso mínimo
+- Exponer al verificador de slots de feature una fuente de lectura solamente del plan vigente de main (o una instantánea estructurada con fecha y hash) y hacer que la compuerta compare contra ella antes de declarar un slot libre. Requiere una integración de lectura entre ramas; no se modificó main, no se disparó el dispatcher, no se tocaron colas, estados, publicaciones ni datos JSON.
