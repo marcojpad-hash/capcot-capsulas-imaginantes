@@ -1,0 +1,379 @@
+{
+  "schema": "CAPCOT_STORYBOARD_TEXT_V2",
+  "project_id": "2026-12-02_mineria-pm25-regional",
+  "serie": "Datos y ociosidades",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "fecha_objetivo": "2026-12-02",
+  "slot_local": "07:00",
+  "slot_cesta": "manana",
+  "timezone": "America/Mexico_City",
+  "slot_window": "06:30–07:30",
+  "target_duration_seconds": 84,
+  "duration_includes_cortinilla": true,
+  "title": "La minería y el aire regional",
+  "titulo": "El PM2.5 baja cerca de minas",
+  "hook": "El PM2.5 baja cerca de minas",
+  "estructura": "historia",
+  "arco": {
+    "hook_medias_res": "La estimación regional de PM2.5 cae alrededor de sitios mineros: la anomalía exige explicación.",
+    "desarrollo": "El estudio compara más de 35 mil sitios en 119 países, usa estimaciones satelitales, una escala regional de hasta 100 km y pérdida de bosque como proxy temporal.",
+    "cierre_historia": "La estimación global disminuye hasta 4.4%, pero el resultado aumenta en países de ingreso mediano alto.",
+    "reflexion_o_pregunta": "La escala y el proxy impiden concluir que las minas limpian el aire o que cada hogar respira menos partículas."
+  },
+  "resumen": "Un estudio global estima cambios regionales de PM2.5 alrededor de más de 35 mil sitios mineros. El descenso global de hasta 4.4% no es uniforme: en países de ingreso mediano alto se observan aumentos. La pérdida de bosque funciona como proxy del inicio minero, por lo que el resultado no mide directamente emisiones ni exposición individual.",
+  "linea_tematica_provisional": "ciencia, ambiente, minería y calidad del aire",
+  "audience": "Público general de México y Latinoamérica; audiencia interesada en ciencia y naturaleza.",
+  "occasion": "Ventana matutina 06:30–07:30 CDMX; miércoles preferente. No es el slot dato-día de 23:30.",
+  "editorial_status": "SELECCIONADO_PARA_BORRADOR_TEXTUAL; NO_SELECCIONADO_PARA_PRODUCCION",
+  "estado": "BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION",
+  "production_mode": "storyboard_only",
+  "trend_source": {
+    "termino": "desarrollo minero y cambios regionales de PM2.5",
+    "medio": "Scientific Reports",
+    "fecha_publicacion": "2026-11-28",
+    "fecha_consulta": "2026-11-28",
+    "tipo": "artículo original de investigación; versión aceptada publicada anticipadamente",
+    "url": "https://www.nature.com/articles/s41598-026-81164-y",
+    "doi": "10.1038/s41598-026-81164-y",
+    "status": "CANDIDATO_PRINCIPAL; FUENTE_PRIMARIA_INDEXADA; PENDING_CROSSREF",
+    "observacion": "La ficha editorial indica versión aceptada y citable, publicada anticipadamente; puede ser sustituida por la versión final de registro. El DOI aparece en la página editorial, pero no se obtuvo respuesta directa de Crossref/resolvedor en este entorno."
+  },
+  "narrative_contract": {
+    "central_question": "¿Por qué puede bajar el PM2.5 regional cerca de sitios mineros y qué no demuestra ese dato?",
+    "promise": "Distinguir el cambio regional estimado de las emisiones directas de cada mina y de la exposición de las comunidades.",
+    "stakes": "Una media regional puede ocultar aumentos en ciertos contextos y no describe lo que respira cada hogar.",
+    "scientific_turn": "El análisis estima una disminución global de hasta 4.4% dentro de 100 km, pero encuentra aumentos regionales en países de ingreso mediano alto.",
+    "evidence_limit": "El estudio usa estimaciones satelitales de PM2.5 y pérdida de bosque como proxy del inicio minero. No mide directamente las emisiones de cada operación ni la exposición de cada persona; la versión publicada es una versión aceptada temprana.",
+    "payoff": "La caída regional no significa que la minería limpie el aire: muestra que la escala, el contexto y el proxy cambian la lectura del resultado."
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "type": "primary_article",
+      "title": "Mine development and regional PM2.5: global evidence from satellite data",
+      "authors": [
+        "Xiao Hui Tai"
+      ],
+      "publication": "Scientific Reports",
+      "publication_date": "2026-11-28",
+      "url": "https://www.nature.com/articles/s41598-026-81164-y",
+      "doi": "10.1038/s41598-026-81164-y",
+      "verification_status": "PENDIENTE_CROSSREF",
+      "supports": [
+        "Más de 35 mil sitios mineros en 119 países.",
+        "Uso de estimaciones satelitales de PM2.5 regional.",
+        "Uso de pérdida de bosque como proxy del inicio del desarrollo minero.",
+        "Disminución estimada de PM2.5 regional de hasta 4.4% dentro de 100 km, persistente hasta una década.",
+        "Aumentos regionales de PM2.5 en sitios de países de ingreso mediano alto, pese a disminuciones de luz nocturna."
+      ],
+      "cita_corta": "Tai, X.H. (2026). Mine development and regional PM2.5: global evidence from satellite data. Scientific Reports.",
+      "access_note": "Artículo primario de acceso abierto en versión aceptada temprana. La apertura directa del publisher redirigió a autenticación en esta herramienta; el resumen y los metadatos editoriales sí fueron recuperados desde la ficha primaria."
+    }
+  ],
+  "estilo_id": "atlas_antiguo",
+  "estilo_visual": "Atlas antiguo grabado",
+  "visual_identity": {
+    "style_id": "atlas_antiguo",
+    "style_name": "Atlas antiguo grabado",
+    "prompt_base": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text",
+    "palette": "pergamino, sepia, verde mar, rojo lacre",
+    "lighting": "Luz cálida rasante sobre papel, sombras suaves de relieve cartográfico.",
+    "texture": "Grabado de cobre, tinta manual, papel envejecido.",
+    "composition": "Mapa central vertical, un motivo principal por escena, anillos de escala y capas cartográficas; no colocar pines de minas ni coordenadas específicas no publicadas.",
+    "negative_prompt": "photorealism, text, logos, fabricated mine locations, invented coordinates, identifiable real mines not supported by the article, commercial branding",
+    "reference_assets": [],
+    "seed_policy": "Sin semilla ni assets de referencia en preproducción; mantener paleta, textura y encuadre del atlas."
+  },
+  "typography_identity": {
+    "font_family": "DejaVu Sans",
+    "font_weight": "700 para gancho; 400 para subtítulos",
+    "title_style": "Máximo seis palabras; visible desde frame 0 en postproducción",
+    "subtitle_style": "Bloques de máximo tres palabras; zona segura inferior",
+    "hierarchy": "Gancho > dato/etiqueta > subtítulos",
+    "animation": "Un movimiento por plano; tipografía en postproducción"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "language": "es-MX",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Fuente primaria: Tai, Scientific Reports, versión aceptada publicada el 28 de noviembre de 2026. DOI/Crossref pendiente de verificación.",
+    "firma": "Datos y ociosidades",
+    "source_ids": [
+      "SRC-001"
+    ]
+  },
+  "audio": {
+    "cama_musical": "sintetico:menor_calma",
+    "music_asset": null,
+    "music_plan": "Sugerencia de sintetizador menor y contenido; no generar audio en esta etapa.",
+    "music_license": null,
+    "note": "No se creó ni sintetizó audio."
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 10,
+      "narration": "En el mapa global, el PM2.5 regional cae alrededor de sitios mineros. La señal sorprende, pero todavía no explica qué cambió ni qué respira cada familia.",
+      "on_screen_text": "PM2.5 baja",
+      "visual_description": "Mapa mundial de pergamino con una curva regional descendente alrededor de sitios mineros; sin pines ni países destacados.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Mapa mundial de pergamino con una curva regional descendente alrededor de sitios mineros; sin pines ni países destacados. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Viento grave y maquinaria industrial muy lejana.",
+      "sfx": [
+        "trazo de tinta descendente",
+        "pulso grave breve"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "La anomalía aparece antes de explicar el mecanismo.",
+      "scene_function": "Presentar el resultado regional sorprendente.",
+      "causal_bridge_from_previous": "La apertura plantea una caída que exige explicación.",
+      "question_state": "Se observa una disminución regional; su significado sigue abierto.",
+      "reason_to_continue": "Hay que saber qué midió el estudio y a qué escala.",
+      "new_information": "El resultado se refiere a PM2.5 regional, no a una chimenea individual."
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "El estudio reunió datos de más de 35 mil sitios en 119 países y los combinó con estimaciones satelitales de partículas finas.",
+      "on_screen_text": "119 países",
+      "visual_description": "Atlas vertical con el globo completo y una leyenda sobria de cobertura global; sin ubicaciones puntuales.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Atlas vertical con el globo completo y una leyenda sobria de cobertura global; sin ubicaciones puntuales. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Viento cartográfico suave, sin voces.",
+      "sfx": [
+        "paso de página",
+        "marcador de mapa"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "La escala del estudio se vuelve visible.",
+      "scene_function": "Establecer el tamaño y la cobertura del análisis.",
+      "causal_bridge_from_previous": "La caída inicial no proviene de un solo sitio: el estudio compara una muestra internacional.",
+      "question_state": "Se conocen el tamaño y la cobertura, no la ubicación de cada mina.",
+      "reason_to_continue": "La escala de medición determina qué significa la caída.",
+      "new_information": "Más de 35 mil sitios en 119 países, con estimaciones satelitales.",
+      "capa": {
+        "tipo": "mapa",
+        "region": [
+          -90,
+          -180,
+          90,
+          180
+        ],
+        "puntos": [],
+        "areas": [
+          {
+            "id": "global_extent",
+            "label": "Cobertura global del análisis en 119 países",
+            "bounds": [
+              -90,
+              -180,
+              90,
+              180
+            ],
+            "bounds_label": "Extensión mundial del estudio; no representa ubicaciones puntuales de minas."
+          }
+        ],
+        "titulo": "Alcance global del análisis",
+        "fuente": "SRC-001 — Tai (2026), Scientific Reports: más de 35 mil sitios mineros en 119 países.",
+        "precision_note": "La extensión global comunica únicamente el ámbito del análisis. No añade pines, coordenadas de minas ni polígonos de muestreo no publicados."
+      }
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "La pregunta no era qué sale de una chimenea, sino cómo cambia el aire en la región situada hasta cien kilómetros alrededor de los sitios.",
+      "on_screen_text": "100 km",
+      "visual_description": "Diagrama sin coordenadas: un anillo de 100 km alrededor de un símbolo genérico, presentado como escala analítica y no como sitio real.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Diagrama sin coordenadas: un anillo de 100 km alrededor de un símbolo genérico, presentado como escala analítica y no como sitio real. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Aire abierto con zumbido distante.",
+      "sfx": [
+        "anillo cartográfico",
+        "clic de escala"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "Se revela que el dato es regional.",
+      "scene_function": "Explicar la distancia analizada.",
+      "causal_bridge_from_previous": "La cobertura global se concreta en una ventana regional alrededor de cada sitio.",
+      "question_state": "El indicador agrega cambios en el entorno, no emisiones directas de la operación.",
+      "reason_to_continue": "Falta entender cómo se fechó el inicio minero.",
+      "new_information": "La comparación abarca regiones de hasta 100 km alrededor de los sitios."
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Para fechar el desarrollo minero, el análisis usó la pérdida de bosque como indicador de inicio. Es un proxy, no la fecha exacta de apertura.",
+      "on_screen_text": "Bosque = proxy",
+      "visual_description": "Una zona de bosque dibujada en el atlas se transforma en una marca de tiempo; no se representa una mina real ni un lugar específico.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Una zona de bosque dibujada en el atlas se transforma en una marca de tiempo; no se representa una mina real ni un lugar específico. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Hojas movidas por viento y resonancia industrial tenue.",
+      "sfx": [
+        "hojas",
+        "sello de fecha"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "El método introduce una aproximación.",
+      "scene_function": "Explicar el proxy temporal del estudio.",
+      "causal_bridge_from_previous": "Para comparar antes y después, el análisis necesita una fecha de inicio.",
+      "question_state": "La pérdida de bosque aproxima el inicio del desarrollo minero, pero no es una fecha exacta de apertura.",
+      "reason_to_continue": "Ahora puede leerse el resultado sin confundir proxy y causa.",
+      "new_information": "La pérdida de bosque se usa como indicador de inicio."
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "En el conjunto global, la concentración regional estimada de PM2.5 bajó hasta 4.4 por ciento y el patrón persistió hasta una década.",
+      "on_screen_text": "Hasta −4.4%",
+      "visual_description": "Gráfico editorial de una banda descendente, rotulada como estimación regional y con el límite de 100 km visible.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Gráfico editorial de una banda descendente, rotulada como estimación regional y con el límite de 100 km visible. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Pulso sintético contenido.",
+      "sfx": [
+        "marcador de cifra",
+        "descenso tonal"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "Aparece la magnitud principal.",
+      "scene_function": "Contextualizar el resultado global.",
+      "causal_bridge_from_previous": "Con la escala y el proxy claros, la cifra ya no parece una medida de emisiones directas.",
+      "question_state": "La disminución es de hasta 4.4% y puede persistir hasta una década; no es uniforme.",
+      "reason_to_continue": "El promedio todavía puede ocultar diferencias entre contextos.",
+      "new_information": "Hasta 4.4% de disminución estimada de PM2.5 regional.",
+      "capa": {
+        "tipo": "dato",
+        "valor": "Hasta −4.4%",
+        "unidad": "cambio estimado de PM2.5 regional",
+        "etiqueta": "Dentro de 100 km; persistencia de hasta una década",
+        "fuente": "SRC-001 — resumen del artículo primario.",
+        "contexto": "El artículo informa una disminución regional global de hasta 4.4%; no es un efecto uniforme en todos los sitios o países.",
+        "nota": "No interpretar como reducción directa de emisiones de cada mina ni como menor exposición para cada hogar."
+      }
+    },
+    {
+      "id": "scene_006",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Pero el resultado no fue uniforme: en países de ingreso mediano alto, el PM2.5 regional aumentó, incluso cuando la luz nocturna disminuyó.",
+      "on_screen_text": "El patrón cambia",
+      "visual_description": "Dos paneles comparativos sin mapa de países: estimación global hacia abajo y grupo de ingreso mediano alto hacia arriba.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Dos paneles comparativos sin mapa de países: estimación global hacia abajo y grupo de ingreso mediano alto hacia arriba. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "El pulso cambia de dirección y queda en suspenso.",
+      "sfx": [
+        "giro de aguja",
+        "golpe seco"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "El resultado deja de ser uniforme.",
+      "scene_function": "Mostrar la excepción por grupo de ingreso.",
+      "causal_bridge_from_previous": "El promedio global no describe todos los contextos.",
+      "question_state": "En países de ingreso mediano alto el PM2.5 regional aumenta, aunque baja la luz nocturna.",
+      "reason_to_continue": "La diferencia exige una interpretación prudente.",
+      "new_information": "La dirección del cambio varía según el grupo de países."
+    },
+    {
+      "id": "scene_007",
+      "arc": "cierre_historia",
+      "duration_seconds": 10,
+      "narration": "Los autores consideran que ese aumento es compatible con una influencia mayor de emisiones mineras, pero el estudio no midió directamente cada fuente.",
+      "on_screen_text": "No es causalidad",
+      "visual_description": "Una lámina separa tres capas: proxy de pérdida forestal, estimación satelital y emisiones directas no medidas.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text Una lámina separa tres capas: proxy de pérdida forestal, estimación satelital y emisiones directas no medidas. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Ambiente industrial lejano, sin dramatización.",
+      "sfx": [
+        "tres capas de papel",
+        "corte limpio"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "Se limita la interpretación del giro.",
+      "scene_function": "Distinguir asociación regional de emisiones directas.",
+      "causal_bridge_from_previous": "La diferencia entre grupos no identifica por sí sola qué fuente produjo el cambio.",
+      "question_state": "Los autores consideran compatible el aumento con mayor influencia de emisiones mineras, pero no miden cada fuente.",
+      "reason_to_continue": "El cierre debe devolver el dato a su escala real.",
+      "new_information": "La explicación sobre emisiones es compatible con los datos, no una medición directa."
+    },
+    {
+      "id": "scene_008",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 8,
+      "narration": "Una caída regional no prueba que una mina limpie el aire ni describe la exposición de cada hogar. Esto fue Datos y ociosidades.",
+      "on_screen_text": "La escala importa",
+      "visual_description": "El atlas vuelve al encuadre inicial; la curva regional queda junto a un recuadro vacío que recuerda que no hay medición de cada hogar.",
+      "image_prompt": "antique engraved atlas map illustration, hand-colored copperplate, compass rose, sea monsters, aged parchment, single large central motif, not photorealistic, vertical 9:16, no text El atlas vuelve al encuadre inicial; la curva regional queda junto a un recuadro vacío que recuerda que no hay medición de cada hogar. No text, no logos, no photorealism, no fabricated mine coordinates.",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "ambiente": "Viento tenue y cierre musical sugerido, no generado.",
+      "sfx": [
+        "cierre de atlas",
+        "golpe suave final"
+      ],
+      "style_id": "atlas_antiguo",
+      "dramatic_beat": "El cierre paga la anomalía inicial.",
+      "scene_function": "Evitar que una media regional se confunda con exposición individual.",
+      "causal_bridge_from_previous": "El límite de evidencia resuelve la pregunta planteada al inicio.",
+      "question_state": "Una caída regional no demuestra aire limpio en cada mina ni en cada hogar.",
+      "reason_to_continue": "Cierre de la cápsula.",
+      "new_information": "El dato cambia de significado cuando cambia la escala de observación."
+    }
+  ],
+  "approved_assets": [],
+  "export": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "render_status": "NOT_GENERATED"
+  },
+  "publicacion": {
+    "status": "PENDIENTE_DECISION_GROK",
+    "platforms": [
+      "YouTube Shorts",
+      "TikTok",
+      "Facebook Reels"
+    ],
+    "note": "No publicar ni programar desde preproducción textual."
+  },
+  "validation_notes": [
+    "Borrador textual: 8 escenas, 188 palabras, 78 segundos de escenas + 6 segundos de cortinilla = 84 segundos.",
+    "No se ejecutó scripts/validar_storyboard.py; la compuerta estructural permanece pendiente.",
+    "El DOI figura en la ficha editorial primaria; Crossref/resolvedor no fue recuperado directamente, por lo que permanece PENDIENTE_CROSSREF.",
+    "No se realizó QA narrativo independiente; narrative_qa se omite intencionalmente.",
+    "No se generaron imágenes, frames, voz, audio, video, renders, assets ni placeholders."
+  ],
+  "risk_notes": [
+    "DOI_CROSSREF_PENDIENTE",
+    "VALIDADOR_ESTRUCTURAL_PENDIENTE",
+    "QA_NARRATIVO_INDEPENDIENTE_PENDIENTE",
+    "RECEPCION_GROK_NO_CONFIRMADA",
+    "NO_PROMOVER_A_COLA"
+  ]
+}
