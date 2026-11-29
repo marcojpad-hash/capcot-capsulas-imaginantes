@@ -631,3 +631,36 @@ Para `10.1038/s41598-026-81164-y` se intentaron el resolvedor DOI y el endpoint 
 
 La ficha primaria indexada sí muestra título, fecha y DOI; eso no sustituye la verificación del resolvedor. Se conserva `PENDING_CROSSREF`; no se promueve el storyboard.
 
+## Corte operativo adicional — 28-nov-2026, 21:57 CDMX
+
+### Cambios y fuentes de verdad
+- HEAD de feature al iniciar este corte: `4397f2a86692ade1a9c1e9f8767c610fd52f35f1`; el cambio posterior al último control fue solo `data/endscreens_rotacion.json`, leído sin modificar.
+- HEAD de main consultado: `789e677d8843f7bda8b5ed8cd2c55bcaee109d8e`. Incluye diez paquetes de montaje bilingües de «Tiempo cíclico» para 7–12 dic; se inspeccionaron como contenido de main y no se tocaron.
+- La parrilla de main `planes/2026-11-29_semana.md` contiene reservas exactas que no figuraban en el corte anterior: 30-nov 07:00 Tiresias; 1-dic 07:00 Odiseo; 2-dic 07:00 Odín. Por tanto, los borradores de feature Rapaces, Elefantes y Minería en esos mismos fecha+slot quedan con **CONFLICTO_DE_SLOT_ENTRE_RAMAS**.
+- Lichen 30-nov 17:00 no tiene colisión exacta con main (main lista 18:00 ese día); no se confunde coincidencia de ventana con coincidencia de `slot_local`.
+- En main, `2026-11-28_magnetismo-p-wave-eusi` existe en `proyectos/` y en `cola/entrada/`, con `programacion` 17:15 y estado `programado_paquete`: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No se duplicó.
+- Tama reitera la reserva `hueco=2026-11-28 23:30`; Llantas/albedo mantiene **CONFLICTO_DE_SLOT_ENTRE_RAMAS**. No se afirma publicación confirmada: `publishAt_utc=null` en su metadata.
+
+### Estado de los proyectos recientes
+| Proyecto | QA existente | Compuerta / slot | Clasificación |
+|---|---|---|---|
+| `2026-11-28_llantas-hielo-albedo` | PASS/90, sin cambio narrativo | 23:30 reservado por Tama en main; estado Grok 404 | NOT_DISPATCHABLE; conflicto de slot |
+| `2026-11-30_liquen-gen-cereales` | PASS/93, sin cambio narrativo | 17:00 sin colisión exacta; revisión estructural manual detecta ausencia de capa dato/gráfico y al menos una escena sin SFX no vacío; validador real no ejecutado para este ID; estado Grok 404 | NOT_DISPATCHABLE; corregir estructura sin reescribir claims |
+| `2026-11-30_rapaces-clima-reino-unido` | FAIL/82 | 07:00 ocupado por Tiresias en main; estado Grok 404 | NOT_DISPATCHABLE; FAIL + conflicto |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | FAIL/0, `REVISION_INDEPENDIENTE_AUSENTE` | 07:00 ocupado por Odiseo en main; estado Grok 404 | NOT_DISPATCHABLE; FAIL + conflicto |
+| `2026-12-02_mineria-pm25-regional` | Sin narrative_qa | 07:00 ocupado por Odín en main; DOI continúa PENDING_CROSSREF; estado Grok 404 | NOT_DISPATCHABLE; QA y DOI pendientes + conflicto |
+| `2026-12-01_diversidad-resiliencia-bosques` | Sin narrative_qa; el investigador no la crea | 17:00 libre en la parrilla exacta de main; storyboard leído de vuelta, 196 palabras, 8 escenas, 84 s | Borrador nuevo; NOT_DISPATCHABLE hasta QA independiente y validador |
+
+### Lote canónico 5–7 nov
+- Se mantiene el alcance de **12 IDs canónicos** definido en la tabla de este control (Venus PASS/88 y Arena cantante PASS/94; diez FAIL). No se confunden con las 19 referencias/variantes que aparecen en el archivo histórico de coordinación.
+- El árbol actual sigue sin `cola/estado/`; los doce estados individuales permanecen en **RECEPCION_GROK_NO_CONFIRMADA**. No se repitió QA, no se reescribió narración y no se creó ninguna entrada de cola.
+
+### CI, workflow y handoff
+- Feature run `46192756148`, job `141127085460`: éxito solo para Kuroshio; ejecutó `validar_storyboard.py` sin `--check-doi`. No valida Llantas, Lichen ni los demás proyectos.
+- Main worker run `46201806951`, job `141155503966`: éxito; log `sin trabajo en cola`.
+- El validador actual separa `--structural-only` de `--check-doi`; el primero no autoriza handoff. No se ejecutó workflow ni se promovió ningún storyboard. Un push a `cola/entrada/*.json` activaría el dispatcher; por eso no se escribió allí ni se envió payload.
+- La consulta de metadatos de secretos no estuvo disponible mediante el conector. No se leyeron ni modificaron valores o permisos.
+
+### Resultado del corte
+- Un storyboard textual nuevo creado y verificado; radar y control actualizados.
+- Cero medios, renders, programación o publicaciones creados por este run. No se alteraron `data/*.json`, main, estados Grok, secretos ni permisos.
