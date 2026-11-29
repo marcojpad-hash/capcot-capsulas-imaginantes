@@ -616,3 +616,10 @@ No se modificaron `main`, `data/*.json`, storyboards, cola, estados Grok, salida
 - El radar recibió después de este control un candidato adicional como reserva: “Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies”, *Nature Physics*, 27-nov-2026, DOI 10.1038/s41567-026-03530-x.
 - Estado honesto: página primaria identificada, pero Crossref y resolvedor DOI no fueron accesibles en esta pasada; `PENDING_CROSSREF_RESOLVER`. No desplaza los cinco candidatos activos ni autoriza storyboard.
 - Commit de radar: `346d00a31d4689503aa5b83acfe504e5c6e21fda`; lectura de vuelta confirmada.
+
+
+### Verificación de identidad de auditoría narrativa — 16:37 CDMX
+
+Los cuatro storyboards registran `review_basis=lectura_en_frio_solo_narracion`, `reviewer_role=auditor_capcot_independiente`, `reviewer_model=GPT-6` y los siete checks explícitos. Las tres revisiones FAIL conservan sus flags originales. Líquenes conserva el PASS/93 ya registrado y no se repitió la evaluación porque la narración no cambió.
+
+**Límite de verificación:** ninguno de los cuatro storyboards registra la identidad/modelo del redactor. Por ello, aunque hay una pasada posterior documentada, no puede certificarse con estos artefactos que GPT-6 fuera distinto del redactor, requisito de independencia intermodelo citado en el issue #11. Se conserva el resultado QA histórico sin falsificar ni recalcularlo; la independencia intermodelo queda `NO_VERIFICADA` y no se usa ese PASS como autorización suficiente para promoción.
