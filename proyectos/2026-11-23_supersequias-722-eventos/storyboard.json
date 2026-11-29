@@ -100,7 +100,8 @@
       "verification_status": "VERIFICADO_FUENTE_PRIMARIA",
       "url_verification_status": "VERIFICADO_PAGINA_EDITORIAL",
       "doi_verification_status": "PENDIENTE_RESOLVEDOR",
-      "verification_note": "La página editorial de Nature Scientific Data apareció como fuente primaria con título, fecha, DOI y contenido del artículo. La apertura directa de doi.org y el endpoint de Crossref no fueron accesibles mediante esta interfaz; no se declara el DOI verificado por resolvedor. No promover hasta cerrar esta comprobación."
+      "verification_note": "La página editorial de Nature Scientific Data apareció como fuente primaria con título, fecha, DOI y contenido del artículo. La apertura directa de doi.org y el endpoint de Crossref no fueron accesibles mediante esta interfaz; no se declara el DOI verificado por resolvedor. No promover hasta cerrar esta comprobación.",
+      "cita_corta": "Niu et al., Scientific Data (2026)"
     }
   ],
   "scenes": [
