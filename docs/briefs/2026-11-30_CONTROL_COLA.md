@@ -97,3 +97,53 @@ El control del 2026-11-29 ya cubre los **15 proyectos** del backlog interdiario.
 - La parrilla semanal de main ya enumera cinco cápsulas (00:30, 01:30, 07:00, 12:00 y 18:00); el paquete de 17:15 agrega una sexta programación visible. Registrar discrepancia de cupo: **MAIN_SOBRECUPO_DIARIO_6_DE_5**. No se corrige desde esta rama.
 - Líquenes permanece en 17:00: no es el mismo valor exacto de `slot_local` que 17:15, por lo que no se inventa una colisión exacta; aun así, el día ya carece de capacidad libre y no se promueve. Rapaces 07:00 mantiene conflicto exacto con Tiresias en main y procesamiento previo.
 - No se modificó main, `data/*.json`, cola, estados Grok, programación, workflows, secretos ni medios.
+
+
+## Revalidación de auditoría y capacidad — 2026-11-30 13:58 CDMX (run 11)
+
+### Inventario, estado Grok y rutas
+
+- HEAD de la rama de trabajo: `50945739d0cc03f960334a60944051c6691b37e6`. Los commits posteriores al corte de 12:01 actualizaron documentación/bitácora; no modificaron los storyboards revisados.
+- Inventario releído: 98 storyboards, 61 archivos JSON bajo `cola/bloqueados/`, 560 rutas bajo `salidas/`, una sola entrada JSON heredada y cero archivos JSON bajo `cola/estado/`.
+- Se volvieron a leer los 12 storyboards del lote 5–7 nov y sus rutas individuales `cola/estado/<project_id>.json`: los 12 estados devolvieron 404. Los dos proyectos del 30-nov también devolvieron 404. En todos corresponde `RECEPCION_GROK_NO_CONFIRMADA`; no se creó ni editó ningún estado.
+- `.github/workflows/capcot-grok-dispatch.yml` escucha `cola/entrada/*.json` y selecciona con `find ... -maxdepth 1`. La entrada heredada del 9-nov está anidada en `cola/entrada/<id>/storyboard.json`: `NOT_DISPATCHABLE_POR_SELECTOR`. `scripts/procesar_cola.py` sí enumera rutas anidadas, pero eso no cambia el selector del workflow. La entrada conserva `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; sus medios y programación ya están verificados en main, y su estado Grok sigue ausente.
+- No se disparó workflow. La consulta de Actions no encontró ejecuciones `repository_dispatch`; las cuatro ejecuciones `workflow_dispatch` visibles corresponden a **Orquestador**, no a Grok. La ejecución más reciente de la rama, `46314590907`, fue el validador de Kuroshio y terminó SUCCESS; no valida estos dos storyboards ni ejecuta el handoff.
+
+### Proyectos del 30-nov
+
+| Proyecto | Slot feature | QA narrativo existente | Estructura observada | Decisión |
+|---|---:|---|---|---|
+| `2026-11-30_rapaces-clima-reino-unido` | 07:00 | FAIL 82; `giro_cientifico_explicado=false`; flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO` | 182 palabras; 8 escenas; 78 s de escenas + 6 s de cortinilla = 84 s; SFX presentes; `approved_assets=[]`; `NOT_GENERATED` | `NOT_DISPATCHABLE`; conflicto exacto 07:00 con Tiresias en main; no reescribir ni promover |
+| `2026-11-30_liquen-gen-cereales` | 17:00 | PASS 93; siete checks true; flags vacías | 199 palabras; 8 escenas; 78 s + 6 s = 84 s; SFX presentes; `approved_assets=[]`; `NOT_GENERATED` | PASS conservado sin repetir QA; sin promoción por estructura y capacidad |
+
+- El validador vigente `scripts/validar_storyboard.py` exige en escenas una capa `capa` o `layer` de tipo mapa y otra de tipo dato/gráfico, con geometría/fuente verificables. Ninguno de los dos JSON contiene esos campos: los mapas y gráficos aparecen solo como instrucciones dentro de `visual_description`. **Inferencia estática:** ambos fallarían las compuertas de capa de mapa y dato/gráfico. No se ejecutó el validador real en esta pasada; por ello la estructura queda `NO_VERIFICADA_POR_EJECUCION` y ninguno es apto para promoción. No se inventaron coordenadas ni se añadieron capas.
+- La parrilla semanal de main lista cinco slots para el 30-nov (00:30, 01:30, 07:00, 12:00 y 18:00). Además, `main/proyectos/2026-11-30_silicio-aromatico/programacion.json` declara `publish_at=2026-11-30T23:15:00Z` / 17:15 CDMX y `programado_private_hasta_hora`, sin aparecer en esa fila semanal. Main tiene así al menos seis programaciones visibles frente al tope de cinco. El slot 17:15 no es idéntico al 17:00 de líquenes, por lo que no se etiqueta una colisión exacta; sí comparte la ventana de tarde y no existe capacidad libre. Rapaces sí coincide exactamente con el 07:00 de Tiresias. No se alteró main ni su programación.
+
+### Revalidación de los 12 IDs del lote 5–7 nov
+
+Los doce storyboards actuales se leyeron; sus narrative QA existentes no se repitieron porque no hubo cambio de narración desde el control anterior. Los doce estados Grok individuales devolvieron 404:
+
+| Fecha | Proyecto | QA vigente |
+|---|---|---:|
+| 05-nov | `kids-dia-en-venus` | PASS 88 |
+| 05-nov | `comida-palomitas` | FAIL 82 |
+| 05-nov | `inter-arboles-se-comunican` | FAIL 78 |
+| 05-nov | `inter-rayo-globular` | FAIL 81 |
+| 06-nov | `kids-ballena-azul-corazon` | FAIL 80 |
+| 06-nov | `comida-aguacate-negro` | FAIL 79 |
+| 06-nov | `inter-ranas-congeladas` | FAIL 83 |
+| 06-nov | `inter-arena-cantante` | PASS 94 |
+| 07-nov | `kids-huesos-bebe` | FAIL 82 |
+| 07-nov | `comida-hielo-caliente` | FAIL 81 |
+| 07-nov | `inter-pulpo-suenos` | FAIL 72 |
+| 07-nov | `inter-nubes-pesan` | FAIL 78 |
+
+- Reconciliación nueva en main: `2026-11-07_comida-hielo-caliente` tiene entrada y salida completas, QA audiovisual de 21/21 checks y duración medida 89.83 s; YouTube ID `HSgrnejAcaI`, `publishAt=2026-11-11T19:30:00Z`. Se clasifica `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, independientemente del FAIL narrativo de la copia de feature.
+- `2026-11-07_inter-nubes-pesan` tiene registro de publicación en main con YouTube ID `4Qpl17Ts_vI` y `publishAt=2026-11-12T13:00:00Z`, aunque no se encontró carpeta actual de salida. También se clasifica `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` por ID/fecha de publicación registrados.
+- Los registros actuales de `main:data/publicaciones.json` no contienen una coincidencia para los IDs/títulos de Venus y arena mencionados en el control histórico; tampoco existe un archivo `historial_youtube` en el árbol. Ese historial previo queda **no verificable en el repositorio actual**: no se cancela, recrea ni redispatcha nada.
+- Permanecen las copias bloqueadas heredadas de palomitas, rayo, aguacate, ranas, arena, huesos y nubes (algunas bajo slugs anteriores). No se movieron ni sobrescribieron.
+
+### Reconciliación de datos
+
+- Los JSON de `data/` de feature se leyeron en solo lectura. La copia de feature contiene 22 registros en `publicaciones.json` y 27 en `rotacion.json`; main contiene 62 y 39 respectivamente. La memoria local de feature está desfasada respecto a main y no se usó para certificar unicidad ni ocupación. No se modificó ningún `data/*.json`.
+- Resultado del run: cero storyboards nuevos, cero promociones, cero estados Grok creados, cero dispatches, cero cambios en main y cero medios/renders/créditos.
