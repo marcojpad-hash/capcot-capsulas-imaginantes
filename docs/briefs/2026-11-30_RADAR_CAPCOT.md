@@ -88,3 +88,21 @@ Se leyeron las URL declaradas en `scripts/tendencias.py` mediante una ruta alter
 3. No se creó storyboard. La parrilla de `main` para 2026-11-30 ya contiene cinco cápsulas; 07:00 está ocupado por Tiresias y 17:00 sería una sexta cápsula. No hay slot libre autorizado.
 4. Los requisitos de mapa con coordenadas reales siguen siendo una compuerta independiente para los candidatos 1–3.
 5. No se crearon medios, frames, imágenes, voz, audio, video, renders ni placeholders; no se consumieron créditos ni se publicó o programó contenido.
+
+
+## Revalidación técnica de RSS y Trends — 2026-11-30 12:01 CDMX
+
+Se intentó una segunda lectura de las diez fuentes de `scripts/tendencias.py` y del RSS de Trends México mediante el lector web alternativo. Los errores siguientes pertenecen a ese lector; no se atribuyen a una ejecución del script local:
+
+- ScienceDaily ciencia, salud y espacio: `(400) Unsupported content-type: application/xml`.
+- Phys.org: `(400) Unsupported content-type: text/xml`.
+- NASA News Release: `(400) Unsupported content-type: application/rss+xml`.
+- ESA Space Science: `404 Not Found`.
+- Nature: `(400) Unsupported content-type: application/rss+xml`.
+- EurekAlert y Agencia SINC: `URL ... is not accessible via this tool.`
+- UNAM Global: `(400) Unsupported content-type: application/rss+xml`.
+- Google Trends RSS México: `URL https://trends.google.com/trending/rss?geo=MX is not accessible via this tool.`
+
+**Respaldo oficial consultado:** la página HTML de Google Trends México abrió correctamente: https://trends.google.com/trending?geo=MX. Indicó México, últimas 24 horas y 253 tendencias; entre las señales visibles estaban “sismo hoy” (500K+), “Popocatépetl” (5K+) y “tormenta eléctrica” (2K+). Son señales de búsqueda, no confirmación de un evento ni evidencia científica; no se derivó un storyboard de ellas.
+
+Los endpoints directos de Crossref y doi.org para los tres candidatos ya verificados en la pasada anterior tampoco fueron accesibles por este lector alternativo. Se conserva el estado previo documentado (Crossref/resolvedor verificados para candidatos 1–3) sin presentarlo como una nueva verificación en esta pasada. Los candidatos 4–5 siguen `PENDING_SOURCE`; no se añadieron candidatos ni se cambió la selección.
