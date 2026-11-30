@@ -248,3 +248,20 @@ No se modifican narración, claims, `data/*.json`, estado Grok ni decisión edit
 - El DOI `10.1038/s41561-026-02139-2` conserva `PENDIENTE_RESOLVEDOR` para la compuerta Crossref/doi.org. La marca de fuente primaria no sustituye esa verificación.
 - `cola/estado/2026-11-18_dato-kuroshio-puente-atmosferico.json` sigue ausente: `RECEPCION_GROK_NO_CONFIRMADA`.
 - El estado documental previo no reflejaba este run #28. Se actualiza esta bitácora; el estado permanece `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. No copiar a cola ni emitir handoff mientras el DOI siga pendiente.
+
+
+## Revalidación CI posterior — 2026-11-29 (run #29)
+
+- Workflow: `.github/workflows/validar-kuroshio.yml` — `CAPCOT — validar preproducción Kuroshio`.
+- Run: [46314590907](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46314590907); run number `29`; conclusión GitHub: `success`.
+- Job: `Validar storyboard textual` (`141508472658`); conclusión: `success`.
+- Inicio: `2026-11-29T21:52:46Z` (15:52:46 CDMX); fin: `2026-11-29T21:52:57Z`.
+- Rama: `feature/capcot-video-discovery-continuity`.
+- Commit ejecutado: `258d3f39519c83d7095aec75859e557d6c713893`.
+- Comando literal: `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json`.
+- Resultado literal del paso de validación: `OK` (salida 0).
+- El comando **no** incluyó `--check-doi`; acredita validación estructural/textual, no consulta Crossref ni resolución independiente del DOI. El DOI `10.1038/s41561-026-02139-2` permanece pendiente para la compuerta DOI.
+- Comparación de blobs entre el commit del run y el HEAD actual de feature: storyboard `2046152ade90fffaf9527d180e13cc5f6009fb60`, validador `f14ce4d8e7b9fa9afe8d8fa479f60dfda0776e15` y workflow `e8151c8eb1ee5a0893f3f800f4c625887427ecde`; los tres son idénticos. El resultado estructural del run aplica al contenido actual.
+- Warnings observados, sin fallo del job: `[DEP0040] DeprecationWarning: The \`punycode\` module is deprecated` y `Node.js 20 is deprecated` para actions/checkout@v4 y actions/setup-python@v5.
+- `cola/estado/2026-11-18_dato-kuroshio-puente-atmosferico.json` sigue en 404: `RECEPCION_GROK_NO_CONFIRMADA`.
+- Estado sin cambio: `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. No copiar a cola ni emitir handoff mientras el DOI siga pendiente.
