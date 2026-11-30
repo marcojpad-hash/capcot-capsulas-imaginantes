@@ -9,6 +9,33 @@ import rotacion
 
 
 class RotacionCapacityTests(unittest.TestCase):
+    def setUp(self):
+        self.calendar_patch = patch.object(
+            rotacion.registro_editorial,
+            "calendario_principal",
+            return_value={"estado": "CARGADO", "ocupaciones": []},
+        )
+        self.policy_patch = patch.object(
+            rotacion.registro_editorial,
+            "politica_horaria",
+            return_value={
+                "estado": "CARGADA",
+                "ventanas_activas": [
+                    {"id": "manana", "inicio": "06:30", "fin": "07:30"},
+                    {"id": "tarde", "inicio": "16:30", "fin": "18:00"},
+                ],
+                "ventanas_en_prueba": [
+                    {"id": "mediodia", "inicio": "13:00", "fin": "14:30"}
+                ],
+            },
+        )
+        self.calendar_patch.start()
+        self.policy_patch.start()
+
+    def tearDown(self):
+        self.policy_patch.stop()
+        self.calendar_patch.stop()
+
     def test_daily_capacity_is_five_and_origin_caps_are_respected(self):
         with patch.object(rotacion, "hecha_hoy", return_value=[]):
             self.assertEqual(len(rotacion.exigir_cupo("2026-11-01", "externa")), 0)
@@ -36,14 +63,13 @@ class RotacionCapacityTests(unittest.TestCase):
             )
         self.assertEqual(len(remaining), 4)
 
-    def test_three_current_windows_respect_minute_bounds_and_exclude_fixed_2330(self):
+    def test_two_current_windows_respect_minute_bounds_and_exclude_fixed_2330(self):
         now = datetime.datetime(2026, 11, 26, 6, 0, tzinfo=rotacion.datetime.timezone(
             datetime.timedelta(hours=-6)
         ))
         used = []
         expected = [
             ("manana", 6 * 60 + 30, 7 * 60 + 30),
-            ("mediodia", 13 * 60, 14 * 60 + 30),
             ("tarde", 16 * 60 + 30, 18 * 60),
         ]
         for index, (window_id, start, end) in enumerate(expected):
