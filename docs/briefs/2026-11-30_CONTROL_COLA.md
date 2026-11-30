@@ -172,3 +172,124 @@ Los doce storyboards actuales se leyeron; sus narrative QA existentes no se repi
 - La lectura recursiva del árbol de feature confirma que `cola/estado/` contiene 0 archivos. Por tanto, para los 98 storyboards bajo `proyectos/` la recepción no está confirmada: `RECEPCION_GROK_NO_CONFIRMADA`. No se creó ni modificó ningún estado.
 - Los 98 storyboards de `proyectos/` no son entradas de cola: `NOT_DISPATCHABLE`. La única copia heredada de `cola/entrada/` está anidada en `2026-11-09_dato-robot-ensambla-orbita/storyboard.json`; el workflow y su selector solo aceptan `cola/entrada/*.json` en raíz, así que también es `NOT_DISPATCHABLE`. El marcador `handoffs/grok_inbox` permanece `pending` y no demuestra recepción.
 - En main, el paquete anidado de silicio tampoco coincide con el selector de raíz y además tiene programación previa; se conserva `NOT_DISPATCHABLE` + `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No existe paquete `DISPATCHABLE` acreditado en esta pasada.
+
+
+---
+
+## Addendum de corrección, backlog y compuertas — 2026-11-30 16:42 CDMX
+
+Este addendum prevalece sobre cualquier resumen anterior de este mismo archivo cuando contradiga los JSON releídos desde GitHub. Rama auditada: feature/capcot-video-discovery-continuity, HEAD previo a este addendum b2f8638a3aa20aaa9bc56fcbbc8c1285c8e1f00e. Main consultado en solo lectura: HEAD 9d7a3f6b. No se hizo merge ni escritura en main.
+
+### Inventario actual y briefs
+
+- El radar 2026-11-30 existe y fue releído. Sus cinco candidatos están propuestos, pero no autoriza un storyboard nuevo en esta fecha. Los dos borradores existentes con fecha objetivo 30-nov fueron creados antes del radar; no hay evidencia documental de que hayan sido seleccionados por ese brief.
+- Hay 98 archivos proyectos/*/storyboard.json: 2 con fecha objetivo 30-nov, 16 del backlog 19–28 nov, 2 del 18-nov, 67 con prefijo anterior al 18-nov y 8 artefactos legacy/demo sin prefijo de fecha; además hay 3 borradores futuros del 1–2 dic dentro de esos 98.
+- Para el día actual: 2 borradores en proyectos y 0 entradas en cola/entrada con fecha objetivo 30-nov. No existe copia de ninguno de los dos en cola/entrada, salidas o cola/bloqueados.
+- El único JSON de cola/entrada en feature sigue siendo el paquete histórico anidado cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json. Su commit de creación corresponde al 9-nov 18:40 CDMX; fecha objetivo 9-nov, slot 23:30. No es una entrada del día actual.
+- No hay archivos JSON en cola/estado. Para los 98 storyboards de proyectos, la recepción formal no está acreditada: RECEPCION_GROK_NO_CONFIRMADA. No se creó ni modificó ningún estado Grok.
+
+### Borradores del 30-nov: fechas, QA y estructura
+
+Los storyboards no contienen un campo de creación; se tomó la primera fecha de commit del archivo:
+
+| Proyecto | Creación en GitHub (CDMX) | Fecha objetivo / slot | slot_cesta | Narrativa | Revisión estructural estática |
+|---|---|---|---|---|---|
+| 2026-11-30_liquen-gen-cereales | 27-nov 08:14 | 30-nov / 17:00 | AUSENTE | PASS / 93 | Sin errores en la revisión estática del contrato |
+| 2026-11-30_rapaces-clima-reino-unido | 26-nov 20:23 | 30-nov / 07:00 | AUSENTE | FAIL / 82 | Sin errores en la revisión estática del contrato |
+
+Ambos tienen 8 escenas, duración total de 84 s con cortinilla de 6 s, conteo dentro de 170–235 palabras, gancho dentro del máximo, voz es-MX-JorgeNeural, fuentes y source_ids consistentes, prompt_base coincidente con el catálogo, capas estructuradas de mapa y dato, ambiente/SFX, approved_assets=[] y export.render_status=NOT_GENERATED. No contienen asset_filename, asset_type, rutas de medios ni export.filename. Los DOI de sus fuentes figuran como verificados por Crossref en el JSON.
+
+Corrección importante respecto del resumen anterior: los JSON actuales sí contienen capas de mapa y dato en ambos storyboards. La afirmación anterior de que esas capas faltaban era incorrecta. La revisión estática actual no detecta errores estructurales; no equivale a una ejecución del validador oficial. No se ejecutó scripts/validar_storyboard.py localmente ni se disparó Actions para estos dos archivos. Por tanto, no se afirma que el validador oficial haya pasado.
+
+El PASS 93 de líquenes se conserva sin repetir lectura narrativa; la narración no cambió. Rapaces conserva FAIL 82 y el critical_flag GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO. Ninguno se promueve: rapaces tiene conflicto exacto de slot y QA FAIL; líquenes carece de slot_cesta, no tiene ejecución oficial del validador y no dispone de capacidad diaria libre en main.
+
+### Cruce con main y producción preexistente
+
+- Main contiene el plan semanal del 30-nov con cinco publicaciones: 00:30, 01:30, 07:00, 12:00 y 18:00. El slot 07:00 ya está asociado a Tiresias, video_id OBhUXGQVEm0. Por tanto, 2026-11-30_rapaces-clima-reino-unido queda en CONFLICTO_DE_SLOT_ENTRE_RAMAS / PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- Main también contiene 2026-11-30_silicio-aromatico con programación previa para 17:15 CDMX (2026-11-30T23:15:00Z), YouTube/TikTok y privacidad private hasta la hora. El plan semanal conserva además la publicación de 18:00; la programación de Silicio aparece como un sexto paquete no reflejado en ese plan. El slot 17:00 de líquenes no es idéntico al 17:15 de Silicio, pero cae en la misma ventana vespertina y el cupo diario ya está agotado. No se promociona un séptimo paquete.
+- Silicio queda clasificado PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. Su storyboard de main contiene referencias asset_filename a frames, pero el árbol no contiene esos frames ni un MP4 de salida: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. No se corrige ni cancela nada en main.
+- El paquete del 9-nov tiene una copia en main con programacion.json, video_id ZG4iQgmWrLI, publishAt 21-nov 19:00 CDMX, y medios reales en el árbol (capsula.mp4, nueve frames JPG, SRT/ASS y QA audiovisual). El QA audiovisual registra 21/21 y 87.57 s; no sustituye el narrative_qa. El marcador de handoffs/grok_inbox sigue status=pending y no existe cola/estado/2026-11-09_dato-robot-ensambla-orbita.json: RECEPCION_GROK_NO_CONFIRMADA. Es producción preexistente, no redispatch.
+- En main, 2026-11-07_comida-hielo-caliente tiene salida, storyboard de producción, qa.json, publicacion.json, metadata.json y licencias.json. El registro conserva video_id HSgrnejAcaI, programación privada→pública y publicación de TikTok/Facebook; QA audiovisual 21/21, duración medida 89.83 s. El MP4 referido no aparece en el árbol: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. El ID se anotó como no encontrado en el canal el 12-nov; existe riesgo de duplicado si se intenta volver a cargar.
+- Main registra 2026-11-07_inter-nubes-pesan con video_id 4Qpl17Ts_vI, publicación pública programada para 12-nov 07:00 CDMX y registros de TikTok/Facebook. No hay salida/MP4 en el árbol: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- No se encontró el campo historial_youtube en la búsqueda de código del repositorio. Los IDs anteriores sí aparecen en data/publicaciones; no se borró, canceló ni reprogamó nada.
+
+### Lote 5–7 nov: JSON vigente y horario
+
+Los doce project_id, fecha_objetivo, slot_local y slot_cesta coinciden con data/horario_semana_2026-11-01_07.json. Los valores de esta tabla se releen de narrative_qa en cada storyboard; sustituyen la tabla previa de este control que decía 4 PASS / 8 FAIL:
+
+| Project ID | narrative_qa.status | score |
+|---|---:|---:|
+| 2026-11-05_kids-dia-en-venus | PASS | 88 |
+| 2026-11-05_comida-palomitas | FAIL | 82 |
+| 2026-11-05_inter-arboles-se-comunican | FAIL | 78 |
+| 2026-11-05_inter-rayo-globular | FAIL | 81 |
+| 2026-11-06_kids-ballena-azul-corazon | FAIL | 80 |
+| 2026-11-06_comida-aguacate-negro | FAIL | 79 |
+| 2026-11-06_inter-ranas-congeladas | FAIL | 83 |
+| 2026-11-06_inter-arena-cantante | PASS | 94 |
+| 2026-11-07_kids-huesos-bebe | FAIL | 82 |
+| 2026-11-07_comida-hielo-caliente | FAIL | 81 |
+| 2026-11-07_inter-pulpo-suenos | FAIL | 72 |
+| 2026-11-07_inter-nubes-pesan | FAIL | 78 |
+
+Resultado vigente: 2 PASS y 10 FAIL, no 4 PASS y 8 FAIL. No se repitió lectura narrativa ya registrada; se conservaron los JSON actuales. Todos los storyboards tienen los siete checks explícitos y critical_flags coherentes con su status. Los dos PASS no pasan la compuerta estructural.
+
+Revisión estática de estructura: 0/12 aptos. Los doce tienen 7–9 escenas, cortinilla de 6 s, duración total 75–90 s, approved_assets=[] y export.render_status=NOT_GENERATED; no se encontraron asset_filename, asset_type ni rutas de medios. En las escenas faltan los seis campos narrativos exigidos por el validador: dramatic_beat, scene_function, causal_bridge_from_previous, question_state, reason_to_continue y new_information. El storyboard canónico de árboles sí corresponde a redes micorrícicas comunes y Karst et al. 2023; no se marca desajuste temático. Su FAIL 78 proviene de la apertura genérica. La variante de respiración nocturna permanece como artefacto distinto en cola/bloqueados.
+El storyboard de pulpo conserva un desajuste de fuente: la fuente primaria citada corresponde a Octopus laqueus, no a Octopus insularis; se mantiene FAIL 72. El slot 2026-11-07 17:45 sigue siendo exactamente 2026-11-07_inter-nubes-pesan. extra-nubes-pesan es material de origen, no un segundo proyecto.
+No existe copia de estos doce IDs en cola/entrada ni estado Grok. Las variantes ya presentes en cola/bloqueados no se mezclan con los canónicos ni se mueven.
+
+### Backlog interdiario 19–28 nov
+
+Se releen los 16 storyboards actuales; la cifra previa de 15 era incompleta. La narración no cambió y se conservaron los QA ya registrados:
+
+| Fecha | PASS | FAIL |
+|---|---|---|
+| 19-nov | dato-dia-luz-dos-manos-oro-poroso 91; dato-estrella-dentro-de-estrella 90 | — |
+| 20-nov | dato-dia-atlantico-humedad-sapropeles 91 | dato-marea-cerebral-en-sueno 82 |
+| 21-nov | fentale-metano-sin-erupcion 90 | homo-erectus-selva-tropical 83; pulsar-gamma-reticulo 83 |
+| 22-nov | yubarta-genoma-soplo 90 | bao-estrella-fusion-andromeda 84; genes-estatura-etapas 72; voyager-1-un-dia-luz 83 |
+| 23-nov | — | supersequias-722-eventos 82; tropical-biodiversity-turnover 82 |
+| 27-nov | dato-pav1-bacteriofago 90; dato-registros-intermareales-1950s 90 | — |
+| 28-nov | llantas-hielo-albedo 90 | — |
+
+Total: 8 PASS y 8 FAIL. Ninguno se promueve en esta pasada: no se ejecutó el validador oficial sobre esos archivos y no hay recepción Grok confirmada. El caso 2026-11-18_dato-catorce-campos-hidrotermales sigue FAIL 68 y su ESTADO_EJECUCION.md ya dice BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION. 2026-11-18_dato-kuroshio-puente-atmosferico conserva PASS 90 y validador estructural CI exitoso, pero DOI pendiente.
+
+### Registro QA legacy y proyectos no preparados
+
+Se agregaron únicamente metadatos narrative_qa a 32 storyboards fechados del 24–31 oct que carecían de revisión independiente. Cada uno quedó FAIL, score 0, review_basis=lectura_en_frio_solo_narracion, los siete checks false y critical_flags=[REVISION_INDEPENDIENTE_AUSENTE]. La nota aclara que no se realizó lectura en frío; no se inventó una revisión. No se tocaron narraciones, claims, fuentes, contratos ni estados editoriales. Commit: b2f8638a3aa20aaa9bc56fcbbc8c1285c8e1f00e. La falta de narrative_contract permanece como bloqueo adicional.
+Los ocho artefactos sin prefijo de fecha siguen sin narrative_qa y no se tratan como proyectos de horario: 2026-11-xx_kids-flamencos-rosas_RESPALDO, demo-001, guiones_lote_01 y lote01-01 a lote01-05. Se conservan sin promoción. Las exclusiones expresas del lote 5–7 nov no se modificaron.
+
+### Dispatch, procesador, registro y Actions
+
+- .github/workflows/capcot-grok-dispatch.yml escucha cambios en cola/entrada/*.json; su selector usa find -maxdepth 1 y filtra rutas raíz. La única entrada vigente es anidada y por eso NOT_DISPATCHABLE. Los dos proyectos del 30-nov no están en cola: NOT_DISPATCHABLE.
+- scripts/procesar_cola.py recoge JSON planos y storyboard.json anidados a un nivel, pero filtra por el prefijo de fecha del archivo/directorio. Por defecto usa la fecha CDMX actual; el argumento --fecha permite una fecha arbitraria y no valida que fecha_objetivo coincida con el prefijo. No procesa históricos automáticamente, pero no está limitado de forma inmutable a hoy.
+- Corrección del addendum de registro: el scripts/registro_editorial.py actual usa rglob para los storyboards a distintas profundidades e incluye una función handoffs_grok_inbox en su salida. Por tanto, la afirmación de que el script actual no recorre handoffs ni profundidades superiores a un nivel está desactualizada; la inspección directa de handoffs sigue siendo necesaria para distinguir marker de receipt.
+- Último run relevante de dispatch: run 147, ID 41306776689, 1-nov 06:29 CDMX, FAILURE. Error literal: “Falta configurar GROK_WEBHOOK_URL.” En ese run faltaban GROK_WEBHOOK_URL y GROK_WEBHOOK_TOKEN; solo se registran los nombres. El workflow actual trata el webhook como opcional y no hay ejecución reciente de dispatch que pruebe entrega.
+- Último CI relevante: run 46526348748, 30-nov, SUCCESS, commit c4542dd. Comando exacto: python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json. Resultado: OK. No incluyó --check-doi; acredita estructura, no verificación Crossref/DOI. ESTADO_EJECUCION.md de Kuroshio ya registra ese run y mantiene DOI pendiente. No se dispararon workflows.
+
+### PR abiertos y contratos
+
+| PR | Origen → destino | Estado | Revisión |
+|---|---|---|---|
+| #3 | feature/capcot-video-discovery-continuity → main | OPEN / DRAFT / NOT MERGED | 736 archivos; contiene cambios de storyboards, cola, ledger, workflows y contratos. Es la rama auditada; no se integra automáticamente. |
+| #4 | fix/robot-frame-location-20261113 → feature/capcot-video-discovery-continuity | OPEN / NOT MERGED | Solo estado documental del paquete robot; sus afirmaciones no sustituyen cola/estado. |
+| #6 | fix/supervisor-guardia-20261113 → feature/capcot-video-discovery-continuity | OPEN / NOT MERGED | Supervisor genérico; no cambia el selector CAPCOT. |
+| #7–#9 | dependabot/* → main | OPEN / NOT MERGED | Actualizaciones de acciones; no cambian el selector CAPCOT en los diffs revisados. |
+| #13 | trabajador/11 → main | OPEN / NOT MERGED | Documento de auditoría; no integra cambios de storyboard. |
+| #14 | chatgpt/quasar-audit-fixes-20261115 → main | OPEN / NOT MERGED | Añade asset_filename a las ocho escenas, conserva QA histórico FAIL/82 y no ejecuta --check-doi. Conflicto con el contrato de preproducción; no apto. |
+| #15 | fix/capcot-map-coordinate-types-20261122 → feature/capcot-video-discovery-continuity | OPEN / NOT MERGED | Endurece coordenadas; la rama feature actual ya contiene validación de booleanos, bounds y comprobación HTTPS de DOI. No se hace merge. |
+
+### Datos, documentos y ejecución
+
+- data/temas_del_dia.json y data/estilos_usados.json siguen con último registro 28-oct; data/rotacion.json, tendencias_estilos.json y cola.json están alrededor del 31-oct; data/horarios.json de feature llega al 9-nov y publicaciones.json al 1-nov. Main está más actualizado (horarios 23-nov, rotacion 21-nov y publicaciones 24-nov), pero tampoco es una fuente completa de los slots del 30-nov. Los archivos históricos de horario semanal 1–7 nov se usaron solo para validar ese lote.
+- docs/LINEAS_TEMATICAS.md conserva una recomendación antigua de 70–90 s y cupo sugerido de tres cápsulas; Plan Maestro y validador vigentes fijan 75–90 s y la capacidad actual de cinco. Se registra como contradicción documental; no se modifica.
+- No se detectó cambio oficial nuevo de API que active la revisión de integraciones; no se hizo investigación de APIs.
+- No hubo runtime local ni checkout ejecutable. La revisión estructural de los proyectos sin CI fue estática; el único resultado de validador ejecutado citado arriba es el CI de Kuroshio, sin --check-doi.
+
+### Resultado del run
+
+- Cero promociones y cero nuevos handoffs.
+- Cero archivos de estado Grok creados o modificados.
+- Cero cambios en data/*.json, main, workflows, secretos o permisos.
+- No se generaron cápsulas, frames, imágenes, voz, audio, video, renders ni publicaciones; no se consumieron créditos.
+- Único cambio de storyboards: 32 objetos narrative_qa FAIL/0 por ausencia de revisión independiente, sin tocar contenido editorial.
