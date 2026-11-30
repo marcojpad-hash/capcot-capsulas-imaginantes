@@ -5,7 +5,9 @@ Uso: python3 scripts/capsula_diaria.py [--storyboard ruta.json] [--proveedor-img
 - Con --storyboard: usa ese guion (lote o manual) y lo copia al paquete.
 Paquete: salidas/<fecha>_<slug>/ {storyboard.json, guion.md, fuentes.md, frames/, capsula.mp4, capsula.srt, qa.json, metadata.json, resumen.json, LEEME.md}. Publica solo con --publicar (si QA pasa); --dry-run prueba sin subir ni registrar."""
 import argparse, datetime, json, os, re, shutil, subprocess, sys, unicodedata
+from zoneinfo import ZoneInfo
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S = os.path.join(R, "scripts")
+def fecha_local_hoy(): return datetime.datetime.now(ZoneInfo("America/Mexico_City")).date().isoformat()
 def sh(*a, ok=(0,)):
     print("$", " ".join(a)); p = subprocess.run(a); 
     if p.returncode not in ok: sys.exit(f"falló ({p.returncode}): {a[1]}")
@@ -17,9 +19,9 @@ def guion_md(sb):
     return "\n".join(L)
 def fuentes_md(sb): return "# Fuentes (verificadas)\n\n" + "\n".join(f"- [{s['id']}] {s['cita_corta']} {s['url']} (consulta {s.get('accessed','')}) — respalda: {'; '.join(s.get('supports',[]))}" for s in sb["sources"])
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("--storyboard"); ap.add_argument("--proveedor-img", default="manual"); ap.add_argument("--fecha", default=datetime.date.today().isoformat()); ap.add_argument("--estilo", default=None)
+    ap = argparse.ArgumentParser(); ap.add_argument("--storyboard"); ap.add_argument("--proveedor-img", default="manual"); ap.add_argument("--fecha", default=fecha_local_hoy()); ap.add_argument("--estilo", default=None)
     ap.add_argument("--publicar", action="store_true", help="si QA pasa, sube a YouTube (public, o programado con --programar)")
-    ap.add_argument("--programar", action="store_true", help="con --publicar: status.publishAt a hora aleatoria de una ventana libre (9-11, 13-15, 18-21 h CDMX)")
+    ap.add_argument("--programar", action="store_true", help="con --publicar: status.publishAt en una ventana activa de main (America/Mexico_City)")
     ap.add_argument("--origen", choices=["propia", "externa"], default="propia", help="externa = guion de otro modelo vía cola/ (procesar_cola.py)")
     ap.add_argument("--dry-run", action="store_true", help="cadena completa sin publicar ni registrar en data/ (prueba)")
     a = ap.parse_args()

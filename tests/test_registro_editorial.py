@@ -1,3 +1,4 @@
+import datetime
 import json
 import sys
 import tempfile
@@ -619,6 +620,16 @@ class RegistroEditorialTests(unittest.TestCase):
         )
         self.assertIn("2026-11-30_rapaces", conflict["project_ids"])
         self.assertTrue(any(pid.startswith("main_plan_") for pid in conflict["project_ids"]))
+
+
+    def test_fecha_local_hoy_uses_mexico_city_day_at_utc_boundary(self):
+        utc_now = datetime.datetime(
+            2026, 11, 30, 2, 17, tzinfo=datetime.timezone.utc
+        )
+        self.assertEqual(
+            registro_editorial.fecha_local_hoy(utc_now),
+            "2026-11-29",
+        )
 
 
 if __name__ == "__main__":

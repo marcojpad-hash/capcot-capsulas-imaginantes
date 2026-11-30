@@ -56,6 +56,17 @@ def _fetch_main_file(path):
         return None, None, f"{type(exc).__name__}: {exc}"
 
 
+def fecha_local_hoy(ahora=None):
+    """Fecha calendario de CDMX, independiente de la zona UTC del runner."""
+    tz = ZoneInfo("America/Mexico_City")
+    current = ahora or datetime.datetime.now(tz)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=tz)
+    else:
+        current = current.astimezone(tz)
+    return current.date().isoformat()
+
+
 def _date(value):
     m = re.match(r"^(\d{4}-\d{2}-\d{2})", str(value or ""))
     return m.group(1) if m else None
@@ -816,7 +827,7 @@ def ocupacion_slots(fecha=None):
             if rec:
                 evidence.append(rec)
 
-    target_fecha = fecha or datetime.date.today().isoformat()
+    target_fecha = fecha or fecha_local_hoy()
     calendario = calendario_principal(target_fecha)
     if calendario.get("estado") == "CARGADO":
         for item in calendario.get("ocupaciones", []):

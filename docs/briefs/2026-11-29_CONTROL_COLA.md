@@ -640,6 +640,7 @@ Los cuatro storyboards registran `review_basis=lectura_en_frio_solo_narracion`, 
 - `ocupacion_slots()` muestra los slots de main y detecta conflictos entre ramas por fecha+hora.
 - `rotacion.exigir_cupo()` cuenta las publicaciones de la parrilla principal antes de aceptar otra cápsula; el origen del plan se clasifica como desconocido y se aplica conservadoramente a los topes por origen.
 - `rotacion.hora_publicacion()` usa únicamente ventanas activas de main. Las ventanas de prueba no son asignables; `23:30` sigue reservado al dato del día y no se asigna como ventana variable.
+- Los defaults de fecha en registro editorial, rotación y orquestador diario se calculan con `America/Mexico_City`, no con la fecha UTC del runner; se agregó una prueba del cruce 02:17Z → 20:17 CDMX del día anterior.
 - Se agregaron pruebas para política remota, ausencia de fallback obsoleto, lectura de la columna YouTube, conflictos entre ramas, ventanas activas y cupo diario.
 
 **Límite de verificación:** el intento de clonación local devolvió `Could not resolve host: github.com`. La edición se hizo mediante el conector GitHub y se verificará por lectura de vuelta. No se disparó ningún workflow manualmente; la revisión automática de PR, si se activa, no sustituye la ejecución de la suite unitaria. Las pruebas nuevas quedan **AGREGADAS / PENDIENTES DE EJECUCIÓN** hasta disponer de un runner verificable.

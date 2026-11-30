@@ -35,7 +35,7 @@ MAX_POR_DIA = 5  # total diario; autorizado por Mj 2026-10-31 (parrilla 5 slots/
 MAX_ORIGEN = {"propia": 2, "externa": 5}  # externas = paquetes ChatGPT vía cola/; pueden llenar el día
 TEMAS = os.path.join(R, "data", "temas_del_dia.json")
 def temas_del_dia(fecha=None):
-    f = fecha or datetime.date.today().isoformat()
+    f = fecha or registro_editorial.fecha_local_hoy()
     return registro_editorial.temas_dia(f)
 def registrar_tema(fecha, tema, origen, project_id):
     """data/temas_del_dia.json: TODA fuente (propia o externa) lo consulta y escribe para no repetir tema el mismo día."""
@@ -73,7 +73,7 @@ def publicaciones(): return json.load(open(PUB)) if os.path.exists(PUB) else []
 def _ventana_por_hora(hora, minuto, ventanas=None, fecha=None):
     """Devuelve el ID de una ventana activa publicada en main."""
     ventanas = ventanas if ventanas is not None else _ventanas_activas(
-        fecha or datetime.date.today().isoformat()
+        fecha or registro_editorial.fecha_local_hoy()
     )
     minutos = hora * 60 + minuto
     for ventana_id, (h0, m0), (h1, m1) in ventanas:
@@ -137,10 +137,10 @@ def _ventanas_usadas(fecha, ventanas=None, calendario=None):
     return usadas
 def hecha_hoy(fecha=None, calendario=None):
     """Vista reconciliada: memoria editorial local y parrilla YouTube de main."""
-    f = fecha or datetime.date.today().isoformat()
+    f = fecha or registro_editorial.fecha_local_hoy()
     return registro_editorial.registros_dia(f, calendario=calendario)
 def exigir_cupo(fecha=None, origen="propia", project_id=None):
-    f = fecha or datetime.date.today().isoformat()
+    f = fecha or registro_editorial.fecha_local_hoy()
     calendario = registro_editorial.calendario_principal(f)
     if calendario.get("estado") != "CARGADO":
         raise SystemExit(
