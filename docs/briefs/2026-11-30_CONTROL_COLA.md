@@ -147,3 +147,10 @@ Los doce storyboards actuales se leyeron; sus narrative QA existentes no se repi
 
 - Los JSON de `data/` de feature se leyeron en solo lectura. La copia de feature contiene 22 registros en `publicaciones.json` y 27 en `rotacion.json`; main contiene 62 y 39 respectivamente. La memoria local de feature está desfasada respecto a main y no se usó para certificar unicidad ni ocupación. No se modificó ningún `data/*.json`.
 - Resultado del run: cero storyboards nuevos, cero promociones, cero estados Grok creados, cero dispatches, cero cambios en main y cero medios/renders/créditos.
+
+
+### Commits y lectura de vuelta — run 11
+
+- Control de cola: commit `e644275d89234d4d8f3e6961f9fae52b82dcdc9f`; blob verificado por lectura posterior: `f7bad7b35ff90d9f4e4e48acfb7aaa1a38ca0f5e`.
+- Radar: commit `9f9b3acaff868ba9e0c575f2b59a2487261c6c4d`; blob verificado por lectura posterior: `a5536b61850edd37d77882565e5fec94995c7ea7`.
+- No se ejecutó el validador estructural sobre los dos storyboards del 30-nov ni se disparó Actions; la inferencia de estructura se basa en el contrato del validador y la ausencia comprobada de `capa/layer` en las escenas.
