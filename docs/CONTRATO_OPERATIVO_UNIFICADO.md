@@ -36,7 +36,7 @@ Se mantienen separadas:
 - **Capacidad implementada:** hasta 5 por día (máx. 2 propias; externas hasta 5).
 - **Publicaciones efectivas:** solo las que Imaginantes registre con QA y evidencia de publicación. Habilitar el cupo **no** significa que los 5 slots estén publicados; cada slot requiere su evidencia.
 
-`CAPCOT_FORZAR_CUPO=1` sigue prohibido como solución rutinaria. La rama configura cinco ventanas horarias en `scripts/rotacion.py`, alineadas con los slots 07:00, 13:30, 17:00, 19:00 y 23:30 CDMX. Falta ejecutar y aprobar pruebas de regresión y verificar límites de plataformas.
+`CAPCOT_FORZAR_CUPO=1` sigue prohibido como solución rutinaria. La rama consulta en solo lectura las ventanas activas de `main:data/horarios.json`. Al corte 2026-11-23 son 06:30–07:30 y 16:30–18:00; 23:30 es el slot fijo del dato del día; 13:00–14:30 está en prueba y 19:00–21:00 está retirada. El asignador variable no utiliza slots fijos ni ventanas en prueba. La integración debe pasar sus pruebas de regresión y verificarse frente a la parrilla principal.
 
 ## 4. Una sola ruta de trabajo
 1. ChatGPT consulta el Plan Maestro y la memoria editorial disponible; distingue tema propuesto, paquete preparado, producción, QA y publicación.

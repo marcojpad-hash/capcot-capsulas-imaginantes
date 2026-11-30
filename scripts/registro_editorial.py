@@ -6,13 +6,23 @@ Los archivos de cola/proyecto cuentan como evidencia de tema/estilo/estructura
 aunque todavía no equivalgan a una publicación.
 """
 from pathlib import Path
+import base64
 import json
 import re
 import datetime
+import urllib.parse
+import urllib.request
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 EMPTY = (None, "", [], {})
+MAIN_REPOSITORY = "marcojpad-hash/capcot-capsulas-imaginantes"
+MAIN_CONTENTS_API = f"https://api.github.com/repos/{MAIN_REPOSITORY}/contents"
+MAIN_API_HEADERS = {
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+    "User-Agent": "CAPCOT-registro-editorial",
+}
 
 def _read(path, default):
     try:
@@ -20,6 +30,26 @@ def _read(path, default):
             return json.load(f)
     except (OSError, ValueError, TypeError):
         return default
+
+def _fetch_main_file(path):
+    """Lee un archivo de main por GitHub Contents API, sin modificar el repositorio."""
+    url = f"{MAIN_CONTENTS_API}/{urllib.parse.quote(path, safe='/')}?ref=main"
+    request = urllib.request.Request(url, headers=MAIN_API_HEADERS)
+    try:
+        with urllib.request.urlopen(request, timeout=8) as response:
+            body = response.read(1_000_001)
+        if len(body) > 1_000_000:
+            return None, None, "Respuesta de GitHub superior a 1 MB"
+        payload = json.loads(body.decode("utf-8"))
+        if not isinstance(payload, dict) or payload.get("encoding") != "base64":
+            return None, None, "GitHub Contents API no devolvió contenido base64"
+        encoded = payload.get("content")
+        if not encoded:
+            return None, payload.get("sha"), "GitHub Contents API devolvió content vacío"
+        return base64.b64decode(encoded).decode("utf-8"), payload.get("sha"), None
+    except Exception as exc:
+        return None, None, f"{type(exc).__name__}: {exc}"
+
 
 def _date(value):
     m = re.match(r"^(\d{4}-\d{2}-\d{2})", str(value or ""))
@@ -168,8 +198,90 @@ def registros():
     result = list(merged.values()) + anonymous
     return sorted(result, key=lambda x: (x.get("fecha") or "", x.get("project_id") or ""))
 
-def registros_dia(fecha):
-    return [r for r in registros() if r.get("fecha") == fecha]
+def registros_dia(fecha, calendario=None):
+    """Une la memoria editorial local con la parrilla YouTube de main (solo lectura)."""
+    local = [r for r in registros() if r.get("fecha") == fecha]
+    plan = calendario if isinstance(calendario, dict) else calendario_principal(fecha)
+    if plan.get("estado") == "CARGADO":
+        local.extend(plan.get("ocupaciones", []))
+    return sorted(local, key=lambda row: (
+        row.get("slot_local") or "99:99",
+        row.get("project_id") or "",
+    ))
+
+
+def calendario_principal(fecha):
+    """Lee la fila de YouTube del plan semanal vigente en main para una fecha."""
+    target = _date(fecha)
+    if not target:
+        return {"estado": "FECHA_INVALIDA", "fecha": None, "source_path": None,
+                "source_blob_sha": None, "ocupaciones": [], "error": "Se requiere fecha YYYY-MM-DD"}
+    try:
+        target_date = datetime.date.fromisoformat(target)
+    except ValueError:
+        return {"estado": "FECHA_INVALIDA", "fecha": target, "source_path": None,
+                "source_blob_sha": None, "ocupaciones": [], "error": f"Fecha inválida: {target}"}
+
+    week_start = target_date - datetime.timedelta(days=(target_date.weekday() + 1) % 7)
+    path = f"planes/{week_start.isoformat()}_semana.md"
+    source_path = f"main:{path}"
+    content, blob_sha, error = _fetch_main_file(path)
+    if error or content is None:
+        return {"estado": "NO_DISPONIBLE", "fecha": target, "source_path": source_path,
+                "source_blob_sha": blob_sha, "ocupaciones": [],
+                "error": error or "GitHub devolvió contenido vacío"}
+
+    weekday_offsets = {
+        "dom": 0, "lun": 1, "mar": 2, "mie": 3, "mié": 3,
+        "jue": 4, "vie": 5, "sab": 6, "sáb": 6,
+    }
+    found_day = False
+    ocupaciones = []
+    for line in content.splitlines():
+        if not line.strip().startswith("|"):
+            continue
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        if len(cells) < 2:
+            continue
+        match = re.match(r"^(Dom|Lun|Mar|Mi[eé]|Jue|Vie|S[aá]b)\s+(\d{1,2})\b",
+                         cells[0], re.IGNORECASE)
+        if not match:
+            continue
+        weekday = match.group(1).lower()
+        day = week_start + datetime.timedelta(days=weekday_offsets[weekday])
+        if day.day != int(match.group(2)) or day != target_date:
+            continue
+        found_day = True
+        for index, item in enumerate(cells[1].split(";"), start=1):
+            slot_match = re.match(r"^\s*(\d{1,2}:\d{2})\s+(.+?)\s*$", item)
+            if not slot_match:
+                continue
+            slot = _clock_in(slot_match.group(1))
+            title = slot_match.group(2).strip()
+            if not slot or not title or title in {"—", "-", "N/A"}:
+                continue
+            ocupaciones.append({
+                "fecha": target,
+                "slot_local": slot,
+                "project_id": f"main_plan_{target}_{slot.replace(':', '')}_{index:02d}",
+                "tema": title,
+                "estructura": None,
+                "estilo": None,
+                "cama": None,
+                "duracion": None,
+                "origen": "propia",
+                "estado": "PROGRAMADO_EN_MAIN",
+                "_source": "main_plan",
+                "_path": source_path,
+                "source_blob_sha": blob_sha,
+            })
+    if not found_day:
+        return {"estado": "FECHA_NO_ENCONTRADA_EN_PARRILLA", "fecha": target,
+                "source_path": source_path, "source_blob_sha": blob_sha,
+                "ocupaciones": [], "error": f"La fila de {target} no aparece en {path}"}
+    return {"estado": "CARGADO", "fecha": target, "source_path": source_path,
+            "source_blob_sha": blob_sha, "ocupaciones": ocupaciones, "error": None}
+
 
 def temas_dia(fecha):
     """Temas canónicos + temas de cola/proyectos/bloqueados; nunca escribe data/temas_del_dia.json."""
@@ -347,20 +459,30 @@ def _clock_minutes(value):
     return hour * 60 + minute
 
 
+def _load_horarios_main():
+    content, blob_sha, error = _fetch_main_file("data/horarios.json")
+    if error or content is None:
+        return None, blob_sha, error or "GitHub devolvió contenido vacío"
+    try:
+        raw = json.loads(content)
+    except (TypeError, ValueError) as exc:
+        return None, blob_sha, f"{type(exc).__name__}: {exc}"
+    if not isinstance(raw, dict):
+        return None, blob_sha, "main:data/horarios.json no contiene un objeto JSON"
+    return raw, blob_sha, None
+
+
 def politica_horaria(fecha=None):
-    """Lee la política horaria sin modificarla y expone su fecha de corte."""
-    path = ROOT / "data" / "horarios.json"
-    raw = _read(path, None)
+    """Lee la política horaria autoritativa de main; nunca cae a una copia obsoleta."""
+    raw, blob_sha, error = _load_horarios_main()
+    source_path = "main:data/horarios.json"
     if not isinstance(raw, dict):
         return {
-            "estado": "POLITICA_NO_DISPONIBLE",
-            "source_path": "data/horarios.json",
-            "actualizado": None,
-            "fecha_politica": None,
-            "ventanas_activas": [],
-            "ventanas_en_prueba": [],
-            "slot_fijo": None,
+            "estado": "POLITICA_NO_DISPONIBLE", "source_path": source_path,
+            "source_blob_sha": blob_sha, "actualizado": None, "fecha_politica": None,
+            "ventanas_activas": [], "ventanas_en_prueba": [], "slot_fijo": None,
             "estado_frescura": "NO_VERIFICABLE",
+            "error": error or "No se pudo leer la política de main",
         }
 
     target = _date(fecha)
@@ -369,16 +491,47 @@ def politica_horaria(fecha=None):
         match = re.fullmatch(r"politica_desde_(\d{4}-\d{2}-\d{2})", str(key))
         if match and isinstance(value, dict):
             policies.append((match.group(1), key, value))
-    applicable = [item for item in policies if not target or item[0] <= target]
-    selected = max(applicable or policies, key=lambda item: item[0]) if policies else None
-    policy_date, policy_key, policy = selected if selected else (None, None, {})
+    if target and policies:
+        applicable = [item for item in policies if item[0] <= target]
+        selected = max(applicable, key=lambda item: item[0]) if applicable else None
+        if selected is None:
+            return {
+                "estado": "POLITICA_NO_DISPONIBLE", "source_path": source_path,
+                "source_blob_sha": blob_sha, "actualizado": _date(raw.get("actualizado")),
+                "fecha_politica": None, "ventanas_activas": [], "ventanas_en_prueba": [],
+                "slot_fijo": None, "estado_frescura": "SIN_CORTE",
+                "error": f"No existe política de main aplicable a {target}",
+            }
+    elif policies:
+        selected = max(policies, key=lambda item: item[0])
+    else:
+        selected = None
+
+    if selected:
+        policy_date, policy_key, policy = selected
+    else:
+        policy_date, policy_key, policy = _date(raw.get("actualizado")), None, raw
+
+    canonical_by_range = {}
+    canonical_values = raw.get("ventanas", [])
+    for index, value in enumerate(canonical_values if isinstance(canonical_values, list) else []):
+        window = _window_from_value(value, f"ventana_{index + 1}")
+        if window:
+            canonical_by_range[(window["inicio"], window["fin"])] = window["id"]
+
     active_values = policy.get("ventanas")
-    if not isinstance(active_values, list) or not active_values:
+    if not isinstance(active_values, list):
         active_values = raw.get("ventanas", [])
-    active_windows = [
-        window for index, value in enumerate(active_values)
-        if (window := _window_from_value(value, f"ventana_{index + 1}")) is not None
-    ]
+    active_windows = []
+    for index, value in enumerate(active_values if isinstance(active_values, list) else []):
+        window = _window_from_value(value, f"ventana_{index + 1}")
+        if window:
+            if window["id"].startswith("ventana_"):
+                window["id"] = canonical_by_range.get(
+                    (window["inicio"], window["fin"]), window["id"]
+                )
+            active_windows.append(window)
+
     test_values = policy.get("ventanas_en_prueba", raw.get("ventanas_en_prueba", []))
     test_windows = [
         window for index, value in enumerate(test_values if isinstance(test_values, list) else [])
@@ -390,15 +543,10 @@ def politica_horaria(fecha=None):
         or raw.get("slot_fijo_dato")
     )
     if isinstance(fixed_value, dict):
-        fixed_value = (
-            fixed_value.get("hora") or fixed_value.get("slot_local")
-            or fixed_value.get("slot")
-        )
+        fixed_value = fixed_value.get("hora") or fixed_value.get("slot_local") or fixed_value.get("slot")
     fixed_slot = _clock_in(str(fixed_value or ""))
 
     updated = _date(raw.get("actualizado"))
-    if not selected and active_windows:
-        policy_date = updated
     if target and policy_date:
         freshness = (
             "CORTE_ANTERIOR_A_FECHA_OBJETIVO" if target > policy_date
@@ -407,18 +555,15 @@ def politica_horaria(fecha=None):
         )
     else:
         freshness = "SIN_FECHA_OBJETIVO" if not target else "SIN_CORTE"
-    status = "CARGADA" if active_windows or test_windows or fixed_slot else "SIN_VENTANAS"
+
     return {
-        "estado": status,
-        "source_path": "data/horarios.json",
-        "actualizado": updated,
-        "fecha_politica": policy_date,
-        "policy_key": policy_key,
+        "estado": "CARGADA", "source_path": source_path,
+        "source_blob_sha": blob_sha,
+        "source_url": f"{MAIN_CONTENTS_API}/data/horarios.json?ref=main",
+        "actualizado": updated, "fecha_politica": policy_date, "policy_key": policy_key,
         "zona_horaria": raw.get("zona_horaria"),
-        "ventanas_activas": active_windows,
-        "ventanas_en_prueba": test_windows,
-        "slot_fijo": fixed_slot,
-        "estado_frescura": freshness,
+        "ventanas_activas": active_windows, "ventanas_en_prueba": test_windows,
+        "slot_fijo": fixed_slot, "estado_frescura": freshness, "error": None,
     }
 
 
@@ -637,11 +782,26 @@ def ocupacion_slots(fecha=None):
             if rec:
                 evidence.append(rec)
 
+    target_fecha = fecha or datetime.date.today().isoformat()
+    calendario = calendario_principal(target_fecha)
+    if calendario.get("estado") == "CARGADO":
+        for item in calendario.get("ocupaciones", []):
+            evidence.append({
+                "fecha": item["fecha"], "slot_local": item["slot_local"],
+                "project_id": item["project_id"], "tema": item["tema"],
+                "estado_evidencia": "PROGRAMADO_EN_MAIN", "estado_fuente": "main_plan",
+                "video_id": None, "publish_at": None, "source_path": item["_path"],
+                "date_field": "main_plan", "slot_field": "YouTube", "timestamp_field": None,
+                "timestamp_local": None, "timestamp_mismatch": False,
+                "media_references": [], "missing_media_references": [],
+                "media_status": "SIN_REFERENCIAS", "source_blob_sha": item.get("source_blob_sha"),
+            })
+
     evidence = [
         row for row in evidence
         if not fecha or row["fecha"] == fecha
     ]
-    policy = politica_horaria(fecha)
+    policy = politica_horaria(fecha or target_fecha)
     for row in evidence:
         row["coincidencia_horaria"] = _clasificar_ventana(row["slot_local"], policy)
         row["estado_frescura_horaria"] = policy["estado_frescura"]
@@ -693,6 +853,7 @@ def ocupacion_slots(fecha=None):
         "discrepancias_por_project_id": discrepancies,
         "inconsistencias_timestamp": timestamp_mismatches,
         "politica_horaria": policy,
+        "calendario_principal": calendario,
     }
 
 if __name__ == "__main__":

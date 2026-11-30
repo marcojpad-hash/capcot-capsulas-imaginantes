@@ -1,6 +1,6 @@
 # Flujo externo CAPCOT — ChatGPT → GitHub → Grok
 
-> Contrato superior de responsabilidades y capacidad: \`docs/CONTRATO_OPERATIVO_UNIFICADO.md\`. El código admite hasta cinco cápsulas por fecha (máximo dos propias y cinco externas, con tope global de cinco). La programación requiere cinco ventanas horarias distintas; ver `scripts/rotacion.py`.
+> Contrato superior de responsabilidades y capacidad: \`docs/CONTRATO_OPERATIVO_UNIFICADO.md\`. El código admite hasta cinco cápsulas por fecha (máximo dos propias y cinco externas, con tope global de cinco). Las ventanas variables activas se leen en solo lectura desde `main:data/horarios.json`; `23:30` es el slot fijo del dato del día. Las ventanas en prueba no son asignables; ver `scripts/rotacion.py`.
 
 ## Roles
 - ChatGPT: investigación, verificación, brief y storyboard textual.

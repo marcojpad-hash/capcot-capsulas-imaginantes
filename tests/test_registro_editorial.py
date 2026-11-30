@@ -3,6 +3,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import registro_editorial
@@ -16,8 +17,28 @@ class RegistroEditorialTests(unittest.TestCase):
         (registro_editorial.ROOT / "data").mkdir()
         (registro_editorial.ROOT / "proyectos").mkdir()
         (registro_editorial.ROOT / "cola" / "entrada").mkdir(parents=True)
+        self.main_horarios_content = None
+        self.main_plan_content = ""
+
+        def fake_main_file(path):
+            if path == "data/horarios.json":
+                if self.main_horarios_content is not None:
+                    return json.dumps(self.main_horarios_content, ensure_ascii=False), "test-horarios-sha", None
+                local = registro_editorial.ROOT / "data" / "horarios.json"
+                if local.is_file():
+                    return local.read_text(encoding="utf-8"), "test-horarios-sha", None
+                return None, None, "fixture data/horarios.json missing"
+            if path.startswith("planes/"):
+                return self.main_plan_content, "test-plan-sha", None
+            return None, None, f"unexpected path: {path}"
+
+        self.main_fetch_patch = mock.patch.object(
+            registro_editorial, "_fetch_main_file", side_effect=fake_main_file
+        )
+        self.main_fetch_patch.start()
 
     def tearDown(self):
+        self.main_fetch_patch.stop()
         registro_editorial.ROOT = self.old_root
         self.tmp.cleanup()
 
@@ -503,6 +524,101 @@ class RegistroEditorialTests(unittest.TestCase):
             row["estado_frescura_horaria"],
             "CORTE_ANTERIOR_A_FECHA_OBJETIVO",
         )
+
+
+    def test_policy_reads_main_authority_and_keeps_canonical_window_ids(self):
+        self.write_json(
+            registro_editorial.ROOT / "data" / "horarios.json",
+            {"actualizado": "2026-11-09", "politica_desde_2026-11-09": {"ventanas": ["13:30-15:00"]}},
+        )
+        self.main_horarios_content = {
+            "actualizado": "2026-11-23",
+            "zona_horaria": "America/Mexico_City",
+            "ventanas": [
+                {"id": "manana", "inicio": "06:30", "fin": "07:30"},
+                {"id": "tarde", "inicio": "16:30", "fin": "18:00"},
+            ],
+            "ventanas_en_prueba": [{"id": "mediodia", "inicio": "13:00", "fin": "14:30"}],
+            "politica_desde_2026-11-23": {
+                "ventanas": ["06:30-07:30", "16:30-18:00"],
+                "ventanas_en_prueba": [{"id": "mediodia", "inicio": "13:00", "fin": "14:30"}],
+                "slot_fijo": "23:30",
+            },
+        }
+        policy = registro_editorial.politica_horaria("2026-11-29")
+        self.assertEqual(policy["estado"], "CARGADA")
+        self.assertEqual(policy["source_path"], "main:data/horarios.json")
+        self.assertEqual(policy["source_blob_sha"], "test-horarios-sha")
+        self.assertEqual(
+            [(w["id"], w["inicio"], w["fin"]) for w in policy["ventanas_activas"]],
+            [("manana", "06:30", "07:30"), ("tarde", "16:30", "18:00")],
+        )
+        self.assertEqual(policy["ventanas_en_prueba"][0]["id"], "mediodia")
+        self.assertEqual(policy["slot_fijo"], "23:30")
+
+    def test_policy_fails_closed_instead_of_using_stale_local_copy(self):
+        self.write_json(
+            registro_editorial.ROOT / "data" / "horarios.json",
+            {"actualizado": "2026-11-09", "politica_desde_2026-11-09": {"ventanas": ["13:30-15:00"]}},
+        )
+        self.main_fetch_patch.side_effect = lambda path: (
+            None, None, "HTTPError: HTTP Error 403: rate limit exceeded"
+        )
+        policy = registro_editorial.politica_horaria("2026-11-29")
+        self.assertEqual(policy["estado"], "POLITICA_NO_DISPONIBLE")
+        self.assertEqual(policy["ventanas_activas"], [])
+        self.assertIn("403", policy["error"])
+
+    def test_main_calendar_reads_only_requested_day_youtube_column(self):
+        self.main_plan_content = """# Parrilla semana 29-nov a 5-dic-2026
+| Día | YouTube (Datos y ociosidades) | TikTok | Facebook |
+| Dom 29 | 00:30 Voces; 07:00 Shakespeare; 18:00 Lecter | 07:00 Shakespeare | 07:00 Shakespeare |
+| Lun 30 | 00:30 Cartas; 01:30 Azar; 07:00 Tiresias; 12:00 Evolución; 18:00 Thomas Harris | 07:00 Tiresias | 07:00 Tiresias |
+"""
+        calendar = registro_editorial.calendario_principal("2026-11-30")
+        self.assertEqual(calendar["estado"], "CARGADO")
+        self.assertEqual(calendar["source_path"], "main:planes/2026-11-29_semana.md")
+        self.assertEqual(
+            [(row["fecha"], row["slot_local"], row["tema"]) for row in calendar["ocupaciones"]],
+            [
+                ("2026-11-30", "00:30", "Cartas"),
+                ("2026-11-30", "01:30", "Azar"),
+                ("2026-11-30", "07:00", "Tiresias"),
+                ("2026-11-30", "12:00", "Evolución"),
+                ("2026-11-30", "18:00", "Thomas Harris"),
+            ],
+        )
+
+    def test_daily_records_include_main_plan_slots(self):
+        self.main_plan_content = """# Parrilla semana 29-nov a 5-dic-2026
+| Día | YouTube (Datos y ociosidades) | TikTok | Facebook |
+| Lun 30 | 07:00 Tiresias; 18:00 Thomas Harris | 07:00 Tiresias | 07:00 Tiresias |
+"""
+        rows = registro_editorial.registros_dia("2026-11-30")
+        self.assertEqual(len(rows), 2)
+        self.assertTrue(all(row["_source"] == "main_plan" for row in rows))
+        self.assertEqual(
+            {row["tema"] for row in registro_editorial.temas_dia("2026-11-30")},
+            {"Tiresias", "Thomas Harris"},
+        )
+
+    def test_main_plan_slot_conflicts_are_visible_in_occupancy(self):
+        self.main_plan_content = """# Parrilla semana 29-nov a 5-dic-2026
+| Día | YouTube (Datos y ociosidades) | TikTok | Facebook |
+| Lun 30 | 07:00 Tiresias | 07:00 Tiresias | 07:00 Tiresias |
+"""
+        self.write_json(
+            registro_editorial.ROOT / "proyectos" / "2026-11-30_rapaces" / "storyboard.json",
+            {"project_id": "2026-11-30_rapaces", "fecha_objetivo": "2026-11-30",
+             "slot_local": "07:00", "title": "Rapaces y clima"},
+        )
+        result = registro_editorial.ocupacion_slots("2026-11-30")
+        conflict = next(
+            row for row in result["conflictos"]
+            if row["fecha"] == "2026-11-30" and row["slot_local"] == "07:00"
+        )
+        self.assertIn("2026-11-30_rapaces", conflict["project_ids"])
+        self.assertTrue(any(pid.startswith("main_plan_") for pid in conflict["project_ids"]))
 
 
 if __name__ == "__main__":

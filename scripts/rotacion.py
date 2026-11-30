@@ -47,22 +47,36 @@ def tema_ocupado(fecha, tema, project_id=None):
     t = (tema or "").lower().strip()
     return any((x.get("tema") or "").lower() == t and x.get("project_id") != project_id for x in temas_del_dia(fecha)) or any((x.get("tema") or "").lower() == t and x.get("project_id") != project_id for x in hecha_hoy(fecha))
 PUB = os.path.join(R, "data", "publicaciones.json")
-# Espejo operativo de main:data/horarios.json (actualizado 2026-11-23).
-# La ventana mediodia es de prueba; 23:30 es un slot fijo del dato del día,
-# nunca una ventana variable para esta función. data/*.json permanece de solo lectura.
-VENTANAS = (
-    ("manana", (6, 30), (7, 30)),
-    ("mediodia", (13, 0), (14, 30)),
-    ("tarde", (16, 30), (18, 0)),
-)
-VENTANAS_IDS = {v[0] for v in VENTANAS}
+# La política y la parrilla se consultan en main en modo solo lectura.
+# 23:30 es slot fijo; ventanas de prueba y retiradas nunca se asignan aquí.
 LEGACY_VENTANAS = {0: "manana", 1: "mediodia", 2: "tarde"}
+
+
+def _ventanas_activas(fecha):
+    policy = registro_editorial.politica_horaria(fecha)
+    if policy.get("estado") != "CARGADA":
+        return []
+    ventanas = []
+    for item in policy.get("ventanas_activas", []):
+        start, end = item.get("inicio"), item.get("fin")
+        try:
+            h0, m0 = (int(part) for part in start.split(":"))
+            h1, m1 = (int(part) for part in end.split(":"))
+        except (AttributeError, TypeError, ValueError):
+            continue
+        if (h0, m0) >= (h1, m1):
+            continue
+        ventanas.append((item.get("id"), (h0, m0), (h1, m1)))
+    return ventanas
 def publicaciones(): return json.load(open(PUB)) if os.path.exists(PUB) else []
 
-def _ventana_por_hora(hora, minuto):
-    """Devuelve el ID de la ventana vigente que contiene la hora local."""
+def _ventana_por_hora(hora, minuto, ventanas=None, fecha=None):
+    """Devuelve el ID de una ventana activa publicada en main."""
+    ventanas = ventanas if ventanas is not None else _ventanas_activas(
+        fecha or datetime.date.today().isoformat()
+    )
     minutos = hora * 60 + minuto
-    for ventana_id, (h0, m0), (h1, m1) in VENTANAS:
+    for ventana_id, (h0, m0), (h1, m1) in ventanas:
         if h0 * 60 + m0 <= minutos < h1 * 60 + m1:
             return ventana_id
     return None
@@ -85,8 +99,10 @@ def _hora_de_registro(registro):
             pass
     return None
 
-def _ventanas_usadas(fecha):
-    """Normaliza IDs nuevos y los índices históricos 0–4 para evitar duplicados."""
+def _ventanas_usadas(fecha, ventanas=None, calendario=None):
+    """Reconcilia publicaciones locales y slots de YouTube ya reservados en main."""
+    ventanas = ventanas if ventanas is not None else _ventanas_activas(fecha)
+    ids = {item[0] for item in ventanas}
     usadas = set()
     for registro in publicaciones():
         if registro.get("fecha") != fecha:
@@ -99,32 +115,59 @@ def _ventanas_usadas(fecha):
             valor = raw.strip().lower().replace("í", "i")
             if valor.isdigit():
                 ventana_id = LEGACY_VENTANAS.get(int(valor))
-            elif valor in VENTANAS_IDS:
+            elif valor in ids:
                 ventana_id = valor
-        if ventana_id in VENTANAS_IDS:
+        if ventana_id in ids:
             usadas.add(ventana_id)
             continue
         hm = _hora_de_registro(registro)
         if hm:
-            ventana_id = _ventana_por_hora(*hm)
+            ventana_id = _ventana_por_hora(*hm, ventanas=ventanas)
             if ventana_id:
                 usadas.add(ventana_id)
+
+    calendario = calendario if isinstance(calendario, dict) else registro_editorial.calendario_principal(fecha)
+    if calendario.get("estado") == "CARGADO":
+        for item in calendario.get("ocupaciones", []):
+            hm = _hora_de_registro({"slot": item.get("slot_local")})
+            if hm:
+                ventana_id = _ventana_por_hora(*hm, ventanas=ventanas)
+                if ventana_id:
+                    usadas.add(ventana_id)
     return usadas
-def hecha_hoy(fecha=None):
-    """Vista reconciliada: rotación, publicaciones, cola y storyboards del día."""
+def hecha_hoy(fecha=None, calendario=None):
+    """Vista reconciliada: memoria editorial local y parrilla YouTube de main."""
     f = fecha or datetime.date.today().isoformat()
-    return registro_editorial.registros_dia(f)
+    return registro_editorial.registros_dia(f, calendario=calendario)
 def exigir_cupo(fecha=None, origen="propia", project_id=None):
+    f = fecha or datetime.date.today().isoformat()
+    calendario = registro_editorial.calendario_principal(f)
+    if calendario.get("estado") != "CARGADO":
+        raise SystemExit(
+            "CALENDARIO_MAIN_NO_VERIFICADO: "
+            + str(calendario.get("error") or calendario.get("estado"))
+        )
     # Los borradores bloqueados siguen contando para anti-duplicación/rotación,
     # pero no consumen un slot editorial ni el cupo diario de cápsulas.
     h = [
-        x for x in hecha_hoy(fecha)
+        x for x in hecha_hoy(f, calendario=calendario)
         if x.get("project_id") != project_id and x.get("_source") != "bloqueado"
     ]
-    if os.environ.get("CAPCOT_FORZAR_CUPO") == "1": print("AVISO: cupo diario forzado por orden explícita de Mj"); return h
+    if os.environ.get("CAPCOT_FORZAR_CUPO") == "1":
+        print("AVISO: cupo diario forzado por orden explícita de Mj")
+        return h
     n = sum(1 for x in h if x.get("origen", "propia") == origen)
-    if len(h) >= MAX_POR_DIA: sys.exit(f"LÍMITE DURO: ya hay {len(h)} cápsulas el {fecha or 'hoy'} ({', '.join(x['project_id'] for x in h)}). Máximo {MAX_POR_DIA} por día.")
-    if n >= MAX_ORIGEN[origen]: sys.exit(f"LÍMITE DURO: ya hay {n} cápsulas '{origen}' el {fecha or 'hoy'}. Máximo {MAX_ORIGEN[origen]} {origen}(s) por día (cupo: máx. 2 propias / 5 externas, {MAX_POR_DIA} total).")
+    if len(h) >= MAX_POR_DIA:
+        raise SystemExit(
+            f"LÍMITE DURO: ya hay {len(h)} cápsulas el {f} "
+            f"({', '.join(x['project_id'] for x in h)}). Máximo {MAX_POR_DIA} por día."
+        )
+    if n >= MAX_ORIGEN[origen]:
+        raise SystemExit(
+            f"LÍMITE DURO: ya hay {n} cápsulas '{origen}' el {f}. "
+            f"Máximo {MAX_ORIGEN[origen]} {origen}(s) por día "
+            f"(cupo: máx. 2 propias / 5 externas, {MAX_POR_DIA} total)."
+        )
     return h
 def diferencias_con_hoy(sb, fecha):
     """Errores si la cápsula repite tema/estructura/estilo/música de otra del mismo día."""
@@ -141,21 +184,25 @@ def evitar_hoy(fecha, project_id=None):
     h = [x for x in hecha_hoy(fecha) if x.get("project_id") != project_id]; ev = {k: {x.get(k) for x in h} - {None} for k in ("tema", "estructura", "estilo", "cama")}
     ev["tema"] |= {x.get("tema") for x in temas_del_dia(fecha) if x.get("tema")}; return ev
 def hora_publicacion(fecha, ahora=None, semilla=None):
-    """Devuelve (local_iso, utc_iso, ventana_id) en una ventana vigente no ocupada.
-
-    Requiere 20 minutos de margen. El slot fijo de 23:30 no se asigna aquí.
-    """
+    """Asigna solo ventanas activas de main y respeta los slots ya reservados."""
     import random
+    calendario = registro_editorial.calendario_principal(fecha)
+    if calendario.get("estado") != "CARGADO":
+        return None, None, None
+    ventanas = _ventanas_activas(fecha)
+    if not ventanas:
+        return None, None, None
+
     tz = zoneinfo.ZoneInfo("America/Mexico_City")
     ahora = ahora or datetime.datetime.now(tz)
     if ahora.tzinfo is None:
         ahora = ahora.replace(tzinfo=tz)
     else:
         ahora = ahora.astimezone(tz)
-    usadas = _ventanas_usadas(fecha)
+    usadas = _ventanas_usadas(fecha, ventanas=ventanas, calendario=calendario)
     rnd = random.Random(semilla)
     d = datetime.date.fromisoformat(fecha)
-    for ventana_id, (h0, m0), (h1, m1) in VENTANAS:
+    for ventana_id, (h0, m0), (h1, m1) in ventanas:
         if ventana_id in usadas:
             continue
         ini = datetime.datetime(d.year, d.month, d.day, h0, m0, tzinfo=tz)
@@ -176,7 +223,7 @@ def hora_publicacion(fecha, ahora=None, semilla=None):
             t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             ventana_id,
         )
-    return None, None, None  # sin ventana variable disponible; nunca publicar en caliente
+    return None, None, None
 
 def registrar_publicacion(rec):
     os.makedirs(os.path.dirname(PUB), exist_ok=True); l = publicaciones(); l.append(rec)

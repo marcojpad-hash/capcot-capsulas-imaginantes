@@ -630,3 +630,16 @@ Los cuatro storyboards registran `review_basis=lectura_en_frio_solo_narracion`, 
 - `validar-kuroshio`: run 46314590907, SUCCESS, 29-nov 15:52 CDMX. El log ejecutó `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json` **sin `--check-doi`**. Es una validación estructural de Kuroshio, no acredita DOI y no valida los cuatro borradores de 30-nov a 02-dic.
 - `semgrep` en **main**: run 46285353111, FAILURE, commit `df44eb3d`. El escaneo terminó técnicamente, pero devolvió **40 findings (40 blocking)** en 1,580 archivos con 361 reglas y exit code 1. El endpoint de alertas/SARIF no fue accesible por la conexión de lectura; no se atribuye una causa por archivo ni se modificó main.
 - En la primera página de 100 Actions recientes no aparece un run de `capcot-grok-dispatch.yml` ni de `capcot-descubrimiento.yml`. No se disparó ningún workflow ni webhook en esta ejecución.
+
+
+## 11. Integración de política horaria y parrilla de main — 29-nov
+
+**Corrección ejecutada en feature:** `scripts/registro_editorial.py` consulta por GitHub Contents API, en solo lectura, `main:data/horarios.json` y `main:planes/<domingo>_semana.md`. La respuesta conserva el blob SHA de cada fuente. Si la política o la parrilla no se pueden leer, el asignador falla cerrado; no usa la copia local antigua como sustituto.
+
+- `registros_dia()` incorpora los slots de YouTube del plan principal, además de la memoria local.
+- `ocupacion_slots()` muestra los slots de main y detecta conflictos entre ramas por fecha+hora.
+- `rotacion.exigir_cupo()` cuenta las publicaciones de la parrilla principal antes de aceptar otra cápsula.
+- `rotacion.hora_publicacion()` usa únicamente ventanas activas de main. Las ventanas de prueba no son asignables; `23:30` sigue reservado al dato del día y no se asigna como ventana variable.
+- Se agregaron pruebas para política remota, ausencia de fallback obsoleto, lectura de la columna YouTube, conflictos entre ramas, ventanas activas y cupo diario.
+
+**Límite de verificación:** el intento de clonación local devolvió `Could not resolve host: github.com`. La edición se hizo mediante el conector GitHub y se verificará por lectura de vuelta. No se disparó ningún workflow manualmente; la revisión automática de PR, si se activa, no sustituye la ejecución de la suite unitaria. Las pruebas nuevas quedan **AGREGADAS / PENDIENTES DE EJECUCIÓN** hasta disponer de un runner verificable.
