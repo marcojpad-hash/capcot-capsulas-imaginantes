@@ -1,0 +1,90 @@
+# Radar CAPCOT — 2026-11-30
+
+**Corte:** 2026-11-30 10:03, America/Mexico_City  
+**Rama:** `feature/capcot-video-discovery-continuity`  
+**Estado:** investigación documental; no hay storyboard nuevo autorizado.
+
+## Fuentes de tendencias y RSS
+
+Se leyeron las URL declaradas en `scripts/tendencias.py` mediante una ruta alternativa de consulta de solo lectura. El script local no se ejecutó. Resultados:
+
+- **Lectura obtenida:** ScienceDaily (ciencia, salud y espacio), Phys.org, NASA y UNAM Global.
+- **Desajuste de contenido:** el endpoint de NASA configurado como “News Release” devolvió elementos de APOD/Earth Observatory, no una secuencia de comunicados científicos.
+- **Feed obsoleto:** UNAM Global devolvió como elemento más reciente visible uno fechado el 18-may-2026; no se usó como fuente de actualidad.
+- **Errores exactos del lector alternativo:** ESA Space Science RSS — `CRAWL_NOT_FOUND`; Nature RSS — `CRAWL_UNEXPECTED_CONTENT_TYPE`; EurekAlert RSS — `CRAWL_NOT_FOUND`; Agencia SINC RSS — `CRAWL_NOT_FOUND`; Google Trends RSS México — `CRAWL_UNEXPECTED_CONTENT_TYPE`.
+- **Respaldo oficial de Trends:** se consultó la página HTML de Google Trends México: https://trends.google.com/trending?geo=MX. Señales visibles: “sismo hoy” (500K+), “Popocatépetl” (5K+), “Alaska” (2K+) y “tormenta eléctrica” (2K+). Son señales de búsqueda, no confirmación de eventos ni evidencia científica. No se forzó un tema de cápsula a partir de ellas.
+
+## Candidatos recientes
+
+### 1. Electrolito para baterías a temperaturas extremas
+
+- **Fecha del artículo:** 2026-11-27.
+- **Fuente primaria:** Nature Nanotechnology, https://www.nature.com/articles/s41565-026-02339-2
+- **DOI:** 10.1038/s41565-026-02339-2
+- **Crossref:** respuesta `ok`, DOI y título coincidentes.
+- **Resolvedor DOI:** respuesta obtenida; destino coincidente con el artículo.
+- **Observación:** el artículo describe un electrolito de solvatación ajustada por doble catión y pruebas en módulos de ion-litio de 48 V / 30 Ah, con operación reportada hasta −50 °C.
+- **Cálculo:** no se hizo cálculo propio; 48 V, 30 Ah y −50 °C son valores reportados por el artículo.
+- **Inferencia:** el resultado apunta a mejorar el desempeño de una química y configuración concretas en frío extremo; no demuestra que cualquier batería comercial funcione a −50 °C.
+- **Recomendación:** candidato prioritario por contraste visual y promesa clara. Antes de storyboard se necesita seleccionar un mapa pertinente y documentado; no sustituirlo por coordenadas de afiliación sin relación con el experimento.
+- **Estado:** fuente primaria y DOI verificados; mapa pendiente.
+
+### 2. Diversidad de aves y transmisión de información sobre depredadores
+
+- **Fecha del artículo:** 2026-11-24.
+- **Fuente primaria:** PLOS Biology, https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003805
+- **DOI:** 10.1371/journal.pbio.3003805
+- **Crossref:** respuesta `ok`, DOI y título coincidentes.
+- **Resolvedor DOI:** respuesta obtenida; destino coincidente con el artículo.
+- **Observación:** el estudio compara comunidades en diez reservas naturales y utiliza reproducciones de señales con tratamientos de riqueza de especies (1, 2, 4 y 8 especies) para estudiar el flujo de información sobre depredadores.
+- **Cálculo:** no se hizo cálculo propio; diez reservas y los cuatro tratamientos se transcriben del estudio.
+- **Inferencia:** la diversidad puede mejorar la propagación de información de alarma dentro de las comunidades observadas; no equivale a demostrar el mismo efecto en toda comunidad de aves.
+- **Recomendación:** reserva editorial con buen arco posible. No redactar hasta verificar coordenadas reales de los sitios de estudio en la fuente primaria y comprobar que el mapa no repita el tema de otros proyectos ecológicos próximos.
+- **Estado:** fuente primaria y DOI verificados; mapa y rotación pendientes.
+
+### 3. Modelo generativo de contexto largo para diseño de ARN
+
+- **Fecha del artículo:** 2026-11-27.
+- **Fuente primaria:** Nature Machine Intelligence, https://www.nature.com/articles/s42256-026-01321-w
+- **DOI:** 10.1038/s42256-026-01321-w
+- **Crossref:** respuesta `ok`, DOI y título coincidentes.
+- **Resolvedor DOI:** respuesta obtenida; destino coincidente con el artículo.
+- **Observación:** el artículo presenta EVA, entrenado con 114 millones de secuencias de ARN de longitud completa y contexto de hasta 8.192 tokens; informa resultados de referencia en siete de nueve tareas y validaciones experimentales de aptámeros.
+- **Cálculo:** no se hizo cálculo propio; 114 millones, 8.192 y siete de nueve son cifras reportadas por el artículo.
+- **Inferencia:** el modelo amplía el contexto disponible para diseñar secuencias; los resultados experimentales descritos no equivalen a terapias listas para uso clínico.
+- **Recomendación:** reserva de actualidad tecnológica, pero la historia necesita explicar con precisión qué se diseñó y qué se validó. No inventar una localización geográfica para satisfacer el requisito de mapa.
+- **Estado:** fuente primaria y DOI verificados; mapa narrativamente pertinente pendiente.
+
+### 4. Membrana interbacteriana compartida en el cordón micobacteriano
+
+- **Fecha del registro:** 2026-11-24.
+- **Fuente primaria identificada:** Cell, https://www.cell.com/cell/fulltext/S0092-8674(26)01302-3
+- **DOI:** 10.1016/j.cell.2026.11.002
+- **Crossref:** respuesta `ok`, DOI y título coincidentes.
+- **Resolvedor DOI:** la consulta agotó tiempo de espera; la página primaria no pudo inspeccionarse en esta pasada.
+- **Observación:** el título y el registro bibliográfico describen una membrana interbacteriana compartida asociada al cordón micobacteriano.
+- **Cálculo:** ninguno.
+- **Inferencia:** no se infieren consecuencias clínicas, resistencia ni aplicaciones terapéuticas a partir del título.
+- **Recomendación:** mantener en reserva hasta recuperar e inspeccionar el texto primario y delimitar exactamente el hallazgo.
+- **Estado:** `PENDING_SOURCE` para desarrollo editorial; Crossref verificado, resolución y lectura primaria pendientes.
+
+### 5. Imagen de luminiscencia retardada activada por peroxinitrito
+
+- **Fecha del registro:** 2026-11-27.
+- **Fuente primaria identificada:** Advanced Materials, https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75854
+- **DOI:** 10.1002/adma.75854
+- **Crossref:** respuesta `ok`, DOI y título coincidentes.
+- **Resolvedor DOI:** la consulta agotó tiempo de espera; la página primaria no pudo inspeccionarse en esta pasada.
+- **Observación:** el registro bibliográfico describe una técnica de imagen de luminiscencia retardada activada por peroxinitrito, aplicada a modelos murinos en movimiento.
+- **Cálculo:** ninguno; no se reutilizan cifras de agregadores secundarios.
+- **Inferencia:** un resultado en ratones no constituye diagnóstico humano ni prueba clínica.
+- **Recomendación:** mantener en reserva hasta inspeccionar el artículo primario y comprobar modelo, límites y métricas exactas.
+- **Estado:** `PENDING_SOURCE` para desarrollo editorial; Crossref verificado, resolución y lectura primaria pendientes.
+
+## Selección y compuertas
+
+1. Prioridad documental: electrolito de batería; reserva: comunidad de aves; segunda reserva: diseño de ARN.
+2. Los candidatos 4 y 5 permanecen `PENDING_SOURCE`; no se desarrollan.
+3. No se creó storyboard. La parrilla de `main` para 2026-11-30 ya contiene cinco cápsulas; 07:00 está ocupado por Tiresias y 17:00 sería una sexta cápsula. No hay slot libre autorizado.
+4. Los requisitos de mapa con coordenadas reales siguen siendo una compuerta independiente para los candidatos 1–3.
+5. No se crearon medios, frames, imágenes, voz, audio, video, renders ni placeholders; no se consumieron créditos ni se publicó o programó contenido.
