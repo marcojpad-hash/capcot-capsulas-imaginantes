@@ -85,3 +85,15 @@ No se ejecutó una transición restringida ni se eludió una compuerta. El resul
 ## Backlog interdiario posterior al corte anterior
 
 El control del 2026-11-29 ya cubre los **15 proyectos** del backlog interdiario. La comparación de inventario y del último commit de rama confirma que, después de ese control, no se modificó ningún `proyectos/*/storyboard.json`; el commit posterior tocó únicamente el control del día anterior, `scripts/registro_editorial.py` y sus pruebas. Por tanto, se conservan los QA y estados del informe del 29-nov, sin repetir PASS ni reescribir narraciones. El inventario completo se releyó y sigue en 98 storyboards; no apareció un nuevo borrador de backlog posterior a ese corte.
+
+
+## Revalidación posterior al corte — 2026-11-30 12:01 CDMX
+
+- HEAD de esta rama: `410bf7913b7bcbd13846dd074ebd99089c4b83f4`. No hubo cambios de storyboard después del control de las 10:24 CDMX.
+- Después de ese corte, `main` avanzó a `9d7a3f6d910cf852652e7cff652db3a3cd08c566` y añadió `2026-11-30_silicio-aromatico`.
+- El storyboard de `main/proyectos/2026-11-30_silicio-aromatico/storyboard.json` y la copia `main/cola/entrada/2026-11-30_silicio-aromatico/storyboard.json` tienen el mismo blob SHA `eb75ac8dcf5296747f2f15481fe8a56dadca8d4a`; lectura de ambas rutas confirmada.
+- `programacion.json` declara `publish_at=2026-11-30T23:15:00Z`, `hora_cdmx=2026-11-30 17:15`, `privacidad=private` y `estado=programado_private_hasta_hora`. El DOI del storyboard es `10.1126/science.aed1802`, con fecha de publicación declarada 2026-02-05; no es uno de los candidatos de actualidad de esta semana.
+- `main/cola/estado/2026-11-30_silicio-aromatico.json` devolvió 404 y `main/salidas/2026-11-30_silicio-aromatico/` devolvió 404. Registrar **RECEPCION_GROK_NO_CONFIRMADA**; no inferir recepción. Por la copia en inbox y la programación existente, clasificar además **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No duplicar, cancelar ni reprogramar.
+- La parrilla semanal de main ya enumera cinco cápsulas (00:30, 01:30, 07:00, 12:00 y 18:00); el paquete de 17:15 agrega una sexta programación visible. Registrar discrepancia de cupo: **MAIN_SOBRECUPO_DIARIO_6_DE_5**. No se corrige desde esta rama.
+- Líquenes permanece en 17:00: no es el mismo valor exacto de `slot_local` que 17:15, por lo que no se inventa una colisión exacta; aun así, el día ya carece de capacidad libre y no se promueve. Rapaces 07:00 mantiene conflicto exacto con Tiresias en main y procesamiento previo.
+- No se modificó main, `data/*.json`, cola, estados Grok, programación, workflows, secretos ni medios.
