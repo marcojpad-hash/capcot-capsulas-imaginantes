@@ -80,3 +80,8 @@ Clasificación obligatoria: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR** y **C
 - Créditos consumidos: 0.
 
 No se ejecutó una transición restringida ni se eludió una compuerta. El resultado material de investigación queda en el radar del día; los proyectos permanecen en staging y las copias heredadas siguen bloqueadas.
+
+
+## Backlog interdiario posterior al corte anterior
+
+El control del 2026-11-29 ya cubre los **15 proyectos** del backlog interdiario. La comparación de inventario y del último commit de rama confirma que, después de ese control, no se modificó ningún `proyectos/*/storyboard.json`; el commit posterior tocó únicamente el control del día anterior, `scripts/registro_editorial.py` y sus pruebas. Por tanto, se conservan los QA y estados del informe del 29-nov, sin repetir PASS ni reescribir narraciones. El inventario completo se releyó y sigue en 98 storyboards; no apareció un nuevo borrador de backlog posterior a ese corte.
