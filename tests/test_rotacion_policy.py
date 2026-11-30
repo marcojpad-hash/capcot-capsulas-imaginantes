@@ -69,13 +69,30 @@ class RotacionPolicyTests(unittest.TestCase):
         with mock.patch.object(
             rotacion, "hecha_hoy",
             return_value=[
-                {"project_id": f"main_plan_{i}", "origen": "propia", "_source": "main_plan"}
+                {"project_id": f"main_plan_{i}", "origen": "desconocido", "_source": "main_plan"}
                 for i in range(5)
             ],
         ):
             with self.assertRaises(SystemExit) as raised:
                 rotacion.exigir_cupo("2026-11-29", origen="propia")
         self.assertIn("LÍMITE DURO", str(raised.exception))
+
+
+    def test_unknown_main_origin_counts_conservatively_against_own_cap(self):
+        self.calendar["ocupaciones"] = [
+            {"slot_local": "07:00", "project_id": "main_plan_unknown"}
+        ]
+        with mock.patch.object(
+            rotacion, "hecha_hoy",
+            return_value=[
+                {"project_id": "own_a", "origen": "propia", "_source": "rotacion"},
+                {"project_id": "own_b", "origen": "propia", "_source": "rotacion"},
+                {"project_id": "main_plan_unknown", "origen": "desconocido", "_source": "main_plan"},
+            ],
+        ):
+            with self.assertRaises(SystemExit) as raised:
+                rotacion.exigir_cupo("2026-11-29", origen="propia")
+        self.assertIn("Máximo 2 propias", str(raised.exception))
 
 
 if __name__ == "__main__":

@@ -35,7 +35,7 @@ class RegistroEditorialTests(unittest.TestCase):
         self.main_fetch_patch = mock.patch.object(
             registro_editorial, "_fetch_main_file", side_effect=fake_main_file
         )
-        self.main_fetch_patch.start()
+        self.main_fetch_mock = self.main_fetch_patch.start()
 
     def tearDown(self):
         self.main_fetch_patch.stop()
@@ -561,7 +561,7 @@ class RegistroEditorialTests(unittest.TestCase):
             registro_editorial.ROOT / "data" / "horarios.json",
             {"actualizado": "2026-11-09", "politica_desde_2026-11-09": {"ventanas": ["13:30-15:00"]}},
         )
-        self.main_fetch_patch.side_effect = lambda path: (
+        self.main_fetch_mock.side_effect = lambda path: (
             None, None, "HTTPError: HTTP Error 403: rate limit exceeded"
         )
         policy = registro_editorial.politica_horaria("2026-11-29")

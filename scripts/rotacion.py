@@ -156,7 +156,13 @@ def exigir_cupo(fecha=None, origen="propia", project_id=None):
     if os.environ.get("CAPCOT_FORZAR_CUPO") == "1":
         print("AVISO: cupo diario forzado por orden explícita de Mj")
         return h
-    n = sum(1 for x in h if x.get("origen", "propia") == origen)
+    desconocidos = sum(
+        1 for x in h
+        if x.get("_source") == "main_plan"
+        or x.get("origen") not in {"propia", "externa"}
+    )
+    conocidos = sum(1 for x in h if x.get("origen") == origen)
+    n = conocidos + desconocidos
     if len(h) >= MAX_POR_DIA:
         raise SystemExit(
             f"LÍMITE DURO: ya hay {len(h)} cápsulas el {f} "

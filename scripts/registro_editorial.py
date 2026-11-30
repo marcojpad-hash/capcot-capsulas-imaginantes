@@ -23,6 +23,7 @@ MAIN_API_HEADERS = {
     "X-GitHub-Api-Version": "2022-11-28",
     "User-Agent": "CAPCOT-registro-editorial",
 }
+_MAIN_FILE_CACHE = {}
 
 def _read(path, default):
     try:
@@ -33,6 +34,8 @@ def _read(path, default):
 
 def _fetch_main_file(path):
     """Lee un archivo de main por GitHub Contents API, sin modificar el repositorio."""
+    if path in _MAIN_FILE_CACHE:
+        return _MAIN_FILE_CACHE[path]
     url = f"{MAIN_CONTENTS_API}/{urllib.parse.quote(path, safe='/')}?ref=main"
     request = urllib.request.Request(url, headers=MAIN_API_HEADERS)
     try:
@@ -46,7 +49,9 @@ def _fetch_main_file(path):
         encoded = payload.get("content")
         if not encoded:
             return None, payload.get("sha"), "GitHub Contents API devolvió content vacío"
-        return base64.b64decode(encoded).decode("utf-8"), payload.get("sha"), None
+        result = (base64.b64decode(encoded).decode("utf-8"), payload.get("sha"), None)
+        _MAIN_FILE_CACHE[path] = result
+        return result
     except Exception as exc:
         return None, None, f"{type(exc).__name__}: {exc}"
 
@@ -214,37 +219,55 @@ def calendario_principal(fecha):
     """Lee la fila de YouTube del plan semanal vigente en main para una fecha."""
     target = _date(fecha)
     if not target:
-        return {"estado": "FECHA_INVALIDA", "fecha": None, "source_path": None,
-                "source_blob_sha": None, "ocupaciones": [], "error": "Se requiere fecha YYYY-MM-DD"}
+        return {
+            "estado": "FECHA_INVALIDA", "fecha": None, "source_path": None,
+            "source_blob_sha": None, "ocupaciones": [], "error": "Se requiere fecha YYYY-MM-DD",
+        }
     try:
         target_date = datetime.date.fromisoformat(target)
     except ValueError:
-        return {"estado": "FECHA_INVALIDA", "fecha": target, "source_path": None,
-                "source_blob_sha": None, "ocupaciones": [], "error": f"Fecha inválida: {target}"}
+        return {
+            "estado": "FECHA_INVALIDA", "fecha": target, "source_path": None,
+            "source_blob_sha": None, "ocupaciones": [], "error": f"Fecha inválida: {target}",
+        }
 
     week_start = target_date - datetime.timedelta(days=(target_date.weekday() + 1) % 7)
     path = f"planes/{week_start.isoformat()}_semana.md"
     source_path = f"main:{path}"
     content, blob_sha, error = _fetch_main_file(path)
     if error or content is None:
-        return {"estado": "NO_DISPONIBLE", "fecha": target, "source_path": source_path,
-                "source_blob_sha": blob_sha, "ocupaciones": [],
-                "error": error or "GitHub devolvió contenido vacío"}
+        return {
+            "estado": "NO_DISPONIBLE", "fecha": target, "source_path": source_path,
+            "source_blob_sha": blob_sha, "ocupaciones": [],
+            "error": error or "GitHub devolvió contenido vacío",
+        }
 
     weekday_offsets = {
         "dom": 0, "lun": 1, "mar": 2, "mie": 3, "mié": 3,
         "jue": 4, "vie": 5, "sab": 6, "sáb": 6,
     }
+    youtube_index = None
     found_day = False
     ocupaciones = []
     for line in content.splitlines():
         if not line.strip().startswith("|"):
             continue
         cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-        if len(cells) < 2:
+        if not cells:
             continue
-        match = re.match(r"^(Dom|Lun|Mar|Mi[eé]|Jue|Vie|S[aá]b)\s+(\d{1,2})\b",
-                         cells[0], re.IGNORECASE)
+        if cells[0].lower() in {"día", "dia"}:
+            youtube_index = next(
+                (index for index, cell in enumerate(cells) if "youtube" in cell.lower()),
+                None,
+            )
+            continue
+        if youtube_index is None or len(cells) <= youtube_index:
+            continue
+        match = re.match(
+            r"^(Dom|Lun|Mar|Mi[eé]|Jue|Vie|S[aá]b)\s+(\d{1,2})\b",
+            cells[0],
+            re.IGNORECASE,
+        )
         if not match:
             continue
         weekday = match.group(1).lower()
@@ -252,7 +275,7 @@ def calendario_principal(fecha):
         if day.day != int(match.group(2)) or day != target_date:
             continue
         found_day = True
-        for index, item in enumerate(cells[1].split(";"), start=1):
+        for index, item in enumerate(cells[youtube_index].split(";"), start=1):
             slot_match = re.match(r"^\s*(\d{1,2}:\d{2})\s+(.+?)\s*$", item)
             if not slot_match:
                 continue
@@ -269,18 +292,29 @@ def calendario_principal(fecha):
                 "estilo": None,
                 "cama": None,
                 "duracion": None,
-                "origen": "propia",
+                "origen": "desconocido",
                 "estado": "PROGRAMADO_EN_MAIN",
                 "_source": "main_plan",
                 "_path": source_path,
                 "source_blob_sha": blob_sha,
             })
+
+    if youtube_index is None:
+        return {
+            "estado": "COLUMNA_YOUTUBE_NO_ENCONTRADA", "fecha": target,
+            "source_path": source_path, "source_blob_sha": blob_sha,
+            "ocupaciones": [], "error": f"No se identificó la columna YouTube en {path}",
+        }
     if not found_day:
-        return {"estado": "FECHA_NO_ENCONTRADA_EN_PARRILLA", "fecha": target,
-                "source_path": source_path, "source_blob_sha": blob_sha,
-                "ocupaciones": [], "error": f"La fila de {target} no aparece en {path}"}
-    return {"estado": "CARGADO", "fecha": target, "source_path": source_path,
-            "source_blob_sha": blob_sha, "ocupaciones": ocupaciones, "error": None}
+        return {
+            "estado": "FECHA_NO_ENCONTRADA_EN_PARRILLA", "fecha": target,
+            "source_path": source_path, "source_blob_sha": blob_sha,
+            "ocupaciones": [], "error": f"La fila de {target} no aparece en {path}",
+        }
+    return {
+        "estado": "CARGADO", "fecha": target, "source_path": source_path,
+        "source_blob_sha": blob_sha, "ocupaciones": ocupaciones, "error": None,
+    }
 
 
 def temas_dia(fecha):

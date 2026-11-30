@@ -638,7 +638,7 @@ Los cuatro storyboards registran `review_basis=lectura_en_frio_solo_narracion`, 
 
 - `registros_dia()` incorpora los slots de YouTube del plan principal, además de la memoria local.
 - `ocupacion_slots()` muestra los slots de main y detecta conflictos entre ramas por fecha+hora.
-- `rotacion.exigir_cupo()` cuenta las publicaciones de la parrilla principal antes de aceptar otra cápsula.
+- `rotacion.exigir_cupo()` cuenta las publicaciones de la parrilla principal antes de aceptar otra cápsula; el origen del plan se clasifica como desconocido y se aplica conservadoramente a los topes por origen.
 - `rotacion.hora_publicacion()` usa únicamente ventanas activas de main. Las ventanas de prueba no son asignables; `23:30` sigue reservado al dato del día y no se asigna como ventana variable.
 - Se agregaron pruebas para política remota, ausencia de fallback obsoleto, lectura de la columna YouTube, conflictos entre ramas, ventanas activas y cupo diario.
 
