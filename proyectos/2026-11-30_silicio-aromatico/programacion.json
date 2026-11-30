@@ -1,1 +1,13 @@
-PLACEHOLDER_PROG
+{
+  "plataforma": ["youtube", "tiktok"],
+  "publish_at": "2026-11-30T23:15:00Z",
+  "ventana": "tarde",
+  "hora_cdmx": "2026-11-30 17:15",
+  "caption_tt": "¿Y si el silicio formara un anillo aromático? Después de 50 años, dos equipos lo lograron. #ciencia #quimica #silicio #curiosidades",
+  "titulo_yt": "El anillo de silicio que nadie creía posible #Shorts",
+  "descripcion_yt": "Después de casi 50 años de intentos fallidos, químicos de Saarland y Tohoku sintetizaron el pentasilaciclo pentadienide: un anillo aromático de cinco silicios. DOI: 10.1126/science.aed1802\n\nTikTok: https://www.tiktok.com/@datosyociosidades\n\nEsto fue Datos y ociosidades.",
+  "tags": ["ciencia", "química", "silicio", "moléculas", "aromaticidad", "cienciaexplicada", "datosyociosidades"],
+  "privacidad": "private",
+  "estado": "programado_private_hasta_hora",
+  "nota_tiktok": "Mj sube desde teléfono en el slot; no API"
+}
