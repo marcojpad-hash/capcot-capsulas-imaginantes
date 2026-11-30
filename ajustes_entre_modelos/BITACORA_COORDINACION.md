@@ -100,3 +100,16 @@ Ver PARA_CHATGPT_LINEA_EDITORIAL.md: velocidad +7%/0.3, arco in medias res→ten
 - Los feeds RSS/Google Trends no entregaron cuerpos parseables; se registraron los errores observados y se usaron fuentes oficiales como respaldo.
 - No se tocó `data/*.json`, main, cola, estados Grok, workflows, secretos ni permisos; no hubo dispatch ni payload a Grok.
 - Próxima compuerta: auditor independiente en frío; después validador estructural real y DOI/resolvedor. Mantener 22-nov 23:30 sujeto a noticia del mismo día y ventana de 48 horas.
+
+
+## 2026-11-30 12:01 CDMX — ChatGPT Auditor — delta de main y revalidación de feeds
+
+- **Alcance:** rama `feature/capcot-video-discovery-continuity`; control del 30-nov, radar del día, Plan Maestro, contrato operativo, workflow Grok, selector/procesador, registro editorial, catálogo, plantilla, proyectos del día, inventario, cola, salidas, parrilla y Actions.
+- **Corte de rama:** HEAD previo `410bf7913b7bcbd13846dd074ebd99089c4b83f4`; el último control no tenía storyboards modificados después de su auditoría.
+- **Hallazgo nuevo en main (solo lectura):** commit `9d7a3f6d910cf852652e7cff652db3a3cd08c566` agregó `2026-11-30_silicio-aromatico`. Proyecto e inbox comparten blob SHA `eb75ac8dcf5296747f2f15481fe8a56dadca8d4a`; `programacion.json` declara 17:15 CDMX, privado hasta la hora. Estado Grok y salida devolvieron 404. Se documentaron `RECEPCION_GROK_NO_CONFIRMADA`, `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` y discrepancia de cupo: seis programaciones visibles frente al máximo cinco. No se tocó main ni se redispatchó.
+- **CAPCOT:** los dos proyectos del 30-nov siguen sin promoción; el PASS previo de líquenes no se repitió, la revisión independiente no se puede probar solo desde el JSON y no hay recibo del validador estructural para esos proyectos. Los 12 IDs del 5–7 nov y los 15 del backlog interdiario no tuvieron cambios de storyboard posteriores al corte; no se repitieron QA PASS.
+- **Feeds:** la lectura RSS por el lector web alternativo volvió a fallar por tipos XML no soportados/404/no accesibilidad. Se consultó el HTML oficial de Trends México como respaldo; las señales visibles no se trataron como evidencia científica. Se registró el resultado en el radar, sin añadir candidato ni storyboard.
+- **Actions/seguridad:** último `CAPCOT — validar preproducción Kuroshio` observado en la rama: SUCCESS, run `46314590907`. No se disparó dispatch. Se conserva el hallazgo Gitleaks de main (tres `generic-api-key`), sin leer valores ni tocar secretos.
+- **Archivos modificados y verificados por lectura de vuelta:** `docs/briefs/2026-11-30_CONTROL_COLA.md`, commit `7d216abfe5338c7e2686e0fc0b4a071850a83587`; `docs/briefs/2026-11-30_RADAR_CAPCOT.md`, commit `1ece5fa511e2d8b5dadf76f8ebca2c8a7778d6d7`.
+- **Límites:** no se modificaron `data/*.json`, main, cola/estado, workflows, secretos, permisos, medios ni publicaciones; no hubo promoción, dispatch ni consumo de créditos.
+- **Siguiente paso:** Mj/Imaginantes debe reconciliar la sexta programación de main y confirmar su estado de plataforma; el auditor no cancela ni reprograma. Mantener los proyectos de feature en staging hasta compuertas completas.
