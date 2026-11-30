@@ -644,3 +644,10 @@ Los cuatro storyboards registran `review_basis=lectura_en_frio_solo_narracion`, 
 - Se agregaron pruebas para política remota, ausencia de fallback obsoleto, lectura de la columna YouTube, conflictos entre ramas, ventanas activas y cupo diario.
 
 **Límite de verificación:** el intento de clonación local devolvió `Could not resolve host: github.com`. La edición se hizo mediante el conector GitHub y se verificará por lectura de vuelta. No se disparó ningún workflow manualmente; la revisión automática de PR, si se activa, no sustituye la ejecución de la suite unitaria. Las pruebas nuevas quedan **AGREGADAS / PENDIENTES DE EJECUCIÓN** hasta disponer de un runner verificable.
+
+
+### Reconciliación ampliada de main
+
+La lectura remota ya no se limita a la parrilla semanal: también inspecciona el árbol de main para proyectos, cola/entrada, cola/bloqueados y salidas con prefijo de fecha; consulta data/publicaciones.json y data/rotacion.json. Los paquetes con publish_at, video_id, montaje o programación quedan como PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. Las entradas de cola y bloqueados se conservan como fuentes separadas. Si el árbol o una fuente requerida no se puede leer, el calendario queda INCOMPLETO y el asignador no autoriza nuevos slots.
+
+Pruebas agregadas para programacion.json de proyecto, entrada plana de cola e historial de publicaciones. Pendiente ejecución de la suite unitaria; CodeQL es análisis estático y no sustituye esas pruebas.

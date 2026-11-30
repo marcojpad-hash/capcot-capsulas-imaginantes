@@ -24,6 +24,7 @@ MAIN_API_HEADERS = {
     "User-Agent": "CAPCOT-registro-editorial",
 }
 _MAIN_FILE_CACHE = {}
+_MAIN_TREE_CACHE = None
 
 def _read(path, default):
     try:
@@ -218,7 +219,7 @@ def registros_dia(fecha, calendario=None):
     """Une la memoria editorial local con la parrilla YouTube de main (solo lectura)."""
     local = [r for r in registros() if r.get("fecha") == fecha]
     plan = calendario if isinstance(calendario, dict) else calendario_principal(fecha)
-    if plan.get("estado") == "CARGADO":
+    if plan.get("estado") in {"CARGADO", "INCOMPLETO"}:
         local.extend(plan.get("ocupaciones", []))
     return sorted(local, key=lambda row: (
         row.get("slot_local") or "99:99",
@@ -226,8 +227,294 @@ def registros_dia(fecha, calendario=None):
     ))
 
 
+
+def _fetch_main_tree():
+    """Índice de rutas de main, en solo lectura; cacheado durante el proceso."""
+    global _MAIN_TREE_CACHE
+    if _MAIN_TREE_CACHE is not None:
+        return _MAIN_TREE_CACHE
+    url = f"https://api.github.com/repos/{MAIN_REPOSITORY}/git/trees/main?recursive=1"
+    request = urllib.request.Request(url, headers=MAIN_API_HEADERS)
+    try:
+        with urllib.request.urlopen(request, timeout=8) as response:
+            body = response.read(10_000_001)
+        if len(body) > 10_000_000:
+            return None, None, "Árbol de main superior a 10 MB"
+        payload = json.loads(body.decode("utf-8"))
+        if payload.get("truncated"):
+            return None, payload.get("sha"), "GitHub devolvió el árbol de main truncado"
+        entries = payload.get("tree")
+        if not isinstance(entries, list):
+            return None, payload.get("sha"), "GitHub no devolvió tree[]"
+        paths = {
+            item["path"]: item.get("sha")
+            for item in entries
+            if isinstance(item, dict) and item.get("type") == "blob" and item.get("path")
+        }
+        _MAIN_TREE_CACHE = (paths, payload.get("sha"), None)
+        return _MAIN_TREE_CACHE
+    except Exception as exc:
+        return None, None, f"{type(exc).__name__}: {exc}"
+
+
+def _main_local_datetime(value, assume_local=False):
+    if value in EMPTY:
+        return None
+    raw = str(value).strip()
+    try:
+        parsed = datetime.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if parsed.tzinfo is None:
+        tz = ZoneInfo("America/Mexico_City") if assume_local else datetime.timezone.utc
+        parsed = parsed.replace(tzinfo=tz)
+    return parsed.astimezone(ZoneInfo("America/Mexico_City"))
+
+
+def _clock_text(value):
+    if value in EMPTY:
+        return None
+    match = re.search(r"(\d{1,2}:\d{2})", str(value))
+    return _clock_in(match.group(1)) if match else None
+
+
+def _first_main_value(sources, keys):
+    for source in sources:
+        if not isinstance(source, dict):
+            continue
+        for key in keys:
+            value = source.get(key)
+            if value not in EMPTY:
+                return value
+    return None
+
+
+def _main_history_records(fecha):
+    records = []
+    errors = []
+    for path, source in (
+        ("data/publicaciones.json", "publicacion"),
+        ("data/rotacion.json", "rotacion"),
+    ):
+        content, blob_sha, error = _fetch_main_file(path)
+        if error or content is None:
+            errors.append(f"{path}: {error or 'contenido vacío'}")
+            continue
+        try:
+            raw = json.loads(content)
+        except (TypeError, ValueError) as exc:
+            errors.append(f"{path}: {type(exc).__name__}: {exc}")
+            continue
+        if not isinstance(raw, list):
+            errors.append(f"{path}: se esperaba una lista JSON")
+            continue
+        for index, item in enumerate(raw):
+            if not isinstance(item, dict):
+                continue
+            project_id = item.get("project_id")
+            publish_raw = (
+                item.get("publishAt_utc") or item.get("publish_at_utc")
+                or item.get("publishAt") or item.get("publish_at")
+            )
+            publish_dt = _main_local_datetime(publish_raw)
+            local_raw = item.get("hora_local") or item.get("hora_cdmx")
+            local_dt = _main_local_datetime(local_raw, assume_local=True)
+            record_date = (
+                publish_dt.date().isoformat() if publish_dt
+                else local_dt.date().isoformat() if local_dt
+                else _date(item.get("fecha") or project_id)
+            )
+            if record_date != fecha:
+                continue
+            slot = _clock_text(item.get("slot_local") or item.get("slot") or item.get("hora_local"))
+            if not slot and local_dt:
+                slot = local_dt.strftime("%H:%M")
+            if not slot and publish_dt:
+                slot = publish_dt.strftime("%H:%M")
+            source_path = f"main:{path}"
+            records.append({
+                "fecha": record_date,
+                "slot_local": slot,
+                "project_id": str(project_id or f"main_{source}_{fecha}_{index:03d}"),
+                "tema": item.get("tema") or item.get("titulo") or item.get("title"),
+                "estructura": item.get("estructura"),
+                "estilo": item.get("estilo"),
+                "cama": item.get("cama"),
+                "duracion": item.get("duracion"),
+                "origen": item.get("origen") or "desconocido",
+                "estado": "PUBLICACION_REGISTRADA" if source == "publicacion" else "ROTACION_REGISTRADA",
+                "_source": source,
+                "_path": source_path,
+                "source_paths": [source_path],
+                "source_blob_sha": blob_sha,
+                "source_blob_shas": {source_path: blob_sha},
+                "video_id": item.get("yt_id") or item.get("video_id"),
+                "publish_at": publish_raw,
+            })
+    return records, errors
+
+
+def _main_package_records(fecha, tree_paths):
+    groups = {}
+    allowed = {"storyboard.json", "programacion.json", "metadata.json"}
+    for path in tree_paths:
+        parts = path.split("/")
+        root = None
+        project_id = None
+        file_key = None
+        if len(parts) >= 3 and parts[0] in {"proyectos", "salidas"} and parts[1].startswith(fecha + "_"):
+            root, project_id = parts[0], parts[1]
+            if parts[-1] in allowed:
+                file_key = parts[-1].removesuffix(".json")
+        elif len(parts) >= 3 and parts[0] == "cola" and parts[1] in {"entrada", "bloqueados"}:
+            root = parts[1]
+            if len(parts) == 3 and parts[2].startswith(fecha + "_") and parts[2].endswith(".json"):
+                project_id = parts[2][:-5]
+                file_key = "flat"
+            elif len(parts) >= 4 and parts[2].startswith(fecha + "_") and parts[-1] in allowed:
+                project_id = parts[2]
+                file_key = parts[-1].removesuffix(".json")
+        if not root or not project_id or not file_key:
+            continue
+        group = groups.setdefault(project_id, {"root": root, "files": {}, "paths": []})
+        group["files"].setdefault(file_key, path)
+        group["paths"].append(path)
+
+    records = []
+    errors = []
+    source_map = {"proyectos": "proyecto", "salidas": "salida", "entrada": "cola", "bloqueados": "bloqueado"}
+    for project_id, group in groups.items():
+        objects = {}
+        blob_shas = {}
+        for file_key, path in group["files"].items():
+            content, blob_sha, error = _fetch_main_file(path)
+            if error or content is None:
+                errors.append(f"{path}: {error or 'contenido vacío'}")
+                continue
+            try:
+                value = json.loads(content)
+            except (TypeError, ValueError) as exc:
+                errors.append(f"{path}: {type(exc).__name__}: {exc}")
+                continue
+            if not isinstance(value, dict):
+                errors.append(f"{path}: se esperaba un objeto JSON")
+                continue
+            objects[file_key] = value
+            blob_shas[f"main:{path}"] = blob_sha
+
+        base = objects.get("storyboard") or objects.get("flat") or objects.get("metadata") or objects.get("programacion") or {}
+        program = objects.get("programacion") or {}
+        metadata = objects.get("metadata") or {}
+        sources = [program, base, metadata]
+        for source in list(sources):
+            if isinstance(source, dict):
+                for key in ("publicacion", "publication", "schedule", "programacion", "export"):
+                    nested = source.get(key)
+                    if isinstance(nested, dict):
+                        sources.append(nested)
+
+        publish_raw = _first_main_value(sources, ("publish_at", "publishAt", "publishAt_utc", "publish_at_utc"))
+        publish_dt = _main_local_datetime(publish_raw)
+        local_raw = _first_main_value(sources, ("publish_at_cdmx", "hora_cdmx", "hora_local", "scheduled_local"))
+        local_dt = _main_local_datetime(local_raw, assume_local=True)
+        date_raw = _first_main_value(sources, ("fecha_objetivo", "fecha", "date"))
+        record_date = (
+            publish_dt.date().isoformat() if publish_dt
+            else local_dt.date().isoformat() if local_dt
+            else _date(date_raw) or _date(project_id)
+        )
+        if record_date != fecha:
+            continue
+
+        slot = _clock_text(_first_main_value(sources, ("slot_local", "slot", "hora")))
+        if not slot and local_dt:
+            slot = local_dt.strftime("%H:%M")
+        if not slot and publish_dt:
+            slot = publish_dt.strftime("%H:%M")
+
+        trend = base.get("trend_source") or {}
+        topic = (
+            trend.get("termino") if isinstance(trend, dict) else None
+        ) or base.get("title") or base.get("titulo") or base.get("tema") or metadata.get("titulo_yt") or program.get("tema")
+        actual_id = _first_main_value(sources, ("project_id", "id")) or project_id
+        origin = _first_main_value(sources, ("origen",)) or (
+            "externa" if group["root"] in {"entrada", "bloqueados"} else "propia"
+        )
+        video_id = _first_main_value(sources, ("yt_id", "video_id", "videoId", "youtube_id"))
+        state_text = str(_first_main_value(sources, ("estado", "status")) or "")
+        has_schedule = bool(publish_raw or local_raw or re.search(r"programad|scheduled", state_text, re.I))
+        export = base.get("export") if isinstance(base.get("export"), dict) else {}
+        has_media = bool(
+            _first_main_value(sources, ("video", "video_path", "asset_filename", "filename", "rendered_file"))
+            or (export.get("render_status") not in EMPTY and export.get("render_status") != "NOT_GENERATED")
+        )
+        preexisting = group["root"] == "salidas" or has_schedule or bool(video_id) or has_media
+        if group["root"] == "bloqueados":
+            state = "EXISTING_BLOCKED_ENTRY"
+        elif preexisting:
+            state = "PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR"
+        elif group["root"] == "entrada":
+            state = "EXISTING_QUEUE_ENTRY"
+        else:
+            state = "MAIN_PROJECT_STAGING"
+
+        source_paths = [f"main:{path}" for path in sorted(set(group["paths"]))]
+        records.append({
+            "fecha": record_date,
+            "slot_local": slot,
+            "project_id": str(actual_id),
+            "tema": topic,
+            "estructura": base.get("estructura"),
+            "estilo": base.get("estilo") or base.get("estilo_id"),
+            "cama": base.get("cama"),
+            "duracion": base.get("target_duration_seconds") or base.get("duracion"),
+            "origen": origin,
+            "estado": state,
+            "programacion_estado": state_text or None,
+            "_source": source_map[group["root"]],
+            "_path": source_paths[0] if source_paths else None,
+            "source_paths": source_paths,
+            "source_blob_shas": blob_shas,
+            "source_blob_sha": next(iter(blob_shas.values()), None),
+            "video_id": video_id,
+            "publish_at": publish_raw,
+        })
+    return records, errors
+
+
+def _merge_main_occupations(rows):
+    merged = []
+    for row in rows:
+        project_id = row.get("project_id")
+        match = next((item for item in merged if project_id and item.get("project_id") == project_id), None)
+        if match is None and row.get("_source") != "main_plan" and row.get("slot_local") and row.get("tema"):
+            topic = re.sub(r"\W+", " ", str(row["tema"]).lower()).strip()
+            match = next((
+                item for item in merged
+                if item.get("_source") == "main_plan"
+                and item.get("fecha") == row.get("fecha")
+                and item.get("slot_local") == row.get("slot_local")
+                and re.sub(r"\W+", " ", str(item.get("tema") or "").lower()).strip() == topic
+            ), None)
+        if match is None:
+            merged.append(dict(row))
+            continue
+        paths = set(match.get("source_paths") or ([match.get("_path")] if match.get("_path") else []))
+        paths.update(row.get("source_paths") or ([row.get("_path")] if row.get("_path") else []))
+        shas = dict(match.get("source_blob_shas") or {})
+        shas.update(row.get("source_blob_shas") or {})
+        for key, value in row.items():
+            if key not in {"source_paths", "source_blob_shas"} and value not in EMPTY:
+                match[key] = value
+        match["source_paths"] = sorted(paths)
+        match["source_blob_shas"] = shas
+        match["source_blob_sha"] = next(iter(shas.values()), match.get("source_blob_sha"))
+    return merged
+
+
+
 def calendario_principal(fecha):
-    """Lee la fila de YouTube del plan semanal vigente en main para una fecha."""
+    """Reconcilia plan, proyectos, cola, salidas, publicaciones y rotación de main."""
     target = _date(fecha)
     if not target:
         return {
@@ -243,13 +530,13 @@ def calendario_principal(fecha):
         }
 
     week_start = target_date - datetime.timedelta(days=(target_date.weekday() + 1) % 7)
-    path = f"planes/{week_start.isoformat()}_semana.md"
-    source_path = f"main:{path}"
-    content, blob_sha, error = _fetch_main_file(path)
+    plan_path = f"planes/{week_start.isoformat()}_semana.md"
+    plan_source = f"main:{plan_path}"
+    content, plan_sha, error = _fetch_main_file(plan_path)
     if error or content is None:
         return {
-            "estado": "NO_DISPONIBLE", "fecha": target, "source_path": source_path,
-            "source_blob_sha": blob_sha, "ocupaciones": [],
+            "estado": "NO_DISPONIBLE", "fecha": target, "source_path": plan_source,
+            "source_blob_sha": plan_sha, "ocupaciones": [],
             "error": error or "GitHub devolvió contenido vacío",
         }
 
@@ -259,7 +546,8 @@ def calendario_principal(fecha):
     }
     youtube_index = None
     found_day = False
-    ocupaciones = []
+    occupations = []
+    errors = []
     for line in content.splitlines():
         if not line.strip().startswith("|"):
             continue
@@ -294,37 +582,49 @@ def calendario_principal(fecha):
             title = slot_match.group(2).strip()
             if not slot or not title or title in {"—", "-", "N/A"}:
                 continue
-            ocupaciones.append({
-                "fecha": target,
-                "slot_local": slot,
+            occupations.append({
+                "fecha": target, "slot_local": slot,
                 "project_id": f"main_plan_{target}_{slot.replace(':', '')}_{index:02d}",
-                "tema": title,
-                "estructura": None,
-                "estilo": None,
-                "cama": None,
-                "duracion": None,
-                "origen": "desconocido",
-                "estado": "PROGRAMADO_EN_MAIN",
-                "_source": "main_plan",
-                "_path": source_path,
-                "source_blob_sha": blob_sha,
+                "tema": title, "estructura": None, "estilo": None, "cama": None,
+                "duracion": None, "origen": "desconocido", "estado": "PROGRAMADO_EN_MAIN",
+                "_source": "main_plan", "_path": plan_source,
+                "source_paths": [plan_source],
+                "source_blob_sha": plan_sha,
+                "source_blob_shas": {plan_source: plan_sha},
             })
 
     if youtube_index is None:
-        return {
-            "estado": "COLUMNA_YOUTUBE_NO_ENCONTRADA", "fecha": target,
-            "source_path": source_path, "source_blob_sha": blob_sha,
-            "ocupaciones": [], "error": f"No se identificó la columna YouTube en {path}",
-        }
+        errors.append(f"No se identificó la columna YouTube en {plan_path}")
     if not found_day:
-        return {
-            "estado": "FECHA_NO_ENCONTRADA_EN_PARRILLA", "fecha": target,
-            "source_path": source_path, "source_blob_sha": blob_sha,
-            "ocupaciones": [], "error": f"La fila de {target} no aparece en {path}",
-        }
+        errors.append(f"La fila de {target} no aparece en {plan_path}")
+
+    tree_paths, tree_sha, tree_error = _fetch_main_tree()
+    if tree_error or tree_paths is None:
+        errors.append(f"árbol main: {tree_error or 'no disponible'}")
+    else:
+        package_records, package_errors = _main_package_records(target, tree_paths)
+        history_records, history_errors = _main_history_records(target)
+        occupations.extend(package_records)
+        occupations.extend(history_records)
+        errors.extend(package_errors)
+        errors.extend(history_errors)
+
+    occupations = _merge_main_occupations(occupations)
+    source_paths = sorted({
+        path
+        for row in occupations
+        for path in (row.get("source_paths") or ([row.get("_path")] if row.get("_path") else []))
+    } | {plan_source, "main:data/publicaciones.json", "main:data/rotacion.json"})
     return {
-        "estado": "CARGADO", "fecha": target, "source_path": source_path,
-        "source_blob_sha": blob_sha, "ocupaciones": ocupaciones, "error": None,
+        "estado": "CARGADO" if not errors else "INCOMPLETO",
+        "fecha": target,
+        "source_path": plan_source,
+        "source_blob_sha": plan_sha,
+        "source_tree_sha": tree_sha,
+        "source_paths": source_paths,
+        "ocupaciones": occupations,
+        "errors": errors,
+        "error": "; ".join(errors) if errors else None,
     }
 
 
@@ -829,17 +1129,18 @@ def ocupacion_slots(fecha=None):
 
     target_fecha = fecha or fecha_local_hoy()
     calendario = calendario_principal(target_fecha)
-    if calendario.get("estado") == "CARGADO":
+    if calendario.get("ocupaciones"):
         for item in calendario.get("ocupaciones", []):
             evidence.append({
                 "fecha": item["fecha"], "slot_local": item["slot_local"],
                 "project_id": item["project_id"], "tema": item["tema"],
-                "estado_evidencia": "PROGRAMADO_EN_MAIN", "estado_fuente": "main_plan",
-                "video_id": None, "publish_at": None, "source_path": item["_path"],
+                "estado_evidencia": item.get("estado") or "REGISTRO_EN_MAIN", "estado_fuente": item.get("_source") or "main",
+                "video_id": item.get("video_id"), "publish_at": item.get("publish_at"), "source_path": ";".join(item.get("source_paths") or [item.get("_path") or "main"]),
                 "date_field": "main_plan", "slot_field": "YouTube", "timestamp_field": None,
                 "timestamp_local": None, "timestamp_mismatch": False,
                 "media_references": [], "missing_media_references": [],
                 "media_status": "SIN_REFERENCIAS", "source_blob_sha": item.get("source_blob_sha"),
+                "source_blob_shas": item.get("source_blob_shas", {}),
             })
 
     evidence = [

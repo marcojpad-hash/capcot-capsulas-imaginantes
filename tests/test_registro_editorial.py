@@ -20,8 +20,16 @@ class RegistroEditorialTests(unittest.TestCase):
         (registro_editorial.ROOT / "cola" / "entrada").mkdir(parents=True)
         self.main_horarios_content = None
         self.main_plan_content = ""
+        self.main_tree_paths = {}
+        self.main_files = {}
 
         def fake_main_file(path):
+            if path in self.main_files:
+                return json.dumps(self.main_files[path], ensure_ascii=False), f"test-{path}", None
+            if path == "data/publicaciones.json":
+                return "[]", "test-publicaciones-sha", None
+            if path == "data/rotacion.json":
+                return "[]", "test-rotacion-sha", None
             if path == "data/horarios.json":
                 if self.main_horarios_content is not None:
                     return json.dumps(self.main_horarios_content, ensure_ascii=False), "test-horarios-sha", None
@@ -37,8 +45,14 @@ class RegistroEditorialTests(unittest.TestCase):
             registro_editorial, "_fetch_main_file", side_effect=fake_main_file
         )
         self.main_fetch_mock = self.main_fetch_patch.start()
+        self.main_tree_patch = mock.patch.object(
+            registro_editorial, "_fetch_main_tree",
+            side_effect=lambda: (self.main_tree_paths, "test-tree-sha", None),
+        )
+        self.main_tree_patch.start()
 
     def tearDown(self):
+        self.main_tree_patch.stop()
         self.main_fetch_patch.stop()
         registro_editorial.ROOT = self.old_root
         self.tmp.cleanup()
@@ -630,6 +644,83 @@ class RegistroEditorialTests(unittest.TestCase):
             registro_editorial.fecha_local_hoy(utc_now),
             "2026-11-29",
         )
+
+
+    def test_main_programacion_adds_preexisting_project_slot(self):
+        project_id = "2026-11-29_narval-doble-helice"
+        program_path = f"proyectos/{project_id}/programacion.json"
+        storyboard_path = f"proyectos/{project_id}/storyboard.json"
+        self.main_plan_content = """# Plan
+| Día | YouTube | TikTok | Facebook |
+| Dom 29 | 07:00 Otra cápsula | 07:00 Otra cápsula | 07:00 Otra cápsula |
+"""
+        self.main_tree_paths = {program_path: "program-blob", storyboard_path: "storyboard-blob"}
+        self.main_files = {
+            program_path: {
+                "project_id": project_id,
+                "publish_at": "2026-11-29T23:15:00Z",
+                "publish_at_cdmx": "2026-11-29 17:15",
+                "estado": "programado_paquete",
+                "plataforma": ["youtube", "tiktok"],
+            },
+            storyboard_path: {
+                "project_id": project_id,
+                "title": "Narval y doble hélice",
+                "trend_source": {"termino": "Narval y doble hélice"},
+            },
+        }
+        calendar = registro_editorial.calendario_principal("2026-11-29")
+        self.assertEqual(calendar["estado"], "CARGADO")
+        package = next(row for row in calendar["ocupaciones"] if row["project_id"] == project_id)
+        self.assertEqual(package["slot_local"], "17:15")
+        self.assertEqual(package["estado"], "PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR")
+        self.assertEqual(package["_source"], "proyecto")
+        self.assertIn(f"main:{program_path}", package["source_paths"])
+
+    def test_main_flat_queue_entry_is_included_as_existing_handoff(self):
+        project_id = "2026-11-29_paquete-en-cola"
+        queue_path = f"cola/entrada/{project_id}.json"
+        self.main_plan_content = """# Plan
+| Día | YouTube | TikTok | Facebook |
+| Dom 29 | 07:00 Otra cápsula | 07:00 Otra cápsula | 07:00 Otra cápsula |
+"""
+        self.main_tree_paths = {queue_path: "queue-blob"}
+        self.main_files = {
+            queue_path: {
+                "project_id": project_id,
+                "fecha_objetivo": "2026-11-29",
+                "slot_local": "16:45",
+                "title": "Paquete en cola",
+                "origen": "externa",
+            }
+        }
+        calendar = registro_editorial.calendario_principal("2026-11-29")
+        entry = next(row for row in calendar["ocupaciones"] if row["project_id"] == project_id)
+        self.assertEqual(entry["_source"], "cola")
+        self.assertEqual(entry["estado"], "EXISTING_QUEUE_ENTRY")
+        self.assertEqual(entry["slot_local"], "16:45")
+
+    def test_main_publication_history_is_included(self):
+        project_id = "2026-11-29_publicacion-existente"
+        self.main_plan_content = """# Plan
+| Día | YouTube | TikTok | Facebook |
+| Dom 29 | 07:00 Otra cápsula | 07:00 Otra cápsula | 07:00 Otra cápsula |
+"""
+        self.main_files = {
+            "data/publicaciones.json": [{
+                "fecha": "2026-11-29",
+                "project_id": project_id,
+                "slot": "17:00",
+                "yt_id": "video123",
+                "titulo": "Publicación existente",
+                "origen": "desconocido",
+            }]
+        }
+        calendar = registro_editorial.calendario_principal("2026-11-29")
+        record = next(row for row in calendar["ocupaciones"] if row["project_id"] == project_id)
+        self.assertEqual(record["_source"], "publicacion")
+        self.assertEqual(record["video_id"], "video123")
+        self.assertEqual(record["slot_local"], "17:00")
 
 
 if __name__ == "__main__":
