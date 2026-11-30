@@ -165,3 +165,10 @@ Los doce storyboards actuales se leyeron; sus narrative QA existentes no se repi
 - Actions posteriores al corte anterior: `Trabajador de cola` run 47 terminó SUCCESS, pero su log dice literalmente `[trabajador] sin trabajo en cola.`; callback run 133 terminó SUCCESS y no creó nuevos issues. PR #3 run 1407 (CodeQL) terminó SUCCESS.
 - CI de main: Semgrep run 407 terminó FAILURE con 40 hallazgos bloqueantes en 1,586 archivos; no se publicó SARIF ni se obtuvieron reglas/rutas individuales, así que no se inventa un diagnóstico ni se cambia código. Gitleaks run 445 terminó SUCCESS con `no leaks found`, pero ejecutó `--log-opts=-1` (último commit solamente): no invalida los 3 hallazgos `generic-api-key` del run histórico 46442723498. No se leyeron valores ni se rotaron secretos.
 - No se ejecutó el validador estructural real ni `--check-doi` sobre los dos borradores del 30-nov. No se disparó workflow, no se envió webhook/payload y no se crearon medios, renders ni publicaciones.
+
+
+### Clasificación de recepción y profundidad — 2026-11-30 16:05 CDMX
+
+- La lectura recursiva del árbol de feature confirma que `cola/estado/` contiene 0 archivos. Por tanto, para los 98 storyboards bajo `proyectos/` la recepción no está confirmada: `RECEPCION_GROK_NO_CONFIRMADA`. No se creó ni modificó ningún estado.
+- Los 98 storyboards de `proyectos/` no son entradas de cola: `NOT_DISPATCHABLE`. La única copia heredada de `cola/entrada/` está anidada en `2026-11-09_dato-robot-ensambla-orbita/storyboard.json`; el workflow y su selector solo aceptan `cola/entrada/*.json` en raíz, así que también es `NOT_DISPATCHABLE`. El marcador `handoffs/grok_inbox` permanece `pending` y no demuestra recepción.
+- En main, el paquete anidado de silicio tampoco coincide con el selector de raíz y además tiene programación previa; se conserva `NOT_DISPATCHABLE` + `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No existe paquete `DISPATCHABLE` acreditado en esta pasada.
