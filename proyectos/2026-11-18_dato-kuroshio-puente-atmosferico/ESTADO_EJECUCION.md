@@ -265,3 +265,15 @@ No se modifican narración, claims, `data/*.json`, estado Grok ni decisión edit
 - Warnings observados, sin fallo del job: `[DEP0040] DeprecationWarning: The \`punycode\` module is deprecated` y `Node.js 20 is deprecated` para actions/checkout@v4 y actions/setup-python@v5.
 - `cola/estado/2026-11-18_dato-kuroshio-puente-atmosferico.json` sigue en 404: `RECEPCION_GROK_NO_CONFIRMADA`.
 - Estado sin cambio: `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. No copiar a cola ni emitir handoff mientras el DOI siga pendiente.
+
+
+## Revalidación CI posterior — 2026-11-30 (run #30)
+
+- Workflow: `.github/workflows/validar-kuroshio.yml` — `CAPCOT — validar preproducción Kuroshio`.
+- Run: [46526348748](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/actions/runs/46526348748); run number `30`; job `142228281231`; conclusión: `success`.
+- Inicio: `2026-11-30T22:22:02Z` (16:22:02 CDMX).
+- Rama y commit: `feature/capcot-video-discovery-continuity`, `c4542dd74621a40a99f31a9e04a906bc81674219`.
+- Comando literal: `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json`.
+- Resultado literal: `OK` (salida 0). El paso posterior `Verificar expediente textual y ausencia de medios declarados` terminó `success`.
+- No se pasó `--check-doi`; el resultado no acredita Crossref ni resolución del DOI. El bloqueo DOI permanece.
+- El run #30 se produjo tras la actualización documental de este expediente; no hubo cambios en storyboard, validador ni workflow. El estado sigue `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`; no se promueve ni se envía handoff.
