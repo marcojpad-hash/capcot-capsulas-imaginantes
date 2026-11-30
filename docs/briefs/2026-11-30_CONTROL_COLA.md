@@ -1,0 +1,82 @@
+# Control de cola y auditoría — 2026-11-30
+
+**Corte:** 2026-11-30 10:03, America/Mexico_City  
+**Rama auditada:** `feature/capcot-video-discovery-continuity`  
+**Fuente de programación:** `main`, solo lectura  
+**Radar del día:** [2026-11-30_RADAR_CAPCOT.md](2026-11-30_RADAR_CAPCOT.md)
+
+## Inventario y continuidad
+
+- Inventario releído: **98** archivos `proyectos/*/storyboard.json` en **111** directorios de proyecto.
+- El commit de rama anterior a este control cambió únicamente el control del 29-nov, `scripts/registro_editorial.py` y sus pruebas; no cambió storyboards. Por eso no se repitió QA narrativo PASS válido.
+- El radar del día se agregó en commit `2f94df575f3b423352cbc8b698099cb9aac2a588`; lectura de vuelta confirmada.
+- Los JSON de `data/` en esta rama son copias antiguas (varios horarios llegan solo a 9–11 nov). El código vigente de `registro_editorial.py` consulta `main:data/horarios.json`, parrilla semanal, publicaciones, rotación y árbol de `main` en modo solo lectura. No se modificó ningún `data/*.json`.
+
+## Proyectos del 30-nov
+
+| Proyecto | Slot | QA narrativo existente | Estructura revisada | Estado de promoción |
+|---|---:|---|---|---|
+| `2026-11-30_liquen-gen-cereales` | 17:00 | PASS 93; 7/7 checks true; flags vacías; `lectura_en_frio_solo_narracion` | 8 escenas, 200 palabras, 78 s + cortinilla 6 s = 84 s; voz es-MX-JorgeNeural +7% / −2Hz; estilo `rubber_hose_1930s`; capas mapa/dato presentes; assets vacíos; render NOT_GENERATED | No promover |
+| `2026-11-30_rapaces-clima-reino-unido` | 07:00 | FAIL 82; `giro_cientifico_explicado=false`; flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO` | 8 escenas, 184 palabras, 78 s + cortinilla 6 s = 84 s; voz es-MX-JorgeNeural +7% / −2Hz; estilo `papel_rasgado_capas`; capas mapa/dato presentes; assets vacíos; render NOT_GENERATED | No promover |
+
+Detalles comunes: ambos mantienen `approved_assets=[]`, `export.render_status=NOT_GENERATED`, `publicacion.status=PENDIENTE_DECISION_GROK` y no contienen `asset_filename`, `asset_type`, rutas de medios ni `export.filename`. No se generó medio alguno.
+
+- Para ambos, `cola/estado/<project_id>.json` devolvió 404. Registrar exactamente **RECEPCION_GROK_NO_CONFIRMADA**; no se creó ni editó ningún estado.
+- No existe copia de ninguno en `cola/entrada/` ni salida en `salidas/`. Clasificación: **NOT_DISPATCHABLE**, porque siguen en `proyectos/<id>/storyboard.json` y no en la ruta que observa el workflow.
+- El PASS 93 de líquenes ya estaba registrado y no se repitió. El artefacto declara rol de auditor independiente, pero no registra identidad del redactor; esa separación no puede comprobarse solo con el JSON. Se conserva el QA existente, sin convertirlo en autorización de promoción.
+- No se ejecutó el validador estructural en esta pasada. La inspección manual confirma campos de mapa/dato, coordenadas, ambiente y SFX; la compuerta de validador real sigue sin recibo de ejecución para estos dos proyectos.
+- DOI/Crossref y resolvedor se reconsultaron: líquenes, `10.1038/s41586-026-11151-w`, y rapaces, `10.3389/fevo.2026.1922294`, devolvieron metadatos coincidentes y destino DOI.
+
+### Conflictos con main para 2026-11-30
+
+La parrilla semanal de `main` ya contiene cinco cápsulas: 00:30, 01:30, 07:00, 12:00 y 18:00. El slot 07:00 está asociado a Tiresias y contiene el ID de video `OBhUXGQVEm0`. El límite duro de rotación es **5 cápsulas por día**.
+
+- Rapaces, 07:00: **CONFLICTO_DE_SLOT_ENTRE_RAMAS** y **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No duplicar ni cancelar.
+- Líquenes, 17:00: no hay slot libre; agregarlo elevaría el día a seis cápsulas. No promover.
+
+## Lote de 12 IDs — 5 a 7 nov
+
+Se releen los 12 storyboards de proyecto. No hubo cambios de storyboard desde la auditoría anterior; se conservaron sus QA existentes sin repetir PASS.
+
+| Project ID | QA existente |
+|---|---|
+| `2026-11-05_comida-palomitas` | PASS 91 |
+| `2026-11-05_inter-arboles-se-comunican` | PASS 90 |
+| `2026-11-05_inter-rayo-globular` | PASS 88 |
+| `2026-11-05_kids-dia-en-venus` | FAIL 72 |
+| `2026-11-06_comida-aguacate-negro` | FAIL 78 |
+| `2026-11-06_inter-arena-cantante` | FAIL 81 |
+| `2026-11-06_inter-ranas-congeladas` | FAIL 80 |
+| `2026-11-06_kids-ballena-azul-corazon` | PASS 87 |
+| `2026-11-07_comida-hielo-caliente` | FAIL 75 |
+| `2026-11-07_inter-nubes-pesan` | FAIL 80 |
+| `2026-11-07_inter-pulpo-suenos` | FAIL 82 |
+| `2026-11-07_kids-huesos-bebe` | FAIL 70 |
+
+Resultado: **4 PASS / 8 FAIL**. Los doce archivos `cola/estado/<project_id>.json` devolvieron 404: **RECEPCION_GROK_NO_CONFIRMADA** para cada uno. No hay entrada de cola en la rama auditada para esos IDs. La carpeta `cola/bloqueados/` contiene doce JSON de variantes/alias temáticos; algunos slugs no coinciden literalmente con el `project_id` de `proyectos/`. Permanecen bloqueados y no se movieron ni se promovieron.
+
+### Producción preexistente en main
+
+Para `2026-11-07_comida-hielo-caliente`, `main` contiene `cola/entrada/2026-11-07_comida-hielo-caliente/storyboard.json`, `salidas/2026-11-07_comida-hielo-caliente/` y registro de publicación. El slot coincide en **2026-11-07 13:30**. El registro guarda `videoId=HSgrnejAcaI`, `publishedAt=2026-11-10T21:01:55Z` y `publishAt=2026-11-11T19:30:00Z`; la auditoría posterior anotó que el ID de YouTube ya no se encontraba el 12-nov, mientras TikTok y Facebook constaban publicados.
+
+Clasificación obligatoria: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR** y **CONFLICTO_DE_SLOT_ENTRE_RAMAS**. No duplicar, reprogramar ni cancelar. Para los otros once IDs no se encontró entrada/salida de producción en el árbol de `main`.
+
+## Workflow, Actions, Issues y PRs
+
+- `.github/workflows/capcot-grok-dispatch.yml` observa `cola/entrada/*.json` y `workflow_dispatch`; el selector usa `find -maxdepth 1`. Los storyboards bajo `proyectos/` no son dispatchables y las rutas anidadas no quedan cubiertas por ese selector.
+- El último `Trabajador de cola` observado terminó SUCCESS con “sin trabajo en cola”. No aparece ejecución reciente de `capcot-grok-dispatch` en las últimas 100 Actions consultadas.
+- El workflow referencia los nombres de secretos `GROK_WEBHOOK_URL` y `GROK_WEBHOOK_TOKEN`; el endpoint de metadatos de secretos no fue accesible. No se afirma que falten y no se consultaron valores.
+- Gitleaks en `main`, run `46442723498`, terminó FAILURE con **3 hallazgos `generic-api-key`**. No se leyeron valores, no se copiaron al informe y no se modificaron secretos. Requiere revisión y rotación por el propietario.
+- Issues abiertos relevantes: **#16** conserva tareas de medios, resubidas TikTok y publicación externa; no se subieron archivos ni se enviaron mensajes. **#11** figura como hecho, pero permanece abierto; no se cerró.
+- PRs abiertos sin merge: **#3, #4, #6, #13, #14 y #15**. #15 aborda validación de coordenadas booleanas; no se fusionó ni se alteró la rama.
+
+## Resultado de esta auditoría
+
+- Storyboards nuevos: 0.
+- Promociones a `cola/entrada`: 0.
+- Cambios a `cola/estado`: 0.
+- Reenvíos/dispatches: 0.
+- Medios/renders/publicaciones: 0.
+- Créditos consumidos: 0.
+
+No se ejecutó una transición restringida ni se eludió una compuerta. El resultado material de investigación queda en el radar del día; los proyectos permanecen en staging y las copias heredadas siguen bloqueadas.
