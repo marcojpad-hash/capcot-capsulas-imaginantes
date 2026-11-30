@@ -399,5 +399,25 @@
     "El ejemplo de unos 5 km adicionales solo aplica al modelo de un regreso desde 1,000 km, error medio de 7 grados y corrección continua; no se presenta como distancia medida en todos los vuelos.",
     "El pin de Skomer es contexto geográfico de una colonia conocida, no la ruta GPS de un ave ni la ubicación de todos los individuos analizados.",
     "No atribuir efectos demostrados sobre salud, sueño o supervivencia: Oxford señala que hacen falta más estudios."
-  ]
+  ],
+  "narrative_qa": {
+    "status": "FAIL",
+    "score": 0,
+    "review_basis": "lectura_en_frio_solo_narracion",
+    "reviewer_role": "auditor_capcot_independiente",
+    "checks": {
+      "pregunta_central_reconstruible": false,
+      "apertura_in_medias_res": false,
+      "progresion_por_escena": false,
+      "transiciones_causales": false,
+      "giro_cientifico_explicado": false,
+      "limite_evidencia_explicito": false,
+      "payoff_cierre_apertura": false
+    },
+    "critical_flags": [
+      "REVISION_INDEPENDIENTE_AUSENTE"
+    ],
+    "reviewed_at": "2026-11-30T16:42:02-06:00",
+    "nota": "No se realizó lectura en frío independiente en esta pasada. FAIL/0 por ausencia de revisión independiente; no modifica narración, claims ni decisión editorial."
+  }
 }
