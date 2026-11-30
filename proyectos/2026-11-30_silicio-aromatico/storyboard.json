@@ -1,1 +1,153 @@
-PLACEHOLDER_STORYBOARD
+{
+  "project_id": "2026-11-30_silicio-aromatico",
+  "title": "El anillo de silicio que nadie creía posible",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 82,
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "Science / EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1115620",
+    "estudio_doi": "10.1126/science.aed1802",
+    "fecha_publicacion": "2026-02-05",
+    "termino": "pentasilacyclopentadienide silicio aromático",
+    "fecha_consulta": "2026-11-30"
+  },
+  "estilo_id": "linea_fina",
+  "estilo_visual": "Sketch de línea fina",
+  "estructura": "pregunta",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Ankur et al. (2026). Pentasilacyclopentadienide. Science.",
+      "url": "https://www.science.org/doi/10.1126/science.aed1802",
+      "doi": "10.1126/science.aed1802",
+      "accessed": "2026-11-30",
+      "supports": ["síntesis anillo Si5 aromático", "planar y Hückel"],
+      "ref_display": "Ankur et al. Science 2026"
+    },
+    {
+      "id": "SRC-002",
+      "cita_corta": "Saarland University vía EurekAlert (2026).",
+      "url": "https://www.eurekalert.org/news-releases/1115620",
+      "accessed": "2026-11-30",
+      "supports": ["50 años de intentos", "potencial catalizadores"],
+      "ref_display": "EurekAlert 2026"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8.0,
+      "narration": "¿Y si el silicio formara un anillo aromático estable?",
+      "on_screen_text": "¿Silicio aromático?",
+      "visual_description": "Mano dibujando un anillo pentagonal simple sobre papel blanco con lápiz fino.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + hand sketching a simple pentagonal ring with fine pencil lines",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Durante casi cincuenta años los químicos lo intentaron y fallaron. El carbono sí. El silicio no.",
+      "on_screen_text": "50 años fallidos",
+      "visual_description": "Papel rayado con intentos tachados de anillos rotos y un signo de interrogación grande.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + lined paper with crossed-out broken ring sketches and a large question mark",
+      "source_ids": ["SRC-002"],
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 11.0,
+      "narration": "En febrero de dos mil veintiséis dos equipos lo lograron a la vez. Uno en Saarland, Alemania. Otro en Tohoku, Japón.",
+      "on_screen_text": "Dos equipos, un anillo",
+      "visual_description": "Mapa simple de Europa y Japón con líneas conectando a un anillo central.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + minimal map sketch of Europe and Japan connected by thin lines to a central ring",
+      "source_ids": ["SRC-001", "SRC-002"],
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "viento",
+      "sfx": ["reloj"]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 12.0,
+      "narration": "El compuesto se llama pentasilaciclo pentadienide. Cinco átomos de silicio en un anillo casi plano con electrones delocalizados. Cumple la regla de Hückel.",
+      "on_screen_text": "Si₅ plano y aromático",
+      "visual_description": "Anillo de cinco círculos conectados, con flechas curvas indicando electrones compartidos.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + five connected circles forming a ring with curved arrows showing delocalized electrons",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Es esencialmente planar, aunque oscila rapidísimo entre formas no planas. Eso cuestiona la frontera entre resonancia y equilibrio.",
+      "on_screen_text": "Entre plano y no plano",
+      "visual_description": "Dos versiones del mismo anillo, una plana y otra ligeramente doblada, superpuestas con líneas punteadas.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + overlapping flat and slightly bent five-ring sketches with dotted overlay lines",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_006",
+      "arc": "cierre_historia",
+      "duration_seconds": 9.0,
+      "narration": "El silicio es más metálico que el carbono. Sujeta menos los electrones. Eso abre catalizadores y materiales nuevos.",
+      "on_screen_text": "Nuevos catalizadores",
+      "visual_description": "Molécula simple junto a un catalizador industrial dibujado en líneas finas.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + simple molecule next to a minimal industrial catalyst sketch",
+      "source_ids": ["SRC-002"],
+      "asset_filename": "frames/scene_006.jpg",
+      "ambiente": "viento",
+      "sfx": ["motor"]
+    },
+    {
+      "id": "scene_007",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 8.0,
+      "narration": "¿Qué otras moléculas imposibles están esperando su turno? Esto fue Datos y ociosidades.",
+      "on_screen_text": "¿Qué sigue?",
+      "visual_description": "Anillo de silicio flotando sobre papel en blanco con espacio vacío alrededor.",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + floating silicon ring sketch with lots of white space around it",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_007.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  },
+  "titulo": "El anillo imposible",
+  "serie": "Datos y ociosidades"
+}
