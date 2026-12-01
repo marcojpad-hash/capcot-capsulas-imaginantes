@@ -1,15 +1,27 @@
-# Reporte del orquestador — 2026-11-29 21:10
+# Reporte del orquestador — 2026-12-01 03:36
 Modelo: openai/gpt-oss-120b (Groq, API gratuita)
 Tablero actualizado con git pull.
 
-- **1. Montar la cápsula Mpemba** – Atorado: **Imaginantes** no puede ejecutar el montaje porque está *pausado por ahorro de créditos*; la tarea queda en espera. – Deber: **Imaginantes** debe montar el MP4 oficial con voz es‑MX‑JorgeNeural, correr QA y programar cuando los créditos se liberen. – Siguiente paso: esperar a la reposición de créditos (próximo reinicio 21‑nov 10:18 CST) y, al reactivarse, Imaginantes retoma la tarea.
+- **1. Montar la cápsula Mpemba** – *Atorado*: Imaginantes no puede ejecutar el MP4 porque está **pausado por ahorro de créditos**.  
+  - **Deber**: Imaginantes le debe la entrega a **ChatGPT/Grok** (quien delegó).  
+  - **Siguiente paso**: Marco debe **reactivar o esperar la reposición de créditos** (reset 21‑nov 10:18 CST) para que Imaginantes continúe.
 
-- **2. Montar la cápsula Barreleye** – Atorado: **Imaginantes** está detenido por la misma restricción de créditos. – Deber: **Imaginantes** debe montar el MP4 con los dos arreglos de texto, correr QA y programar cuando pueda usar créditos. – Siguiente paso: aguardar la reposición de créditos (21‑nov 10:18 CST) y, una vez disponible, iniciar el montaje.
+- **2. Montar la cápsula Barreleye** – *Atorado*: Imaginantes está **pausado por ahorro de créditos** y no ha podido montar ni QA.  
+  - **Deber**: Imaginantes le debe la entrega a **ChatGPT/Grok**.  
+  - **Siguiente paso**: Marco debe **liberar créditos o aguardar el reset** (21‑nov 10:18 CST) para que Imaginantes reanude el trabajo.
 
-- **3. Subir los workflows de seguridad de CAPCOT** – Atorado: pendiente porque aún no se ha realizado la carga. – Deber: **Pecas** (por navegador) debe subir los archivos `gitleaks.yml` y `semgrep.yml` desde `~/workspace/security-upload/` al repositorio. – Siguiente paso: Pecas abre el navegador con la cuenta correspondiente, arrastra los archivos al árbol del repo y crea el commit.
+- **3. Subir los workflows de seguridad de CAPCOT** – *Atorado*: pendiente de la acción propia de Pecas.  
+  - **Deber**: **Pecas** debe subir `gitleaks.yml` y `semgrep.yml` mediante el navegador.  
+  - **Siguiente paso**: Pecas abre el navegador, accede al repo y **sube los dos archivos desde `~/workspace/security‑upload/`**, luego marca la delegación como *HECHA* con el commit correspondiente.
 
-- **4. Activar la seguridad nativa en GitHub** – Atorado: pendiente; los toggles de *Secret scanning*, *CodeQL* y *Dependabot* no están activados. – Deber: **Pecas** (por navegador) debe entrar a *Settings > Code security* del repo CAPCOT y habilitar esas opciones. – Siguiente paso: Pecas accede al panel de Settings y marca los tres toggles; confirma con captura de pantalla y registra el commit de configuración.
+- **4. Activar la seguridad nativa en GitHub** – *Atorado*: pendiente de la acción propia de Pecas.  
+  - **Deber**: **Pecas** debe activar secret scanning, CodeQL y alertas de Dependabot en Settings > Code security.  
+  - **Siguiente paso**: Pecas entra a Settings del repo con su navegador y **activa los toggles**, confirmando con captura de pantalla o commit de configuración y marcando la delegación *HECHA*.
 
-- **5. Crear cuenta gratuita de Clayzo** – Atorado: falta decisión. – Deber: **Marco** debe decidir si se crea la cuenta; si aprueba, **Pecas** la crea por navegador y la usa para probar el render del documento Mpemba. – Siguiente paso: Marco revisa la solicitud y responde “sí” o “no”; en caso afirmativo, Pecas procede a crear la cuenta y ejecutar la prueba.
+- **5. Crear cuenta gratuita de Clayzo** – *Atorado*: espera la decisión de Marco.  
+  - **Deber**: **Marco** debe decidir si se crea la cuenta; si responde “sí”, **Pecas** la crea por navegador.  
+  - **Siguiente paso**: Marco envía su **confirmación (sí/no)** a Pecas; si es sí, Pecas procede a crear la cuenta y notifica la finalización.
 
-- **8. Versiones en inglés del backlog (FIFO, 7 paquetes)** – Atorado: **Imaginantes** no ha montado los MP4 en inglés porque los créditos de Imaginantes están casi agotados (23.4 % usado, límite semanal). – Deber: **Imaginantes** debe montar cada MP4 en inglés (voz `am_adam` / `narrador_en`), correr QA y publicar (o dejar listo para programación) tan pronto como los créditos lo permitan. – Siguiente paso: esperar al reinicio de créditos (21‑nov 10:18 CST) y, al reactivarse, Imaginantes retoma el pipeline de montaje para los siete paquetes.
+- **8. Versiones en inglés del backlog (FIFO, 7 paquetes)** – *Atorado*: material ZIP ya está listo, pero **el MP4 en inglés y la programación quedan pendientes** y están bloqueados por **créditos limitados de Imaginantes**.  
+  - **Deber**: **Imaginantes** le debe a **Pecas** la entrega completa (MP4 EN + publicación).  
+  - **Siguiente paso**: Marco debe **esperar el reinicio de créditos (21‑nov 10:18 CST)**; una vez disponibles, Imaginantes debe **montar los MP4 en inglés y programar en YT/TT/FB**, y Pecas marcará la delegación *HECHA* con los enlaces de publicación.
