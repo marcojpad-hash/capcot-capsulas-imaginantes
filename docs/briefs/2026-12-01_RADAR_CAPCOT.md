@@ -96,3 +96,8 @@ Las páginas editoriales primarias muestran DOI y fecha de publicación para los
 - Crossref REST y `doi.org` se intentaron para los cinco DOI de la ficha; los diez accesos devolvieron **URL ... is not accessible via this tool**. Cuatro páginas editoriales de Nature redirigieron a `idp.nature.com` y no fueron accesibles; sí abrió `https://www.nature.com/articles/s41565-026-02340-9`, que indica publicación el 27-nov-2026 y expone el resumen del estudio de nanolattices. Esto no equivale a verificación Crossref nueva. Se conservan los estados de fuente ya registrados; no se elevó ningún DOI por inferencia.
 
 **No se generó candidato ni storyboard nuevo:** la consulta de tendencias no aportó tema admisible y los slots del 1–2 dic siguen ocupados/bloqueados por las compuertas anteriores.
+
+
+## Aclaración de cupo — lectura del gate, 2026-12-01 09:58 CDMX
+
+La afirmación anterior de que el conteo 6/5 y 5/5 quedaba descartado al excluir horas fuera de ventana no representa el comportamiento del gate ejecutable. `calendario_principal` incorpora todas las filas YouTube de `main:planes/2026-11-29_semana.md`; `registros_dia` suma los proyectos de feature; `exigir_cupo` usa `MAX_POR_DIA=5` y no filtra por ventana activa. Los temas distintos en una misma hora se conservan como dos ocupaciones. Resultado estático: **1-dic 6/5** (4 main + 2 feature) y **2-dic 5/5** (4 main + 1 feature). La diferencia entre política de ventanas y límite diario queda como `DISCREPANCIA_POLITICA_CODIGO`; no se modifica el código ni la política sin decisión expresa. No se asigna storyboard nuevo.
