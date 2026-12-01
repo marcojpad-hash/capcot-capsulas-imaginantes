@@ -146,11 +146,11 @@ No duplican los temas del corte previo. Ninguno queda seleccionado ni asignado a
    - Inferencia editorial: permite explicar cómo ondas y partículas intercambian energía sin presentar el experimento de laboratorio como una réplica de una llamarada solar.
    - Recomendación: candidato prioritario por mecanismo físico claro y visualizable; verificar el texto completo antes de redactar afirmaciones más específicas.
 
-2. **APTO_URL_PRIMARIA_DOI_RESOLVER_PENDIENTE — Ruido de medición en modelos celulares**
+2. **PENDING_SOURCE — Ruido de medición en modelos celulares**
    - Publicación: 26 nov 2026. *A measurement noise scaling law for cellular representation learning*, Nature Machine Intelligence.
    - Observación: el artículo compara más de 2,000 modelos en tres modalidades de datos y describe cómo el ruido de medición se relaciona con el rendimiento de las representaciones celulares; el resumen también distingue robustez al ruido y rendimiento entre familias de modelos.
    - Fuente primaria: https://www.nature.com/articles/s42256-026-01332-7
-   - DOI: 10.1038/s42256-026-01332-7. La página/PDF primarios muestran el DOI; el resolvedor no pudo abrirse desde esta herramienta y Crossref REST tampoco.
+   - DOI: 10.1038/s42256-026-01332-7. La búsqueda identifica la página y el DOI, pero la apertura directa respondió `500` con redirección a `idp.nature.com`; el PDF no pudo abrirse. El DOI no se declara resuelto y Crossref REST tampoco estuvo accesible.
    - Cálculo: no se extrapoló la ley a modalidades o modelos fuera de los evaluados.
    - Inferencia editorial: buen tema para explicar que un modelo no puede recuperar información que la medición no capturó; evitar presentarlo como una ley universal de toda IA biológica.
    - Recomendación: reserva de alta calidad; completar verificación del DOI antes de promoción.
@@ -177,8 +177,8 @@ No duplican los temas del corte previo. Ninguno queda seleccionado ni asignado a
 5. **APTO_CON_RESTRICCION — Ensayo PITSTOP-Fluids en sepsis prehospitalaria**
    - Publicación en línea: 24 nov 2026. *Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial*, JAMA.
    - Observación: el ensayo informa 1,686 participantes aleatorizados y 1,646 analizados; la estrategia de fluidos más liberal no redujo la mortalidad frente a la atención habitual en la población y el contexto estudiados.
-   - Fuente primaria: https://jamanetwork.com/journals/jama/fullarticle/2857282
-   - DOI: 10.1001/jama.2026.25614. La página primaria muestra el DOI; el resolvedor redirigió a `cdn.jamanetwork.com/article-minimal/2857282`, destino que no abrió desde esta herramienta. Crossref REST tampoco.
+   - Registro oficial PubMed con resumen y DOI: https://pubmed.ncbi.nlm.nih.gov/43076208/\n   - Artículo original: https://jamanetwork.com/journals/jama/fullarticle/2857282 — la apertura directa no pudo completarse.
+   - DOI: 10.1001/jama.2026.25614. El registro PubMed incluye el DOI y el resumen; el resolvedor redirigió a `cdn.jamanetwork.com/article-minimal/2857282`, destino que no abrió desde esta herramienta. Crossref REST tampoco.
    - Cálculo: se conservan los tamaños de muestra publicados; no se recalculan porcentajes ni subgrupos.
    - Inferencia editorial: el resultado no equivale a “menos líquidos siempre es mejor” ni a una recomendación para pacientes individuales.
    - Recomendación: candidato secundario; solo desarrollar con contexto prehospitalario explícito y sin consejo clínico.
