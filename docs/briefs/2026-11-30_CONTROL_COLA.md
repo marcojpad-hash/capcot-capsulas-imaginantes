@@ -330,3 +330,54 @@ La comparación posterior a los dos commits documentales confirma: `main HEAD=9d
 - Brief control: `72850d8dc504a558c535e1f0417005c6aef1e4c2` y errata de comparación `92dfc4ae1ac10f02c9a7303069108471bcc63038`.
 - Los cuatro commits modificaron únicamente los dos briefs documentales, usaron `[skip ci]` y fueron leídos de vuelta. Los cuatro quedaron sin workflow runs ni status checks; no se disparó CI ni dispatch.
 - Último estado consultado antes de este postscript: feature HEAD `3ff1c45f99f992d088dcbe3944528efe4d098722`; main HEAD `9d7a3f6d910cf852652e7cff652db3a3cd08c566`; merge-base/PR #3 base `6397fbd9cc615040c14dfca6f0c08a5456408974`; 1,725 ahead y 647 behind. PR #3 sigue abierto, draft y no mergeable.
+
+
+## Revalidación de cierre 2026-11-30 20:05 CDMX
+
+### Inventario y cambios desde el corte anterior
+
+- HEAD de feature observado antes de este postscript: 96be28c5c2df8385f7c9aa31e468a9b50b2f86b2. El radar recibió una revalidación documental y una corrección del PII editorial de Cell; el último commit del radar es 96be28c. La comparación desde el corte 72850d8 no muestra cambios en proyectos, cola, salidas, handoffs ni data. No apareció ningún storyboard nuevo.
+- HEAD de main: f98547780bc5997e565419879a06d55de59d7068. El avance posterior al corte 9d7a3f6 fue documental/métrico; no cambió proyectos, cola, salidas, data ni programación.
+- Inventario feature: 98 storyboards en proyectos/, 0 JSON en cola/estado/, 1 copia histórica anidada en cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json, 28 storyboards bajo cola/bloqueados/ y 560 rutas bajo salidas/. Hay 1 marcador en handoffs/grok_inbox/. El marcador no es recibo de Grok.
+- Resultado por proyecto: RECEPCION_GROK_NO_CONFIRMADA para los 98 storyboards porque no existe estado individual. La única copia de entrada sigue NOT_DISPATCHABLE: está anidada y el selector del workflow busca solo cola/entrada/*.json con find -maxdepth 1. No hay entrada raíz ni paquete DISPATCHABLE acreditado.
+- Los 12 IDs del lote 5–7-nov permanecen en 2 PASS y 10 FAIL; sus 12 estados individuales siguen 404. El backlog interdiario 19–28-nov permanece en 16 proyectos, 8 PASS y 8 FAIL. No hubo cambios de narración y no se repitió QA.
+- No se modificó data/*.json.
+
+### QA narrativo en frío: independencia comprobada por cronología
+
+Se resolvió la duda del corte anterior sobre la separación del redactor y auditor. Los commits muestran una pasada posterior y separada; la narración actual coincide exactamente con la versión revisada:
+
+- Líquenes: borrador inicial 27-nov 14:14Z; commit de QA 27-nov 18:36Z. El objeto conserva review_basis=lectura_en_frio_solo_narracion, reviewer_role=auditor_independiente, score 93 y siete checks true. La narración no cambió después de ese QA. PASS vigente; no se repite.
+- Rapaces: borrador inicial 27-nov 02:23Z; commit de QA 27-nov 08:04Z. El objeto conserva review_basis=lectura_en_frio_solo_narracion, score 82 y FAIL por giro_cientifico_explicado=false, con flag GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO. La narración no cambió después de ese QA. FAIL vigente; no se reescribe ni se repite.
+
+### Compuertas de los dos borradores del 30-nov
+
+- Líquenes: 199 palabras, 8 escenas, 78 s de escenas + 6 s de cortinilla = 84 s; voz es-MX-JorgeNeural +7%, -2Hz; prompt_base presente dentro de visual_identity; approved_assets=[]; export.render_status=NOT_GENERATED; publicacion.status=PENDIENTE_DECISION_GROK. ESTADO permanece BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION. Falta slot_cesta y la ventana 16:30–18:00 ya tiene el paquete preexistente Silicio a las 17:15. No se promueve.
+- Rapaces: 182 palabras, 8 escenas, 78 s de escenas + 6 s de cortinilla = 84 s; voz y prompt_base presentes; approved_assets=[]; export.render_status=NOT_GENERATED; publicacion.status=PENDIENTE_DECISION_GROK; ESTADO permanece BORRADOR. El DOI 10.3389/fevo.2026.1922294 quedó verificado con Crossref REST: status=ok, título y fecha 26-nov coinciden con la página primaria de Frontiers. Aun así, narrative_qa es FAIL/82 y slot_local 07:00 coincide exactamente con el paquete de main Tiresias; clasificación CONFLICTO_DE_SLOT_ENTRE_RAMAS. No se promueve.
+- Para ambos, el cálculo temporal y los campos fueron inspeccionados, pero no se ejecutó el validador estructural real en estos dos proyectos. El run de Kuroshio no sustituye esa prueba ni verifica DOI. No se crea cola/entrada.
+
+### Main: programación y producción preexistentes
+
+- 2026-11-30 Tiresias ocupa 07:00 y conserva el video_id OBhUXGQVEm0 en el plan semanal. Rapaces tiene conflicto exacto de fecha y slot.
+- 2026-11-30_silicio-aromatico conserva publish_at=2026-11-30T23:15:00Z (17:15 CDMX), status privado y sin video_id. Es procesamiento/programación preexistente: PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. Su estado individual devolvió 404: RECEPCION_GROK_NO_CONFIRMADA.
+- 2026-11-23_animal-cher-ami conserva publishAt=2026-12-01T05:30:00Z (23:30 CDMX). Su mp4_es apunta a una ruta local fuera del árbol: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. No se halló estado Grok individual: RECEPCION_GROK_NO_CONFIRMADA. Clasificación PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR; no cancelar ni duplicar.
+- data/publicaciones.json conserva 62 registros y ninguno del 30-nov/1-dic. No existe archivo con nombre exacto historial_youtube. El snapshot de miniaturas conserva IDs antiguos hasta 29-nov 19:00; no acredita publicación de Silicio o Cher Ami. No se infiere recepción ni publicación por la hora programada.
+- No hay slot libre en las ventanas activas del 30-nov: 07:00 está ocupado, 16:30–18:00 contiene Silicio y el slot fijo 23:30 está programado para Cher Ami.
+
+### Actions, Issues y selector
+
+- Trabajador de cola #46512101136 terminó success, pero su log dice literalmente “[trabajador] sin trabajo en cola.” No hubo procesamiento.
+- Validación Kuroshio #46526348748 terminó success; verificó storyboard textual y ausencia de medios declarados. No usó --check-doi y no valida Líquenes ni Rapaces.
+- Gitleaks #46545925877 terminó success. Semgrep #46545925967 terminó failure con 40 hallazgos bloqueantes. El paso de carga SARIF quedó skipped y no hay artefacto SARIF. La consulta de code-scanning por API y por interfaz fue rechazada por el conector; no se obtuvieron ubicaciones individuales y no se aplicó ninguna corrección a ciegas.
+- PR #3 sigue open/draft, mergeable=false, 1,727 commits y 758 archivos en el diff. El commit documental del radar produjo PR run #46560763424, success. No hubo merge.
+- El último capcot-grok-dispatch conocido (#41306776689) falló al comprobar GROK_WEBHOOK_URL ausente. La comprobación terminó antes de verificar GROK_WEBHOOK_TOKEN; su estado no se infiere. No hubo dispatch ni payload.
+- Issue #16 sigue open y sin etiqueta de cola. Sus tareas requieren re-subir/publicar material o comunicación externa, acciones no autorizadas en esta pasada. El snapshot métrico menciona el Short de Pancho, pero no contiene URL/video_id. La búsqueda pública no encontró una coincidencia exacta del canal; los resultados de terceros son antiguos y no se sustituyeron como evidencia. No se re-subió ni publicó nada.
+- La ruta de dispatch sigue limitada a profundidad 1; el marcador histórico de handoff no prueba recepción. No se modificó workflow, estado Grok, secreto, permiso ni programación.
+
+### Resultado de esta pasada
+
+EJECUTADO: revalidación de inventario, comparación de árboles, revisión de Actions/Issues, comprobación de independencia de QA, verificación Crossref de Rapaces y actualización del radar documental.
+
+VERIFICADO: ningún proyecto/cola/salida/data cambió desde el corte anterior; los dos QA existentes siguen válidos y sin cambios de narración; no existe slot autorizado libre; no hay recepción Grok individual.
+
+PENDIENTE: validador estructural real para los dos borradores; detalle de los 40 hallazgos Semgrep porque no se publicó SARIF; configuración de GROK_WEBHOOK_URL; decisión externa de Issue #16. No se disparó workflow ni dispatch, no se enviaron payloads, no se generaron medios, no se publicó ni programó contenido y no se consumieron créditos.
