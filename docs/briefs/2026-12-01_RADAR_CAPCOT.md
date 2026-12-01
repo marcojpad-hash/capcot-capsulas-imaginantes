@@ -189,3 +189,45 @@ No duplican los temas del corte previo. Ninguno queda seleccionado ni asignado a
 - DOI/resolvedor: APS resuelto. Nature devolvió redirección 500 a `idp.nature.com`; Cell devolvió 403 tanto en editor como en resolvedor; Wiley redirigió con 500 a la página editorial; JAMA redirigió con 500 a su CDN. Crossref REST no pudo consultarse para ninguno.
 - Acceso: solo APS dejó abrir la página de revista y resolver el DOI. Nature, Cell y Advanced Materials quedan `PENDING_SOURCE`; JAMA queda `APTO_CON_RESTRICCION` únicamente para afirmaciones presentes en el resumen PubMed, sin extrapolar ni añadir detalles de texto completo.
 - No se creó storyboard: los slots del 1 y 2 dic ya están ocupados o en conflicto con la programación de `main`, y la rotación de la rama sigue desactualizada. No se asignó tema, estilo ni estado editorial.
+
+
+
+## Corte complementario — 2026-12-01, 16:59 CDMX
+
+### Candidatos recientes (26–30 nov 2026)
+
+Los cuatro artículos siguientes no duplican los cinco temas del corte anterior. Se mantienen como candidatos de investigación, no como temas seleccionados ni storyboards autorizados.
+
+1. **Structural plasticity of a dissipative neuromorphic material enables temporal information processing** — Nature Nanotechnology, publicado en línea el 30 nov 2026. [Artículo primario](https://www.nature.com/articles/s41565-026-02333-8) · DOI declarado: 10.1038/s41565-026-02333-8.
+   - **Observación:** nanopartículas de oro funcionalizadas con viologen se autoensamblan y desensamblan junto a un electrodo. Secuencias de pulsos con una diferencia de potencial de 100 mV producen crecimiento/encogimiento y perfiles de concentración que conservan información temporal. Los autores describen habituación y procesamiento de secuencias; el experimento usa 30 pulsos y dos nodos virtuales, y distingue nueve secuencias.
+   - **Cálculo:** no se recalculan resultados; 100 mV y nueve secuencias son valores reportados por el artículo.
+   - **Inferencia:** el material tiene una respuesta eléctrica dependiente de su historial. No equivale a conciencia, cerebro biológico ni red neuronal completa; los autores identifican el acoplamiento entre varios electrodos como un paso futuro.
+   - **Recomendación:** alto potencial narrativo por el giro “un material puede habituarse”, siempre explicando que se trata de una respuesta física/electroquímica y no de aprendizaje consciente.
+   - **Estado de fuente:** texto primario accesible; PENDING_CROSSREF porque no se obtuvo confirmación del registro Crossref ni redirección DOI en este corte.
+
+2. **Exploring nonlinear body oscillations for natural quadruped gaits** — Nature Machine Intelligence, publicado en línea el 27 nov 2026. [Artículo primario](https://www.nature.com/articles/s42256-026-01320-x) · DOI declarado: 10.1038/s42256-026-01320-x.
+   - **Observación:** el robot cuadrúpedo elástico eBert presenta seis modos normales no lineales; se validan en simulación y hardware. Cuatro modos produjeron las marchas previstas en el robot físico; dos no se sostuvieron por deslizamiento de transmisiones. El sistema usa un controlador de retroalimentación sencillo para compensar fricción y levantar los pies.
+   - **Cálculo:** se conserva el conteo publicado (6 modos; 4 con marcha reproducida en hardware); no se extrapola eficiencia ni velocidad.
+   - **Inferencia:** la mecánica del cuerpo puede organizar parte de la coordinación locomotora, pero no es un robot sin control ni todos los modos funcionaron físicamente.
+   - **Recomendación:** candidato visual fuerte para explicar cómo el diseño mecánico produce distintas marchas; el fallo de dos modos aporta el límite experimental.
+   - **Estado de fuente:** resumen y contenido principal del editor accesibles en la búsqueda; PENDING_CROSSREF.
+
+3. **Accelerating inverse materials design using generative diffusion models with reinforcement learning (MatInvent)** — Nature Machine Intelligence, publicado en línea el 26 nov 2026. [Artículo primario](https://www.nature.com/articles/s42256-026-01334-5) · DOI declarado: 10.1038/s42256-026-01334-5.
+   - **Observación:** combina difusión generativa y aprendizaje por refuerzo para proponer estructuras cristalinas dirigidas por propiedades. En tareas de un solo objetivo, los autores reportan convergencia hacia valores objetivo en unas 60 iteraciones y alrededor de 1,000 evaluaciones de propiedades; también estudian imanes de menor riesgo de suministro y dieléctricos de alta constante.
+   - **Cálculo:** no se recalculan iteraciones ni evaluaciones; son cifras del artículo.
+   - **Inferencia:** reduce parte del coste computacional de búsqueda en los problemas evaluados; no demuestra que los materiales propuestos se hayan sintetizado ni probado en laboratorio.
+   - **Recomendación:** buen candidato para contar el cambio de “buscar a ciegas” a “optimizar hacia una propiedad”, dejando explícito que el resultado es diseño computacional.
+   - **Estado de fuente:** PDF primario accesible; PENDING_CROSSREF.
+
+4. **Generating proteins with computationally predicted functions and multiple states via multimodal diffusion (ProDiT)** — Nature Machine Intelligence, publicado en línea el 27 nov 2026. [Artículo primario](https://www.nature.com/articles/s42256-026-01329-2) · DOI declarado: 10.1038/s42256-026-01329-2.
+   - **Observación:** ProDiT integra secuencia y estructura y fue entrenado con 128 millones de proteínas; el artículo informa diseños con función predicha para 463 términos Gene Ontology y un procedimiento para generar dos estados estructurales asociados a una misma secuencia. La evaluación funcional usa predicciones computacionales, entre ellas DeepFRI y ESMFold.
+   - **Cálculo:** no se recalculan cifras ni tasas de éxito; se conservan las reportadas por los autores.
+   - **Inferencia:** amplía el diseño de proteínas in silico, pero no prueba que las proteínas generadas funcionen en laboratorio. El propio artículo advierte que DeepFRI puede comportarse de forma variable con proteínas sintéticas y que los resultados dependen de la disponibilidad de datos.
+   - **Recomendación:** candidato técnico con buen gancho sobre proteínas de dos estados; no afirmar que se fabricaron enzimas funcionales ni que se comprobó su actividad experimental.
+   - **Estado de fuente:** página primaria y resumen accesibles; PENDING_CROSSREF.
+
+### Compuertas y tendencias
+
+- Se intentaron abrir los cuatro registros en api.crossref.org y los resolutores doi.org/dx.doi.org; la herramienta devolvió “URL not accessible” o “Internal Error”. Por tanto, ningún DOI queda marcado como verificado en Crossref o por resolución HTTP. Los DOI anteriores se transcriben únicamente desde las páginas editoriales y permanecen PENDING_CROSSREF.
+- Los endpoints RSS definidos en scripts/tendencias.py se consultaron de nuevo; el acceso automatizado no produjo una lectura utilizable en este corte. Google Trends RSS México volvió a fallar por resolución del host; el respaldo HTML de Trends sí abrió y mostró 157 tendencias. En las primeras 25 visibles no apareció un tema científico apto; no se promovió ningún trend.
+- **Decisión de preproducción:** no se creó storyboard. Los slots del 1–2 dic siguen ocupados o en conflicto; el escaneo de main del 3 dic encontró dos proyectos con publicación/video ya existente y una discrepancia entre el plan semanal y los metadatos de proyecto. No se asignó tema, estilo ni estado editorial.
