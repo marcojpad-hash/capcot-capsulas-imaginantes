@@ -1,0 +1,96 @@
+# Control de cola CAPCOT — 2026-12-01
+
+**Corte:** 2026-12-01 06:03, America/Mexico_City.
+**Rama auditada:** feature/capcot-video-discovery-continuity.
+**HEAD:** 98882786f42d597286112496f1222913a4325f03.
+
+## 1. Ejecuciones, CI y estado de rama
+
+- Última ejecución de preproducción observada: Actions run 46526348748, 2026-11-30 22:22Z, sobre c4542dd74621a40a99f31a9e04a906bc81674219. El job validó únicamente Kuroshio; no ejecutó --check-doi.
+- HEAD actual 98882786f42d597286112496f1222913a4325f03 es posterior a ese run. El diff incluye dos briefs y 30 storyboards antiguos, además de estado de Kuroshio; el CI anterior no valida ese HEAD ni los tres storyboards del 1–2 de diciembre.
+- No aparece una ejecución capcot-grok-dispatch entre las últimas 100 Actions consultadas. No se disparó workflow ni se envió payload.
+- Issues abiertos observados: #16 (recepción externa Grok bloqueada) y #11 (auditoría de cola). PRs abiertos observados: #15, #14, #13, #9 y #3; ninguno se fusionó.
+- El ledger ajustes_entre_modelos/LEDGER_ASIGNACIONES.md se leyó en main; sus asignaciones de recepción siguen bloqueadas. No se confundió con DELEGACIONES de U6.
+
+## 2. Inventario, rutas y recepción
+
+- La workflow capcot-grok-dispatch.yml escucha cola/entrada/*.json en profundidad plana. scripts/procesar_cola.py admite rutas anidadas, pero eso no convierte una carpeta anidada en entrada despachable.
+- En feature, cola/entrada contiene solo el paquete anidado 2026-11-09_dato-robot-ensambla-orbita; no hay JSON plano cola/entrada/<id>.json.
+- handoffs/grok_inbox contiene un marcador de ese robot con estado pendiente. Un marcador pendiente no es acuse de Grok.
+- Para cada uno de los 8 proyectos recientes y los 12 IDs del lote 5–7 nov, cola/estado/<project_id>.json devolvió 404. Estado exacto: RECEPCION_GROK_NO_CONFIRMADA.
+- El robot 2026-11-09 también carece de cola/estado; su ruta anidada no coincide con el disparador plano. El paquete main contiene montaje y programación previos, por lo que se clasifica PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- No se pudo establecer con una ejecución reciente si faltan GROK_WEBHOOK_URL o GROK_WEBHOOK_TOKEN; no se declaran ausentes ni se muestran valores.
+
+## 3. Proyectos recientes y backlog interdiario
+
+| Project ID | Slot | Narrative QA vigente | Estructura manual | Decisión |
+|---|---:|---|---|---|
+| 2026-11-27_dato-pav1-bacteriofago | 07:00 | PASS 90 | 8 escenas / 187 palabras | Slot vencido; NOT_DISPATCHABLE |
+| 2026-11-27_dato-registros-intermareales-1950s | 23:30 | PASS 90 | 8 / 173 | Slot vencido; NOT_DISPATCHABLE |
+| 2026-11-28_llantas-hielo-albedo | 23:30 | PASS 90 | 7 / 229 | Slot vencido; NOT_DISPATCHABLE |
+| 2026-11-30_liquen-gen-cereales | 17:00 | PASS 93 | 8 / 199 | Slot vencido; NOT_DISPATCHABLE |
+| 2026-11-30_rapaces-clima-reino-unido | 07:00 | FAIL 82 | 8 / 182 | FAIL y slot vencido; NOT_DISPATCHABLE |
+| 2026-12-01_diversidad-resiliencia-bosques | 17:00 | FAIL 78 | 8 / 196 | FAIL; NOT_DISPATCHABLE |
+| 2026-12-01_elefantes-huerfanos-integracion-social | 07:00 | PASS 88 | 8 / 189 | Conflicto exacto con Odiseo en main; NOT_DISPATCHABLE |
+| 2026-12-02_mineria-pm25-regional | 07:00 | FAIL 78 | 8 / 188 | FAIL y conflicto exacto con Odín en main; NOT_DISPATCHABLE |
+
+En los tres storyboards del 1–2 dic se comprobaron manualmente: formato 9:16; voz es-MX-JorgeNeural, rate +7%, pitch -2Hz; 8 escenas; duración de escenas 78 s + cortinilla de 6 s = 84 s; mapa y gráfico presentes; ambiente y SFX en cada escena; prompt_base coincide con el catálogo; approved_assets=[]; export.render_status=NOT_GENERATED; sin asset_filename, asset_type ni rutas de medios. Esta comprobación manual no sustituye ejecutar el validador estructural real. No se promovió ninguno.
+
+El storyboard de bosques no tiene conflicto exacto de slot en main, pero falla narrative_qa. El plan main coloca 18:00, fuera del intervalo vespertino end-exclusive 16:30–18:00. Aun así, el cupo diario ya está excedido: 4 entradas del plan main + 2 borradores feature = 6 frente a MAX_POR_DIA=5.
+
+Para 2026-12-02, el plan main suma cuatro entradas y feature un borrador: 5/5. No se crea otro storyboard aunque la ventana vespertina parezca libre.
+
+Los ocho proyectos recientes carecen de cola/estado individual (404), entrada plana y salida en feature. Recepción: RECEPCION_GROK_NO_CONFIRMADA. Dispatch: NOT_DISPATCHABLE.
+
+## 4. Lote canónico de 12 IDs (5–7 nov)
+
+Los storyboard.json actuales son la fuente de verdad. El control del 30 nov contiene secciones contradictorias que informan 4 PASS/8 FAIL y 2 PASS/10 FAIL. La lectura actual de los 12 archivos confirma 2 PASS y 10 FAIL:
+
+| Project ID | Slot | QA | Score |
+|---|---:|---|---:|
+| 2026-11-05_comida-palomitas | 13:30 | FAIL | 0 |
+| 2026-11-05_inter-arboles-se-comunican | 17:00 | FAIL | 0 |
+| 2026-11-05_inter-rayo-globular | 17:45 | FAIL | 0 |
+| 2026-11-05_kids-dia-en-venus | 07:00 | PASS | 88 |
+| 2026-11-06_comida-aguacate-negro | 13:30 | FAIL | 0 |
+| 2026-11-06_inter-arena-cantante | 17:00 | PASS | 94 |
+| 2026-11-06_inter-ranas-congeladas | 17:45 | FAIL | 0 |
+| 2026-11-06_kids-ballena-azul-corazon | 07:00 | FAIL | 0 |
+| 2026-11-07_comida-hielo-caliente | 13:30 | FAIL | 0 |
+| 2026-11-07_inter-nubes-pesan | 17:00 | FAIL | 0 |
+| 2026-11-07_inter-pulpo-suenos | 17:45 | FAIL | 0 |
+| 2026-11-07_kids-huesos-bebe | 07:00 | FAIL | 0 |
+
+Todos tienen cola/estado 404 y están fuera de fecha. Los dos PASS no son promovibles por vencimiento y procesamiento previo. Los diez FAIL no son promovibles por QA. Los 12 se clasifican NOT_DISPATCHABLE.
+
+## 5. Producción preexistente, salidas y YouTube
+
+- Siete proyectos del lote 5–7 nov tienen sidecars TikTok/Facebook y/o IDs de YouTube: Palomitas, Venus, Ballena, Aguacate, Ranas, Arena y Hielo. Además, main/data/publicaciones.json contiene registros para Hielo (HSgrnejAcaI) y Nubes (4Qpl17Ts_vI). Se aplica PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- Los sidecars y los registros de Hielo/Nubes apuntan a archivos MP4 bajo rutas /workspace o a IDs externos; esos medios no están en el árbol Git consultado. Clasificación: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO.
+- main/salidas/2026-11-07_comida-hielo-caliente contiene metadata, publicacion, qa y storyboard, pero no capsula.mp4. Su qa.json reporta 89.83 s y 21/21 checks; eso no sustituye narrative_qa FAIL 0 del storyboard actual ni verifica el MP4 ausente.
+- main/cola/entrada/2026-11-09_dato-robot-ensambla-orbita sí contiene capsula.mp4 (25.8 MB), frames, programación y recibo audiovisual; duración reportada 87.57 s. Su estado es PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. No se reenvía.
+- Los ocho JSON de cola/bloqueados existentes siguen bloqueados. Algunos usan project_id alias (Palomitas, Árboles, Venus, Ballena) y no son copias exactas de los 12 IDs actuales. No se creó ni retiró ninguna copia.
+- No existe archivo historial_youtube en los árboles consultados. Se revisaron cierres diarios, publicaciones y snapshot pendientes/analisis/datos_2026-11-17/yt_videos_api.json: ocho IDs privados con publishAt hasta 22 nov, todos con fecha pasada al corte. m4RqQRaz55k aparece como público; ztIkYcXB91U no aparece en el snapshot ni en búsqueda de código actual. No hay evidencia actual suficiente para afirmar que ese ID siga programado.
+
+## 6. Cambios de storyboard posteriores al último CI
+
+El diff entre el HEAD del último CI (c4542dd) y el HEAD actual (98882786) incluye 30 storyboard.json antiguos de 24–31 oct. Se comparó la narración concatenada entre ambas revisiones: no cambió en los 30. Los registros narrative_qa vigentes son FAIL, score 0, con critical_flags=[REVISION_INDEPENDIENTE_AUSENTE]. No se repitió QA ni se marcó PASS. Ninguno de los estados leídos dice PREPARADO; no se necesitó corrección mecánica.
+
+## 7. Datos de rotación y límites
+
+- main/data/horarios.json actualizado 23 nov: ventanas 06:30–07:30 y 16:30–18:00 (fin exclusivo), más slot fijo 23:30; no existe ventana activa de mediodía.
+- main/data/publicaciones.json: 62 registros, último 24 nov.
+- main/data/rotacion.json: 39 registros, último 21 nov.
+- main/data/estilos_usados.json: 32 registros, último 11 nov.
+- main/data/temas_del_dia.json: último 28 oct.
+- Las copias feature de publicaciones y rotación son aún más antiguas (1 nov y 31 oct). No se modificó ningún data/*.json.
+- scripts/rotacion.py fija MAX_POR_DIA=5. Conteo manual del plan main más proyectos feature: 1 dic = 6; 2 dic = 5. No hay cupo para crear otro storyboard.
+
+## 8. Resultado de este run
+
+- EJECUTADO: lectura de inventario, data, Issues/PRs, workflow, Actions/logs, sidecars, salidas, estados Grok y fuentes de continuidad.
+- VERIFICADO: 8 proyectos recientes + 12 IDs lote 5–7 nov tienen recepción Grok no confirmada y no son despachables; el robot 9 nov y los registros de producción antiguos no se redispatchan.
+- VERIFICADO: el conteo real de los 12 storyboard.json es 2 PASS/10 FAIL, no 4/8.
+- INFERENCIA: el cupo diario 1 dic está excedido y el 2 dic está completo, según plan main y MAX_POR_DIA.
+- PENDIENTE: ejecutar el validador estructural real sobre los storyboards recientes; revalidar DOI/Crossref cuando el resolvedor/API sea accesible; recibir acuse Grok individual; reconciliar rotación/publicaciones después de 24 nov.
+- No se escribió en cola/entrada, cola/estado, data/*.json, main, secretos ni permisos. No se generó medio, no se publicó, no se programó y no se consumieron créditos.
