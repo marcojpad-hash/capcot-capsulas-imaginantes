@@ -380,3 +380,11 @@ La revisión de los endpoints individuales de runs/jobs corrigió la asignación
 - Los checks dinámicos de PR #3 para los commits documentales `d4d168c` y `d5b8a31` concluyeron SUCCESS. No ejecutan el validador estructural CAPCOT ni acreditan DOI/Crossref.
 
 La línea anterior que atribuía SUCCESS a Semgrep y FAILURE a `46693683450` queda **sustituida por esta corrección**. No se reintentó Semgrep, no se modificó main y no se inspeccionó ningún secreto.
+
+
+## Registro de commits de esta ejecución
+
+- Radar: commit `d4d168cfa60b3ae32834a237d4b42cbe4a06c9e2`; blob leído de vuelta `28f13dad7ab7e1095b240a68126271d9c6c5bc5e`.
+- Control/QA y claims: commit `d5b8a317264985d396eeebc522a4e5bf1499fcd4`; blob leído de vuelta `d5620ffaf6ee454281b549db94b15c051dbba02b`.
+- Corrección de Actions: commit `d038eed3492ff2a38bcbbb6612f3ea7aa50fa6b8`; blob leído de vuelta `4f798ea23f58a0b65d1e4b4e876e084a2626046a`.
+- HEAD documental final observado: `d038eed3492ff2a38bcbbb6612f3ea7aa50fa6b8`. No se observó todavía una corrida del validador CAPCOT ni del dispatch sobre ese HEAD.
