@@ -197,3 +197,45 @@ Respaldo oficial: la página HTML de Google Trends México abrió correctamente:
 6. Los titulares recientes de ScienceDaily sobre el dispositivo neuronal de Princeton y la goma xantana no se cuentan como investigación recién publicada: los artículos originales citados datan de 23-abr-2026 y 15-abr-2026, respectivamente. El segundo es un estudio en ratas; no extrapolarlo a personas.
 
 La shortlist principal de cinco candidatos se conserva. Las novedades anteriores no desplazan candidatos ya verificados: una es reserva de datos oficiales, otra es actualización de misión, una permanece PENDING_SOURCE y dos duplican temas ya presentes. No se creó storyboard ni medio.
+
+
+## Revalidación de cierre — 2026-11-30 23:57 CDMX
+
+### RSS y Google Trends
+
+Se recuperaron cuerpos RSS mediante una ruta alternativa para ScienceDaily (ciencia, salud y espacio), Phys.org, NASA News Release y UNAM Global. El feed de NASA no funciona como radar de comunicados científicos: los elementos visibles fueron una imagen de Hubble, APOD y Earth Observatory. UNAM Global conserva como elemento más reciente visible uno fechado el 18-may-2026; no se usó como actualidad.
+
+Errores exactos de la ruta alternativa:
+- ESA Space Science: `CRAWL_NOT_FOUND`.
+- Nature RSS: `CRAWL_UNEXPECTED_CONTENT_TYPE`.
+- EurekAlert: `CRAWL_NOT_FOUND`.
+- Agencia SINC: `CRAWL_NOT_FOUND`.
+- Google Trends RSS México: `CRAWL_UNEXPECTED_CONTENT_TYPE`.
+
+El respaldo oficial HTML de Google Trends abrió correctamente: https://trends.google.com/trending?geo=MX. México, últimas 24 horas, 189 tendencias; entre las visibles: «sismo hoy» (500K+), «México sub-17 - Argentina sub-17» (100K+), «importación» (20K+), «diciembre» (20K+) y «luna» (2K+). Son señales de búsqueda, no evidencia científica ni confirmación de eventos. Ninguna se convirtió en claim.
+
+### Dos reservas nuevas con fuente primaria y DOI verificados
+
+1. **Supramolecular protein block copolymers encode presynaptic active-zone nanolattices** — *Nature Nanotechnology*, 27-nov-2026. DOI `10.1038/s41565-026-02340-9`. Fuente primaria: https://www.nature.com/articles/s41565-026-02340-9. Crossref respondió `status=ok`, con título y DOI coincidentes; el resolvedor DOI llegó al artículo.
+   - **Observación:** ELKS y RIM forman nanodominios periódicos al reconstituirse en células no neuronales; los puntos ELKS miden aproximadamente 60 nm y el espaciamiento típico de la red es de 130 nm. Cambiar la proporción de proteínas o incorporar proteínas cliente modifica el espaciamiento y la morfología.
+   - **Cálculo:** ninguno; las medidas se transcriben del artículo.
+   - **Inferencia:** el trabajo identifica reglas de autoorganización de una arquitectura presináptica; no demuestra una función neuronal programable ni una aplicación clínica.
+   - **Recomendación:** `RESERVA_VERIFICADA`. Tiene buen potencial visual, pero el mapa geográfico aún no es narrativamente pertinente; no forzar coordenadas de afiliación.
+
+2. **Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells** — *Nature Energy*, 27-nov-2026. DOI `10.1038/s41560-026-02173-9`. Fuente primaria: https://www.nature.com/articles/s41560-026-02173-9. Crossref respondió `status=ok`, con título y DOI coincidentes; el resolvedor DOI llegó al artículo.
+   - **Observación:** moléculas fosfonato con cadenas ciano coordinan litio en dos sitios y estabilizan el entorno dopante de la capa Spiro-OMeTAD. Las celdas optimizadas reportan 26.73% de eficiencia máxima; retuvieron 95% tras 1,000 h de seguimiento en punto de máxima potencia, 95% tras 1,000 h a 85 °C y 91% tras 1,600 h bajo polarización de 1.5 V.
+   - **Cálculo:** ninguno; cifras reportadas por el artículo.
+   - **Inferencia:** el resultado corresponde a la formulación y pruebas descritas; no demuestra estabilidad de todas las celdas de perovskita ni rendimiento de campo.
+   - **Recomendación:** `RESERVA_VERIFICADA`. Es distinto del electrolito para baterías de frío, aunque comparte el eje editorial de litio/materiales energéticos. Mapa del sitio experimental aún por verificar; no usar afiliaciones como sustituto.
+
+### Correcciones de ventana y descarte de titulares reciclados
+
+- **Loss of ancient crustal reservoirs marks a shift in Earth's geodynamic regime**, DOI `10.1098/rspa.2026.0587`: Crossref devolvió `status=ok` y el resolvedor llegó al registro con resumen. La publicación impresa figura el 04-nov-2026 y la publicación en línea el 11-nov-2026; la página editorial directa agotó tiempo de espera. Se corrige el estado anterior `PENDING_SOURCE` a `DOI_Y_RESUMEN_VERIFICADOS_FUERA_DE_VENTANA`: la cobertura de 28-nov no convierte el artículo en una investigación publicada en los últimos siete días.
+- **Denoised vibrometry reveals noncanonical filtering at the apex of the cochlea**, DOI `10.1126/sciadv.aei4634`: Crossref y resolvedor coinciden; publicación 20-nov-2026. La nota de ScienceDaily del 30-nov es cobertura posterior, no publicación nueva. Fuera de la ventana de siete días; además, los experimentos fueron en cobayas, no en personas.
+- **Enhancing Safety and Crashworthiness of Vehicles Using Composite Metal Foam**, DOI `10.3390/jcs10090474`: publicación 03-sep-2026; la nota del 30-nov no es una investigación nueva. El resultado compara modelos de elementos finitos; no son pruebas de choque en vehículos reales.
+- **Revised dust content and grain size of exposed water ice at the North Pole of Mars**, DOI `10.1038/s44453-026-00054-9`: publicación 08-sep-2026; fuera de ventana.
+- **Evolutionary drivers of encephalization and facial reduction in the genus Homo**, DOI `10.1038/s41467-026-74739-w`: Crossref/resolvedor confirman publicación 06-jul-2026; fuera de ventana.
+- **Engineering pH-Responsive trans-Ferulic Acid/κ-Carrageenan Beads...**, DOI `10.1021/acsomega.6c01871`: Crossref/resolvedor confirman publicación 26-oct-2026; la nota institucional del 23-nov y la nota de Phys.org del 30-nov no son la fecha del artículo. Fuera de ventana.
+- La nota «600 years of collective happiness research» no se incorpora: no se verificó un artículo primario/DOI en esta pasada y no debe interpretarse «600 years» como una serie longitudinal de datos.
+
+La shortlist principal de cinco candidatos no cambia. Las dos reservas nuevas quedan verificadas, pero no desplazan la selección ni autorizan storyboard. No hay slot libre autorizado para el 30-nov; no se creó storyboard ni medio.
