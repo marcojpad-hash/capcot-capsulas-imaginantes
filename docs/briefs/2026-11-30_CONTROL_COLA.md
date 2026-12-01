@@ -322,3 +322,11 @@ Resultado de esta pasada: se actualizaron únicamente briefs documentales en la 
 ### Errata de comparación PR #3 posterior a los addenda
 
 La comparación posterior a los dos commits documentales confirma: `main HEAD=9d7a3f6d910cf852652e7cff652db3a3cd08c566`; `merge-base=6397fbd9cc615040c14dfca6f0c08a5456408974` (también el `base_sha` actual del PR #3); `feature HEAD=72850d8dc504a558c535e1f0417005c6aef1e4c2`; 1,723 commits ahead y 647 behind. La mención previa de `6397fbd9` como “main observado” corresponde al merge-base/base del PR, no al HEAD actual de main. PR #3 continúa abierto, draft y no mergeable; no se hizo merge.
+
+
+### Registro de commits documentales y estado final de rama
+
+- Brief radar: `e4f7f79a103bc48a8d6ea4bee7c13b1d977795ff` y corrección de precisión `3ff1c45f99f992d088dcbe3944528efe4d098722`.
+- Brief control: `72850d8dc504a558c535e1f0417005c6aef1e4c2` y errata de comparación `92dfc4ae1ac10f02c9a7303069108471bcc63038`.
+- Los cuatro commits modificaron únicamente los dos briefs documentales, usaron `[skip ci]` y fueron leídos de vuelta. Los cuatro quedaron sin workflow runs ni status checks; no se disparó CI ni dispatch.
+- Último estado consultado antes de este postscript: feature HEAD `3ff1c45f99f992d088dcbe3944528efe4d098722`; main HEAD `9d7a3f6d910cf852652e7cff652db3a3cd08c566`; merge-base/PR #3 base `6397fbd9cc615040c14dfca6f0c08a5456408974`; 1,725 ahead y 647 behind. PR #3 sigue abierto, draft y no mergeable.
