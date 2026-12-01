@@ -328,4 +328,4 @@ No existe archivo `historial_youtube` en los árboles consultados. Los 12 slots 
 
 ### Identidad Git al cierre
 
-El HEAD de código observado antes de escribir el informe fue `2d54dd4b1c94e277a3fc620f33b490118414630a`. El HEAD final de la rama tras los commits documentales de este run es `5b4f2240dcbfbcef5ca065c02c2d1aa87b3fcb7e`. Todos los commits de este run modifican únicamente este brief; no cambiaron storyboards, scripts, workflows, data, cola ni estados.
+El HEAD de código observado antes de escribir el informe fue `2d54dd4b1c94e277a3fc620f33b490118414630a`. El HEAD de código observado antes de documentar fue `2d54dd4b1c94e277a3fc620f33b490118414630a`. Los commits posteriores de este run modificaron únicamente este brief; no cambiaron storyboards, scripts, workflows, data, cola ni estados.
