@@ -183,3 +183,135 @@ Además, elefantes 07:00 colisiona con Odiseo en `main`; minería 07:00 colision
 - **Actions main:** run trabajador `46627387163` SUCCESS (2026-12-01 10:31:11Z); el log termina en `[trabajador] sin trabajo en cola.` Run callback `46630432104` SUCCESS (10:49:36Z); el log no muestra salida `creado:` ni `ya existe:`, por lo que no hay evidencia de issues callback nuevos en ese run.
 - **Actions feature:** run `46526348748` SUCCESS valida únicamente `proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json`; ejecuta `validar_storyboard.py` sin `--check-doi`. No acredita DOI/Crossref ni valida los 20 expedientes de este corte.
 - Sin promoción, redispatch, workflow manual, cambios de `data/*.json`, producción ni publicación.
+
+
+## Reauditoría de cierre — 2026-12-01 15:42 CDMX
+
+**Rama auditada:** `feature/capcot-video-discovery-continuity`  
+**HEAD observado:** `2d54dd4b1c94e277a3fc620f33b490118414630a` (commit documental; no añadió storyboards).  
+**Alcance:** relectura de briefs, inventario, contratos, plantilla, catálogo, todos los JSON de `data/`, registro, procesador, workflow, proyectos del día, lote 5–7 nov, backlog con QA pendiente/inválido/contradictorio, cola, bloqueados, handoffs, salidas, publicaciones, main y PR abiertos.
+
+### 1. Briefs e inventario vigente
+
+- `docs/briefs/2026-12-01_RADAR_CAPCOT.md` contiene cinco candidatos: resiliencia de bosques, integración social de elefantes huérfanos, minería/PM2.5, nanorrejillas presinápticas ELKS/RIM y bloqueo molecular de litio en perovskitas.
+- En la rama feature hay **dos** storyboards con fecha objetivo 1-dic: `2026-12-01_diversidad-resiliencia-bosques` y `2026-12-01_elefantes-huerfanos-integracion-social`. Hay un borrador futuro: `2026-12-02_mineria-pm25-regional`. Los otros dos candidatos del radar no tienen storyboard en `proyectos/`.
+- El árbol contiene 98 rutas `proyectos/*/storyboard.json`. Se hizo inventario de sus QA y estados; siete artefactos sin fecha son demos/lotes heredados, no slots activos. Los borradores fechados del lote 5–7 nov fueron creados/confirmados en GitHub el 18-nov, aunque su `fecha_objetivo` sea 5, 6 o 7-nov. Los tres proyectos 1–2 dic de feature tienen su último commit el 29-nov.
+- No apareció un storyboard nuevo en feature después de la última ejecución del auditor; el HEAD actual posterior es documental. Sí apareció en **main** un paquete nuevo: `2026-12-01_biopykrete-super-hielo`, commit `f8c6f152c140e9c7f014dc3bc3d1b28faeabf5ad`, 2026-12-01 16:38:27Z.
+- `cola/entrada/` de feature no contiene ningún JSON plano ni paquete del 1-dic. El único paquete de entrada de feature es el robot del 9-nov, anidado. En main hay un paquete del 1-dic para BioPykrete, también anidado.
+
+### 2. Proyectos del día y del siguiente slot
+
+| Project ID | Creación/último commit | Fecha objetivo / slot | Escenas | Palabras | Total con cortinilla | QA narrativo leído de GitHub | Estado de handoff |
+|---|---|---|---:|---:|---:|---|---|
+| `2026-12-01_diversidad-resiliencia-bosques` | 29-nov | 1-dic / 17:00 | 8 | 196 | 84 s | **FAIL 78** | NOT_DISPATCHABLE; RECEPCION_GROK_NO_CONFIRMADA |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | 29-nov | 1-dic / 07:00 | 8 | 189 | 84 s | **PASS 88** | NOT_DISPATCHABLE; RECEPCION_GROK_NO_CONFIRMADA |
+| `2026-12-02_mineria-pm25-regional` | 29-nov | 2-dic / 07:00 | 8 | 188 | 84 s | **FAIL 78** | NOT_DISPATCHABLE; RECEPCION_GROK_NO_CONFIRMADA |
+
+Los tres cumplen en revisión estática: 7–9 escenas, 170–235 palabras, gancho de máximo seis palabras, 78 s de escenas + cortinilla de 6 s, voz `edge-tts / es-MX-JorgeNeural / +7% / -2Hz`, seis campos de `narrative_contract`, `source_ids` resueltos, `prompt_base` literal del catálogo, mapa y capa de dato, ambiente/SFX, `approved_assets=[]`, `export.render_status=NOT_GENERATED` y ninguna ruta de assets. Esto es **revisión estática**, no ejecución del validador oficial. Los DOI almacenados como verificados no se revalidaron contra Crossref en este run.
+
+- Bosques: `giro_cientifico_explicado=false`; flags `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO` y `STAKES_INSUFICIENTES`.
+- Elefantes: los siete checks true y `critical_flags=[]`; se conserva PASS 88, sin repetir lectura porque la narración no cambió desde el commit de QA del 29-nov.
+- Minería: `giro_cientifico_explicado=false`; flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`.
+
+`slot_cesta` no está informado en los dos storyboards del 1-dic; minería conserva `manana`. No se infiere una cesta ausente.
+
+### 3. Paquete nuevo en main y cruce de ramas
+
+`main:proyectos/2026-12-01_biopykrete-super-hielo/programacion.json` fija `publish_at=2026-12-01T23:15:00Z`, equivalente a 17:15 CDMX, con `estado=programado_paquete_listo_falta_montar` y privacidad `private→público a esa hora`. El mismo paquete está en `main:cola/entrada/2026-12-01_biopykrete-super-hielo/storyboard.json`, pero en directorio anidado.
+
+- No es el mismo minuto que bosques (17:00), pero sí cae dentro de la misma ventana activa 16:30–18:00: **CONFLICTO_DE_VENTANA_ENTRE_RAMAS / PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No se crea un segundo paquete en esa ventana.
+- El storyboard main tiene 7 escenas, 126 palabras, 71.5 s de escenas + 6 s de cortinilla = 77.5 s frente a target 85; carece de `narrative_contract`, `narrative_qa` y los seis campos narrativos por escena. Introduce `asset_filename` en las siete escenas y `export.filename=capsula.mp4`; no contiene `approved_assets=[]` ni `export.render_status=NOT_GENERATED`. No es preproducción apta.
+- Las rutas `frames/scene_00*.jpg` y `capsula.mp4` referidas no aparecen en el árbol Git: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. No se afirma que esos medios existan.
+- El plan main reserva 1-dic 07:00 para Odiseo; coincide con el slot de elefantes, aunque el plan no incluye un video_id para Odiseo. Se registra conflicto de slot por reserva explícita del plan, no recepción ni publicación confirmada.
+- El plan main reserva 2-dic 07:00 para Odín, video_id `Cgh3iGoZp4M`: **CONFLICTO_DE_SLOT_ENTRE_RAMAS** con minería.
+- La parrilla main del 30-nov reserva 07:00 para Tiresias, video_id `OBhUXGQVEm0`; feature tiene rapaces a 07:00. Main también tiene Silicio aromático programado a 17:15, misma ventana que el borrador de líquenes a 17:00.
+
+**Corrección del conteo de cupo de 1-dic:** la lectura anterior 6/5 no incluía el paquete main BioPykrete añadido el 1-dic. El gate implementado lee el plan main y los paquetes main con `programacion.json`; para 1-dic observa cuatro entradas del plan + BioPykrete + dos proyectos feature = **7/5**. Para 2-dic observa cuatro entradas del plan + minería = **5/5**. Para 30-nov observa cuatro entradas del plan + Silicio a 17:15 + los dos proyectos feature = **7/5**. Es inferencia estática del camino de código, no salida de una ejecución de `rotacion.py`. El gate cuenta las entradas del plan por fecha incluso si 00:30/12:00 quedan fuera de ventanas activas.
+
+### 4. Cola, dispatch y recepción Grok
+
+- `.github/workflows/capcot-grok-dispatch.yml` escucha `cola/entrada/*.json`; el selector manual usa `cola/entrada/${project_id}.json` y el modo all ejecuta búsqueda con `-maxdepth 1`. No reconoce `cola/entrada/<project_id>/storyboard.json`.
+- El procesador `scripts/procesar_cola.py` sí recorre archivos planos y `*/storyboard.json`, y filtra por fecha del archivo. Su fecha por defecto es la local CDMX actual, pero `--fecha` permite pasar una fecha histórica: el filtro depende del argumento y no impide explícitamente que se invoque con una fecha pasada.
+- `scripts/registro_editorial.py` recorre storyboards a profundidad en proyectos/cola/bloqueados/salidas. Los handoffs de `handoffs/grok_inbox/` se reportan por una función separada; no se deben confundir con registros individuales de Grok.
+- El único paquete feature en cola sigue siendo `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json`: **NOT_DISPATCHABLE** por estar anidado. El marker `handoffs/grok_inbox/2026-11-09_dato-robot-ensambla-orbita.json` tiene `status=pending`, `branch=main`, `created_at=2026-11-09T18:39:54-06:00` y receipt_id `repo-2026-11-09_dato-robot-ensambla-orbita-7ea62b5e0081`. Prueba marker/payload pendiente, no lectura por Grok.
+- El paquete main BioPykrete también está anidado y no coincide con el selector plano.
+- Se consultaron 20 rutas individuales `cola/estado/<project_id>.json` (los 3 proyectos 1–2 dic, los 12 del lote 5–7 nov, robot 9-nov, los 2 proyectos 18-nov y los 2 del 30-nov): **todas devolvieron HTTP 404**. Para cada una se conserva exactamente **RECEPCION_GROK_NO_CONFIRMADA**. La ruta de estado también devuelve 404 para BioPykrete en main.
+- `data/cola.json` conserva un fallo histórico del 31-oct cuya ruta plana `cola/entrada/2026-10-31_pardelas-jetlag-solar.json` devuelve 404. No se reconstruyó ni se creó ningún archivo.
+
+### 5. Lote obligatorio 5–7 nov: agenda, QA y estructura
+
+Los 12 storyboards actuales coinciden exactamente con `data/horario_semana_2026-11-01_07.json` en `project_id`, `fecha_objetivo`, `slot_local` y `slot_cesta`. Sus fechas objetivo son 5–7 nov, pero los archivos fueron creados/confirmados el 18-nov. No hay desajuste de tema-slot en el lote. El storyboard canónico `2026-11-05_inter-arboles-se-comunican` sigue tratando redes micorrícicas comunes y Karst et al. 2023: **no se marca desajuste temático**. Su QA permanece FAIL 78 por apertura genérica, no por tema.
+
+| Project ID | Escenas / palabras | QA vigente | Checks false | Critical flags |
+|---|---:|---|---|---|
+| `2026-11-05_kids-dia-en-venus` | 7 / 170 | PASS 88 | ninguno | [] |
+| `2026-11-05_comida-palomitas` | 8 / 177 | FAIL 82 | apertura_in_medias_res; progresion_por_escena | `APERTURA_DEFINICIONAL_NO_IN_MEDIAS_RES`; `ESCENA_6_REITERA_CAUSAS_DE_GRANOS_NO_REVENTADOS_SIN_INFORMACION_NUEVA` |
+| `2026-11-05_inter-arboles-se-comunican` | 7 / 169 | FAIL 78 | apertura_in_medias_res | `APERTURA_GENERICA_NO_IN_MEDIAS_RES` |
+| `2026-11-05_inter-rayo-globular` | 7 / 178 | FAIL 81 | apertura_in_medias_res | `APERTURA_HISTORICA_DESCRIPTIVA_NO_IN_MEDIAS_RES` |
+| `2026-11-06_kids-ballena-azul-corazon` | 7 / 170 | FAIL 80 | payoff_cierre_apertura | `PAYOFF_SOBREAFIRMA_CASI_SE_DETIENE` |
+| `2026-11-06_comida-aguacate-negro` | 7 / 181 | FAIL 79 | progresion_por_escena; transiciones_causales | `REPETICION_ESCENAS_5_6_SIN_AVANCE_CAUSAL` |
+| `2026-11-06_inter-ranas-congeladas` | 7 / 184 | FAIL 83 | progresion_por_escena; transiciones_causales | `REPETICION_ESCENAS_5_6_LIMITES_DE_ESPECIE_Y_CONDICIONES` |
+| `2026-11-06_inter-arena-cantante` | 7 / 206 | PASS 94 | ninguno | [] |
+| `2026-11-07_kids-huesos-bebe` | 7 / 179 | FAIL 82 | progresion_por_escena; transiciones_causales | `ESCENA_6_REPITE_VARIACION_DE_CONTEO_Y_FUSION` |
+| `2026-11-07_comida-hielo-caliente` | 7 / 178 | FAIL 81 | apertura_in_medias_res | `APERTURA_DE_CREENCIAS_NO_IN_MEDIAS_RES` |
+| `2026-11-07_inter-pulpo-suenos` | 7 / 173 | FAIL 72 | progresion_por_escena; transiciones_causales; giro_cientifico_explicado; limite_evidencia_explicito; payoff_cierre_apertura | `FUENTE_PRIMARIA_CORRESPONDE_A_OCTOPUS_LAQUEUS_NO_INSULARIS`; `REPETICION_ESCENAS_5_6_Y_PAYOFF_VAGO` |
+| `2026-11-07_inter-nubes-pesan` | 7 / 227 | FAIL 78 | progresion_por_escena; transiciones_causales; payoff_cierre_apertura | `ESCENA_7_REITERA_CIFRA_Y_LIMITE_SIN_PAYOFF_DE_SUSPENSION` |
+
+Los 12 tienen cortinilla de 6 s, target 84 s, total 84 s, gancho ≤6 palabras, voz correcta, source_ids resueltos, prompt_base del catálogo, ambiente/SFX y `approved_assets=[]`, `NOT_GENERATED`, sin `asset_filename`/rutas de assets. **La estructura estática no pasa en ninguno:** faltan en todas las escenas los seis campos exigidos por la plantilla/validador: `dramatic_beat`, `scene_function`, `causal_bridge_from_previous`, `question_state`, `reason_to_continue` y `new_information`. Árboles además tiene 169 palabras (una debajo del mínimo) y no tiene capa de mapa ni de dato/gráfico. Por tanto, los dos PASS narrativos (Venus 88 y Arena 94) **no son promovibles**.
+
+- Los bloqueados con alias `2026-11-05_inter-arboles-mito-respiran` y `2026-11-07_extra-nubes-pesan` son variantes/material de origen, no sustituyen al storyboard canónico. `extra-nubes-pesan` conserva el mismo project_id de nubes; no se cuenta como segundo proyecto.
+- Main registra `2026-11-07_comida-hielo-caliente` con YouTube ID `HSgrnejAcaI`, publishAt 2026-11-11T19:30:00Z (13:30 CDMX), privacidad `private→public`; la nota dice que el ID ya no aparecía en el canal al 12-nov, pero TikTok/Facebook sí figuran publicados. Main registra `2026-11-07_inter-nubes-pesan` con YouTube ID `4Qpl17Ts_vI`, publishAt 2026-11-12T13:00:00Z (07:00 CDMX), privacidad public y TikTok/Facebook publicados. Ambos tienen QA narrativo FAIL registrado el 18-nov después de su publicación: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**.
+- Main tiene otro proyecto, `2026-11-07_arboles-comunicacion-bosque`, publicado 13-nov 13:30 con ID `EX0W3q-yKRw`; es un project_id distinto, pero comparte tema general con el storyboard canónico de árboles. Se registra solapamiento temático, no desajuste de tema-slot.
+- Main tiene `2026-11-07_barreleye-4k` programado como paquete a 17:15 CDMX (`publish_at=2026-11-07T23:15:00Z`), `mp4=false`, `yt_programado=false`. Está en la misma ventana 16:30–18:00 que pulpo 17:00 y nubes 17:45: conflicto de ventana, aunque no publicación confirmada.
+- Los registros de publicación de Hielo/Nubes/Árboles refieren MP4 que no aparecen en el árbol Git: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. No se afirma que existan localmente.
+
+### 6. Backlog interdía y QA contradictorio
+
+Los QA ya existentes se conservaron; no se repitió lectura fría cuando el commit más reciente solo tocó fuentes, metadatos o el propio registro QA y la narración no cambió.
+
+- **31 borradores del 24–30 oct** mantienen `narrative_qa=FAIL`, score 0 y `REVISION_INDEPENDIENTE_AUSENTE`: 24-oct (abejas-bullying, ideonella-pet, osedax-comehuesos, serpientes-que-ruedan); 25-oct (ave-jurasica-sin-vuelo, corales-contacto, reina-olor, sueno-electricidad-qom); 26-oct (baffin-bay-ice-shelf, catrina-posada-monerismo, hongo-gente-diminuta, papel-picado-dia-muertos, papel-picado-dia-muertos_parte2, pimiento-verde-rojo); 27-oct (cempasuchil-ciencia, corneja-decision-rapida, ddm-parte3-pomuch, familia-ajolote, kids-serpiente-voladora, noct-anfibio-marino); 28-oct (ddm-parte4-templo-mayor, familia-voyager-disco-oro, kids-titanoboa, monarca-almas, mosquito-fruitless-audicion, noct-lince-milanos, pan-de-muerto-huesos); 29-oct (juno-choque-proa, muralismo-cu); 30-oct (arqueas-origen-eucariotas, kromdraai-primera-fecha).
+- 31-oct: murcielagos FAIL 72; pardelas FAIL 0; sequías FAIL 56; SmartPE FAIL 80. 1-nov: cebolla FAIL 79 y pulpo FAIL 72. 2-nov: pan-duro FAIL 84.
+- 9-nov robot: QA PASS 90 y revisión_basis correcta; su entrada anidada no es despachable y el marker pending no acredita recepción. Se conserva fuera de un nuevo dispatch.
+- 15-nov Quasar: FAIL 0, con revisión independiente no acreditada; no se promueve.
+- 18-nov catorce campos hidrotermales: FAIL 68, permanece en proyectos. Kuroshio: PASS 90; Actions run 46526348748 validó estructura, pero no ejecutó `--check-doi`; su `ESTADO_EJECUCION.md` conserva correctamente `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`.
+- 19-nov luz/dos manos PASS 91 y estrella/dentro de estrella PASS 90, pero ambos `estado=BORRADOR_INVESTIGADOR_PENDIENTE_AUDITOR`: discrepancia documental porque el JSON ya contiene PASS independiente. No se cambió el estado ni se promovió; DOI y demás compuertas siguen pendientes.
+- 20-nov sapropeles PASS 91 (DOI pendiente); marea cerebral FAIL 82.
+- 21-nov Fentale PASS 90; Homo erectus FAIL 83; pulsar gamma FAIL 83.
+- 22-nov BAO FAIL 84; genes/estatura FAIL 72; Voyager FAIL 83; yubarta PASS 90.
+- 23-nov supersequías FAIL 82; biodiversidad tropical FAIL 82.
+- 27-nov PAV1 PASS 90 pero falla estructura estática por ambiente/SFX incompleto; registros intermareales PASS 90 y estructura estática correcta, sin ejecución DOI.
+- 28-nov llantas PASS 90 y estructura estática correcta, sin ejecución DOI.
+- 30-nov líquenes PASS 93 pero falla estructura estática por ausencia de capa de dato/gráfico y ambiente/SFX incompleto; rapaces FAIL 82. Main reserva Tiresias 07:00 y Silicio 17:15, por lo que ambos slots feature chocan por minuto/ventana.
+- Los siete artefactos demo/lote sin fecha no tienen narrative_qa; se conservan como material de prueba, fuera de selección y promoción.
+
+### 7. Temas, estilos y frescura de data
+
+Se leyeron todos los JSON de `data/` existentes; ninguno se modificó. La rama feature está más atrasada que main:
+
+| Archivo | Feature | Main |
+|---|---|---|
+| `publicaciones.json` | 22 registros, último 31-oct | 62 registros, último 24-nov |
+| `rotacion.json` | 27 registros, último 31-oct | 39 registros, último 21-nov |
+| `horarios.json` | actualizado 9-nov | actualizado 23-nov |
+| `temas_del_dia.json` | último 28-oct | último 28-oct |
+| `estilos_usados.json` | 21 entradas, sin fecha propia | 32 entradas, referencias de proyecto hasta 11-nov |
+| `cola.json` | conserva fallo del 31-oct con ruta inexistente | no reemplaza al inventario real de cola |
+
+Los estilos del catálogo existen y sus prompt_base coinciden, pero la rotación no puede certificarse con registros incompletos. Repeticiones observables entre storyboards y outputs: `papel_rasgado_capas` (árboles 5-nov y ranas 6-nov; también sinergia-algas y árbol main publicado), `dibujo_cientifico_scratchboard` (ballena y ADN main), `linea_fina` (aguacate y comida main), `art_deco_poster` (arena y Juno main), `amigurumi` (pulpo 7-nov y elefantes 1-dic) y `atlas_antiguo` (nubes 7-nov, Kuroshio 18-nov, intermareales 27-nov y minería 2-dic). No se cambian estilos ni decisiones editoriales.
+ 
+No existe archivo `historial_youtube` en los árboles consultados. Los 12 slots del lote 5–7 nov no contienen IDs históricos que indiquen duplicado. No se borró ni canceló ningún ID externo.
+
+### 8. Actions, PRs y ejecución real
+
+- Último CI de la rama: Actions **46526348748**, run 30, SUCCESS, 30-nov 22:22:02Z, commit `c4542dd74621a40a99f31a9e04a906bc81674219`. Ejecutó `python scripts/validar_storyboard.py proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json` y comprobaciones de `approved_assets=[]` / `NOT_GENERATED`; no usó `--check-doi`, no valida los proyectos 1–2 dic ni el lote 5–7 nov, y no corresponde al HEAD actual.
+- Último run del workflow `capcot-grok-dispatch` encontrado: run 129, 1-nov, FAILURE; GitHub no devolvió jobs ni logs, por lo que no hay error literal disponible para ese run.
+- Último run de entrega automática legado: run 147, 1-nov, FAILURE. Log literal: **`Falta configurar GROK_WEBHOOK_URL.`** No se obtuvo evidencia de que `GROK_WEBHOOK_TOKEN` falte; no se consultaron valores de secretos.
+- PR abiertos y no integrados: #3 feature→main (workflow, scripts, contratos, plantillas y data); #14 `chatgpt/quasar-audit-fixes-20261115`→main (storyboard/ledger, añade `asset_filename` a ocho escenas y conserva QA FAIL 82; no apto); #15 `codex/doi-and-map-validation`→feature (validador/tests; no ejecutado ni integrado); #6 `chatgpt/supervisor`→feature (workflow supervisor separado, `secrets: inherit`). No se hizo merge ni se trató ningún PR como integrado.
+- No se revisaron APIs porque no se encontró un cambio oficial nuevo sustentado que afecte este contrato.
+
+### 9. Resultado de este corte
+
+- **Cero promociones.** Los dos PASS del lote 5–7 nov fallan estructura; elefantes 1-dic tiene PASS pero colisiona con el plan main y el cupo; el resto falla QA, estructura, DOI o slot.
+- **Cero escrituras** en `cola/entrada/`, `cola/bloqueados/`, `cola/estado/`, `data/*.json`, storyboards, main, workflows, secretos o permisos.
+- **Cero producción:** no se generaron cápsulas, frames, imágenes, voz, audio, video, renders o placeholders; no se publicó, no se despachó payload y no se consumieron créditos.
+- Único cambio de este run: actualización de este documento de control. La revisión estática no se presenta como ejecución del validador oficial.
