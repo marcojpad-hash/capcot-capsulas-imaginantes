@@ -125,7 +125,7 @@ El lector web volvió a rechazar los RSS XML con los errores de tipo de contenid
 
 ## Revalidación de RSS, DOI y Trends — 2026-11-30 17:56 CDMX
 
-Se reintentó la lectura de las diez fuentes de `scripts/tendencias.py`, Google Trends RSS México y las rutas DOI mediante el lector web alternativo. Estos resultados describen la limitación del lector; no demuestran por sí solos que los servicios RSS estén caídos. El script local `scripts/tendencias.py` no se ejecutó en esta pasada.
+Se volvió a solicitar la lectura de las diez fuentes de `scripts/tendencias.py` y Google Trends RSS México mediante el lector web alternativo. La respuesta por lotes no expuso cada resultado individual; los errores exactos por fuente que siguen disponibles son los documentados en las pasadas de 12:01 y 13:58. Describen la limitación de este lector y no demuestran por sí solos que los servicios RSS estén caídos. El script local `scripts/tendencias.py` no se ejecutó en esta pasada.
 
 - ScienceDaily ciencia, salud y espacio (tres endpoints): `(400) Unsupported content-type: application/xml`.
 - Phys.org: `(400) Unsupported content-type: text/xml`.
@@ -137,6 +137,6 @@ Se reintentó la lectura de las diez fuentes de `scripts/tendencias.py`, Google 
 
 **Respaldo oficial:** abrió la página HTML de Google Trends México, últimas 24 horas, con **217 tendencias**. Entre las señales visibles: Guadalajara–Pachuca (1M+), «sismo hoy» (500K+), «tormenta eléctrica» (10K+), «cambio climático» (2K+) e «importación» (10K+). Son búsquedas, no confirmación de sucesos ni evidencia científica; no se convirtieron en claims.
 
-Las cinco consultas Crossref y las cinco consultas a doi.org tampoco pudieron revalidarse desde este lector: las rutas devolvieron errores de acceso; la resolución de `10.1016/j.cell.2026.11.002` devolvió `403 Forbidden`. No se interpreta esto como DOI inválido. Se conserva la evidencia previa de Crossref/resolvedor para los candidatos 1–3 sin presentarla como verificación nueva; los candidatos 4–5 permanecen `PENDING_SOURCE`. No se añadieron candidatos ni se cambió la selección.
+El reintento por lotes de Crossref/doi.org no produjo una respuesta individual legible para los diez endpoints, así que no se atribuye un resultado a todos. Verificación individual visible en esta pasada: `https://api.crossref.org/works/10.1038/s41565-026-02339-2` devolvió `URL ... is not accessible via this tool`; `https://doi.org/10.1016/j.cell.2026.11.002` devolvió `403 Forbidden`. Ninguno de esos errores demuestra DOI inválido. Se conserva la evidencia previa de Crossref/resolvedor para los candidatos 1–3 sin presentarla como verificación nueva; los candidatos 4–5 permanecen `PENDING_SOURCE`. No se añadieron candidatos ni se cambió la selección.
 
 La shortlist de cinco candidatos permanece intacta. No hay slot autorizado libre para desarrollar storyboard; no se creó storyboard ni medio.
