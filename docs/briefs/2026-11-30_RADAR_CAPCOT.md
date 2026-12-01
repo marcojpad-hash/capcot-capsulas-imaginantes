@@ -142,7 +142,7 @@ El reintento por lotes de Crossref/doi.org no produjo una respuesta individual l
 La shortlist de cinco candidatos permanece intacta. No hay slot autorizado libre para desarrollar storyboard; no se creó storyboard ni medio.
 
 
-## Revalidación 2026-11-30 20:05 CDMX — run 11
+## Revalidación de cierre 2026-11-30 20:05 CDMX
 
 ### Fuentes de tendencias: errores exactos y respaldo
 
