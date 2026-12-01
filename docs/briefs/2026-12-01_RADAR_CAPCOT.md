@@ -177,7 +177,8 @@ No duplican los temas del corte previo. Ninguno queda seleccionado ni asignado a
 5. **APTO_CON_RESTRICCION — Ensayo PITSTOP-Fluids en sepsis prehospitalaria**
    - Publicación en línea: 24 nov 2026. *Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial*, JAMA.
    - Observación: el ensayo informa 1,686 participantes aleatorizados y 1,646 analizados; la estrategia de fluidos más liberal no redujo la mortalidad frente a la atención habitual en la población y el contexto estudiados.
-   - Registro oficial PubMed con resumen y DOI: https://pubmed.ncbi.nlm.nih.gov/43076208/\n   - Artículo original: https://jamanetwork.com/journals/jama/fullarticle/2857282 — la apertura directa no pudo completarse.
+   - Registro oficial PubMed con resumen y DOI: https://pubmed.ncbi.nlm.nih.gov/43076208/
+   - Artículo original: https://jamanetwork.com/journals/jama/fullarticle/2857282 — la apertura directa no pudo completarse.
    - DOI: 10.1001/jama.2026.25614. El registro PubMed incluye el DOI y el resumen; el resolvedor redirigió a `cdn.jamanetwork.com/article-minimal/2857282`, destino que no abrió desde esta herramienta. Crossref REST tampoco.
    - Cálculo: se conservan los tamaños de muestra publicados; no se recalculan porcentajes ni subgrupos.
    - Inferencia editorial: el resultado no equivale a “menos líquidos siempre es mejor” ni a una recomendación para pacientes individuales.
@@ -185,6 +186,6 @@ No duplican los temas del corte previo. Ninguno queda seleccionado ni asignado a
 
 ### Compuertas del corte
 
-- DOI/resolvedor: APS resuelto; Nature y JAMA tienen DOI visible en página primaria, pero el resolvedor no fue accesible; Wiley quedó redirigido sin acceso a la página final; Cell devolvió 403. Crossref REST no pudo consultarse para ninguno.
-- Fuente: tres candidatos tienen página primaria accesible (APS, Nature y JAMA); Cell y Advanced Materials quedan `PENDING_SOURCE` para desarrollo hasta recuperar acceso editorial.
+- DOI/resolvedor: APS resuelto. Nature devolvió redirección 500 a `idp.nature.com`; Cell devolvió 403 tanto en editor como en resolvedor; Wiley redirigió con 500 a la página editorial; JAMA redirigió con 500 a su CDN. Crossref REST no pudo consultarse para ninguno.
+- Acceso: solo APS dejó abrir la página de revista y resolver el DOI. Nature, Cell y Advanced Materials quedan `PENDING_SOURCE`; JAMA queda `APTO_CON_RESTRICCION` únicamente para afirmaciones presentes en el resumen PubMed, sin extrapolar ni añadir detalles de texto completo.
 - No se creó storyboard: los slots del 1 y 2 dic ya están ocupados o en conflicto con la programación de `main`, y la rotación de la rama sigue desactualizada. No se asignó tema, estilo ni estado editorial.
