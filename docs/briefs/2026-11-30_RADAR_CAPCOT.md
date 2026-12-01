@@ -121,3 +121,22 @@ Los endpoints directos de Crossref y doi.org para los tres candidatos ya verific
 La página oficial de Google Trends mostró México, últimas 24 horas, 214 tendencias (página 1–25 de 214). Entre las señales visibles: «sismo hoy» (500K+, iniciado hace 8 h), «tormenta eléctrica» (10K+, hace 9 h), «cambio climático» (1K+, hace 7 h) e «importación» (5K+, hace 4 h); la lista está dominada por búsquedas deportivas y de actualidad. Son señales de búsqueda, no confirmación de sucesos ni evidencia científica. No se convirtió ninguna en claim ni storyboard.
 
 El lector web volvió a rechazar los RSS XML con los errores de tipo de contenido/acceso ya documentados a las 12:01 y 13:58; el script local `scripts/tendencias.py` no se ejecutó en esta pasada. La shortlist de cinco candidatos permanece intacta; no hay slot autorizado libre y no se creó storyboard.
+
+
+## Revalidación de RSS, DOI y Trends — 2026-11-30 17:56 CDMX
+
+Se reintentó la lectura de las diez fuentes de `scripts/tendencias.py`, Google Trends RSS México y las rutas DOI mediante el lector web alternativo. Estos resultados describen la limitación del lector; no demuestran por sí solos que los servicios RSS estén caídos. El script local `scripts/tendencias.py` no se ejecutó en esta pasada.
+
+- ScienceDaily ciencia, salud y espacio (tres endpoints): `(400) Unsupported content-type: application/xml`.
+- Phys.org: `(400) Unsupported content-type: text/xml`.
+- NASA News Release: `(400) Unsupported content-type: application/rss+xml`.
+- ESA Space Science: `404 Not Found`.
+- Nature: `(400) Unsupported content-type: application/rss+xml`.
+- EurekAlert, Agencia SINC y Google Trends RSS México: `URL ... is not accessible via this tool`.
+- UNAM Global: `(400) Unsupported content-type: application/rss+xml`.
+
+**Respaldo oficial:** abrió la página HTML de Google Trends México, últimas 24 horas, con **217 tendencias**. Entre las señales visibles: Guadalajara–Pachuca (1M+), «sismo hoy» (500K+), «tormenta eléctrica» (10K+), «cambio climático» (2K+) e «importación» (10K+). Son búsquedas, no confirmación de sucesos ni evidencia científica; no se convirtieron en claims.
+
+Las cinco consultas Crossref y las cinco consultas a doi.org tampoco pudieron revalidarse desde este lector: las rutas devolvieron errores de acceso; la resolución de `10.1016/j.cell.2026.11.002` devolvió `403 Forbidden`. No se interpreta esto como DOI inválido. Se conserva la evidencia previa de Crossref/resolvedor para los candidatos 1–3 sin presentarla como verificación nueva; los candidatos 4–5 permanecen `PENDING_SOURCE`. No se añadieron candidatos ni se cambió la selección.
+
+La shortlist de cinco candidatos permanece intacta. No hay slot autorizado libre para desarrollar storyboard; no se creó storyboard ni medio.
