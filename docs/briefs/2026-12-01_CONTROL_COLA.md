@@ -544,3 +544,66 @@ No se ejecutó un validador local: no hay runtime local del repositorio en esta 
 - Relectura de Actions: los CodeQL runs `46759013063`, `46759024241`, `46759438779` y `46759523971` concluyeron SUCCESS. El run más reciente `46759968572` para `d7328025` seguía en progreso al último sondeo. Son checks CodeQL; ninguno ejecuta `scripts/validar_storyboard.py` ni `--check-doi`.
 - El estado de `main` y los resultados de Semgrep/Gitleaks no cambian esta conclusión. La revisión del log de Gitleaks solo registra el conteo de tres coincidencias históricas; no se copia ningún valor ni huella de secreto.
 - Por tanto, las referencias a runs CodeQL “en progreso” de los commits `d4d168c` y `d5b8a31` en la sección previa describen un snapshot anterior: ambos ya concluyeron SUCCESS. No equivalen a QA estructural ni DOI.
+
+## Revalidación adicional — 2026-12-01 16:29 CDMX
+
+### HEAD, inventario y Actions
+
+- Rama de trabajo: `feature/capcot-video-discovery-continuity`, HEAD `0565a1056cd3661e70ae22574737b50fad9bd65c`.
+- `main` consultada en solo lectura, HEAD `0c993155fe8ff5a9963d616c6063e7a86b33872d`.
+- Inventario de la rama de trabajo: 98 `storyboard.json` en `proyectos/`, 90 con fecha en el ID y 8 sin fecha. Los tres borradores actuales siguen siendo los dos del 1 dic y el del 2 dic; no apareció un cuarto borrador posterior.
+- Última Action de validación de preproducción: run `46526348748`, Kuroshio, éxito. El log ejecutó `python scripts/validar_storyboard.py` sin `--check-doi`; acredita esa validación estructural de Kuroshio, no DOI/Crossref.
+- `capcot-grok-dispatch.yml`: los últimos 100 runs no muestran ejecución reciente; las últimas ejecuciones de ese workflow son del 1 nov y fallaron. No se disparó ningún workflow.
+- En `main`, `Push on main` terminó en éxito; Gitleaks `46756422505` falló el 1 dic 22:07Z y Semgrep `46693684565` falló el 1 dic 16:38Z. No se abrieron logs de Gitleaks para evitar exponer posibles valores sensibles.
+
+### Borradores actuales en la rama de trabajo
+
+Lectura estática y de metadatos; no se ejecutó el validador sobre estos tres archivos y no se repitió QA narrativo:
+
+| Proyecto | SHA del storyboard | QA existente | Escenas / palabras | Duración con cortinilla | Gancho/título | Estado |
+|---|---|---:|---:|---:|---:|---|
+| `2026-12-01_diversidad-resiliencia-bosques` | `80d02f8551c1993d423ac2f32e74ee01f1fb2a88` | FAIL / 78 | 8 / 196 | 84 s | 5 palabras | BORRADOR; no apto |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | `cf9d76d343a9b8017e140ccdf646f3dc7ececdec` | PASS / 88 | 8 / 189 | 84 s | 6 palabras | QA PASS existente; no promovible por slot |
+| `2026-12-02_mineria-pm25-regional` | `17dd8328ccf92d3d12b7ec7beacf6c88d66553e7` | FAIL / 78 | 8 / 188 | 84 s | 6 palabras | BORRADOR; no apto |
+
+Comprobaciones estáticas de los tres: 9:16, voz `es-MX-JorgeNeural` con `+7%` y `-2Hz`, `prompt_base` coincidente con el catálogo para sus tres estilos, capas `mapa` y `dato`, ambiente y SFX por escena, 78 segundos de escenas + cortinilla de 6 segundos, `approved_assets=[]`, `export.render_status=NOT_GENERATED`, sin `export.filename` y `publicacion.status=PENDIENTE_DECISION_GROK`. No se encontró `ESTADO_EJECUCION.md` para estos proyectos. No se alteró ningún `narrative_qa`.
+
+### Slots y procesamiento preexistente en main
+
+- **1 dic, 07:00:** el plan de `main` reserva el slot para Odiseo. Coincide exactamente con `2026-12-01_elefantes-huerfanos-integracion-social`: `CONFLICTO_DE_SLOT_ENTRE_RAMAS`.
+- **1 dic, 17:00:** el storyboard de bosques no coincide exactamente con el programa de BioPykrete a las 17:15, pero ambos están en la misma ventana de tarde y la capacidad diaria está completa: `CONFLICTO_DE_VENTANA_ENTRE_RAMAS`, no conflicto de hora exacta.
+- **BioPykrete, 1 dic, 17:15:** el proyecto de `main` tiene 7 escenas, 126 palabras, `export.filename=capsula.mp4` y `programacion.json` con `publish_at=2026-12-01T23:15:00Z` y estado `programado_paquete_listo_falta_montar`. La copia anidada en `cola/entrada/` no coincide: tiene 1 escena y 15 palabras, y no contiene `programacion.json`. No se encontró el medio referenciado ni una salida verificable. Etiquetas: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO` y `CONFLICTO_DE_VENTANA_ENTRE_RAMAS`.
+- **2 dic, 07:00:** el plan de `main` reserva el slot para Odín; coincide exactamente con `2026-12-02_mineria-pm25-regional`: `CONFLICTO_DE_SLOT_ENTRE_RAMAS`. No se encontró storyboard ni copia de cola de Odín; la fila del plan sigue reservando el slot.
+- **30 nov, 17:15 — Silicio aromático:** `main` conserva el mismo storyboard en `proyectos/` y `cola/entrada/`, SHA `eb75ac8dcf5296747f2f15481fe8a56dadca8d4a`, 7 escenas y 118 palabras. El proyecto declara `export.filename=capsula.mp4` y `programacion.json` fija `publish_at=2026-11-30T23:15:00Z`; no hay registro en `data/publicaciones.json`, archivo en `salidas/2026-11-30_silicio-aromatico/` ni medio `capsula.mp4` en el árbol. No se redispatcha: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` y `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. Su recepción Grok tampoco está confirmada.
+
+No se modificó `main`, no se canceló programación y no se intentó recuperar, montar ni publicar medios.
+
+### Lote de 12 IDs — 5 a 7 nov
+
+Relectura de los 12 storyboards de proyecto. Los estados narrativos existentes siguen siendo 2 PASS y 10 FAIL; no se repitió PASS. La compuerta estructural continúa cerrada:
+
+- 12/12 carecen de los seis campos por escena `dramatic_beat`, `scene_function`, `causal_bridge_from_previous`, `question_state`, `reason_to_continue` y `new_information`.
+- 11/12 tienen capas `mapa` y `dato`; `2026-11-05_inter-arboles-se-comunican` no tiene capa.
+- SFX: 10/12 no tienen SFX en ninguna escena; 2/12 tienen SFX solo parcialmente (`2026-11-05_inter-rayo-globular` y `2026-11-06_inter-arena-cantante`). Ambiente sí está presente en los 12.
+- Los 12 mantienen `approved_assets=[]`, `NOT_GENERATED` y publicación pendiente. Ninguno es promovible.
+- Hay copias heredadas ya bloqueadas para siete IDs: `2026-11-05_inter-rayo-globular`, `2026-11-06_comida-aguacate-negro`, `2026-11-06_inter-ranas-congeladas`, `2026-11-06_inter-arena-cantante`, `2026-11-07_kids-huesos-bebe`, `2026-11-07_inter-pulpo-suenos` y `2026-11-07_inter-nubes-pesan`. No se duplicaron ni movieron.
+- `2026-11-07_comida-hielo-caliente` tiene copia en `main/cola/entrada` y video ID publicado en `data/publicaciones.json`: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`.
+- `2026-11-07_inter-nubes-pesan` tiene video ID en `data/publicaciones.json`, aunque no tiene carpeta de salida ni copia de entrada: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`.
+- `2026-11-05_inter-arboles-se-comunican` tiene un tema relacionado con la salida `2026-11-07_arboles-comunicacion-bosque`, pero son IDs distintos; se registra como riesgo de solapamiento temático, no como identidad de proyecto.
+
+### Recepción Grok y ruta de dispatch
+
+Se consultaron individualmente los estados de los 12 IDs del lote, los tres borradores actuales, el proyecto anidado del 9 nov y los proyectos de main del 30 nov y 1 dic. Los 18 intentos devolvieron el mismo 404 de GitHub Contents:
+
+`NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/contents#get-repository-content","status":"404"}`
+
+Para cada uno corresponde registrar exactamente `RECEPCION_GROK_NO_CONFIRMADA`. No se creó ni editó ningún `cola/estado`.
+
+El workflow escucha `cola/entrada/*.json` y su selección manual recorre profundidad máxima 1. Las copias existentes están en directorios anidados con `storyboard.json`; los tres borradores actuales permanecen en `proyectos/`. Por tanto, la ruta actual observada es `NOT_DISPATCHABLE`; `DISPATCHABLE=0`. El proyecto anidado de robot del 9 nov tampoco satisface el patrón plano. No se enviaron payloads. La disponibilidad de nombres de secretos no pudo comprobarse mediante la integración; no se consultaron valores.
+
+### Datos y cierre
+
+- `data/horarios.json` de la rama de trabajo sigue en una revisión del 9 nov; `main` tiene una revisión del 23 nov. `data/rotacion.json`, `data/temas_del_dia.json`, `data/estilos_usados.json` y `data/tendencias_estilos.json` siguen desactualizados (últimas entradas entre 28 y 31 oct). Todos los `data/*.json` se mantuvieron en solo lectura.
+- `data/publicaciones.json` de main contiene 62 registros y los IDs históricos indicados. No existe archivo separado `historial_youtube` ni carpeta independiente `publicaciones/` en el árbol consultado.
+- No se promovió storyboard, no se creó entrada de cola, no se cambió un estado Grok, no se ejecutó workflow, no se creó medio, no se modificó `main` y no se consumieron créditos.
+- El radar complementario y los cinco candidatos nuevos están registrados en `docs/briefs/2026-12-01_RADAR_CAPCOT.md`.
