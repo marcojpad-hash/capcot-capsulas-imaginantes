@@ -329,3 +329,41 @@ No existe archivo `historial_youtube` en los árboles consultados. Los 12 slots 
 ### Identidad Git al cierre
 
 El HEAD de código observado antes de escribir el informe fue `2d54dd4b1c94e277a3fc620f33b490118414630a`. El HEAD de código observado antes de documentar fue `2d54dd4b1c94e277a3fc620f33b490118414630a`. Los commits posteriores de este run modificaron únicamente este brief; no cambiaron storyboards, scripts, workflows, data, cola ni estados.
+
+
+## Revalidación adicional — 2026-12-01 16:02 CDMX
+
+**HEAD de feature al iniciar esta revisión:** `19c10aa0dc6182f92efeb236a9df0df80eaeed4b`. **HEAD de main observado:** `0c993155fe8ff5a9963d616c6063e7a86b33872d`. No se escribió en main.
+
+### Conteos estructurales del lote 5–7 nov, leídos de vuelta
+
+Se reprodujo únicamente el conteo de `scripts/validar_storyboard.py::words()` y `len(scenes)` sobre los 12 JSON vigentes; **no se ejecutó el validador oficial**. Los valores actuales son:
+
+| Project ID | Escenas | Palabras | narrative_qa | Score | Mapa + dato |
+|---|---:|---:|---|---:|---|
+| 2026-11-05_kids-dia-en-venus | 7 | 170 | PASS | 88 | Sí |
+| 2026-11-05_comida-palomitas | 7 | 173 | FAIL | 82 | Sí |
+| 2026-11-05_inter-arboles-se-comunican | 8 | 169 | FAIL | 78 | No |
+| 2026-11-05_inter-rayo-globular | 7 | 197 | FAIL | 81 | Sí |
+| 2026-11-06_kids-ballena-azul-corazon | 7 | 174 | FAIL | 80 | Sí |
+| 2026-11-06_comida-aguacate-negro | 7 | 170 | FAIL | 79 | Sí |
+| 2026-11-06_inter-ranas-congeladas | 7 | 177 | FAIL | 83 | Sí |
+| 2026-11-06_inter-arena-cantante | 7 | 206 | PASS | 94 | Sí |
+| 2026-11-07_kids-huesos-bebe | 7 | 172 | FAIL | 82 | Sí |
+| 2026-11-07_comida-hielo-caliente | 7 | 172 | FAIL | 81 | Sí |
+| 2026-11-07_inter-pulpo-suenos | 7 | 170 | FAIL | 72 | Sí |
+| 2026-11-07_inter-nubes-pesan | 7 | 221 | FAIL | 78 | Sí |
+
+Los 12 conservan 78 s de escenas + 6 s de cortinilla = 84 s, objetivo 84 s, voz `edge-tts / es-MX-JorgeNeural / +7% / -2Hz`, `approved_assets=[]`, `export.render_status=NOT_GENERATED`, sin `asset_filename`, `asset_type` ni `export.filename`. Los seis campos narrativos por escena (`dramatic_beat`, `scene_function`, `causal_bridge_from_previous`, `question_state`, `reason_to_continue`, `new_information`) faltan en **cada escena**: 42 campos en cada storyboard de 7 escenas y 48 en Árboles, de 8 escenas. Los seis campos de `narrative_contract` sí están presentes. Árboles también carece de capa mapa y dato; los otros once tienen ambas. Por tanto, no hay PASS estructural ni promoción. La reproducción de conteos no sustituye la ejecución del validador oficial.
+
+### Riesgo de afirmación en el paquete BioPykrete de main
+
+La lectura del storyboard principal confirma que la escena 1 afirma que un bloque de hielo soporta el peso de un automóvil. El artículo primario describe ensayos de compresión no confinada y energía de fractura; no reporta una prueba con vehículo. La frase no está respaldada por el estudio. La escena 6 también llama al material “local”; la fuente no establece esa disponibilidad local. La biodegradabilidad sí aparece como propiedad propuesta, y el uso en infraestructura ártica sigue siendo prueba de concepto sujeto a pruebas adicionales. No se editó main ni se reescribieron claims. Se conserva `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO` y `RECEPCION_GROK_NO_CONFIRMADA` ya registrados para ese paquete.
+
+La ficha de tendencia marca publicación `2026-12`, pero PubMed indica `Epub 2026 Aug 2`; el registro de Hebrew University indica publicación en el número de diciembre. La nota de ScienceDaily es del 1-dic, pero no convierte el artículo en investigación publicada en línea esa semana. DOI presente en PubMed y en el registro institucional; **Crossref/resolvedor no verificados**.
+
+### Actions y cierre
+
+- Main: run `46693684565` (push) SUCCESS; run `46693683450` (Semgrep) FAILURE; run `46756422505` (Gitleaks) FAILURE. No se inspeccionaron logs de Gitleaks para evitar exposición de material de secretos; no se leyó ningún valor secreto.
+- Feature: CodeQL check-run SUCCESS sobre `2d54dd4`; los commits documentales posteriores no equivalen a validación estructural. PR #3 sigue draft y no mergeable. No se encontró ejecución de `capcot-grok-dispatch`.
+- No se dispararon workflows, no se enviaron payloads, no se leyó ni modificó ningún secreto, no se promovió ni redispatchó contenido y no se modificó ningún `data/*.json`.
