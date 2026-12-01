@@ -1,0 +1,80 @@
+# Radar CAPCOT — 2026-12-01
+
+**Corte:** 2026-12-01 06:03, America/Mexico_City.
+**Rama:** feature/capcot-video-discovery-continuity. **HEAD observado:** 98882786f42d597286112496f1222913a4325f03.
+
+## Captura de tendencias y límites de consulta
+
+Se leyó scripts/tendencias.py y se intentó consultar su conjunto de diez feeds científicos y Google Trends RSS México. Esta ejecución no ejecutó el script dentro del repositorio; los intentos de lectura XML/RSS desde la herramienta de consulta web devolvieron respuestas no parseables por tipo MIME o inaccesibilidad. No se interpreta eso como caída del proveedor.
+
+| Fuente | Resultado de la consulta web |
+|---|---|
+| ScienceDaily science.xml | XML rechazado por tipo MIME application/xml |
+| ScienceDaily health.xml | XML rechazado por tipo MIME application/xml |
+| ScienceDaily space_time.xml | XML rechazado por tipo MIME application/xml |
+| Phys.org rss-feed | XML rechazado por tipo MIME text/xml |
+| NASA news-release/feed | RSS rechazado por tipo MIME application/rss+xml |
+| ESA Space Science RSS | HTTP 404 |
+| Nature nature.rss | RSS rechazado por tipo MIME application/rss+xml |
+| EurekAlert news.xml | No accesible desde esta herramienta |
+| Agencia SINC /rss | No accesible desde esta herramienta |
+| UNAM Global /feed | RSS rechazado por tipo MIME application/rss+xml |
+| Google Trends RSS geo=MX | No accesible desde esta herramienta |
+
+**Respaldo oficial:** se abrió la página HTML de Google Trends México: https://trends.google.com/trending?geo=MX. La página mostró 196 tendencias y 25 resultados por página. Entre las señales visibles estaban búsquedas de sismo, fútbol, producción e importación; no apareció una señal científica suficientemente específica para convertirla en afirmación. Trends se usa solo como señal de interés, nunca como evidencia científica.
+
+## Candidatos recientes (27–28 de noviembre de 2026)
+
+### 1. Resiliencia de bosques y diversidad
+
+- **Fuente primaria:** Nature Ecology & Evolution, DOI 10.1038/s41559-026-03254-4 — https://www.nature.com/articles/s41559-026-03254-4
+- **Observación:** el estudio combina aproximadamente 0.7 millones de parcelas forestales; reporta asociaciones positivas entre diversidad y resiliencia en 51.5% de los casos y negativas en 48.5%. La relación cambia con el contexto climático y ambiental.
+- **Cálculo:** los porcentajes son los reportados por el artículo; no se recalcularon a partir de los datos brutos.
+- **Inferencia permitida:** la diversidad no funciona como una receta universal; el contexto climático modifica la relación observada. No afirmar causalidad universal ni que plantar más especies garantice resiliencia.
+- **Recomendación:** candidato editorial fuerte, pero ya existe storyboard para 2026-12-01 17:00. Su narrative_qa vigente es FAIL, score 78. No duplicar ni reescribir durante auditoría.
+
+### 2. Integración social de elefantes huérfanos
+
+- **Fuente primaria:** Scientific Reports, DOI 10.1038/s41598-026-81354-8 — https://www.nature.com/articles/s41598-026-81354-8
+- **Observación:** tras tres años de liberación gradual, el estudio no encuentra diferencias significativas entre grupos en los marcadores fisiológicos comparados; sí reporta asociaciones entre vínculos sociales y marcadores fecales fGCM/fT3.
+- **Cálculo:** no se recalcularon correlaciones; se conservan los resultados del artículo.
+- **Inferencia permitida:** los vínculos sociales se asocian con ciertos marcadores fisiológicos en esta cohorte. No convertir la asociación en causalidad ni afirmar que la orfandad mejora la integración.
+- **Recomendación:** candidato con arco claro; ya existe storyboard para 2026-12-01 07:00 con narrative_qa PASS 88. El slot coincide con el plan main de Odiseo; no promover.
+
+### 3. Minería y PM2.5 regional
+
+- **Fuente primaria:** Scientific Reports, DOI 10.1038/s41598-026-81164-y — https://www.nature.com/articles/s41598-026-81164-y
+- **Observación:** el análisis cubre alrededor de 35,000 sitios mineros en 119 países y estima cambios regionales de PM2.5; el máximo comunicado llega a una reducción de 4.4% dentro de 100 km, con persistencia estimada de hasta una década.
+- **Cálculo:** 4.4% es el resultado reportado, no un cálculo nuevo. No se convierte en toneladas de emisiones evitadas.
+- **Inferencia permitida:** el resultado es un cambio regional estimado y no una medición directa de emisiones de cada mina. Evitar atribuirlo automáticamente a una reducción de emisiones mineras; el propio análisis considera cambios socioeconómicos concurrentes.
+- **Recomendación:** candidato contraintuitivo, pero ya existe storyboard para 2026-12-02 07:00 con narrative_qa FAIL 78 y conflicto con el plan main de Odín. No duplicar ni promover.
+
+### 4. Nanorrejillas presinápticas ELKS/RIM
+
+- **Fuente primaria:** Nature Nanotechnology, DOI 10.1038/s41565-026-02340-9 — https://www.nature.com/articles/s41565-026-02340-9
+- **Observación:** el artículo describe autoorganización de proteínas de zona activa en patrones nanométricos; informa puntos de aproximadamente 60 nm y separación cercana a 130 nm.
+- **Cálculo:** se conservan las dimensiones publicadas; no se infiere una escala mayor.
+- **Inferencia permitida:** la arquitectura presináptica puede emerger de interacciones entre proteínas estructurales. No afirmar que el patrón explique por sí solo memoria o aprendizaje.
+- **Recomendación:** reserva visual fuerte para un slot futuro. No crear storyboard en este run: no hay cupo editorial libre confirmado.
+
+### 5. Bloqueo molecular de iones de litio en perovskitas
+
+- **Fuente primaria:** Nature Energy, DOI 10.1038/s41560-026-02173-9 — https://www.nature.com/articles/s41560-026-02173-9
+- **Observación:** el artículo informa una eficiencia de laboratorio de 26.73% y retenciones de rendimiento de 95% tras 1,000 h bajo seguimiento de máxima potencia y tras 1,000 h a 85 °C; reporta 91% tras 1,600 h bajo sesgo de 1.5 V.
+- **Cálculo:** cifras transcritas del artículo; no se extrapolan a vida útil comercial.
+- **Inferencia permitida:** el bloqueo molecular reduce ciertos mecanismos de degradación en las condiciones ensayadas. No presentar las horas de prueba como años de uso real.
+- **Recomendación:** reserva con potencial, pero requiere explicar migración iónica y separar pruebas aceleradas de rendimiento en campo.
+
+## Verificación de DOI
+
+Las páginas editoriales primarias muestran DOI y fecha de publicación para los cinco candidatos. En este run, las consultas directas a api.crossref.org y doi.org no fueron accesibles desde la herramienta web; por tanto, no se registra una nueva verificación Crossref/resolvedor. Los tres storyboards existentes conservan su campo histórico VERIFICADO_CROSSREF, pero ese campo no se presenta como una revalidación realizada hoy. Los dos candidatos de reserva quedan PENDING_CROSSREF para promoción.
+
+## Decisión de preproducción
+
+- No se creó storyboard nuevo. La política vigente de horarios en main define ventanas 06:30–07:30 y 16:30–18:00, más slot fijo 23:30; no contiene una ventana activa de mediodía.
+- El plan main del 1 de diciembre incluye 07:00 Odiseo y 23:30 Cher Ami; el storyboard de bosques ya ocupa 17:00 en feature. El plan incluye además cuatro entradas del día, y feature aporta dos borradores: el conteo manual llega a seis frente a MAX_POR_DIA=5.
+- El 2 de diciembre, el plan main incluye 07:00 Odín y cuatro entradas del día; feature aporta un borrador: el conteo manual llega a cinco, el máximo diario. El borrador de minería además coincide con 07:00.
+- La rotación main está atrasada: publicaciones llega a 2026-11-24, rotación a 2026-11-21, estilos usados a 2026-11-11 y temas del día a 2026-10-28. No se asigna un slot adicional con rotación incompleta.
+- No se crearon imágenes, frames, voz, audio, video, renders ni placeholders; no se consumieron créditos ni se publicó/programó.
+
+**Estado:** RADAR_COMPLETADO; storyboard nuevo: NO_CREADO_POR_CUPO_Y_ROTACION_NO_RECONCILIADA.
