@@ -1,0 +1,146 @@
+{
+  "project_id": "2026-12-01_biopykrete-super-hielo",
+  "serie": "Datos y ociosidades",
+  "title": "Hielo tan fuerte como concreto",
+  "titulo": "Hielo que no se rompe",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 85,
+  "estructura": "historia",
+  "estilo_id": "oleo_expresivo",
+  "estilo_visual": "Óleo expresivo",
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "ScienceDaily / Hebrew University",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "estudio_doi": "10.1016/j.colsurfb.2026.116037",
+    "fecha_publicacion": "2026-12",
+    "termino": "BioPykrete super hielo",
+    "fecha_consulta": "2026-12-01"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Adar et al. (2026). Colloids and Surfaces B: Biointerfaces 268, 116037.",
+      "doi": "10.1016/j.colsurfb.2026.116037",
+      "url": "https://doi.org/10.1016/j.colsurfb.2026.116037",
+      "accessed": "2026-12-01",
+      "supports": ["BioPykrete ~10 veces más fuerte en compresión que hielo puro", "absorbe ~70 veces más energía antes de fallar", "proteína quimérica CBM3a-AFPIII como adhesivo molecular", "CNC forman red 3D"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 9.0,
+      "narration": "En un laboratorio de Jerusalén, un bloque de hielo aguanta el peso de un auto.",
+      "on_screen_text": "Hielo que aguanta",
+      "visual_description": "dramatic oil painting of a white cylindrical ice block under hydraulic press in lab, thick brushstrokes, chiaroscuro",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + dramatic oil painting of a white cylindrical ice block under hydraulic press in lab, thick brushstrokes, chiaroscuro",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "sfx": ["metal"],
+      "ambiente": "viento"
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "No es magia. Investigadores de la Universidad Hebrea mezclaron hielo con nanocristales de celulosa de plantas.",
+      "on_screen_text": "Celulosa + hielo",
+      "visual_description": "oil painting of scientist in lab coat pouring plant fibers into freezing water, warm lab lights, expressive strokes",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + oil painting of scientist in lab coat pouring plant fibers into freezing water, warm lab lights, expressive strokes",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_002.jpg",
+      "sfx": ["liquido"],
+      "ambiente": "viento",
+      "capa": {"tipo": "mapa", "region": [34.5, 35.5, 31.5, 32.5], "puntos": [{"nombre": "Jerusalén", "lon": 35.21, "lat": 31.77}], "titulo": "Hebrew University, Jerusalén", "fuente": "Adar et al. 2026"}
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 11.0,
+      "narration": "Agregaron una proteína diseñada que pega el hielo a la celulosa como un pegamento molecular.",
+      "on_screen_text": "Pegamento molecular",
+      "visual_description": "expressive oil painting of microscopic view: ice crystals linked by glowing protein bridges to cellulose rods, dramatic light",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + expressive oil painting of microscopic view: ice crystals linked by glowing protein bridges to cellulose rods, dramatic light",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "sfx": ["cristal"],
+      "ambiente": "viento"
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "El resultado, BioPykrete, es diez veces más fuerte que el hielo normal y absorbe setenta veces más energía.",
+      "on_screen_text": "10x más fuerte",
+      "visual_description": "oil painting comparing cracked pure ice and intact white BioPykrete cylinder under pressure, high contrast",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + oil painting comparing cracked pure ice and intact white BioPykrete cylinder under pressure, high contrast",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "sfx": ["golpe"],
+      "ambiente": "viento",
+      "capa": {"tipo": "dato", "valor": "10x", "etiqueta": "resistencia a compresión", "fuente": "Adar et al. 2026"}
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 9.5,
+      "narration": "En vez de romperse de golpe, se deforma poco a poco. Como el concreto, pero hecho de agua y plantas.",
+      "on_screen_text": "Se deforma, no se quiebra",
+      "visual_description": "expressive oil painting of BioPykrete block slowly deforming under weight, cracks arrested, thick paint texture",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + expressive oil painting of BioPykrete block slowly deforming under weight, cracks arrested, thick paint texture",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "sfx": ["madera"],
+      "ambiente": "viento"
+    },
+    {
+      "id": "scene_006",
+      "arc": "cierre_historia",
+      "duration_seconds": 10.0,
+      "narration": "Podría servir en el Ártico, donde llevar concreto es caro y el hielo abunda. Biodegradable y local.",
+      "on_screen_text": "Para el Ártico",
+      "visual_description": "oil painting of polar research station with white ice structures, aurora, dramatic sky, expressive brushwork",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + oil painting of polar research station with white ice structures, aurora, dramatic sky, expressive brushwork",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_006.jpg",
+      "sfx": ["viento_fuerte"],
+      "ambiente": "viento_fuerte"
+    },
+    {
+      "id": "scene_007",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 12.0,
+      "narration": "Un material que parece frágil esconde redes que lo vuelven resistente. ¿Qué más podemos reforzar con lo que ya existe? Esto fue Datos y ociosidades.",
+      "on_screen_text": "¿Qué más reforzar?",
+      "visual_description": "expressive oil painting of scientist holding small white ice cylinder, contemplative, lab background fading to ice landscape, thick strokes",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + expressive oil painting of scientist holding small white ice cylinder, contemplative, lab background fading to ice landscape, thick strokes",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_007.jpg",
+      "sfx": ["campanas"],
+      "ambiente": "viento"
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  }
+}
