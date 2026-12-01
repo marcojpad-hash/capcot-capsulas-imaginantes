@@ -101,3 +101,17 @@ Las páginas editoriales primarias muestran DOI y fecha de publicación para los
 ## Aclaración de cupo — lectura del gate, 2026-12-01 09:58 CDMX
 
 La afirmación anterior de que el conteo 6/5 y 5/5 quedaba descartado al excluir horas fuera de ventana no representa el comportamiento del gate ejecutable. `calendario_principal` incorpora todas las filas YouTube de `main:planes/2026-11-29_semana.md`; `registros_dia` suma los proyectos de feature; `exigir_cupo` usa `MAX_POR_DIA=5` y no filtra por ventana activa. Los temas distintos en una misma hora se conservan como dos ocupaciones. Resultado estático: **1-dic 6/5** (4 main + 2 feature) y **2-dic 5/5** (4 main + 1 feature). La diferencia entre política de ventanas y límite diario queda como `DISCREPANCIA_POLITICA_CODIGO`; no se modifica el código ni la política sin decisión expresa. No se asigna storyboard nuevo.
+
+
+## Revalidación de fuentes — 2026-12-01 16:02 CDMX
+
+- **Google Trends oficial, respaldo HTML:** México · Past 24 hours; la página mostró 1–25 de 164 tendencias. Los términos visibles se concentraron en entretenimiento, becas, deportes, clima y cotización (por ejemplo, Michael Caine, pago de beca Benito Juárez, tormenta y cotización). No surgió un tema científico concreto con fuente primaria; no se generó candidato desde Trends.
+- **RSS:** se repitieron las aperturas directas de los diez feeds declarados en `scripts/tendencias.py` y del RSS de Google Trends México, pero el visor no entregó XML legible ni un nuevo error textual. Se conservan los errores exactos ya registrados en la revalidación de las 09:58 CDMX; no se afirma que las fuentes hayan cambiado.
+- **BioPykrete queda fuera del radar de novedad científica de siete días:** el registro de PubMed identifica el DOI `10.1016/j.colsurfb.2026.116037`, número de diciembre de 2026, pero especifica publicación electrónica el **2-ago-2026**. El registro institucional de Hebrew University lo clasifica como artículo revisado por pares y publicado en diciembre de 2026; la nota de ScienceDaily es del 1-dic, pero es cobertura secundaria, no una nueva publicación primaria. El DOI aparece en PubMed y en el registro institucional; Crossref REST, el resolvedor DOI y search.crossref.org no fueron accesibles en esta consulta, por lo que **Crossref no queda verificado**.
+- El resumen primario informa 10× la resistencia a compresión y 70× la energía hasta el fallo frente al hielo estándar; describe resistencia próxima a la del concreto y advierte que aún faltan pruebas de durabilidad, ciclos congelación-descongelación, fluencia y ciclo de vida. No documenta una prueba de carga con automóvil. No se crea storyboard duplicado: el paquete ya existe en `main` y tiene programación preexistente.
+
+Fuentes consultadas:
+- PubMed: https://pubmed.ncbi.nlm.nih.gov/42664601/
+- Registro institucional Hebrew University: https://cris.huji.ac.il/en/publications/biomimetic-engineering-of-a-fortified-ice-composite-with-enhanced/
+- Cobertura ScienceDaily: https://www.sciencedaily.com/releases/2026/11/261129014726.htm
+- Google Trends México: https://trends.google.com/trending?geo=MX
