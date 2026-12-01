@@ -627,3 +627,11 @@ Se inspeccionaron en main los dos paquetes de proyectos/2026-12-03_* y sus metad
 - **Desalineación de calendario:** planes/2026-11-29_semana.md reserva el 3 dic a 00:30 y 07:00 para otros temas, mientras los dos paquetes reales de main muestran publicación/agenda a 12:00 y 18:00. No se trató la diferencia como slot libre ni se reasignó.
 - data/rotacion.json no contiene entradas posteriores al 29 nov y data/temas_del_dia.json no ofrece registros para estos días. scripts/registro_editorial.py reconstruye la vista mediante proyectos, cola, salidas y registros de main; la ausencia en esos snapshots no prueba disponibilidad.
 - Resultado: no se preparó storyboard para el 3 dic. Los dos proyectos se marcan PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR; la discrepancia plan/paquetes queda documentada para revisión de calendario, sin cancelar ni modificar programación.
+
+
+
+### Compuerta de cupo y alternativa de ejecución local — 2026-12-01 16:59 CDMX
+
+- scripts/rotacion.py mantiene MAX_POR_DIA=5 y documenta 23:30 como slot fijo de dato del día, separado de las ventanas variables. El slot 23:30 no aparece ocupado por un paquete de 1 dic en los árboles consultados, pero el conteo reconciliado ya es 6/5 para 1 dic y 5/5 para 2 dic. No se fuerza cupo ni se crea storyboard adicional.
+- Los snapshots de data/temas_del_dia.json, data/rotacion.json y data/cierre_diario/ están atrasados respecto de los paquetes recientes. No se interpreta su ausencia como disponibilidad; se conserva la reconciliación con proyectos, cola, publicaciones y calendario de main.
+- Alternativa local intentada: git ls-remote al repositorio CAPCOT. Error literal: fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com (exit 128). Alternativa utilizada: GitHub Connector para leer y verificar los archivos remotos y los estados individuales. No se ejecutó localmente validar_storyboard.py; por tanto, esta pasada no marca el validador estructural ni la compuerta DOI como PASS y no promueve entradas.
