@@ -172,3 +172,28 @@ Los candidatos 1–3 del corte anterior se conservan sin cambios. Se actualiza e
 - **Generating proteins with computationally predicted functions and multiple states via multimodal diffusion (ProDiT)** — *Nature Machine Intelligence*, 27-nov-2026, DOI `10.1038/s42256-026-01329-2`. Crossref y página editorial primaria coinciden. Reserva técnica: distinguir siempre funciones predichas computacionalmente de validación experimental; no se incorpora al top 5 de esta rotación.
 
 No se creó storyboard nuevo: los slots autorizados del 30-nov están ocupados o en conflicto, según la auditoría de cola. No se modificó ningún `data/*.json`.
+
+
+## Revalidación de cierre — 2026-11-30 22:59 CDMX
+
+### RSS y Google Trends
+
+Se reintentaron las diez fuentes RSS declaradas en `scripts/tendencias.py` y Google Trends RSS México. La ruta HTTP del contenedor devolvió en los once endpoints el mismo error exacto: `urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`. Es un fallo DNS del ejecutor; no demuestra que los servidores de las fuentes estén caídos. El lector web tampoco entregó cuerpos XML parseables en esta pasada.
+
+Respaldo oficial: la página HTML de Google Trends México abrió correctamente: https://trends.google.com/trending?geo=MX (188 tendencias totales, 25 visibles). «sismo hoy» apareció entre las señales visibles; no se elevó ningún término de Trends a afirmación científica ni a candidato sin fuente primaria.
+
+### Novedades evaluadas; shortlist principal sin cambios
+
+1. **Ozone hole one of the largest in decades** — ESA, 26-nov-2026. Fuente oficial: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades. Contraste de datos: Copernicus Atmosphere Monitoring Service, https://atmosphere.copernicus.eu/monitoring-ozone-layer. La ESA reporta 27.3 millones km² el 20-sep-2026, 31% por encima del promedio de 20 años para esa fecha; la profundidad permaneció cerca del promedio y la recuperación de largo plazo sigue en curso. No hay DOI porque es una actualización oficial de observación/monitorización, no un artículo de revista. **RESERVA_APTA_URL_PRIMARIA**. La narración debe distinguir extensión de profundidad y variabilidad interanual.
+
+2. **BepiColombo safely in Mercury orbit despite unexpected challenge** — ESA, 23-nov-2026. Fuente oficial: https://www.esa.int/et/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge. La inserción orbital ocurrió el 21-nov; el encendido terminó antes de lo previsto tras un problema de software, pero la nave quedó en órbita estable y logró aproximadamente 77% del cambio de velocidad planeado. La separación de orbitadores estaba prevista para 9-dic (10-dic en Japón) y las operaciones científicas para abril de 2027. No hay DOI: es una actualización operacional de misión, no un artículo de resultados científicos. **RESERVA_MISION_OFICIAL**; no presentar el incidente como fallo de la misión ni anticipar resultados científicos.
+
+3. **Loss of ancient crustal reservoirs marks a shift in Earth's geodynamic regime** — cobertura de 28-nov-2026, DOI citado: `10.1098/rspa.2026.0587`. La página primaria de Royal Society no pudo leerse; el endpoint Crossref no fue accesible y el resolvedor DOI devolvió 403. **PENDING_SOURCE** hasta verificar el registro Crossref y leer la fuente primaria. No storyboard.
+
+4. **Euclid breaks own quasar record by 40 million years** — ESA, 24-nov-2026; DOI localizado `10.1051/0004-6361/202662243`. **NO_DUPLICAR**: ya existe `2026-11-15_dato-quasar-pareja-cosmic-dawn` («Dos cuásares casi se tocan»). No se reabre ese tema ni se crea otro storyboard.
+
+5. **Hera reveals stadium-sized asteroid crater from spacecraft impact** — ESA, 25-nov-2026. **NO_DUPLICAR**: ya existe el paquete `cola/entrada/2026-11-16_hera-didymos/storyboard.json` («Hera llega a ver el golpe de DART»).
+
+6. Los titulares recientes de ScienceDaily sobre el dispositivo neuronal de Princeton y la goma xantana no se cuentan como investigación recién publicada: los artículos originales citados datan de 23-abr-2026 y 15-abr-2026, respectivamente. El segundo es un estudio en ratas; no extrapolarlo a personas.
+
+La shortlist principal de cinco candidatos se conserva. Las novedades anteriores no desplazan candidatos ya verificados: una es reserva de datos oficiales, otra es actualización de misión, una permanece PENDING_SOURCE y dos duplican temas ya presentes. No se creó storyboard ni medio.
