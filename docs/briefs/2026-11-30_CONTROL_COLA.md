@@ -317,3 +317,8 @@ Los ocho artefactos sin prefijo de fecha siguen sin narrative_qa y no se tratan 
 - El run histórico #41306776689 registró `GROK_WEBHOOK_URL` ausente. No se inspeccionaron valores ni se consultó el estado actual de secretos; el workflow ofrece buzón como fallback, pero no existe recibo individual. No se creó ni modificó `cola/estado`.
 
 Resultado de esta pasada: se actualizaron únicamente briefs documentales en la rama feature; no hubo cambios en `main`, `data/*.json`, storyboards, cola, estados Grok, secretos o permisos. No se disparó dispatch, no se enviaron payloads, no se generaron medios, no se publicó/programó contenido y no se consumieron créditos.
+
+
+### Errata de comparación PR #3 posterior a los addenda
+
+La comparación posterior a los dos commits documentales confirma: `main HEAD=9d7a3f6d910cf852652e7cff652db3a3cd08c566`; `merge-base=6397fbd9cc615040c14dfca6f0c08a5456408974` (también el `base_sha` actual del PR #3); `feature HEAD=72850d8dc504a558c535e1f0417005c6aef1e4c2`; 1,723 commits ahead y 647 behind. La mención previa de `6397fbd9` como “main observado” corresponde al merge-base/base del PR, no al HEAD actual de main. PR #3 continúa abierto, draft y no mergeable; no se hizo merge.
