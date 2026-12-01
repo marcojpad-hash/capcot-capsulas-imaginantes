@@ -58,7 +58,7 @@ Se leyeron las URL declaradas en `scripts/tendencias.py` mediante una ruta alter
 ### 4. Membrana interbacteriana compartida en el cordón micobacteriano
 
 - **Fecha del registro:** 2026-11-24.
-- **Fuente primaria identificada:** Cell, https://www.cell.com/cell/fulltext/S0092-8674(26)01302-3
+- **Fuente primaria identificada:** Cell, https://www.cell.com/cell/fulltext/S0092-8674(26)01347-4
 - **DOI:** 10.1016/j.cell.2026.11.002
 - **Crossref:** respuesta `ok`, DOI y título coincidentes.
 - **Resolvedor DOI:** la consulta agotó tiempo de espera; la página primaria no pudo inspeccionarse en esta pasada.
@@ -140,3 +140,35 @@ Se volvió a solicitar la lectura de las diez fuentes de `scripts/tendencias.py`
 El reintento por lotes de Crossref/doi.org no produjo una respuesta individual legible para los diez endpoints, así que no se atribuye un resultado a todos. Verificación individual visible en esta pasada: `https://api.crossref.org/works/10.1038/s41565-026-02339-2` devolvió `URL ... is not accessible via this tool`; `https://doi.org/10.1016/j.cell.2026.11.002` devolvió `403 Forbidden`. Ninguno de esos errores demuestra DOI inválido. Se conserva la evidencia previa de Crossref/resolvedor para los candidatos 1–3 sin presentarla como verificación nueva; los candidatos 4–5 permanecen `PENDING_SOURCE`. No se añadieron candidatos ni se cambió la selección.
 
 La shortlist de cinco candidatos permanece intacta. No hay slot autorizado libre para desarrollar storyboard; no se creó storyboard ni medio.
+
+
+## Revalidación 2026-11-30 20:05 CDMX — run 11
+
+### Fuentes de tendencias: errores exactos y respaldo
+
+Se reintentaron los RSS definidos en `scripts/tendencias.py` y Google Trends RSS México. Resultados de esta pasada:
+
+- ScienceDaily `top/science.xml`, `top/health.xml`, `space_time.xml`: `CRAWL_UNEXPECTED_CONTENT_TYPE: 400: text/html`.
+- Phys.org `rss-feed/`: `CRAWL_UNEXPECTED_CONTENT_TYPE: 400: text/html`.
+- NASA `news-release/feed/`: `CRAWL_UNEXPECTED_CONTENT_TYPE: 400: text/html`.
+- ESA `Our_Activities/Space_Science`: `404 Not Found`.
+- Nature `nature.rss`: `CRAWL_UNEXPECTED_CONTENT_TYPE: 400: text/html`.
+- EurekAlert `rss/news.xml`, Agencia SINC `/rss` y Google Trends RSS México: `CRAWL_LIVECRAWL_FALLBACK_FAILED`.
+- UNAM Global `/feed/`: `CRAWL_UNEXPECTED_CONTENT_TYPE: 400: text/html`.
+
+**Respaldo oficial:** la página HTML de Google Trends México abrió correctamente en `https://trends.google.com/trending?geo=MX` (200 tendencias, 25 resultados visibles). Ningún término de Trends se elevó a afirmación científica sin fuente primaria.
+
+### Shortlist vigente — cinco candidatos
+
+Los candidatos 1–3 del corte anterior se conservan sin cambios. Se actualiza el cuarto y se sustituye el quinto por una fuente primaria más accesible:
+
+4. **A shared interbacterial membrane underlies mycobacterial cording** — *Cell*, 24-nov-2026. DOI `10.1016/j.cell.2026.11.002`. Crossref devuelve `status=ok` y coincide título/DOI. Se leyó la página editorial primaria. **Corrección mecánica:** el PII editorial correcto es `S0092-8674(26)01347-4`; se corrigió el enlace anterior que terminaba en `01302-3`. El estudio describe cómo la división por snapping genera una membrana interbacteriana compartida y cómo esa estructura se relaciona con el cordaje micobacteriano; no convertirlo en una afirmación clínica ni en una promesa terapéutica. Fuente primaria: [Cell](https://www.cell.com/cell/fulltext/S0092-8674(26)01347-4). Crossref: [registro DOI](https://api.crossref.org/works/10.1016%2Fj.cell.2026.11.002). El acceso directo a `doi.org` devolvió 403 en esta sesión; la coincidencia Crossref–editorial sí quedó verificada.
+
+5. **Exploring nonlinear body oscillations for natural quadruped gaits** — *Nature Machine Intelligence*, 27-nov-2026. DOI `10.1038/s42256-026-01320-x`. Crossref devuelve `status=ok` y coincide título/DOI; página editorial primaria leída. El trabajo estudia modos de oscilación corporal no lineales para producir patrones de marcha cuadrúpeda en un robot; no generalizar el resultado a locomoción animal ni a robots comerciales. Fuente primaria: [Nature Machine Intelligence](https://www.nature.com/articles/s42256-026-01320-x). Crossref: [registro DOI](https://api.crossref.org/works/10.1038%2Fs42256-026-01320-x).
+
+### Reservas, fuera de los cinco candidatos principales
+
+- **Peroxynitrite-Activated Afterglow Imaging...** — DOI `10.1002/adma.75854`. Crossref devuelve `status=ok`, pero el artículo primario de Wiley no pudo recuperarse en esta pasada (timeout); PubMed no sustituye la lectura de la fuente primaria. Permanece `PENDING_SOURCE`; no storyboard.
+- **Generating proteins with computationally predicted functions and multiple states via multimodal diffusion (ProDiT)** — *Nature Machine Intelligence*, 27-nov-2026, DOI `10.1038/s42256-026-01329-2`. Crossref y página editorial primaria coinciden. Reserva técnica: distinguir siempre funciones predichas computacionalmente de validación experimental; no se incorpora al top 5 de esta rotación.
+
+No se creó storyboard nuevo: los slots autorizados del 30-nov están ocupados o en conflicto, según la auditoría de cola. No se modificó ningún `data/*.json`.
