@@ -367,3 +367,16 @@ La ficha de tendencia marca publicación `2026-12`, pero PubMed indica `Epub 202
 - Main: run `46693684565` (push) SUCCESS; run `46693683450` (Semgrep) FAILURE; run `46756422505` (Gitleaks) FAILURE. No se inspeccionaron logs de Gitleaks para evitar exposición de material de secretos; no se leyó ningún valor secreto.
 - Feature: CodeQL check-run SUCCESS sobre `2d54dd4`; los commits documentales posteriores no equivalen a validación estructural. PR #3 sigue draft y no mergeable. No se encontró ejecución de `capcot-grok-dispatch`.
 - No se dispararon workflows, no se enviaron payloads, no se leyó ni modificó ningún secreto, no se promovió ni redispatchó contenido y no se modificó ningún `data/*.json`.
+
+
+## Corrección de lectura de Actions — 2026-12-01
+
+La revisión de los endpoints individuales de runs/jobs corrigió la asignación de IDs del párrafo anterior:
+
+- `46693684565` = **semgrep / push / FAILURE**, no SUCCESS. Su log confirma que el escaneo terminó, pero `--error` devolvió exit code 1 por **40 findings blocking**, 361 reglas y 1,593 archivos objetivo.
+- `46693683450` = **Push on main / dynamic / SUCCESS**, no Semgrep.
+- `46693684607` = **gitleaks / push / SUCCESS**.
+- `46756422505` = **gitleaks / schedule / FAILURE**. No se inspeccionó su log para evitar exposición accidental de valores o huellas de secretos; causa exacta sin clasificar.
+- Los checks dinámicos de PR #3 para los commits documentales `d4d168c` y `d5b8a31` concluyeron SUCCESS. No ejecutan el validador estructural CAPCOT ni acreditan DOI/Crossref.
+
+La línea anterior que atribuía SUCCESS a Semgrep y FAILURE a `46693683450` queda **sustituida por esta corrección**. No se reintentó Semgrep, no se modificó main y no se inspeccionó ningún secreto.
