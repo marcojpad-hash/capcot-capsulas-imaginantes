@@ -138,3 +138,9 @@ No se repitió QA PASS ni se modificaron narraciones. Los 12 siguen NOT_DISPATCH
 - Se intentó checkout sparse de la rama para ejecutar scripts/validar_storyboard.py; falló literalmente con “Could not resolve host: github.com”. El intento alternativo de descarga directa quedó bloqueado porque el visor devolvió DisabledError para raw.githubusercontent.com. Por tanto, el validador estructural real sigue PENDIENTE; no se declara validado.
 - Google Trends RSS no fue accesible desde el visor web; la página HTML de respaldo mostró 188 tendencias de México en las últimas 24 h. No se inspeccionó ni modificó ningún secreto. GROK_WEBHOOK_URL y GROK_WEBHOOK_TOKEN aparecen como referencias en el workflow; no se afirma que falten.
 - Se mantiene RECEPCION_GROK_NO_CONFIRMADA para los 8 proyectos recientes, los 12 IDs del lote 5–7 nov y el robot 9-nov. No se promovió, movió, canceló ni redispatchó ningún paquete.
+
+
+### Registro de commits y lectura de vuelta
+- Control corregido: commit 533dc114bc6e2ae8eb12616ca90c2ff86623291f; blob verificado 0f25898cb9508780f2abc6b3aa3d71f906716e3e.
+- Radar revalidado: commit 8898945acd3aed396e35e0b11924b3168218c475; blob verificado 8eadb764e40a9ce11e461be271289f428ad9f80f.
+- La consulta posterior confirmó que esos commits de documentación no dispararon CI ni el workflow Grok; el estado combinado del commit de radar no reporta checks. No se atribuye ejecución de validador a esos commits.
