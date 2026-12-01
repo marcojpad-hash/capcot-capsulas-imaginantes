@@ -315,3 +315,12 @@ No existe archivo `historial_youtube` en los árboles consultados. Los 12 slots 
 - **Cero escrituras** en `cola/entrada/`, `cola/bloqueados/`, `cola/estado/`, `data/*.json`, storyboards, main, workflows, secretos o permisos.
 - **Cero producción:** no se generaron cápsulas, frames, imágenes, voz, audio, video, renders o placeholders; no se publicó, no se despachó payload y no se consumieron créditos.
 - Único cambio de este run: actualización de este documento de control. La revisión estática no se presenta como ejecución del validador oficial.
+
+
+### Aclaración de QA en frío y tratamiento de bloqueados
+
+- Los 12 JSON del lote 5–7 nov conservan `review_basis=lectura_en_frio_solo_narracion`, `reviewer_role=auditor_capcot_independiente`, siete checks explícitos y `critical_flags` conforme a sus valores actuales. Los tres proyectos 1–2 dic también conservan esa base y el rol auditor. Los scores/statuses de las tablas son los valores releídos, no una estimación nueva.
+- No se repitió la lectura narrativa de ningún PASS cuyo texto de narración no cambió desde el commit de QA. Los FAIL existentes tampoco se reescribieron. No se insertó ni modificó ningún `narrative_qa` en esta pasada.
+- No hay copias de los 12 proyectos del lote en `cola/entrada/`; por tanto no había una copia heredada FAIL que mover. Las variantes observadas ya están bajo `cola/bloqueados/` y se conservaron íntegras. Los FAIL actuales de 1-dic/2-dic tampoco tienen copia en entrada.
+- No hay `salidas/<project_id>/` para los tres proyectos feature del 1–2 dic ni QA audiovisual que pueda sustituir la lectura narrativa. Ningún `salidas/*/qa.json` se usó como `narrative_qa`.
+- Para el lote 5–7 nov, los dos PASS narrativos continúan sin promoción por los defectos estructurales descritos. Para los dos proyectos 1-dic, PASS 88 de elefantes sigue bloqueado por slot/cupo; bosques FAIL 78 no se promueve. Minería 2-dic FAIL 78 no se promueve.
