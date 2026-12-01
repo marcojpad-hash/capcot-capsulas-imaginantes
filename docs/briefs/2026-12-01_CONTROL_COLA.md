@@ -173,3 +173,13 @@ Además, elefantes 07:00 colisiona con Odiseo en `main`; minería 07:00 colision
 - Crossref REST y `doi.org` se intentaron para los cinco DOI de la ficha; los diez accesos devolvieron **URL ... is not accessible via this tool**. Cuatro páginas editoriales de Nature redirigieron a `idp.nature.com` y no fueron accesibles; sí abrió `https://www.nature.com/articles/s41565-026-02340-9`, que indica publicación el 27-nov-2026 y expone el resumen del estudio de nanolattices. Esto no equivale a verificación Crossref nueva. Se conservan los estados de fuente ya registrados; no se elevó ningún DOI por inferencia.
 
 **No se generó candidato ni storyboard nuevo:** la consulta de tendencias no aportó tema admisible y los slots del 1–2 dic siguen ocupados/bloqueados por las compuertas anteriores.
+
+
+## Corte de verificación adicional — 2026-12-01 09:58 CDMX
+
+- **Inventario de storyboards:** se releen los 8 proyectos recientes (27-nov a 2-dic) y los 12 IDs del lote 5–7 nov. Los 20 estados individuales `cola/estado/<id>.json` devolvieron HTTP 404; se conserva `RECEPCION_GROK_NO_CONFIRMADA` y `NOT_DISPATCHABLE`. No se creó ni modificó estado Grok.
+- **Estructura manual:** los 20 expedientes revisados declaran `approved_assets=[]`, `export.render_status=NOT_GENERATED` y duración total 84 s; escenas entre 7 y 8. El proyecto `2026-11-05_inter-arboles-se-comunican` tiene 169 palabras, una por debajo del mínimo contractual de 170. No se reescribió la narración ni se cambió su QA FAIL 78. Esta cuenta manual no sustituye la ejecución del validador oficial.
+- **QA narrativo ya registrado:** 8 proyectos recientes: 5 PASS / 3 FAIL; lote 5–7 nov: 2 PASS / 10 FAIL. Se conservaron los registros existentes; no se repitió ningún PASS.
+- **Actions main:** run trabajador `46627387163` SUCCESS (2026-12-01 10:31:11Z); el log termina en `[trabajador] sin trabajo en cola.` Run callback `46630432104` SUCCESS (10:49:36Z); el log no muestra salida `creado:` ni `ya existe:`, por lo que no hay evidencia de issues callback nuevos en ese run.
+- **Actions feature:** run `46526348748` SUCCESS valida únicamente `proyectos/2026-11-18_dato-kuroshio-puente-atmosferico/storyboard.json`; ejecuta `validar_storyboard.py` sin `--check-doi`. No acredita DOI/Crossref ni valida los 20 expedientes de este corte.
+- Sin promoción, redispatch, workflow manual, cambios de `data/*.json`, producción ni publicación.
