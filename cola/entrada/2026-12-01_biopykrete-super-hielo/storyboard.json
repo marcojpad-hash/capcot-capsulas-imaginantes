@@ -1,0 +1,52 @@
+{
+  "project_id": "2026-12-01_biopykrete-super-hielo",
+  "serie": "Datos y ociosidades",
+  "title": "Hielo tan fuerte como concreto",
+  "titulo": "Hielo que no se rompe",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 85,
+  "estructura": "historia",
+  "estilo_id": "oleo_expresivo",
+  "estilo_visual": "Óleo expresivo",
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "ScienceDaily / Hebrew University",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "estudio_doi": "10.1016/j.colsurfb.2026.116037",
+    "fecha_publicacion": "2026-12",
+    "termino": "BioPykrete super hielo",
+    "fecha_consulta": "2026-12-01"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Adar et al. (2026). Colloids and Surfaces B: Biointerfaces 268, 116037.",
+      "doi": "10.1016/j.colsurfb.2026.116037",
+      "url": "https://doi.org/10.1016/j.colsurfb.2026.116037",
+      "accessed": "2026-12-01",
+      "supports": ["BioPykrete ~10 veces más fuerte en compresión que hielo puro", "absorbe ~70 veces más energía antes de fallar"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 9.0,
+      "narration": "En un laboratorio de Jerusalén, un bloque de hielo aguanta el peso de un auto.",
+      "on_screen_text": "Hielo que aguanta",
+      "visual_description": "dramatic oil painting of a white cylindrical ice block under hydraulic press in lab",
+      "image_prompt": "expressive oil painting, thick impasto brushstrokes, dramatic chiaroscuro lighting, rich earthy palette, vertical 9:16, no text + dramatic oil painting of a white cylindrical ice block under hydraulic press in lab",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg"
+    }
+  ]
+}
