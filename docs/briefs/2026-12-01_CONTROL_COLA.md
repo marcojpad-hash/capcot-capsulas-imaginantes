@@ -607,3 +607,7 @@ El workflow escucha `cola/entrada/*.json` y su selección manual recorre profund
 - `data/publicaciones.json` de main contiene 62 registros y los IDs históricos indicados. No existe archivo separado `historial_youtube` ni carpeta independiente `publicaciones/` en el árbol consultado.
 - No se promovió storyboard, no se creó entrada de cola, no se cambió un estado Grok, no se ejecutó workflow, no se creó medio, no se modificó `main` y no se consumieron créditos.
 - El radar complementario y los cinco candidatos nuevos están registrados en `docs/briefs/2026-12-01_RADAR_CAPCOT.md`.
+
+### Intento de ejecución local del validador
+
+Se intentó clonar la rama de trabajo en modo de solo lectura para ejecutar el validador real. Error literal: `fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com`. La descarga alternativa del archivo raw tampoco quedó disponible: `DisabledError` al abrir el URL y `download failed because url not viewed in conversation before` en el intento de descarga. La alternativa compatible fue leer por GitHub Connector el código actual de `scripts/validar_storyboard.py`, catálogo y storyboards, y hacer comprobaciones estáticas de campos. Esto no equivale a ejecutar el validador; por esa razón no se acredita compuerta estructural ejecutada ni se promueve ningún proyecto.
