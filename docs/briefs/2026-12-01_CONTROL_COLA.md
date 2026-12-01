@@ -94,3 +94,47 @@ El diff entre el HEAD del último CI (c4542dd) y el HEAD actual (98882786) inclu
 - INFERENCIA: el cupo diario 1 dic está excedido y el 2 dic está completo, según plan main y MAX_POR_DIA.
 - PENDIENTE: ejecutar el validador estructural real sobre los storyboards recientes; revalidar DOI/Crossref cuando el resolvedor/API sea accesible; recibir acuse Grok individual; reconciliar rotación/publicaciones después de 24 nov.
 - No se escribió en cola/entrada, cola/estado, data/*.json, main, secretos ni permisos. No se generó medio, no se publicó, no se programó y no se consumieron créditos.
+
+## Revalidación posterior — 2026-12-01 06:30 CDMX
+
+### Rama, CI e incidencias
+- HEAD observado: f2e275a227b94c6fe10905f87ce6cc6efe757ea5. Los dos commits inmediatamente anteriores son el registro del radar y el control de cola, ambos del 1-dic a las 12:28Z.
+- El último CI exitoso sigue siendo Actions 46526348748, sobre c4542dd, 30-nov 22:22Z. Sus pasos fueron validación textual del storyboard y del expediente; no ejecutó --check-doi y no valida el HEAD actual.
+- Las 30 Actions más recientes consultadas siguen siendo validaciones de preproducción Kuroshio; no hay ejecución del workflow capcot-grok-dispatch. No se disparó ningún workflow.
+- Siguen abiertos Issues #16 y #11. PRs abiertos observados: #15, #14, #13, #9, #8, #7, #6, #4 y #3. PR #3 mantiene la rama feature contra main; PR #15 sigue siendo la corrección de tipos de coordenadas. No se fusionó ni comentó ninguno.
+- El workflow escucha únicamente cola/entrada/*.json y su selector manual usa maxdepth 1. El único paquete de entrada es el robot 9-nov, anidado; por ruta es NOT_DISPATCHABLE. Los demás 20 storyboards auditados están en proyectos/ o bloqueados, no en una entrada plana.
+
+### Corrección de las puntuaciones narrativas del lote 5–7 nov
+La lectura de vuelta de los 12 storyboard.json confirma 2 PASS y 10 FAIL, pero los diez FAIL no tienen score 0. Sus narrative_qa vigentes incluyen review_basis=lectura_en_frio_solo_narracion, reviewer_role=auditor_capcot_independiente, siete checks y revisión fechada 18-nov. La tabla anterior que mostraba cero para todos los FAIL queda corregida por estos scores:
+
+| Project ID | QA | Score vigente |
+|---|---|---:|
+| 2026-11-05_comida-palomitas | FAIL | 82 |
+| 2026-11-05_inter-arboles-se-comunican | FAIL | 78 |
+| 2026-11-05_inter-rayo-globular | FAIL | 81 |
+| 2026-11-05_kids-dia-en-venus | PASS | 88 |
+| 2026-11-06_comida-aguacate-negro | FAIL | 79 |
+| 2026-11-06_inter-arena-cantante | PASS | 94 |
+| 2026-11-06_inter-ranas-congeladas | FAIL | 83 |
+| 2026-11-06_kids-ballena-azul-corazon | FAIL | 80 |
+| 2026-11-07_comida-hielo-caliente | FAIL | 81 |
+| 2026-11-07_inter-nubes-pesan | FAIL | 78 |
+| 2026-11-07_inter-pulpo-suenos | FAIL | 72 |
+| 2026-11-07_kids-huesos-bebe | FAIL | 82 |
+
+No se repitió QA PASS ni se modificaron narraciones. Los 12 siguen NOT_DISPATCHABLE por fecha vencida, falta de estado individual y, en los casos afectados, producción previa. Los 12 archivos cola/estado/<id>.json devolvieron 404: RECEPCION_GROK_NO_CONFIRMADA.
+
+### Correcciones de agenda y producción preexistente
+- data/horarios.json (main, actualizado 23-nov) fija ventanas activas 06:30–07:30 y 16:30–18:00, con fin exclusivo, más slot fijo 23:30. La franja 13:00–14:30 está en prueba, no activa.
+- 1-dic: el plan main tiene Odiseo a las 07:00; choca exactamente con elefantes. Bosques a las 17:00 no tiene conflicto exacto en main, pero su narrative_qa es FAIL 78. Las entradas del plan a 00:30 y 12:00 quedan fuera de ventanas; 18:00 es el límite excluido.
+- 2-dic: Odín ocupa 07:00 en main y choca exactamente con minería. El slot 17:00 está libre, pero no tiene asignación respaldada por rotación/estilo; no se creó storyboard.
+- La cifra anterior de 1-dic=6 y 2-dic=5 sobrecontaba entradas fuera de ventana y una publicación cuya fecha local era distinta. No se excede MAX_POR_DIA con los slots activos observados; la razón para no crear otro storyboard es que no existe una asignación editorial/rotacional respaldada para el hueco restante.
+- Cher Ami: metadata.json fija fecha_cdmx=2026-11-30 y hueco 23:30; publishAt_utc=2026-12-01T05:30Z equivale a 30-nov 23:30 CDMX, no a un slot del 1-dic. Hay render logs y QA, pero no capsula.mp4 ni frames en el árbol Git. Clasificación: PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR y MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO.
+- Robot 9-nov: main contiene capsula.mp4 (25,795,339 bytes), portada.jpg, nueve frames, metadata, qa y programacion. El ID ZG4iQgmWrLI tiene publishAt pasado (21-nov 19:00 CDMX). La lectura actual de vistas_historico.json sí encuentra una nota histórica del 21-nov 19:00 con 11 vistas y 0 likes; por tanto, la afirmación previa de que el ID no aparecía allí queda corregida. Esto no prueba su estado actual: metadata conserva privacyStatus=private y programacion dice programado. No cancelar, reprogramar ni redispatchar. No existe archivo historial_youtube en el árbol.
+- main/data/publicaciones.json conserva 62 registros (última fecha 24-nov; último publishAt 24-nov 23:00Z); main/data/rotacion.json 39 (último 21-nov); main/data/estilos_usados.json 32 (último proyecto fechado 11-nov); temas_del_dia.json llega a 28-oct; data/cola.json conserva un fallo del 31-oct. No se modificó ningún data/*.json.
+
+### Compuertas y límites de ejecución
+- Revalidación manual de los tres storyboards 1–2 dic: 8 escenas, 84 s con cortinilla, voz y prompt_base correctos, capas de mapa/dato presentes, ambiente/SFX por escena, approved_assets=[], NOT_GENERATED y sin rutas de medios. Esto no es ejecución del validador oficial.
+- Se intentó checkout sparse de la rama para ejecutar scripts/validar_storyboard.py; falló literalmente con “Could not resolve host: github.com”. El intento alternativo de descarga directa quedó bloqueado porque el visor devolvió DisabledError para raw.githubusercontent.com. Por tanto, el validador estructural real sigue PENDIENTE; no se declara validado.
+- Google Trends RSS no fue accesible desde el visor web; la página HTML de respaldo mostró 188 tendencias de México en las últimas 24 h. No se inspeccionó ni modificó ningún secreto. GROK_WEBHOOK_URL y GROK_WEBHOOK_TOKEN aparecen como referencias en el workflow; no se afirma que falten.
+- Se mantiene RECEPCION_GROK_NO_CONFIRMADA para los 8 proyectos recientes, los 12 IDs del lote 5–7 nov y el robot 9-nov. No se promovió, movió, canceló ni redispatchó ningún paquete.
