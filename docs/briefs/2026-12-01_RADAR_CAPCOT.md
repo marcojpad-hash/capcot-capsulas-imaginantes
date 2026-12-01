@@ -115,3 +115,76 @@ Fuentes consultadas:
 - Registro institucional Hebrew University: https://cris.huji.ac.il/en/publications/biomimetic-engineering-of-a-fortified-ice-composite-with-enhanced/
 - Cobertura ScienceDaily: https://www.sciencedaily.com/releases/2026/11/261129014726.htm
 - Google Trends México: https://trends.google.com/trending?geo=MX
+
+## Corte complementario — 2026-12-01 16:29 CDMX
+
+### Ingesta y respaldo
+
+Se reintentaron las fuentes definidas en `scripts/tendencias.py` y Google Trends México. Errores exactos observados en este corte:
+
+- ScienceDaily `top/science.xml`, `top/health.xml` y `space_time.xml`: `400 Unsupported content-type: application/xml`.
+- Phys.org: `400 Unsupported content-type: text/xml`.
+- NASA News Release RSS: `400 Unsupported content-type: application/rss+xml`.
+- ESA Space Science RSS: `404 Not Found`.
+- Nature RSS: `400 Unsupported content-type: application/rss+xml`.
+- EurekAlert RSS, SINC RSS y Google Trends RSS México: `URL ... is not accessible via this tool`.
+- UNAM Global: `request timed out`.
+- Respaldo oficial: la página HTML de Google Trends México sí abrió y mostró 164 tendencias; no apareció una señal científica clara entre las primeras 25.
+
+Se usaron páginas primarias de revistas y registros bibliográficos oficiales como respaldo. Las llamadas REST de Crossref para los cinco DOI devolvieron `URL https://api.crossref.org/works/{DOI} is not accessible via this tool`; no se declara verificación Crossref donde no existe. Se conserva el estado individual del resolvedor:
+
+### Cinco candidatos adicionales (24–27 nov 2026)
+
+No duplican los temas del corte previo. Ninguno queda seleccionado ni asignado a un slot por este hallazgo.
+
+1. **APTO_DOI_RESUELTO — Reconexión magnética y energización electrónica**
+   - Publicación: 25 nov 2026. *Kinetic Pathway for Electron Energization during Strong Guide-Field Magnetic Reconnection*, Physical Review Letters.
+   - Observación: el estudio informa mediciones resueltas en el tiempo en PHASMA; ondas lower-hybrid drift en la separatriz coinciden con realces de la distribución electrónica a sus velocidades de fase, que se ensanchan hacia mesetas en aproximadamente 2 microsegundos.
+   - Fuente primaria: https://journals.aps.org/prl/abstract/10.1103/w5l7-jc9r
+   - DOI: https://doi.org/10.1103/w5l7-jc9r — el resolvedor llegó a la página de APS y la página primaria muestra el DOI.
+   - Cálculo: no se recalcularon magnitudes; se conserva el intervalo temporal reportado por el artículo.
+   - Inferencia editorial: permite explicar cómo ondas y partículas intercambian energía sin presentar el experimento de laboratorio como una réplica de una llamarada solar.
+   - Recomendación: candidato prioritario por mecanismo físico claro y visualizable; verificar el texto completo antes de redactar afirmaciones más específicas.
+
+2. **APTO_URL_PRIMARIA_DOI_RESOLVER_PENDIENTE — Ruido de medición en modelos celulares**
+   - Publicación: 26 nov 2026. *A measurement noise scaling law for cellular representation learning*, Nature Machine Intelligence.
+   - Observación: el artículo compara más de 2,000 modelos en tres modalidades de datos y describe cómo el ruido de medición se relaciona con el rendimiento de las representaciones celulares; el resumen también distingue robustez al ruido y rendimiento entre familias de modelos.
+   - Fuente primaria: https://www.nature.com/articles/s42256-026-01332-7
+   - DOI: 10.1038/s42256-026-01332-7. La página/PDF primarios muestran el DOI; el resolvedor no pudo abrirse desde esta herramienta y Crossref REST tampoco.
+   - Cálculo: no se extrapoló la ley a modalidades o modelos fuera de los evaluados.
+   - Inferencia editorial: buen tema para explicar que un modelo no puede recuperar información que la medición no capturó; evitar presentarlo como una ley universal de toda IA biológica.
+   - Recomendación: reserva de alta calidad; completar verificación del DOI antes de promoción.
+
+3. **PENDING_SOURCE — Membrana compartida en el cordaje de micobacterias**
+   - Publicación: 24 nov 2026. *A shared interbacterial membrane underlies mycobacterial cording*, Cell.
+   - Observación: el resumen bibliográfico informa que, tras la división por snapping, las células hijas conservan una membrana compartida que puede extenderse lateralmente mientras se alinean y forman cordones.
+   - Registro oficial: https://pubmed.ncbi.nlm.nih.gov/43078101/
+   - Fuente editorial: https://www.cell.com/cell/fulltext/S0092-8674(26)01347-4 — respondió `403 Forbidden`; el resolvedor DOI también respondió `403 Forbidden`.
+   - DOI listado en PubMed: 10.1016/j.cell.2026.11.002. No se considera resuelta la compuerta DOI en este corte.
+   - Cálculo: ninguno.
+   - Inferencia editorial: mecanismo visualmente fuerte, pero no debe atribuirse a todas las bacterias ni a todas las especies de micobacterias.
+   - Recomendación: mantener `PENDING_SOURCE` hasta recuperar la página primaria y resolver el DOI.
+
+4. **PENDING_SOURCE — Imagen de afterglow y estrés oxidativo en ratones APP/PS1**
+   - Publicación: 27 nov 2026. *Peroxynitrite-Activated Afterglow Imaging of Oxidative Stress in Freely Moving Alzheimer's Disease Mice*, Advanced Materials.
+   - Observación: el resumen bibliográfico reporta un límite de detección de 4.6 nM y pruebas de penetración a través de 4.0 cm de tejido de pollo; el modelo biológico descrito es de ratones APP/PS1.
+   - Registro oficial: https://pubmed.ncbi.nlm.nih.gov/43104626/
+   - DOI listado: 10.1002/adma.75854. El resolvedor redirigió a Wiley, pero la página final no fue accesible; Crossref REST tampoco.
+   - Cálculo: no se extrapolan sensibilidad ni penetración a tejido humano.
+   - Inferencia editorial: puede explicar la diferencia entre detectar una señal química en un modelo animal y disponer de una prueba clínica.
+   - Recomendación: mantener `PENDING_SOURCE` hasta acceder a la fuente editorial; prohibido presentarlo como diagnóstico humano o tratamiento del Alzheimer.
+
+5. **APTO_CON_RESTRICCION — Ensayo PITSTOP-Fluids en sepsis prehospitalaria**
+   - Publicación en línea: 24 nov 2026. *Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial*, JAMA.
+   - Observación: el ensayo informa 1,686 participantes aleatorizados y 1,646 analizados; la estrategia de fluidos más liberal no redujo la mortalidad frente a la atención habitual en la población y el contexto estudiados.
+   - Fuente primaria: https://jamanetwork.com/journals/jama/fullarticle/2857282
+   - DOI: 10.1001/jama.2026.25614. La página primaria muestra el DOI; el resolvedor redirigió a `cdn.jamanetwork.com/article-minimal/2857282`, destino que no abrió desde esta herramienta. Crossref REST tampoco.
+   - Cálculo: se conservan los tamaños de muestra publicados; no se recalculan porcentajes ni subgrupos.
+   - Inferencia editorial: el resultado no equivale a “menos líquidos siempre es mejor” ni a una recomendación para pacientes individuales.
+   - Recomendación: candidato secundario; solo desarrollar con contexto prehospitalario explícito y sin consejo clínico.
+
+### Compuertas del corte
+
+- DOI/resolvedor: APS resuelto; Nature y JAMA tienen DOI visible en página primaria, pero el resolvedor no fue accesible; Wiley quedó redirigido sin acceso a la página final; Cell devolvió 403. Crossref REST no pudo consultarse para ninguno.
+- Fuente: tres candidatos tienen página primaria accesible (APS, Nature y JAMA); Cell y Advanced Materials quedan `PENDING_SOURCE` para desarrollo hasta recuperar acceso editorial.
+- No se creó storyboard: los slots del 1 y 2 dic ya están ocupados o en conflicto con la programación de `main`, y la rotación de la rama sigue desactualizada. No se asignó tema, estilo ni estado editorial.
