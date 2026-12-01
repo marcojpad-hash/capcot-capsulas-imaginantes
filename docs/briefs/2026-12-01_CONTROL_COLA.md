@@ -324,3 +324,8 @@ No existe archivo `historial_youtube` en los árboles consultados. Los 12 slots 
 - No hay copias de los 12 proyectos del lote en `cola/entrada/`; por tanto no había una copia heredada FAIL que mover. Las variantes observadas ya están bajo `cola/bloqueados/` y se conservaron íntegras. Los FAIL actuales de 1-dic/2-dic tampoco tienen copia en entrada.
 - No hay `salidas/<project_id>/` para los tres proyectos feature del 1–2 dic ni QA audiovisual que pueda sustituir la lectura narrativa. Ningún `salidas/*/qa.json` se usó como `narrative_qa`.
 - Para el lote 5–7 nov, los dos PASS narrativos continúan sin promoción por los defectos estructurales descritos. Para los dos proyectos 1-dic, PASS 88 de elefantes sigue bloqueado por slot/cupo; bosques FAIL 78 no se promueve. Minería 2-dic FAIL 78 no se promueve.
+
+
+### Identidad Git al cierre
+
+El HEAD de código observado antes de escribir el informe fue `2d54dd4b1c94e277a3fc620f33b490118414630a`. El HEAD final de la rama tras los dos commits de documentación de este run es `c27ea833f36db5de6cf7d6c7ab7f413b6c65a00e`. Ambos commits de este run modifican únicamente este brief; no cambiaron storyboards, scripts, workflows, data, cola ni estados.
