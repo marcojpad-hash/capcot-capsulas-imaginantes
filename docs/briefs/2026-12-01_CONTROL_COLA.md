@@ -615,3 +615,15 @@ Se intentó clonar la rama de trabajo en modo de solo lectura para ejecutar el v
 ### Corrección de acceso a fuentes del radar — 2026-12-01
 
 Se reabrieron las URL directas antes de cerrar la bitácora. La clasificación conservadora queda así: APS es el único artículo con página de revista accesible y DOI resuelto en este corte; JAMA queda utilizable solo con el resumen oficial de PubMed; Nature, Cell y Advanced Materials quedan `PENDING_SOURCE` hasta recuperar la fuente editorial/resolver el DOI. En concreto: Nature redirige a `idp.nature.com` con error 500; Cell devuelve 403; Wiley y JAMA redirigen con error 500 a sus destinos editoriales/CDN. Los registros PubMed de Cell, Advanced Materials y JAMA sí exponen sus resúmenes, pero no se trataron como acceso al texto editorial completo. No se creó storyboard con ninguno de estos candidatos.
+
+
+
+### Revalidación complementaria de ocupación futura — 2026-12-01 16:59 CDMX
+
+Se inspeccionaron en main los dos paquetes de proyectos/2026-12-03_* y sus metadatos de publicación, programación, QA y render. Ambos son procesamiento preexistente; no se creó copia ni se redispatchó.
+
+- **2026-12-03_animal-xin-xin:** publicacion.json contiene YouTube ID FtYrlU7AGeE y publishedAt=2026-11-29T00:22:54Z. metadata.json conserva publishAt=2026-12-03T18:00:00Z (12:00 CDMX); no existe programacion.json. render.log registra capsula.mp4 con duración 85.90 s y qa.json contiene 21 comprobaciones satisfactorias. Clasificación: PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- **2026-12-03_milgram-obediencia:** publicacion.json contiene YouTube ID OSK4fB6yxM8 y publishedAt=2026-11-29T00:21:09Z; metadata.json y programacion.json conservan publishAt=2026-12-04T00:00:00Z, equivalente a 2026-12-03 18:00 CDMX. Clasificación: PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+- **Desalineación de calendario:** planes/2026-11-29_semana.md reserva el 3 dic a 00:30 y 07:00 para otros temas, mientras los dos paquetes reales de main muestran publicación/agenda a 12:00 y 18:00. No se trató la diferencia como slot libre ni se reasignó.
+- data/rotacion.json no contiene entradas posteriores al 29 nov y data/temas_del_dia.json no ofrece registros para estos días. scripts/registro_editorial.py reconstruye la vista mediante proyectos, cola, salidas y registros de main; la ausencia en esos snapshots no prueba disponibilidad.
+- Resultado: no se preparó storyboard para el 3 dic. Los dos proyectos se marcan PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR; la discrepancia plan/paquetes queda documentada para revisión de calendario, sin cancelar ni modificar programación.
