@@ -144,3 +144,32 @@ No se repitió QA PASS ni se modificaron narraciones. Los 12 siguen NOT_DISPATCH
 - Control corregido: commit 533dc114bc6e2ae8eb12616ca90c2ff86623291f; blob verificado 0f25898cb9508780f2abc6b3aa3d71f906716e3e.
 - Radar revalidado: commit 8898945acd3aed396e35e0b11924b3168218c475; blob verificado 8eadb764e40a9ce11e461be271289f428ad9f80f.
 - La consulta posterior confirmó que esos commits de documentación no dispararon CI ni el workflow Grok; el estado combinado del commit de radar no reporta checks. No se atribuye ejecución de validador a esos commits.
+
+
+## Reconciliación del cupo ejecutable — 2026-12-01 09:58 CDMX
+
+**Hallazgo de código; no se ejecutó el validador ni se cambió la política.** La nota anterior que concluyó que no se excedía `MAX_POR_DIA` al contar solo ventanas activas no coincide con el gate implementado:
+
+- `scripts/registro_editorial.py::calendario_principal` lee todas las entradas de la columna YouTube del plan semanal de `main` y crea una ocupación por cada una; no filtra por ventana horaria.
+- `registros_dia` suma esas ocupaciones con los proyectos de feature. `_merge_main_occupations` solo fusiona por mismo `project_id` o por misma fecha + hora + tema normalizado; dos temas distintos en la misma hora permanecen como conflicto separado.
+- `scripts/rotacion.py::exigir_cupo` usa `MAX_POR_DIA=5`; excluye el proyecto que se está evaluando y registros `_source=bloqueado`, pero no filtra por ventana activa.
+
+Recuento que ve ese código para el plan de YouTube de `main:planes/2026-11-29_semana.md`:
+
+| Fecha | Main | Proyectos feature | Total observado por el gate | Resultado |
+|---|---:|---:|---:|---|
+| 2026-12-01 | 4 (00:30, 07:00, 12:00, 18:00) | 2 (bosques 17:00; elefantes 07:00) | 6 | **6/5 — límite excedido** |
+| 2026-12-02 | 4 (00:30, 07:00, 12:00, 18:00) | 1 (minería 07:00) | 5 | **5/5 — cupo lleno** |
+
+Además, elefantes 07:00 colisiona con Odiseo en `main`; minería 07:00 colisiona con Odín. El borrador de bosques ya ocupa 17:00. Por tanto, no se crea storyboard alterno ni se promueve contenido para esas fechas. La diferencia entre “ventanas activas” y “cupo diario total” queda como **DISCREPANCIA_POLITICA_CODIGO**; requiere decisión del propietario antes de cambiar la gate. No se tocaron `data/*.json`, horarios, código ni proyectos.
+
+**Clasificación:** código leído y verificado; los totales 6/5 y 5/5 son inferencia aritmética del camino de código, no salida de una ejecución de `rotacion.py`.
+
+
+## Revalidación de fuentes — 2026-12-01 09:58 CDMX
+
+- RSS consultados según `scripts/tendencias.py`: ScienceDaily `top/science.xml`, `top/health.xml` y `space_time.xml` devolvieron **400 Unsupported content-type: application/xml**; Phys.org `rss-feed/` devolvió **400 Unsupported content-type: text/xml**; NASA News Release, Nature RSS y UNAM Global devolvieron **400 Unsupported content-type: application/rss+xml**; ESA Space Science devolvió **404 Not Found**; EurekAlert y Agencia SINC devolvieron **URL ... is not accessible via this tool**. Google Trends RSS México también devolvió **URL ... is not accessible via this tool**.
+- Respaldo oficial: Google Trends HTML México abrió en “Past 24 hours”; muestra **1–25 de 161 tendencias**. Los 25 primeros términos visibles no aportan candidato científico admisible. Este corte reemplaza el conteo anterior de 188 para la consulta actual; no se infiere una tendencia científica a partir de términos generales.
+- Crossref REST y `doi.org` se intentaron para los cinco DOI de la ficha; los diez accesos devolvieron **URL ... is not accessible via this tool**. Cuatro páginas editoriales de Nature redirigieron a `idp.nature.com` y no fueron accesibles; sí abrió `https://www.nature.com/articles/s41565-026-02340-9`, que indica publicación el 27-nov-2026 y expone el resumen del estudio de nanolattices. Esto no equivale a verificación Crossref nueva. Se conservan los estados de fuente ya registrados; no se elevó ningún DOI por inferencia.
+
+**No se generó candidato ni storyboard nuevo:** la consulta de tendencias no aportó tema admisible y los slots del 1–2 dic siguen ocupados/bloqueados por las compuertas anteriores.
