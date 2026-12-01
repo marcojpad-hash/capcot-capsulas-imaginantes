@@ -534,3 +534,13 @@ No se ejecutó un validador local: no hay runtime local del repositorio en esta 
 - Cero cambios en storyboards, narrative_qa, data/*.json, cola, bloqueados, estados Grok, workflows, secretos, permisos o main.
 - Único archivo modificado por esta actualización: este brief de control en la rama feature.
 - No se generaron cápsulas, imágenes, frames, voz, audio, video, renders ni placeholders; no se publicó ni se consumieron créditos.
+
+
+## Relectura post-commit y estado vivo — 2026-12-01
+
+- HEAD actual de feature después de escribir este informe: `d73280253ea17eb7e5287ce193155b521f5b011f`. HEAD main sigue en `0c993155fe8ff5a9963d616c6063e7a86b33872d`.
+- El HEAD `d5b8a317...` mencionado en la sección anterior es el snapshot previo a este addendum. Entre ese snapshot y el HEAD actual, los commits `d038eed3492ff2a38bcbbb6612f3ea7aa50fa6b8`, `85e366df02f04c3dc18c83bd7c1d9c7d64a682db` y `d73280253ea17eb7e5287ce193155b521f5b011f` modificaron únicamente este brief. `d4d168cfa60b3ae32834a237d4b42cbe4a06c9e2` modificó únicamente el radar. No hubo cambios en storyboards, scripts, workflows, data, cola ni estados.
+- PR #3 sigue OPEN / DRAFT / NOT MERGEABLE / DIRTY; su head actual es `d73280253ea17eb7e5287ce193155b521f5b011f`, base main. No se hizo merge.
+- Relectura de Actions: los CodeQL runs `46759013063`, `46759024241`, `46759438779` y `46759523971` concluyeron SUCCESS. El run más reciente `46759968572` para `d7328025` seguía en progreso al último sondeo. Son checks CodeQL; ninguno ejecuta `scripts/validar_storyboard.py` ni `--check-doi`.
+- El estado de `main` y los resultados de Semgrep/Gitleaks no cambian esta conclusión. La revisión del log de Gitleaks solo registra el conteo de tres coincidencias históricas; no se copia ningún valor ni huella de secreto.
+- Por tanto, las referencias a runs CodeQL “en progreso” de los commits `d4d168c` y `d5b8a31` en la sección previa describen un snapshot anterior: ambos ya concluyeron SUCCESS. No equivalen a QA estructural ni DOI.
