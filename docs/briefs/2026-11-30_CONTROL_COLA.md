@@ -381,3 +381,38 @@ EJECUTADO: revalidación de inventario, comparación de árboles, revisión de A
 VERIFICADO: ningún proyecto/cola/salida/data cambió desde el corte anterior; los dos QA existentes siguen válidos y sin cambios de narración; no existe slot autorizado libre; no hay recepción Grok individual.
 
 PENDIENTE: validador estructural real para los dos borradores; detalle de los 40 hallazgos Semgrep porque no se publicó SARIF; configuración de GROK_WEBHOOK_URL; decisión externa de Issue #16. No se disparó workflow ni dispatch, no se enviaron payloads, no se generaron medios, no se publicó ni programó contenido y no se consumieron créditos.
+
+
+## Revalidación puntual — 2026-11-30 22:59 CDMX
+
+### Cambios desde el corte 20:05
+
+- Feature HEAD observado antes de esta nota: `9453fd93ca4bbcb1ac13c80627e45928c8f811e3`. Sus tres commits más recientes modificaron únicamente briefs documentales; no aparecieron cambios nuevos en `proyectos/`, `cola/`, `salidas/` ni `data/`. Main HEAD observado: `45404bc195579ef71313e2658eeeac16badf5fdb`; contiene el reporte diario y conserva el paquete Silicio y la parrilla semanal.
+- No se creó storyboard nuevo. No se ejecutó el workflow, no se envió payload, no se creó ni editó `cola/estado/`, no se promovió nada y no se modificó `data/*.json`.
+
+### Compuertas individuales de los dos borradores del 30-nov
+
+- `2026-11-30_liquen-gen-cereales`: el QA PASS/93 permanece vigente; revisión independiente GPT-6 del 27-nov, `review_basis=lectura_en_frio_solo_narracion`, siete checks true y flags vacías. No se repitió porque la narración no cambió. 199 palabras, 8 escenas, 78 s de escenas + 6 s de cortinilla = 84 s. Voz y prompt_base presentes; `approved_assets=[]`; `render_status=NOT_GENERATED`; publicación pendiente. Estado conservado: `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`.
+- `2026-11-30_rapaces-clima-reino-unido`: QA FAIL/82 permanece vigente; `giro_cientifico_explicado=false` y flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`. No se reescribió ni se repitió. 182 palabras, 8 escenas, 78 s + 6 s = 84 s. Voz, prompt_base, `approved_assets=[]`, `render_status=NOT_GENERATED` y publicación pendiente.
+- Para ambos proyectos, las consultas exactas a `cola/estado/<project_id>.json`, `cola/entrada/<project_id>.json`, `salidas/<project_id>/` y `cola/bloqueados/<project_id>/` devolvieron 404. Se conserva `RECEPCION_GROK_NO_CONFIRMADA`; no se crea ni edita estado Grok. La ausencia de entrada raíz impide DISPATCHABLE. No se ejecutó el validador estructural real para estos dos proyectos; el run Kuroshio no lo sustituye. Las marcas previas `VERIFICADO_CROSSREF` de los storyboards se conservan como evidencia previa; la consulta directa de Crossref no pudo repetirse por el fallo DNS de esta pasada y la página Nature redirigió a IdP.
+
+### Revalidación de programación en main
+
+- `planes/2026-11-29_semana.md` confirma para el lunes 30: Tiresias a las 07:00 (video_id `OBhUXGQVEm0`), y la paloma de 1918 a las 23:30 en TikTok. La entrada feature Rapaces a las 07:00 tiene conflicto exacto con Tiresias.
+- `2026-11-30_silicio-aromatico/programacion.json` conserva `publish_at=2026-11-30T23:15:00Z` (17:15 CDMX), privado/programado. La ventana activa 16:30–18:00 ya contiene ese paquete; Líquenes a las 17:00 no tiene hueco seguro.
+- `2026-11-23_animal-cher-ami/metadata.json` conserva `publishAt_utc=2026-12-01T05:30:00Z` (30-nov 23:30 CDMX). El campo `mp4_es` apunta a `/workspace/capcot_main/...`, fuera del árbol GitHub: `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. No cancelar ni duplicar.
+- `data/publicaciones.json` conserva 62 registros y ninguno con fecha 30-nov/1-dic. La búsqueda de código de `historial_youtube` devolvió cero archivos. La parrilla semanal y los `metadata.json` son la evidencia disponible; no se infiere publicación a partir de un horario privado.
+
+### RSS, Trends y candidatos
+
+- La consulta directa de los diez RSS de `scripts/tendencias.py` y Google Trends RSS México, mediante la ruta de red del contenedor, devolvió en cada endpoint: `urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`. Es fallo DNS del ejecutor, no prueba de caída de las fuentes.
+- El respaldo HTML oficial de Google Trends México abrió: 188 tendencias totales, 25 visibles. «sismo hoy» apareció como señal; no se usó como evidencia científica.
+- El radar añadió dos reservas con URL primaria oficial: ozono antártico (ESA/Copernicus, 26-nov; área y profundidad deben distinguirse) y BepiColombo (ESA, 23-nov; actualización operacional, no paper). La posible investigación sobre el cambio del régimen tectónico permanece `PENDING_SOURCE` por Crossref/resolvedor inaccesibles. Euclid/quásar y Hera/DART se marcaron `NO_DUPLICAR` por paquetes ya presentes. Los dos titulares de ScienceDaily sobre Princeton y xantana se excluyeron como «recientes»: sus artículos originales son de abril de 2026.
+
+### Actions, Issues y límites
+
+- Última validación CAPCOT consultada: run `46526348748`, success, limitado a Kuroshio. No valida Líquenes ni Rapaces. El run exitoso de PR #3 `46560763424` no sustituye el validador de esos proyectos. No se disparó ningún workflow en esta pasada.
+- PR #3 sigue open/draft y no mergeable; conserva un diff amplio con cambios a `data/*.json`, por lo que no se integra. Issue #16 sigue open y pide reenvíos, resubidas y publicaciones externas; no se realizaron.
+- El último dispatch conocido falló por `GROK_WEBHOOK_URL` ausente; el estado de `GROK_WEBHOOK_TOKEN` no se infiere porque el paso no llegó a comprobarlo.
+
+Resultado: inventario y slots revalidados; dos QA existentes conservados sin repetición; ningún paquete apto para promoción; ninguna recepción Grok confirmada; radar actualizado con las novedades y límites de evidencia de esta pasada.
