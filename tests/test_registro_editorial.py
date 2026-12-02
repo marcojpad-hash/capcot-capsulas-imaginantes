@@ -30,6 +30,8 @@ class RegistroEditorialTests(unittest.TestCase):
                 return "[]", "test-publicaciones-sha", None
             if path == "data/rotacion.json":
                 return "[]", "test-rotacion-sha", None
+            if path == "data/estilos_usados.json":
+                return "[]", "test-estilos-sha", None
             if path == "data/horarios.json":
                 if self.main_horarios_content is not None:
                     return json.dumps(self.main_horarios_content, ensure_ascii=False), "test-horarios-sha", None
@@ -721,6 +723,112 @@ class RegistroEditorialTests(unittest.TestCase):
         self.assertEqual(record["_source"], "publicacion")
         self.assertEqual(record["video_id"], "video123")
         self.assertEqual(record["slot_local"], "17:00")
+
+
+    def test_rotation_and_style_selectors_merge_main_history_read_only(self):
+        local_rotation = [{
+            "fecha": "2026-11-18",
+            "project_id": "2026-11-18_overlap",
+            "tema": "Copia local antigua",
+            "estilo": "estilo_local",
+            "estructura": "estructura_local",
+        }]
+        local_publications = []
+        local_styles = [{"estilo": "estilo_local", "proyecto": "2026-11-17_local_style"}]
+        rotation_path = registro_editorial.ROOT / "data" / "rotacion.json"
+        publications_path = registro_editorial.ROOT / "data" / "publicaciones.json"
+        styles_path = registro_editorial.ROOT / "data" / "estilos_usados.json"
+        self.write_json(rotation_path, local_rotation)
+        self.write_json(publications_path, local_publications)
+        self.write_json(styles_path, local_styles)
+        self.main_files = {
+            "data/rotacion.json": [
+                {
+                    "fecha": "2026-11-18",
+                    "project_id": "2026-11-18_overlap",
+                    "tema": "Registro de main",
+                    "estilo": "neon_noir",
+                    "estructura": "comparacion",
+                    "cama": "pizzicato",
+                },
+                {
+                    "fecha": "2026-11-21",
+                    "project_id": "2026-11-21_main_rotation",
+                    "tema": "Rotación de main",
+                    "estilo": "papel_rasgado_capas",
+                    "estructura": "historia",
+                    "cama": "marimba",
+                },
+            ],
+            "data/publicaciones.json": [
+                {
+                    "fecha": "2026-11-23",
+                    "project_id": "2026-11-23_main_publication",
+                    "title": "Publicación de main",
+                    "estilo": "risografia",
+                    "estructura": "pregunta",
+                    "cama": "pulso",
+                },
+            ],
+            "data/estilos_usados.json": [
+                {
+                    "estilo": "dibujo_cientifico_scratchboard",
+                    "proyecto": "2026-11-10_main_style_only",
+                },
+            ],
+        }
+
+        records = registro_editorial.registros()
+        status = registro_editorial.estado_historial_principal()
+        self.assertEqual(status["estado"], "CARGADO")
+        self.assertEqual(len(status["fuentes"]), 3)
+        by_id = {row["project_id"]: row for row in records if row.get("project_id")}
+        self.assertEqual(by_id["2026-11-18_overlap"]["estilo"], "neon_noir")
+        self.assertEqual(by_id["2026-11-18_overlap"]["estructura"], "comparacion")
+        self.assertIn("2026-11-21_main_rotation", by_id)
+        self.assertIn("2026-11-23_main_publication", by_id)
+        self.assertIn("2026-11-10_main_style_only", by_id)
+        self.assertEqual(
+            sum(1 for row in records if row.get("project_id") == "2026-11-18_overlap"),
+            1,
+        )
+
+        import rotacion
+        import rotar_estilo
+        self.assertIn(
+            "2026-11-21_main_rotation",
+            {row.get("project_id") for row in rotacion.historial()},
+        )
+        with mock.patch.object(rotar_estilo, "LOG", str(styles_path)):
+            used = rotar_estilo.usados()
+        used_by_project = {row["proyecto"]: row["estilo"] for row in used}
+        self.assertEqual(
+            used_by_project["2026-11-10_main_style_only"],
+            "dibujo_cientifico_scratchboard",
+        )
+        self.assertEqual(used_by_project["2026-11-21_main_rotation"], "papel_rasgado_capas")
+        self.assertEqual(used_by_project["2026-11-23_main_publication"], "risografia")
+
+        self.assertEqual(json.loads(rotation_path.read_text(encoding="utf-8")), local_rotation)
+        self.assertEqual(json.loads(publications_path.read_text(encoding="utf-8")), local_publications)
+        self.assertEqual(json.loads(styles_path.read_text(encoding="utf-8")), local_styles)
+
+    def test_rotation_and_style_selectors_fail_closed_without_main_history(self):
+        self.main_fetch_mock.side_effect = lambda path: (None, None, "URLError: DNS unavailable")
+        status = registro_editorial.estado_historial_principal()
+        self.assertEqual(status["estado"], "NO_CONSULTADO")
+        registro_editorial.registros()
+        status = registro_editorial.estado_historial_principal()
+        self.assertEqual(status["estado"], "INCOMPLETO")
+        self.assertEqual(len(status["errores"]), 3)
+
+        import rotacion
+        import rotar_estilo
+        with self.assertRaisesRegex(RuntimeError, "Historial editorial principal incompleto"):
+            rotacion.historial()
+        with mock.patch.object(rotar_estilo, "LOG", str(registro_editorial.ROOT / "data" / "estilos_usados.json")):
+            with self.assertRaisesRegex(RuntimeError, "Historial editorial principal incompleto"):
+                rotar_estilo.usados()
 
 
 if __name__ == "__main__":
