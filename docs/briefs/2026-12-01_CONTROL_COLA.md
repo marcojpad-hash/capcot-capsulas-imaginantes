@@ -846,3 +846,21 @@ No se modificaron `data/*.json`, `main`, storyboards, cola, bloqueados, estados 
 - Este control actualizado y releído: commit `86d46f37681e35f6d03f90dd1690962c0c26e7b6`, blob `74fda7f042d7e3f7c31035dae1bff8335577db07`.
 - HEAD de la rama feature después de ambos commits: `86d46f37681e35f6d03f90dd1690962c0c26e7b6`. `main` no se modificó.
 - CodeQL automático de PR #3 para ambos commits: run `46808060593` (radar) y `46808348900` (control), ambos `SUCCESS`. No se ejecutó el workflow Grok ni se envió payload.
+
+
+## Corrección de auditoría SFX — 2026-12-02
+
+La lectura directa de los ocho storyboard.json actuales, escena por escena, corrige el conteo de SFX del corte anterior. No hubo cambios de storyboard posteriores a los commits indicados; el error fue de lectura del informe, no una modificación nueva de narración:
+
+- 2026-11-27_dato-pav1-bacteriofago: SFX 8/8, ambiente 8/8 (blob 987cffe804c63e2fd7143cfb91478a80c31a8ed1; último commit de storyboard 6413d6b7744e262f5f0c4f939d80206204c1d2c0).
+- 2026-11-27_dato-registros-intermareales-1950s: 8/8 y 8/8.
+- 2026-11-28_llantas-hielo-albedo: 7/7 y 7/7.
+- 2026-11-30_liquen-gen-cereales: 8/8 y 8/8 (blob ad6d34a1aab42a32b5c8c476b1c0b9130e5d0562; último commit 41d74ff3085443983cd0577d2f08535d72f8252b).
+- 2026-11-30_rapaces-clima-reino-unido: 8/8 y 8/8.
+- 2026-12-01_diversidad-resiliencia-bosques: 8/8 y 8/8.
+- 2026-12-01_elefantes-huerfanos-integracion-social: 8/8 y 8/8.
+- 2026-12-02_mineria-pm25-regional: 8/8 y 8/8.
+
+Por tanto, los ocho proyectos recientes tienen SFX en todas sus escenas y ambiente en todas sus escenas. Se retira la afirmación anterior de que PAV1 y Líquenes tenían SFX vacío/ausente. Sus QA, puntuaciones y flags no cambian.
+
+El lote 5–7 nov se volvió a contar por separado: 10/85 escenas con SFX y 85/85 con ambiente; las 75 escenas restantes siguen sin SFX. Sus 510 ausencias de campos de progresión se mantienen.
