@@ -781,13 +781,16 @@ class RegistroEditorialTests(unittest.TestCase):
         records = registro_editorial.registros()
         status = registro_editorial.estado_historial_principal()
         self.assertEqual(status["estado"], "CARGADO")
-        self.assertEqual(len(status["fuentes"]), 3)
+        self.assertEqual(len(status["fuentes"]), 2)
         by_id = {row["project_id"]: row for row in records if row.get("project_id")}
         self.assertEqual(by_id["2026-11-18_overlap"]["estilo"], "neon_noir")
         self.assertEqual(by_id["2026-11-18_overlap"]["estructura"], "comparacion")
         self.assertIn("2026-11-21_main_rotation", by_id)
         self.assertIn("2026-11-23_main_publication", by_id)
-        self.assertIn("2026-11-10_main_style_only", by_id)
+        self.assertNotIn("2026-11-10_main_style_only", by_id)
+        main_styles, styles_status = registro_editorial.estilos_usados_principal()
+        self.assertEqual(styles_status["estado"], "CARGADO")
+        self.assertEqual(len(main_styles), 1)
         self.assertEqual(
             sum(1 for row in records if row.get("project_id") == "2026-11-18_overlap"),
             1,
@@ -820,7 +823,7 @@ class RegistroEditorialTests(unittest.TestCase):
         registro_editorial.registros()
         status = registro_editorial.estado_historial_principal()
         self.assertEqual(status["estado"], "INCOMPLETO")
-        self.assertEqual(len(status["errores"]), 3)
+        self.assertEqual(len(status["errores"]), 2)
 
         import rotacion
         import rotar_estilo
@@ -828,6 +831,19 @@ class RegistroEditorialTests(unittest.TestCase):
             rotacion.historial()
         with mock.patch.object(rotar_estilo, "LOG", str(registro_editorial.ROOT / "data" / "estilos_usados.json")):
             with self.assertRaisesRegex(RuntimeError, "Historial editorial principal incompleto"):
+                rotar_estilo.usados()
+
+
+    def test_style_selector_fails_closed_without_main_style_log(self):
+        def main_file(path):
+            if path in {"data/rotacion.json", "data/publicaciones.json"}:
+                return "[]", f"test-{path}", None
+            return None, None, "URLError: DNS unavailable"
+
+        self.main_fetch_mock.side_effect = main_file
+        import rotar_estilo
+        with mock.patch.object(rotar_estilo, "LOG", str(registro_editorial.ROOT / "data" / "estilos_usados.json")):
+            with self.assertRaisesRegex(RuntimeError, "Historial de estilos principal incompleto"):
                 rotar_estilo.usados()
 
 
