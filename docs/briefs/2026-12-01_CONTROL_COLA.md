@@ -782,3 +782,59 @@ No se repitió ningún PASS narrativo: los objetos QA ya contienen `review_basis
 - Radar complementario: commit `f8f31cd5db6a608437720158306dc8899fe336ea`; lectura de vuelta verificada, blob `1e3129be08ae92d4c311be5bb8299fe4a3a78303`.
 - Control de cola y auditoría: commit `ab76453e4bead00dc2290df6173859f2d96c30d3`; lectura de vuelta verificada, blob `71e701927543e7dbe9cec9597a1dfd43250b3f44`.
 - Este apunte se agrega después de verificar ambos commits; no modifica storyboards, cola, estados Grok ni `data/*.json`.
+
+
+## Revalidación incremental — 2026-12-01 22:00 CDMX
+
+### Corrección de estructura/SFX por lectura directa de los ocho storyboards recientes
+
+Se releyeron los arrays `sfx`, `ambiente` y los seis campos narrativos estructurales escena por escena. El conteo correcto es:
+
+| Proyecto | QA existente | Escenas | SFX no vacío | Ambiente | Seis campos estructurales |
+|---|---:|---:|---:|---:|---:|
+| `2026-11-27_dato-pav1-bacteriofago` | PASS 90 | 8 | 0/8 | 8/8 | 8/8 |
+| `2026-11-27_dato-registros-intermareales-1950s` | PASS 90 | 8 | 8/8 | 8/8 | 8/8 |
+| `2026-11-28_llantas-hielo-albedo` | PASS 90 | 7 | 7/7 | 7/7 | 7/7 |
+| `2026-11-30_liquen-gen-cereales` | PASS 93 | 8 | 0/8 | 8/8 | 8/8 |
+| `2026-11-30_rapaces-clima-reino-unido` | FAIL 82 | 8 | 8/8 | 8/8 | 8/8 |
+| `2026-12-01_diversidad-resiliencia-bosques` | FAIL 78 | 8 | 8/8 | 8/8 | 8/8 |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | PASS 88 | 8 | 8/8 | 8/8 | 8/8 |
+| `2026-12-02_mineria-pm25-regional` | FAIL 78 | 8 | 8/8 | 8/8 | 8/8 |
+
+**Corrección que supersede el conteo anterior:** la nota previa atribuía SFX 8/8 a PAV1 y líquenes y ausencia de SFX a los otros seis. La lectura directa de los JSON demuestra lo contrario: PAV1 y líquenes tienen `sfx` vacío/ausente en las ocho escenas; los otros seis tienen SFX no vacío en todas sus escenas. También están presentes ambiente, función de escena, beat dramático, puente causal, estado de pregunta, razón para continuar e información nueva en cada escena de los ocho proyectos. La atribución anterior estaba invertida y queda reemplazada por esta tabla.
+
+No se reescribió narración, no se volvió a ejecutar QA y no se repitió ningún PASS válido. Los estados narrativos existentes permanecen sin cambio. Los SFX son descripciones de diseño; no se generó audio.
+
+### Relectura de los tres proyectos más recientes y compuerta Grok
+
+- `2026-12-01_diversidad-resiliencia-bosques`: QA existente FAIL 78; 8 escenas, 196 palabras por conteo de texto concatenado en esta lectura, voz es-MX-JorgeNeural +7% / -2Hz, SFX y ambiente 8/8, `approved_assets=[]`, `export.render_status=NOT_GENERATED`, sin rutas de medios.
+- `2026-12-01_elefantes-huerfanos-integracion-social`: QA existente PASS 88; 8 escenas, 189 palabras, misma configuración de voz, SFX y ambiente 8/8, sin medios ni rutas.
+- `2026-12-02_mineria-pm25-regional`: QA existente FAIL 78; 8 escenas, 188 palabras, misma configuración de voz, SFX y ambiente 8/8, sin medios ni rutas.
+- Para los tres, `cola/estado/<project_id>.json` devolvió literalmente HTTP 404 `Not Found`. Se conserva `RECEPCION_GROK_NO_CONFIRMADA`; no se creó ni editó ningún estado.
+- La rama feature no contiene copias planas de estos IDs en `cola/entrada/<project_id>.json`. El único handoff encontrado sigue anidado bajo `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/`.
+- El workflow de dispatch sigue limitado a JSON plano en la raíz de `cola/entrada/`; el disparo manual busca con profundidad máxima 1. El registro editorial recorre storyboards recursivamente, pero ese inventario no acredita dispatch ni recepción. Resultado: los tres proyectos recientes son `NOT_DISPATCHABLE`.
+- No hubo ejecuciones recientes de `capcot-grok-dispatch.yml` en las últimas 100 Actions consultadas. No se disparó workflow ni se envió payload.
+
+### Colisión y procesamiento preexistente en main
+
+- En `main`, `2026-12-01_biopykrete-super-hielo` existe en `proyectos/` y como carpeta anidada en `cola/entrada/`, no como JSON plano.
+- Su `programacion.json` contiene `publish_at=2026-12-01T23:15:00Z` (17:15 CDMX), `privacidad=private→público a esa hora` y `estado=programado_paquete_listo_falta_montar`. A las 22:00 CDMX esa hora ya había pasado. Se clasifica `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no se cancela ni se duplica.
+- No hay `video_id` en `metadata.json` ni en `programacion.json`; `data/publicaciones.json` contiene 62 registros, ninguno de 1-dic ni de BioPykrete; el árbol `main` no contiene `historial_youtube` ni una salida `salidas/2026-12-01_biopykrete-super-hielo/`. El estado Grok individual de BioPykrete también devolvió 404. Por tanto, el `publish_at` es una programación documental preexistente, no prueba de publicación ni de programación efectiva en YouTube.
+- El horario de 07:00 para Elefantes coincide con la ocupación de main ya registrada para Odiseo; Bosques (17:00) cae en la misma ventana que BioPykrete (17:15), aunque no es igualdad literal de `slot_local`; Minería (2-dic 07:00) coincide con la ocupación de main ya registrada para Odín. No promover ninguno.
+
+### Inspección de seguridad de Actions — corrección de la nota previa
+
+La nota anterior decía que no se habían inspeccionado los logs de Gitleaks. Esa afirmación queda supersedida: se inspeccionó el log del job con salida redactada, sin leer, copiar ni registrar valores de secretos.
+
+- **Gitleaks:** run `46756422505`, job `143033088135`, commit escaneado `b8a594ea514ff44cadb5342986c68b1eac6e22ed`, versión 8.24.3, comando `gitleaks detect --redact -v --exit-code=2 --report-format=sarif --report-path=results.sarif --log-level=debug`. Resultado: tres detecciones `generic-api-key`:
+  1. `data/diagnostico_bajas_vistas_2026-11-23.json`, commit histórico `20f9ea52959622645d3a832fcf863fff5e95260e`.
+  2. `data/auditoria_hashtags_titulos_2026-11-24.json`, commit histórico `052c2f9725250dee9440ab4492b1e7c9fc72ab3a`.
+  3. `docs/SKILL_DRAFT_capsula_diaria.md`, commit histórico `a4ccf1974a8966d5801a991ac25609ef4d7cdca7`.
+- El log usó `--redact`; no se consultaron los archivos de datos ni se recuperaron valores. Son coincidencias potenciales que el propietario debe verificar y, si corresponden a credenciales reales, revocar/rotar por el gestor del proveedor. No se cambió ningún secreto, permiso ni historial.
+- **Semgrep:** run `46693684565`, job `142807697693`. Comando observado: `semgrep scan --config p/default --config p/python --sarif --output semgrep.sarif --error`. Escaneó 1,593 archivos con 361 reglas; el resumen del run registra 40 hallazgos bloqueantes y el proceso terminó con código 1. El log del job no expone el detalle de hallazgos y no se encontró un SARIF cargado; no se inventa una lista de findings ni se declara remediación.
+- CodeQL dinámico de la rama feature terminó SUCCESS en los commits recientes; no equivale a QA editorial, validación DOI ni dispatch Grok.
+- PR #3 continúa abierto/Draft; PR #15 y #14 siguen abiertos; issue #16 permanece abierto. No hubo merge ni cierre.
+
+### Cierre de este corte
+
+No se modificaron `data/*.json`, `main`, storyboards, cola, bloqueados, estados Grok, secretos, permisos ni archivos canónicos. No se crearon medios, no se publicó ni programó contenido y no se consumieron créditos. Las dos únicas escrituras de este corte son los briefs de radar y control en la rama feature; no se disparó el workflow Grok.
