@@ -309,3 +309,10 @@ Se releyeron los ocho `ESTADO_EJECUCION.md` existentes en el árbol (30-oct; 1, 
 - Cebolla y pulpo mantienen narrative_qa FAIL (79 y 72); camarón tiene PASS narrativo pero estructura FAIL y producción previa; pan duro tiene FAIL 84 con bandera crítica y estructura FAIL. Ninguno se promueve ni redispatcha.
 - ADN sincroniza flujo (10-nov) mantiene PASS narrativo 91, pero el resolvedor DOI sigue pendiente y no hay cola/estado. Campos hidrotermales (18-nov) mantiene FAIL 68. Kuroshio (18-nov) mantiene PASS 90 y CI estructural histórico exitoso sin `--check-doi`, pero DOI/Crossref sigue pendiente y no hay recepción Grok. No se promueve ninguno.
 - No se encontró una fuente actual de YouTube Studio ni un historial canónico independiente para resolver los diez IDs anteriores. La acción mínima segura sigue siendo verificación humana en Studio; no se desprograma, elimina ni reemplaza desde este operador.
+
+
+## Compuerta narrativa adicional — 2026-12-02 08:49 CDMX
+
+- Se verificó `2026-11-15_dato-quasar-pareja-cosmic-dawn`: `narrative_qa.status=FAIL`, score 0, `reviewer_role=auditor_no_independiente`, siete checks false y flags `REVISION_INDEPENDIENTE_AUSENTE` + `REVISION_EN_FRIO_NO_ACREDITADA`. No se repitió la revisión ni se cambió narración.
+- Issue #11 conserva etiqueta `hecho`, pero el storyboard sigue FAIL. PR #12 está CLOSED sin merge; PR #13 sigue OPEN y solo añade `AUDITORIA.md`. El informe de esa rama no demuestra lectura ciega de la narración concatenada con título, resumen, arco, notas y narrative_contract ocultos. La etiqueta y el informe no sustituyen un PASS válido.
+- No existe un revisor independiente conectado en este run. El proyecto no se promueve; se conserva FAIL hasta una pasada independiente que cumpla el contrato.
