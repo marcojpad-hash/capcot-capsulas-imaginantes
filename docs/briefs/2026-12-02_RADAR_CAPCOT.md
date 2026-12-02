@@ -103,3 +103,55 @@ El lector web tampoco pudo abrir los endpoints RSS. Se continuó con búsqueda d
 - Los cinco candidatos principales de este radar conservan su verificación Crossref previa; esta ejecución no la invalida.
 - Los cuatro candidatos complementarios quedan como descubrimientos de respaldo con DOI editorial/PubMed coincidente y Crossref pendiente.
 - Ninguno queda seleccionado ni recibe `fecha_objetivo + slot_local`; no se crea storyboard mientras persistan el conflicto del 07:00 y el límite diario.
+
+
+
+## Revalidación de ingesta y candidatos adicionales — 2026-12-02 08:03 CDMX
+
+### Reconsulta de feeds y Trends
+
+La ejecución local de scripts/tendencias.py **no se realizó**: el intento de clonación volvió a devolver exactamente "fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com". Como alternativa, se consultaron directamente los endpoints definidos por el script; esto acredita lectura alternativa de feeds, no ejecución del script.
+
+- **Recuperados:** ScienceDaily (science, health y space-time), Phys.org y NASA. NASA devolvió principalmente material APOD, sin un comunicado de investigación reciente aprovechable en este corte.
+- **Errores exactos:** ESA Space Science, EurekAlert y Agencia SINC: CRAWL_NOT_FOUND; Nature RSS y Google Trends RSS México: CRAWL_UNEXPECTED_CONTENT_TYPE.
+- **UNAM Global:** el feed respondió, pero su elemento más reciente visible continúa fechado el 18-may-2026; se conserva como fuente obsoleta para este radar.
+- **Google Trends México, respaldo HTML oficial:** la página mostró 175 tendencias; las primeras 25 filas visibles se concentraron en actualidad, entretenimiento, deporte, clima y búsquedas generales. No apareció una señal científica clara que justifique desplazar la rotación editorial.
+- **Descartes revalidados:** la nota de ScienceDaily sobre patatas en simulantes de regolito lunar enlaza a un artículo primario del 19-nov-2026, fuera de la ventana de siete días; el titular sobre el edulcorante remite a investigación antigua y no se trata como hallazgo nuevo. Ninguno se cuenta entre los candidatos recientes de este corte.
+
+### Tres candidatos adicionales — no seleccionados
+
+#### 1. Colapso semántico en sistemas de varios modelos de lenguaje
+
+- **Primaria:** Nature Machine Intelligence, publicado el 01-dic-2026. [Artículo del editor](https://www.nature.com/articles/s42256-026-01345-2) · [DOI](https://doi.org/10.1038/s42256-026-01345-2) · [registro Crossref](https://api.crossref.org/works/10.1038/s42256-026-01345-2).
+- **Verificación:** Crossref devolvió status=ok con título y DOI coincidentes; el resolvedor DOI abrió la página de Nature.
+- **Observación:** los autores probaron sistemas de varios LLM en bucles cerrados durante 200–1,000 rondas y en distintas familias de modelos. Las expresiones léxicas variaron mientras las representaciones semánticas convergían; no hubo reentrenamiento ni actualización de pesos. Ninguna de las 13 intervenciones evaluadas restauró de forma fiable la diversidad semántica.
+- **Cálculo:** 200–1,000 rondas y 13 intervenciones son el diseño experimental reportado, no una estimación propia.
+- **Inferencia:** la realimentación cerrada entre modelos puede estrechar la exploración semántica aunque el vocabulario parezca variar.
+- **Límite:** no demuestra que todos los LLM ni todas las conversaciones humano-IA colapsen; la conclusión se restringe a los sistemas cerrados y configuraciones estudiadas. No convertir el resultado en «la IA no puede crear».
+- **Recomendación:** prioridad alta para una cápsula de IA. Gancho de trabajo: «Cambian las palabras, no las ideas».
+
+#### 2. Señalización inmunitaria TIR en bacterias
+
+- **Primaria:** Cell, publicado el 30-nov-2026. [Listado oficial de artículos nuevos de Cell](https://www.cell.com/cell/newarticles) · [DOI](https://doi.org/10.1016/j.cell.2026.11.001) · [registro Crossref](https://api.crossref.org/works/10.1016/j.cell.2026.11.001).
+- **Verificación:** Crossref devolvió status=ok y título coincidente; el listado editorial de Cell identifica el artículo. El rastreador del resolvedor DOI no devolvió contenido en esta pasada, por lo que la verificación declarada es Crossref más listado del editor, no resolución HTTP independiente.
+- **Observación:** la descripción editorial informa sistemas Thoeris basados en dominios TIR extendidos en bacterias, alrededor de 30 proteínas efectoras y 11 verificadas experimentalmente; las moléculas de señalización se relacionan con señales conocidas en bacterias, plantas y humanos.
+- **Cálculo:** los recuentos son los reportados por el editor/artículo; no se extrapolan a todas las especies.
+- **Inferencia:** hay conservación de moléculas y lógicas de señalización entre ramas de la vida; eso no implica que los sistemas inmunitarios completos sean idénticos.
+- **Límite:** existe una versión preprint anterior (2025); la publicación en Cell es reciente, pero no debe presentarse como si el tema hubiera aparecido públicamente por primera vez en noviembre de 2026.
+- **Recomendación:** prioridad media-alta. Gancho de trabajo: «Las bacterias también tienen alarmas».
+
+#### 3. Músculos neumáticos artificiales amplificados por vacío
+
+- **Primaria:** Advanced Materials, publicado el 30-nov-2026. [Página editorial Wiley](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75876) · [DOI](https://doi.org/10.1002/adma.75876) · [registro Crossref](https://api.crossref.org/works/10.1002/adma.75876).
+- **Verificación:** Crossref devolvió status=ok; la página editorial Wiley fue recuperada y contiene el resumen del artículo.
+- **Observación:** el diseño anida un elemento de contracción ventilado dentro de una estructura accionada por vacío. El artículo reporta hasta aproximadamente 2.9 veces la fuerza bloqueada a −80 kPa con una manga interior de 20 mm; una reducción cercana al 30% del tiempo de respuesta a −60 kPa; y al menos el doble de potencia mecánica media a −60 kPa para una manga de 10 mm que levanta 20 kg.
+- **Cálculo:** las comparaciones dependen del diámetro, presión y montaje descritos por los autores; no son prestaciones universales de cualquier músculo neumático.
+- **Inferencia:** combinar colapso exterior y expansión interior permite mejorar fuerza y respuesta en determinadas arquitecturas de actuadores blandos.
+- **Límite:** son prototipos y demostraciones de laboratorio; no equivalen a un dispositivo comercial validado ni a capacidad general para mover vehículos.
+- **Recomendación:** prioridad alta por potencial visual y demostraciones mecánicas. Gancho de trabajo: «Un músculo que tira con vacío».
+
+### Leads no admitidos en los tres candidatos verificados
+
+- **Upcycling electrocatalítico de PLA a ácido pirúvico:** Crossref devolvió status=ok para el DOI 10.1021/jacs.6c17491, pero la página primaria de ACS devolvió CRAWL_LIVECRAWL_TIMEOUT; se conserva como PENDING_SOURCE, sin usar sus cifras en un guion.
+- **Bioink de ácido lipoico para andamios óseos:** Crossref devolvió status=ok para el DOI 10.1002/adma.75880, pero la página primaria Wiley no pudo recuperarse en esta pasada; se conserva como PENDING_SOURCE.
+- Ninguno de los tres candidatos adicionales recibe selección, fecha_objetivo o slot_local. La parrilla del 02-dic sigue al límite diario y el 07:00 mantiene conflicto entre ramas. No se crea storyboard.
