@@ -338,3 +338,48 @@ Las consultas directas al endpoint de Crossref y a `doi.org` para los cinco DOI 
 - Las consultas directas a `https://api.crossref.org/works/{DOI}` y `https://doi.org/{DOI}` para los tres DOI devolvieron `URL ... is not accessible via this tool`. No se marca ningún DOI como verificado.
 - **Recomendación no vinculante:** bioelectrónica adaptable primero por su demostración visual y límite fácil de explicar; cupratos después por novedad científica con mayor complejidad; termoelectricidad tercero por aplicación industrial. No equivale a selección editorial ni autoriza un slot.
 - No se ejecutó `scripts/tendencias.py` en el entorno del repositorio; este corte documenta los intentos de lectura directa y sus errores. No se generaron medios ni se consumieron créditos.
+
+
+## Corte complementario — 2026-12-01 22:00 CDMX
+
+### Reintento de feeds y respaldo de tendencias
+
+Se reintentó abrir desde el visor web cada feed declarado en `scripts/tendencias.py` y Google Trends RSS México. Errores observados en esta interfaz:
+
+| Fuente | Resultado exacto |
+|---|---|
+| ScienceDaily ciencia, salud y espacio | `400 Unsupported content-type: application/xml` |
+| Phys.org | `400 Unsupported content-type: text/xml` |
+| NASA News Release, Nature RSS y UNAM Global | `400 Unsupported content-type: application/rss+xml` |
+| ESA Space Science | `404 Not Found` |
+| EurekAlert, Agencia SINC y Google Trends RSS México | `URL ... is not accessible via this tool` |
+
+Estos errores describen el visor web; **no prueban que los servidores estén caídos ni son errores de ejecución de `scripts/tendencias.py`**. El script no se ejecutó en este turno.
+
+Respaldo oficial: Google Trends HTML México abrió en “Past 24 hours” y mostró 1–25 de 171 tendencias. Los primeros 25 términos visibles se concentraron en entretenimiento, deportes, becas, cotización y fechas; no apareció una tendencia científica admisible. No se convirtió ningún término en candidato sin fuente primaria.
+
+### Dos candidatos nuevos — no seleccionados
+
+#### 4. Un cuadrúpedo cuyos modos mecánicos producen distintas marchas
+
+- **Artículo primario:** Annika Schmidt et al., “Exploring nonlinear body oscillations for natural quadruped gaits”, *Nature Machine Intelligence*, publicado el 27-11-2026. https://www.nature.com/articles/s42256-026-01320-x
+- **DOI declarado por la editorial:** `10.1038/s42256-026-01320-x`.
+- **Observación:** el robot eBert tiene 12 grados de libertad. Los autores identifican seis modos normales no lineales y los validan en simulación y hardware. En hardware, cuatro modos producen las marchas previstas; dos no llegan a desarrollarse plenamente por deslizamiento de las transmisiones de correa.
+- **Inferencia:** parte de la coordinación del movimiento puede quedar codificada en la elasticidad y la geometría del robot, reduciendo la cantidad de control explícito necesaria.
+- **Límite:** es una prueba de concepto en un robot concreto; los modos que funcionaron en simulación no se trasladaron todos al hardware. No afirmar que el robot camina sin control.
+- **Recomendación:** candidato visual fuerte; el arco puede contrastar “el cuerpo también calcula” con los dos modos que fallaron en el prototipo.
+- **Estado DOI:** `PENDING_CROSSREF`. El endpoint Crossref y `doi.org` devolvieron `URL ... is not accessible via this tool`; el DOI sí aparece en la página primaria.
+
+#### 5. Microglía: proteger al cerebro del virus tiene un costo sináptico en ratones
+
+- **Artículo primario:** Andrea Mihalić et al., “Chronically activated microglia restrict the reactivation of latent viral infection at the expense of neuronal synaptic connectivity”, *Nature Neuroscience*, publicado el 30-11-2026. https://www.nature.com/articles/s41593-026-02508-5
+- **DOI declarado por la editorial:** `10.1038/s41593-026-02508-5`.
+- **Observación:** en un modelo de infección latente por citomegalovirus murino, la microglía permaneció activada y ayudó a controlar la reactivación viral. En paralelo, se observó eliminación excesiva de espinas dendríticas en CA1 del hipocampo y deterioro del aprendizaje espacial en ratones; la depleción de microglía abolió esos déficits en el modelo.
+- **Inferencia:** en este modelo animal, la vigilancia antiviral sostenida se asocia con un costo para la integridad sináptica.
+- **Límite:** los resultados cognitivos son de ratones. El artículo incluye observaciones de tejido fetal humano y ensayos en cortes cerebrales, pero eso no demuestra deterioro cognitivo equivalente en personas. No convertirlo en consejo médico ni en afirmación clínica humana.
+- **Recomendación:** candidato de alta curiosidad, condicionado a mantener explícito el modelo animal y separar los resultados humanos de los resultados conductuales murinos.
+- **Estado DOI:** `PENDING_CROSSREF`. Crossref REST no fue accesible; `doi.org` redirigió a la puerta de identidad de Nature y el visor devolvió error 500. El DOI aparece en el resultado de la página primaria, pero no se declara resuelto por Crossref.
+
+### Decisión del corte
+
+Los tres candidatos prioritarios del corte anterior (superconductividad en películas delgadas, bioelectrónica adaptable y termoeléctricos con iones fijados) permanecen sin cambios. Con estos dos nuevos candidatos hay cinco opciones recientes en la lista prioritaria del 1-dic. Ninguna se marca como seleccionada ni en producción. No se crea storyboard: los slots del 1–2 dic siguen ocupados o en conflicto y los dos DOI nuevos permanecen `PENDING_CROSSREF`.
