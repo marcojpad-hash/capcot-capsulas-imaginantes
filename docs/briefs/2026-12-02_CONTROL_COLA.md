@@ -427,7 +427,7 @@ Esta comprobación fue manual sobre los JSON; **no equivale a ejecutar el valida
 
 La nota de las 10:30 que clasificó `sfx=[]` para PAV1 y líquenes no se sostiene frente a la lectura de vuelta de los blobs actuales. En los ocho storyboards recientes, todas las escenas tienen `sfx` no vacío; en PAV1 y líquenes el valor es una cadena descriptiva, no una lista vacía. También todas las escenas conservan `ambiente` no vacío.
 
-- PAV1: storyboard blob `987cffe8044e262f5f0c4f939d80206204c1d2c0`; ocho escenas con SFX no vacío.
+- PAV1: storyboard blob `987cffe804c63e2fd7143cfb91478a80c31a8ed1`; ocho escenas con SFX no vacío.
 - Líquenes/cereales: storyboard blob `ad6d34a1aab42a32b5c8c476b1c0b9130e5d0562`; ocho escenas con SFX no vacío.
 - La consulta de historial por ruta muestra que las últimas modificaciones de esos dos storyboards fueron 28-nov 10:26Z y 29-nov 06:17Z, respectivamente; no hay commit de storyboard posterior que explique un cambio después de la nota de 10:30.
 
