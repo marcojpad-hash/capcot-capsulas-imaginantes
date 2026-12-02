@@ -1,108 +1,78 @@
-# Radar CAPCOT — 2026-12-02
-**Corte:** 00:00, America/Mexico_City  
-**Rama:** feature/capcot-video-discovery-continuity  
-**Tipo:** investigación y preproducción textual; no selección ni promoción.
+# RADAR CAPCOT — 2026-12-02
 
-## Fuentes de tendencias
+**Corte:** 2026-12-02, 05:00 CDMX. **Rama:** `feature/capcot-video-discovery-continuity`.  
+**Estado:** cinco candidatos documentados; ninguno seleccionado ni asignado a slot. No se crea storyboard hasta reconciliar la parrilla y confirmar un slot libre.
 
-Se leyó scripts/tendencias.py y se reintentaron los feeds configurados. El lector web no entregó XML/RSS parseable. Los errores registrados en el corte anterior se mantienen como limitación del lector, no como prueba de caída de los proveedores:
+## Ingesta y calidad de fuentes
 
-- ScienceDaily (science, health y space_time): HTTP 400, Unsupported content-type application/xml.
-- Phys.org: HTTP 400, Unsupported content-type text/xml.
-- NASA, Nature y UNAM Global: HTTP 400, Unsupported content-type application/rss+xml.
-- ESA Space Science: HTTP 404 Not Found.
-- EurekAlert, SINC y Google Trends RSS: URL not accessible via this tool.
+Se leyó `scripts/tendencias.py` y se consultaron los feeds definidos. La lectura de RSS por el respaldo de consulta devolvió:
 
-No se ejecutó localmente scripts/tendencias.py. Se usó como respaldo la página HTML oficial de Google Trends México: muestra 165 tendencias activas; en la muestra de 25 términos revisada no aparece una señal científica clara. Predominan actualidad, entretenimiento, deporte, clima, búsquedas de servicios y economía. No se convirtió una tendencia general en afirmación científica.
+- **Accesibles:** ScienceDaily (science, health y space-time), Phys.org y NASA.
+- **Errores exactos:** Google Trends RSS y Nature RSS: `CRAWL_UNEXPECTED_CONTENT_TYPE`; ESA Space Science, EurekAlert y SINC: `CRAWL_NOT_FOUND`.
+- **UNAM Global:** accesible, pero el último elemento recuperado es del 18-may-2026; se considera obsoleto para este radar.
+- La ejecución local de `scripts/tendencias.py` no se hizo: el contenedor no pudo resolver GitHub (`fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com`). No se presenta como una ejecución del script.
 
-## Candidatos científicos recientes
+**Google Trends México:** el RSS falló con `CRAWL_UNEXPECTED_CONTENT_TYPE`. Se consultó la página HTML oficial como respaldo; devolvió 25 filas visibles, mayoritariamente entretenimiento, deporte, clima y actualidad, sin una tendencia científica clara que justifique un guion. La página mostraba 06:08 a. m., posterior a la marca de 05:00 de este corte; por esa discrepancia no se atribuye esa hora como sello fiable ni se afirma un total de tendencias activas.
 
-Los cinco artículos siguientes tienen fecha de publicación 25-nov-2026. El DOI aparece tanto en la página editorial de Nature como en el registro de PubMed. La comprobación directa de Crossref REST y del resolvedor doi.org no pudo completarse desde el lector web: ambos devolvieron que la URL no es accesible mediante esta herramienta. Por tanto, todos quedan PENDING_CROSSREF; no se consideran habilitados para storyboard hasta cerrar esa verificación.
+**Descartes de ingesta:** la nota de ScienceDaily sobre patatas en suelo lunar se excluye como novedad porque el estudio primario es del 19-nov, fuera de la ventana de siete días. El titular de semiconductores fluorados no se incorpora: en esta pasada no quedó identificada una fuente primaria exacta. No se convierten titulares secundarios en afirmaciones.
 
-### 1. Cemento producido por una vía líquida
-**Artículo:** Zheng et al., “Sustainable cement production via a liquid-phase pathway”, Nature, 25-nov-2026.  
-**DOI declarado:** 10.1038/s41586-026-11313-w.  
-**Fuentes:** https://www.nature.com/articles/s41586-026-11313-w ; https://pubmed.ncbi.nlm.nih.gov/43086430/
+## Candidatos priorizados
 
-- **Observación del artículo:** el método usa plasma de carbono calentado por microondas; reporta temperaturas localizadas de hasta 2,400 °C y reducción del tiempo estándar de procesamiento de horas a segundos. También procesa pasta de cemento hidratada procedente de concreto residual y obtiene fases de clínker que cumplen especificaciones de cemento Portland ordinario.
-- **Cálculo:** no se hizo un cálculo propio; las cifras anteriores son las reportadas por los autores.
-- **Inferencia editorial:** permite explicar por qué el cemento necesita formar clínker y cómo una ruta de calentamiento rápido cambia el proceso.
-- **Límite:** no afirmar que ya existe una planta industrial operando a escala ni que el cemento es “cero emisiones”. El artículo declara solicitudes de patente y la formación de Circalite Inc.; esa relación debe mencionarse como contexto de interés, no ocultarse.
-- **Prioridad editorial:** alta por mecanismo visual y contraste de tiempos.
+### 1. Mutación, deriva y selección del ADN mitocondrial humano
 
-### 2. Un circuito intestino-cerebro regula la ingestión de azúcar
-**Artículo:** Cui et al., “A gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila”, Nature, 25-nov-2026.  
-**DOI declarado:** 10.1038/s41586-026-11315-8.  
-**Fuentes:** https://www.nature.com/articles/s41586-026-11315-8 ; https://pubmed.ncbi.nlm.nih.gov/43086442/
+- **Primaria:** Nature Genetics, 02-dic-2026. [Artículo](https://www.nature.com/articles/s41588-026-02858-7). **DOI:** [10.1038/s41588-026-02858-7](https://doi.org/10.1038/s41588-026-02858-7). Crossref REST: `status=ok`, título y DOI coincidentes.
+- **Observación:** el estudio analiza 4,049 colonias derivadas de células individuales hematopoyéticas de 12 personas y 3,831 genomas adicionales de distintos tejidos. En las células madre/progenitoras hematopoyéticas adultas estima una replicación del ADN mitocondrial cada 4–18 semanas y una acumulación de alrededor de 0.008 mutaciones puntuales por genoma y año. La selección depende de la heteroplasmia: el trabajo reporta selección positiva por debajo de aproximadamente 20% y negativa por encima en ese sistema.
+- **Cálculo:** las tasas y ventanas anteriores son resultados estimados por los autores; no se recalculan ni extrapolan a todas las células.
+- **Inferencia:** el ADN mitocondrial funciona como una población evolutiva dinámica dentro de las células; mutación, deriva y selección cambian qué variantes persisten.
+- **Límite:** no demuestra que esas mutaciones causen por sí solas el envejecimiento humano ni que la frecuencia observada en células hematopoyéticas se aplique a todos los tejidos. La muestra de colonias procede de 12 individuos.
+- **Recomendación:** prioridad alta. Gancho posible: «Tus mitocondrias no se quedan quietas». Explicar que la ventana de 4–18 semanas corresponde al sistema hematopoyético estudiado, no a cada célula del cuerpo.
 
-- **Observación del artículo:** neuronas sensoriales del intestino detectan azúcar durante la ingestión y excitan neuronas cerebrales IN1. Estas inhiben neuronas motoras entéricas que controlan la entrada al buche, relajan el conducto y facilitan el paso del alimento.
-- **Cálculo:** no se hizo cálculo propio.
-- **Inferencia editorial:** el intestino no solo informa al cerebro; la señal vuelve a modificar el movimiento del aparato digestivo.
-- **Límite:** el experimento es en moscas Drosophila. No extrapolar el circuito ni sus efectos directamente a seres humanos.
-- **Prioridad editorial:** alta por la secuencia causal y la posibilidad de narrar el mecanismo paso a paso.
+### 2. El potencial de inundación en la cuenca del Indo
 
-### 3. La huella climática persistente del drenaje de turberas
-**Artículo:** Yu et al., “An enduring climatic burden from past peatland drainage”, Nature, 25-nov-2026.  
-**DOI declarado:** 10.1038/s41586-026-11339-0.  
-**Fuentes:** https://www.nature.com/articles/s41586-026-11339-0 ; https://pubmed.ncbi.nlm.nih.gov/43086434/
+- **Primaria:** Environmental Research Letters / IOP Publishing, publicación en línea 02-dic-2026. [Artículo del editor](https://iopscience.iop.org/article/10.1088/1748-9326/aec0b7). **DOI:** [10.1088/1748-9326/aec0b7](https://doi.org/10.1088/1748-9326/aec0b7). Crossref REST: `status=ok`, título y DOI coincidentes. El registro Crossref muestra fecha de impresión 14-dic-2026; se conserva separada de la fecha de publicación en línea indicada por el editor.
+- **Observación:** el estudio estima un aumento de humedad atmosférica en cerca de 79% de la cuenca (aprox. 874,000 km²), en contraste con tendencias de secado anteriores. Los autores atribuyen parte importante de ese cambio a la reducción de la demanda evaporativa atmosférica y estudian cómo la expansión del riego puede sumarse a las tendencias climáticas.
+- **Cálculo:** el porcentaje de superficie y la contribución de la demanda evaporativa son resultados del análisis de los autores; no son una predicción de inundaciones puntuales.
+- **Inferencia:** la combinación de precipitación, menor demanda evaporativa y riego puede mantener suelos y atmósfera más húmedos y aumentar el potencial de peligro por inundación.
+- **Límite:** potencial de peligro no equivale a atribuir una inundación concreta ni a pronosticar fecha, lugar o víctimas. La explicación incluye análisis y modelización, no una demostración de que cada evento futuro tendrá esa causa.
+- **Recomendación:** prioridad media-alta. Gancho posible: «El riego también cambia las inundaciones». Mantener explícita la diferencia entre tendencia hidrológica y evento individual.
 
-- **Observación del artículo:** una reconstrucción de 1800–2020 estima un forzamiento neto de calentamiento de +73 mW/m² (intervalo 48–99), equivalente a 2.7% (1.8–3.6%) del forzamiento de la era industrial, asociado a 0.4–0.5% de la superficie terrestre.
-- **Cálculo:** los valores son resultados del conjunto de datos de flujos y de los modelos hidrológicos y de extensión de drenaje usados por el estudio; no son mediciones directas de todo el planeta.
-- **Inferencia editorial:** el drenaje puede dejar una deuda climática prolongada porque la oxidación de la turba sigue liberando CO₂.
-- **Límite:** el casi-doble de calentamiento acumulado hacia 2100 es un escenario condicionado a mantener las áreas actualmente drenadas; no presentarlo como predicción inevitable.
-- **Prioridad editorial:** alta por el contraste entre el área pequeña y el efecto climático estimado.
+### 3. El sistema progenitor de la supernova Iax 2024vjm
 
-### 4. Celdas solares tándem de perovskita
-**Artículo:** Yang et al., “An in situ redox-converted molecule for all-perovskite tandem solar cells”, Nature, 25-nov-2026.  
-**DOI declarado:** 10.1038/s41586-026-11465-9.  
-**Fuentes:** https://www.nature.com/articles/s41586-026-11465-9 ; https://pubmed.ncbi.nlm.nih.gov/43085757/
+- **Primaria:** Nature Astronomy, 26-nov-2026. [Artículo](https://www.nature.com/articles/s41550-026-03024-z). **DOI:** [10.1038/s41550-026-03024-z](https://doi.org/10.1038/s41550-026-03024-z). Crossref REST: `status=ok`, título y DOI coincidentes.
+- **Observación:** las imágenes de Euclid anteriores a la explosión no muestran una fuente puntual identificable en la posición de la supernova; el estudio fija un límite superior al brillo del sistema progenitor y analiza las propiedades del evento Iax.
+- **Cálculo:** el límite de brillo es una restricción observacional del artículo, no una detección de la estrella progenitora ni de un remanente.
+- **Inferencia:** los resultados restringen qué sistemas de enanas blancas pueden producir una supernova Iax tenue. La idea de que una enana blanca sobreviva a una explosión parcial es una interpretación de modelos, no una observación directa de una superviviente en este estudio.
+- **Límite:** no decir «Euclid fotografió una enana blanca superviviente». La fuente primaria informa ausencia de detección puntual previa y un límite de brillo.
+- **Recomendación:** prioridad media-alta por su fuerza visual, con el límite observacional en el centro del relato. Gancho posible: «La estrella que no apareció».
 
-- **Observación del artículo:** la celda tándem monolítica reporta 31.1% de eficiencia de conversión, con 30.8% certificado. La subcelda estrecha Sn-Pb reporta 25.4%, con 25.2% certificado. El artículo informa mayor estabilidad térmica y operativa bajo condiciones inertes.
-- **Cálculo:** no se recalcularon eficiencias.
-- **Inferencia editorial:** una molécula que cambia químicamente durante la fabricación ayuda a estabilizar una interfaz interna de la celda.
-- **Límite:** no describir el 31.1% como rendimiento de panel comercial en campo; las pruebas de estabilidad citadas incluyen condiciones inertes.
-- **Prioridad editorial:** media-alta; requiere explicar dos capas y una interfaz sin convertir la cápsula en una ficha técnica.
+### 4. Producción de cemento mediante una ruta de fase líquida
 
-### 5. Polimerización enzimática de polisacáridos
-**Artículo:** Yin et al., “Enzymatic living polymerization for polysaccharide synthesis”, Nature, 25-nov-2026.  
-**DOI declarado:** 10.1038/s41586-026-11304-x.  
-**Fuentes:** https://www.nature.com/articles/s41586-026-11304-x ; https://pubmed.ncbi.nlm.nih.gov/43086427/
+- **Primaria:** Nature, 25-nov-2026. [Artículo](https://www.nature.com/articles/s41586-026-11313-w). **DOI:** [10.1038/s41586-026-11313-w](https://doi.org/10.1038/s41586-026-11313-w). Crossref REST: `status=ok`, título y DOI coincidentes.
+- **Observación:** los autores presentan una ruta de producción de fases de clínker mediante plasma de carbono generado por microondas, con temperaturas reportadas de hasta aproximadamente 2,400 °C y tiempos de proceso mucho menores que los de la ruta convencional. También estudian el reprocesamiento de pasta de concreto hidratada.
+- **Cálculo:** temperatura y tiempos son condiciones experimentales reportadas, no una estimación de costo industrial.
+- **Inferencia:** la ruta podría abrir una alternativa de proceso para fabricar o recuperar materiales cementicios.
+- **Límite:** no equivale a cemento de cero emisiones, ni demuestra operación comercial a escala industrial o costo competitivo.
+- **Recomendación:** prioridad alta por la conexión entre concreto usado y nuevo material. Gancho posible: «¿Se puede rehacer el cemento?».
 
-- **Observación del artículo:** la técnica prepara polisacáridos con masas moleculares de hasta 660 kg/mol y polidispersidad inferior a 1.05. Los autores atribuyen el comportamiento “vivo” al equilibrio rápido entre iniciador unido y no unido a la polimerasa.
-- **Cálculo:** no se hizo cálculo propio.
-- **Inferencia editorial:** una enzima puede controlar el crecimiento de cadenas de azúcares con una precisión poco habitual.
-- **Límite:** es un método de investigación de síntesis; no afirmar producción comercial ni aplicaciones clínicas ya demostradas.
-- **Prioridad editorial:** media; es el más técnico de los cinco.
+### 5. Circuito intestino-cerebro que regula la ingestión de azúcar en Drosophila
 
-## Orden editorial provisional
+- **Primaria:** Nature, 25-nov-2026. [Artículo](https://www.nature.com/articles/s41586-026-11315-8). **DOI:** [10.1038/s41586-026-11315-8](https://doi.org/10.1038/s41586-026-11315-8). Crossref REST: `status=ok`, título y DOI coincidentes.
+- **Observación:** el trabajo describe un circuito sensorial-motor en moscas de la fruta: señales intestinales relacionadas con el azúcar modulan neuronas motoras que controlan el paso del alimento por el buche.
+- **Cálculo:** no se añade una cifra propia; se conserva la secuencia funcional descrita por el artículo.
+- **Inferencia:** la ingestión no depende solo del sabor detectado en la boca; señales internas pueden ajustar el movimiento del alimento durante la comida.
+- **Límite:** es un circuito estudiado en Drosophila. No prueba que exista el mismo mecanismo ni la misma función en humanos.
+- **Recomendación:** prioridad media-alta. Gancho posible: «El intestino también decide».
 
-1. Cemento por plasma de microondas.
-2. Circuito intestino-cerebro en moscas.
-3. Drenaje de turberas y forzamiento climático.
-4. Celdas solares tándem de perovskita.
-5. Polimerización enzimática de polisacáridos.
+## Verificación DOI y estado editorial
 
-Este orden mide potencial narrativo, no calidad absoluta ni selección editorial. Ninguno está aprobado para storyboard mientras Crossref/resolvedor permanezca pendiente.
+Los cinco DOI anteriores se consultaron individualmente en `api.crossref.org/works/{doi}`; las cinco respuestas devolvieron `status=ok` y metadatos compatibles con los títulos de las páginas editoriales. La verificación Crossref queda **VERIFICADA** para estos cinco candidatos. No se confunde esa verificación bibliográfica con QA narrativo ni con validación estructural.
 
-## Decisión de producción
+## Rotación, slot y decisión
 
-No se creó storyboard. El plan semanal de main asigna 07:00 del 2-dic a Odín; el proyecto de feature 2026-12-02_mineria-pm25-regional también declara 07:00. La combinación deja el día en el máximo de cinco registros observado y produce conflicto entre ramas. La rotación principal tiene 39 registros y su último registro es del 21-nov; temas_del_dia llega al 28-oct y estilos_usados al 21-nov. No hay base suficiente para asignar un slot ni afirmar rotación limpia.
+- `data/rotacion.json`: 39 registros; último 21-nov-2026.
+- `data/temas_del_dia.json`: última fecha 28-oct-2026.
+- `data/estilos_usados.json`: 32 registros; último proyecto 09-nov-2026.
+- `main/planes/2026-11-29_semana.md` reserva Odín a las 07:00 del 02-dic (ID `Cgh3iGoZp4M`). El borrador `2026-12-02_mineria-pm25-regional` de feature también ocupa 07:00; se conserva `CONFLICTO_DE_SLOT_ENTRE_RAMAS`. La ventana de 17:00 no queda liberada por el solo hecho de que el radar tenga candidatos.
+- **Decisión:** los cinco quedan como `PROPUESTA_NO_SELECCIONADA`; no se asigna `fecha_objetivo + slot_local`, no se crea storyboard y no se altera rotación ni `data/*.json`.
 
-No se generaron medios, imágenes, frames, voz, audio, video, renders ni placeholders. No se modificó data/*.json, cola, main, programación, publicación ni estados Grok.
-
-### Nota de capacidad horaria
-
-La ventana tarde 16:30–18:00 tiene 17:00 libre en el plan main; sin embargo, exigir_cupo suma los cuatro registros main del día aunque tres estén fuera de la ventana activa o en su extremo excluido. Con el registro feature, MAX_POR_DIA=5 queda consumido. No se asignó 17:00 ni se eludió el límite; queda pendiente aclarar la discrepancia entre el conteo diario y las ventanas activas.
-
-## Revalidación de fuentes y tendencias — 2026-12-02 04:03 CDMX
-
-- Se reintentaron los RSS definidos en `scripts/tendencias.py` y Google Trends RSS México. En esta sesión, la apertura directa de cada URL devolvió el error literal `URL ... is not accessible via this tool`; esto describe la limitación del lector usado, no demuestra que los proveedores estén caídos.
-- Respaldo oficial consultado: [Google Trends México — Tendencias actuales](https://trends.google.com/trending?geo=mx&hl=es-mx). El snapshot disponible muestra **169 tendencias activas** y 25 visibles; la muestra está dominada por actualidad, deporte, entretenimiento, clima y economía. No se observó una señal científica clara. No se convirtió una tendencia general en afirmación científica.
-- Se cotejaron de nuevo los cinco DOI del radar contra las páginas editoriales de Nature y los registros PubMed. Los identificadores coinciden en ambos registros:
-  - Cemento líquido: `10.1038/s41586-026-11313-w` — [Nature](https://www.nature.com/articles/s41586-026-11313-w) / [PubMed 43086430](https://pubmed.ncbi.nlm.nih.gov/43086430/).
-  - Circuito intestino-cerebro en Drosophila: `10.1038/s41586-026-11315-8` — [Nature](https://www.nature.com/articles/s41586-026-11315-8) / [PubMed 43086442](https://pubmed.ncbi.nlm.nih.gov/43086442/).
-  - Drenaje de turberas: `10.1038/s41586-026-11339-0` — [Nature](https://www.nature.com/articles/s41586-026-11339-0) / [PubMed 43086434](https://pubmed.ncbi.nlm.nih.gov/43086434/).
-  - Tándem de perovskitas: `10.1038/s41586-026-11465-9` — [Nature](https://www.nature.com/articles/s41586-026-11465-9) / [PubMed 43085757](https://pubmed.ncbi.nlm.nih.gov/43085757/).
-  - Polimerización enzimática: `10.1038/s41586-026-11304-x` — [Nature](https://www.nature.com/articles/s41586-026-11304-x) / [PubMed 43086427](https://pubmed.ncbi.nlm.nih.gov/43086427/).
-- **Crossref/resolvedor siguen pendientes:** las aperturas directas de `api.crossref.org/works/{doi}`, `doi.org/{doi}` y Crossmark devolvieron `URL ... is not accessible via this tool`. Nature + PubMed corroboran DOI, título y fecha, pero no sustituyen la comprobación directa de Crossref/resolvedor exigida por el contrato. Los cinco candidatos conservan `PENDING_CROSSREF`.
-- No se creó storyboard nuevo a partir de estos cinco candidatos: el inventario ya contiene un borrador del 2-dic a las 07:00 y ese slot está ocupado/conflictivo entre ramas.
+No se generaron imágenes, frames, voz, audio, video, renders ni placeholders. No se creó entrada de cola, no se programó ni publicó, y no se consumieron créditos.
