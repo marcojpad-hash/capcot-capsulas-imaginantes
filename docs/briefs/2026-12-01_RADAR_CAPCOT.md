@@ -270,3 +270,8 @@ Se excluyeron como candidatos nuevos los comunicados recientes cuyo artículo pr
 ### Compuerta de salida
 
 Los cinco candidatos quedan en radar, no en selección ni producción. La API de Crossref y el resolvedor DOI no fueron accesibles desde esta ejecución; por tanto, ninguno se marca `VERIFIED_CROSSREF`. No se creó storyboard: el cupo vigente del 01-12 y 02-12 está ocupado, y ningún candidato nuevo supera todavía todas las compuertas de DOI, coordenadas y slot.
+
+
+### Límite de acceso y verificación DOI — corte 18:25
+
+Las páginas primarias de Springer para QAC y Genome Medicine se abrieron y se leyó el resumen/artículo visible. Para los tres artículos de Nature Communications se obtuvo metadata y resumen desde los resultados indexados de la editorial, pero el acceso directo al sitio devolvió error interno/puerta de identidad; no se leyó el texto completo. Los resultados de resumen bastan para mantenerlos como candidatos de radar, no para escribir todavía una narración. Las consultas directas a `api.crossref.org` y `doi.org` tampoco fueron accesibles. Por tanto, los cinco DOI permanecen `PENDING_CROSSREF`; no se atribuye verificación Crossref ni se autoriza storyboard por esta revisión.
