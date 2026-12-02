@@ -421,3 +421,14 @@ Esta comprobación fue manual sobre los JSON; **no equivale a ejecutar el valida
 
 - Issue #11 (auditoría narrativa independiente de cuásares) continúa abierto; Issue #16 (paquete de publicaciones y resubidas) continúa abierto. No se enviaron mensajes externos ni se ejecutaron tareas de publicación/resubida.
 - No se creó storyboard adicional, no se modificó `data/*.json`, no se tocó main, no se generaron medios y no se consumieron créditos.
+
+
+## Corrección de evidencia — SFX por escena — 2026-12-02 12:37 CDMX
+
+La nota de las 10:30 que clasificó `sfx=[]` para PAV1 y líquenes no se sostiene frente a la lectura de vuelta de los blobs actuales. En los ocho storyboards recientes, todas las escenas tienen `sfx` no vacío; en PAV1 y líquenes el valor es una cadena descriptiva, no una lista vacía. También todas las escenas conservan `ambiente` no vacío.
+
+- PAV1: storyboard blob `987cffe8044e262f5f0c4f939d80206204c1d2c0`; ocho escenas con SFX no vacío.
+- Líquenes/cereales: storyboard blob `ad6d34a1aab42a32b5c8c476b1c0b9130e5d0562`; ocho escenas con SFX no vacío.
+- La consulta de historial por ruta muestra que las últimas modificaciones de esos dos storyboards fueron 28-nov 10:26Z y 29-nov 06:17Z, respectivamente; no hay commit de storyboard posterior que explique un cambio después de la nota de 10:30.
+
+Por tanto, el hallazgo `SFX_VACIO` añadido a las 10:30 queda **SUPERSEDIDO_POR_LECTURA_DE_VUELTA**. No se modificó ningún storyboard. La limitación del validador se conserva: comprobar la presencia de la clave `sfx` no equivale a comprobar que su valor sea no vacío; esta pasada manual sí comprobó el valor.
