@@ -635,3 +635,50 @@ Se inspeccionaron en main los dos paquetes de proyectos/2026-12-03_* y sus metad
 - scripts/rotacion.py mantiene MAX_POR_DIA=5 y documenta 23:30 como slot fijo de dato del día, separado de las ventanas variables. El slot 23:30 no aparece ocupado por un paquete de 1 dic en los árboles consultados, pero el conteo reconciliado ya es 6/5 para 1 dic y 5/5 para 2 dic. No se fuerza cupo ni se crea storyboard adicional.
 - Los snapshots de data/temas_del_dia.json, data/rotacion.json y data/cierre_diario/ están atrasados respecto de los paquetes recientes. No se interpreta su ausencia como disponibilidad; se conserva la reconciliación con proyectos, cola, publicaciones y calendario de main.
 - Alternativa local intentada: git ls-remote al repositorio CAPCOT. Error literal: fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com (exit 128). Alternativa utilizada: GitHub Connector para leer y verificar los archivos remotos y los estados individuales. No se ejecutó localmente validar_storyboard.py; por tanto, esta pasada no marca el validador estructural ni la compuerta DOI como PASS y no promueve entradas.
+
+
+## Revalidación de cierre — 2026-12-01 18:25 CDMX
+
+### Estado del árbol y cambios desde el corte anterior
+
+- Inventario releído: 98 `storyboard.json` en la rama de trabajo y 118 en `main`. El último commit previo a este corte era `bb0de72`; después se actualizó este radar en el commit `0ebb378800e2c6d9ffdc2a38f72dd28f4a7b91d3`, leído de vuelta.
+- La rama de trabajo no contiene `proyectos/2026-11-29_narval-doble-helice/storyboard.json`; el proyecto sí existe en `main`, con programación a las 17:15 CDMX. No se reconstruyó ni duplicó en la rama de trabajo.
+- No se modificó ningún `data/*.json`, storyboard, cola, estado Grok, salida, publicación, secreto ni workflow. No se creó medio ni placeholder.
+
+### Auditoría de proyectos recientes
+
+| Proyecto | fecha / slot de storyboard | narrative_qa existente | Resultado estructural observado |
+|---|---|---|---|
+| `2026-11-27_dato-pav1-bacteriofago` | 27-11 / 07:00 | PASS 90 | 8 escenas, 187 palabras, 84 s totales con cortinilla; sin capas `capa.tipo=mapa` ni `capa.tipo=dato`. |
+| `2026-11-27_dato-registros-intermareales-1950s` | 27-11 / 23:30 | PASS 90 | 8 escenas, 173 palabras, 84 s; faltan ambas capas estructurales. |
+| `2026-11-28_llantas-hielo-albedo` | 28-11 / 23:30 | PASS 90 | 7 escenas, 229 palabras, 84 s; faltan ambas capas. |
+| `2026-11-30_liquen-gen-cereales` | 30-11 / 17:00 | PASS 93 | 8 escenas, 199 palabras, 84 s; faltan ambas capas. Una coordenada textual excede el rango válido de latitud; no se convirtió en pin. |
+| `2026-11-30_rapaces-clima-reino-unido` | 30-11 / 07:00 | FAIL 82 | 8 escenas, 182 palabras, 84 s; faltan ambas capas. |
+| `2026-12-01_diversidad-resiliencia-bosques` | 01-12 / 17:00 | FAIL 78 | 8 escenas, 196 palabras, 84 s; faltan ambas capas. |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | 01-12 / 07:00 | PASS 88 | 8 escenas, 189 palabras, 84 s; faltan ambas capas. |
+| `2026-12-02_mineria-pm25-regional` | 02-12 / 07:00 | FAIL 78 | 8 escenas, 188 palabras, 84 s; faltan ambas capas. |
+
+En los ocho storyboards se comprobaron voz `es-MX-JorgeNeural` con `+7%` y `-2Hz`, 7–9 escenas, 170–235 palabras, 78 s de escenas más 6 s de cortinilla, ambiente y SFX por escena, `approved_assets=[]` y `export.render_status=NOT_GENERATED`. Los PASS existentes no se repitieron. La metadata de QA registra `review_basis=lectura_en_frio_solo_narracion` y rol de auditor independiente en los casos revisados.
+
+**Compuerta estructural:** el código de `scripts/validar_storyboard.py` exige al menos una capa `capa.tipo=mapa` con fuente y puntos/bounds válidos, y una `capa.tipo=dato` con fuente y valores. Ninguno de estos ocho storyboards contiene esas capas. El validador real no se ejecutó en este run y no se declara PASS estructural. Tampoco se ejecutó `--check-doi`; la etiqueta `VERIFICADO_CROSSREF` de una fuente de minería contradice el aviso de Crossref pendiente de su cortinilla y queda como discrepancia, no como verificación nueva.
+
+### Cola, recepción y dispatch
+
+- Se releyeron `cola/entrada/` en ambas profundidades, `cola/bloqueados/`, `salidas/` y los estados individuales.
+- No existe JSON plano en `cola/entrada/*.json` en la rama de trabajo. Solo permanece un paquete anidado heredado del 09-11; el workflow actual selecciona entradas planas de profundidad 1. Resultado: los ocho storyboards recientes son `NOT_DISPATCHABLE`; no se envió payload ni se disparó workflow.
+- Para los 12 IDs del lote 05–07 nov y los nueve proyectos recientes listados arriba, `cola/estado/<project_id>.json` devolvió 404 en cada lectura. Registrar `RECEPCION_GROK_NO_CONFIRMADA` para los 21 IDs; no se crearon ni editaron estados.
+- De los 12 IDs antiguos, siete conservan copia en `cola/bloqueados/`. `2026-11-07_comida-hielo-caliente` aparece además en cola y salida de `main`: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No se reactivó ni duplicó.
+- Última ejecución del workflow Grok observada: `41306776689`, fallida el 01-11-2026. Su log de esa revisión antigua mostró `GROK_WEBHOOK_URL` y `GROK_WEBHOOK_TOKEN` vacíos; la presencia actual de secretos no es consultable. El YAML actual permite inbox de repositorio sin webhook y sigue limitado a entradas planas. No hubo ejecución posterior observada.
+
+### Ocupación de main y producción preexistente
+
+- `main` contiene programación a las 17:00–17:15 CDMX el 27, 28, 29 y 30 de noviembre, y el 01-12. Las entradas de la rama de trabajo a las 17:00 del 30-11 y 01-12 quedan a 15 minutos de las programaciones de `main`; no se declara conflicto exacto de `slot_local`, pero no se promueve nada.
+- `2026-12-01_biopykrete-super-hielo` en `main` tiene `publish_at=2026-12-01T23:15:00Z` (17:15 CDMX) y estado `programado_paquete_listo_falta_montar`. A las 18:25 CDMX la hora ya pasó y el montaje sigue marcado faltante. Se registra `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no se canceló ni reprogramó.
+- `2026-12-03_animal-xin-xin` tiene video ID `FtYrlU7AGeE` y `publishAt` para 12:00 CDMX; `2026-12-03_milgram-obediencia` tiene video ID `OSK4fB6yxM8` y `publishAt` para 18:00 CDMX. Ambos son `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No se encontraron sus medios en `salidas/`: `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO`. No se duplicaron.
+- No existe archivo `historial_youtube` ni carpeta `publicaciones/` en el árbol. `data/publicaciones.json` de `main` tiene 62 registros y su último tramo llega a 23–24 nov; no sustituye los `publicacion.json` individuales de diciembre.
+
+### Actions y cierre de compuertas
+
+- La ejecución más reciente de Actions en la rama de trabajo fue `46768253796` (PR #3, 01-12, 17:17 CDMX), exitosa; no ejecutó el validador estructural ni `--check-doi`.
+- No se promovió ningún proyecto. No se generaron medios, no se publicó, no se programó, no se consumieron créditos y no se modificó ninguna cola.
+- Siguiente paso mínimo: obtener coordenadas y valores de mapa/dato directamente de las fuentes de cada storyboard futuro, resolver DOI/Crossref con una vía verificable y volver a ejecutar el validador estructural; solo después revisar slot, estado Grok individual y producción preexistente.
