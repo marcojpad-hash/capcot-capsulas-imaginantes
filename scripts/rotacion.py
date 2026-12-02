@@ -18,7 +18,16 @@ ESTRUCTURAS = {
 }
 CAMAS = ["pulso", "marimba", "pizzicato", "arpegio", "tambor", "circuito_neural"]
 def log(): return json.load(open(LOG)) if os.path.exists(LOG) else []
-def historial(): return registro_editorial.registros()
+def historial():
+    rows = registro_editorial.registros()
+    status = registro_editorial.estado_historial_principal()
+    if status.get("estado") != "CARGADO":
+        detail = "; ".join(status.get("errores") or []) or "fuentes principales no verificadas"
+        raise RuntimeError(
+            "Historial editorial principal incompleto; no se selecciona estructura, cama ni duración: "
+            + detail
+        )
+    return rows
 def _h(s): return int(hashlib.md5(s.encode()).hexdigest(), 16)
 def elegir_estructura(tema="", evitar=()):
     u = [x.get("estructura") for x in historial() if x.get("estructura")]; ops = [e for e in ESTRUCTURAS if (not u or e != u[-1]) and e not in evitar]
