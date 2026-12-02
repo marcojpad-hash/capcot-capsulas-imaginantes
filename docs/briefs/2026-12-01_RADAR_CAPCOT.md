@@ -231,3 +231,42 @@ Los cuatro artículos siguientes no duplican los cinco temas del corte anterior.
 - Se intentaron abrir los cuatro registros en api.crossref.org y los resolutores doi.org/dx.doi.org; la herramienta devolvió “URL not accessible” o “Internal Error”. Por tanto, ningún DOI queda marcado como verificado en Crossref o por resolución HTTP. Los DOI anteriores se transcriben únicamente desde las páginas editoriales y permanecen PENDING_CROSSREF.
 - Los endpoints RSS definidos en scripts/tendencias.py se consultaron de nuevo; el acceso automatizado no produjo una lectura utilizable en este corte. Google Trends RSS México volvió a fallar por resolución del host; el respaldo HTML de Trends sí abrió y mostró 157 tendencias. En las primeras 25 visibles no apareció un tema científico apto; no se promovió ningún trend.
 - **Decisión de preproducción:** no se creó storyboard. Los slots del 1–2 dic siguen ocupados o en conflicto; el escaneo de main del 3 dic encontró dos proyectos con publicación/video ya existente y una discrepancia entre el plan semanal y los metadatos de proyecto. No se asignó tema, estilo ni estado editorial.
+
+
+## Corte complementario de radar — 2026-12-01 18:25 CDMX
+
+### Ingesta y respaldo
+
+Se reintentaron los feeds enumerados por `scripts/tendencias.py` y Google Trends México. Los endpoints RSS devolvieron estos errores:
+
+- ScienceDaily `science.xml`: HTTP 400, `Unsupported content-type: application/xml`.
+- ScienceDaily `health.xml`: HTTP 400, `Unsupported content-type: application/xml`.
+- ScienceDaily `space_time.xml`: HTTP 404, `Not Found`.
+- Phys.org: HTTP 400, `Unsupported content-type: text/xml`.
+- NASA: HTTP 400, `Unsupported content-type: application/rss+xml`.
+- ESA: HTTP 404, `Not Found`.
+- Nature: HTTP 400, `Unsupported content-type: application/rss+xml`.
+- EurekAlert: HTTP 404, `Not Found`.
+- Agencia SINC: HTTP 404, `Not Found`.
+- UNAM Global: HTTP 400, `Unsupported content-type: application/rss+xml`.
+- Google Trends RSS México (`geo=MX`): HTTP 404, `Not Found`.
+
+Respaldo oficial: la página HTML de Google Trends México sí cargó; los términos visibles estuvieron dominados por deportes, entretenimiento, finanzas, apoyos y clima. No apareció una tendencia científica útil para seleccionar tema. Se usaron páginas primarias de editoriales como respaldo documental, sin convertir tendencias de búsqueda en evidencia científica.
+
+### Cinco candidatos recientes
+
+| Prioridad | Candidato y fuente primaria | Observación verificable | Cálculo / inferencia | Recomendación y estado DOI |
+|---|---|---|---|---|
+| Alta | **Quaternary ammonium compounds in freshwater mussels**, *Environmental Chemistry Letters*, publicado 27-11-2026. DOI: `10.1007/s10311-026-01935-x`. [Artículo primario](https://link.springer.com/article/10.1007/s10311-026-01935-x) | El estudio analizó 88 muestras de dos especies, nueve compuestos y seis sitios fluviales alemanes, con muestras de 1997–2021. Hexadecyltrimethylammonium fue el compuesto más frecuente; se detectó en 57% de las muestras, con mediana reportada de 83 ng/g de peso seco y máximo de 4,500 ng/g. La acumulación no fue uniforme entre compuestos. | No se recalcularon los estadísticos. Inferencia limitada: ciertos QAC pueden quedar registrados en tejido de mejillones de agua dulce; esto no demuestra exposición ni daño en personas. | Candidato ambiental fuerte. Antes de storyboard se necesitan coordenadas publicadas de los seis sitios y revisión del suplemento. DOI visible en la página editorial; Crossref/resolvedor no quedó verificado en este run: `PENDING_CROSSREF`. |
+| Alta | **Deep learning versus machine learning for biomarker discovery in cancer genomes**, *Genome Medicine*, publicado 27-11-2026; versión de registro 30-11-2026. DOI: `10.1186/s13073-026-01829-1`. [Artículo primario](https://link.springer.com/article/10.1186/s13073-026-01829-1) | El análisis comparó modelos en 5,365 muestras. En datos WES, deep learning no superó de forma consistente a los métodos clásicos; en datos de panel, HRD alcanzó PR-AUC 0.94 frente a 0.89. El rendimiento dependió del tipo de dato y biomarcador. | No se recalcularon las métricas. Inferencia: un modelo más complejo no gana automáticamente; la representación y el tipo de ensayo importan. | Buen candidato de alfabetización sobre IA y biomedicina. No presentarlo como herramienta clínica lista ni como recomendación diagnóstica; requiere validación externa. DOI visible; Crossref/resolvedor pendiente: `PENDING_CROSSREF`. |
+| Alta | **Impact-stiffening materials modulated by host–guest interactions in polypseudorotaxanes**, *Nature Communications*, publicado 26-11-2026. DOI: `10.1038/s41467-026-78743-y`. [Artículo primario](https://www.nature.com/articles/s41467-026-78743-y) | El artículo describe un material flexible bajo deformación lenta que se endurece bajo impacto rápido; reporta un aumento de 48 veces en el módulo de almacenamiento bajo las condiciones experimentales indicadas y propiedades de autorreparación y reprocesabilidad. | Se conserva el factor 48 tal como lo reporta el artículo; no se extrapola a protección corporal probada en humanos. Inferencia: la velocidad de deformación cambia la respuesta mecánica del material. | Potencial visual alto. Debe explicarse como resultado de laboratorio, no como equipo protector ya validado. DOI visible en el artículo; Crossref/resolvedor pendiente: `PENDING_CROSSREF`. |
+| Media | **Identification of fibril-forming antimicrobial peptides reveals structural plasticity and diverse amyloid architectures**, *Nature Communications*, publicado 27-11-2026. DOI: `10.1038/s41467-026-79584-5`. [Artículo primario](https://www.nature.com/articles/s41467-026-79584-5) | El trabajo muestra que péptidos antimicrobianos y asociados a virulencia seleccionados computacionalmente pueden formar fibrillas y adoptar estados estructurales regulados por el ambiente. | No se extrapola a todos los péptidos ni a enfermedad humana. Inferencia: las fibrillas amiloides no son exclusivamente un fenómeno patológico; algunas estructuras pueden cumplir funciones biológicas. | Candidato conceptual; requiere lectura completa de métodos y límites antes de guion. DOI visible; Crossref/resolvedor pendiente: `PENDING_CROSSREF`. |
+| Baja / cautela | **Nuclear factor I connects H3K27M to a targetable purine dependency in diffuse intrinsic pontine glioma**, *Nature Communications*, publicado 26-11-2026. DOI: `10.1038/s41467-026-79694-0`. [Artículo primario](https://www.nature.com/articles/s41467-026-79694-0) | El estudio relaciona la mutación H3K27M con actividad de NFI y reprogramación del metabolismo de purinas. La inhibición de una enzima de la vía redujo la aptitud tumoral, ralentizó progresión ortotópica y prolongó supervivencia en ratones. | Los resultados descritos son preclínicos; no equivalen a eficacia ni tratamiento en pacientes. | Solo considerar con caveat explícito de modelos celulares/animales y sin promesas terapéuticas. DOI visible; Crossref/resolvedor pendiente: `PENDING_CROSSREF`. |
+
+### Descartes por falsa novedad
+
+Se excluyeron como candidatos nuevos los comunicados recientes cuyo artículo primario es anterior a la ventana de siete días: el remanente Pa 30 (10-10-2026), reciclaje de PVC (05-08-2026), dispositivo neuromórfico (09-04-2026), estudio de tiempo de pantalla (03-06-2026), metaanálisis de ultraprocesados (22-09-2026) y estudio de tortugas laúd (19-10-2026). El comunicado no se confundió con la fecha de publicación del artículo.
+
+### Compuerta de salida
+
+Los cinco candidatos quedan en radar, no en selección ni producción. La API de Crossref y el resolvedor DOI no fueron accesibles desde esta ejecución; por tanto, ninguno se marca `VERIFIED_CROSSREF`. No se creó storyboard: el cupo vigente del 01-12 y 02-12 está ocupado, y ningún candidato nuevo supera todavía todas las compuertas de DOI, coordenadas y slot.
