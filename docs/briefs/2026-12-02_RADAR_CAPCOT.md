@@ -133,8 +133,8 @@ La ejecución local de scripts/tendencias.py **no se realizó**: el intento de c
 #### 2. Señalización inmunitaria TIR en bacterias
 
 - **Primaria:** Cell, publicado el 30-nov-2026. [Listado oficial de artículos nuevos de Cell](https://www.cell.com/cell/newarticles) · [DOI](https://doi.org/10.1016/j.cell.2026.11.001) · [registro Crossref](https://api.crossref.org/works/10.1016/j.cell.2026.11.001).
-- **Verificación:** Crossref devolvió status=ok y título coincidente; el listado editorial de Cell identifica el artículo. El rastreador del resolvedor DOI no devolvió contenido en esta pasada, por lo que la verificación declarada es Crossref más listado del editor, no resolución HTTP independiente.
-- **Observación:** la descripción editorial informa sistemas Thoeris basados en dominios TIR extendidos en bacterias, alrededor de 30 proteínas efectoras y 11 verificadas experimentalmente; las moléculas de señalización se relacionan con señales conocidas en bacterias, plantas y humanos.
+- **Verificación:** Crossref devolvió status=ok y título coincidente; el listado editorial de Cell identifica el artículo. El rastreador del resolvedor DOI no devolvió contenido en esta pasada, por lo que la verificación declarada es Crossref más listado del editor, no resolución HTTP independiente. La versión primaria anterior está disponible como [preprint de bioRxiv (03-dic-2025)](https://www.biorxiv.org/content/10.64898/2025.12.03.692087v1); la publicación en Cell es la versión de revista, no la primera aparición pública del tema.
+- **Observación:** la descripción editorial informa sistemas Thoeris basados en dominios TIR extendidos en bacterias, alrededor de 30 proteínas efectoras y 15 sistemas TIR nuevos verificados experimentalmente; el estudio sitúa estos sistemas en al menos 8% de los genomas bacterianos; las moléculas de señalización se relacionan con señales conocidas en bacterias, plantas y humanos.
 - **Cálculo:** los recuentos son los reportados por el editor/artículo; no se extrapolan a todas las especies.
 - **Inferencia:** hay conservación de moléculas y lógicas de señalización entre ramas de la vida; eso no implica que los sistemas inmunitarios completos sean idénticos.
 - **Límite:** existe una versión preprint anterior (2025); la publicación en Cell es reciente, pero no debe presentarse como si el tema hubiera aparecido públicamente por primera vez en noviembre de 2026.
@@ -144,10 +144,10 @@ La ejecución local de scripts/tendencias.py **no se realizó**: el intento de c
 
 - **Primaria:** Advanced Materials, publicado el 30-nov-2026. [Página editorial Wiley](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75876) · [DOI](https://doi.org/10.1002/adma.75876) · [registro Crossref](https://api.crossref.org/works/10.1002/adma.75876).
 - **Verificación:** Crossref devolvió status=ok; la página editorial Wiley fue recuperada y contiene el resumen del artículo.
-- **Observación:** el diseño anida un elemento de contracción ventilado dentro de una estructura accionada por vacío. El artículo reporta hasta aproximadamente 2.9 veces la fuerza bloqueada a −80 kPa con una manga interior de 20 mm; una reducción cercana al 30% del tiempo de respuesta a −60 kPa; y al menos el doble de potencia mecánica media a −60 kPa para una manga de 10 mm que levanta 20 kg.
+- **Observación:** el diseño anida un elemento de contracción ventilado dentro de una estructura accionada por vacío. La descripción editorial de Wiley reporta una mano robótica que levanta 10 kg, una pinza que sostiene una mochila, un dispositivo de asistencia para dedos y un sistema portátil que tira de un automóvil de 1,400 kg hasta que la rueda trasera supera un obstáculo de 30 mm.
 - **Cálculo:** las comparaciones dependen del diámetro, presión y montaje descritos por los autores; no son prestaciones universales de cualquier músculo neumático.
 - **Inferencia:** combinar colapso exterior y expansión interior permite mejorar fuerza y respuesta en determinadas arquitecturas de actuadores blandos.
-- **Límite:** son prototipos y demostraciones de laboratorio; no equivalen a un dispositivo comercial validado ni a capacidad general para mover vehículos.
+- **Límite:** son prototipos y demostraciones específicas; el automóvil no fue levantado: el sistema lo jaló hasta que la rueda trasera superó el obstáculo. No equivale a capacidad general para mover vehículos ni a un dispositivo comercial validado.
 - **Recomendación:** prioridad alta por potencial visual y demostraciones mecánicas. Gancho de trabajo: «Un músculo que tira con vacío».
 
 ### Leads no admitidos en los tres candidatos verificados
