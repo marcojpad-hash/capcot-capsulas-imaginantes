@@ -1,0 +1,95 @@
+# Control de cola CAPCOT — 2026-12-02
+**Corte:** 00:00 America/Mexico_City  
+**Rama auditada:** feature/capcot-video-discovery-continuity  
+**HEAD observado antes de este corte:** 454fb01f018fe195b7be3526159b80a2f2f107a5  
+**Main:** solo consulta.
+
+## Resultado ejecutivo
+
+- El único proyecto con fecha 2-dic en feature es 2026-12-02_mineria-pm25-regional. Tiene narrative_qa FAIL/78 y comparte 07:00 con el plan semanal de main (Odín). No es dispatchable.
+- No existe slot nuevo confirmado: el límite del script de rotación es MAX_POR_DIA=5; el plan main aporta cuatro registros y el proyecto feature ocupa el quinto. No se creó storyboard adicional.
+- Se releyeron los 12 storyboards canónicos del lote 5–7 nov, sus metadatos de QA, los estados Grok individuales y los registros de producción de main.
+- Se corrigió un conteo erróneo de SFX del control del 1-dic: PAV1 y Líquenes sí tienen SFX en todas sus escenas. El addendum de corrección quedó agregado al control del 1-dic.
+- No se modificó main, data/*.json, storyboards, cola, estados Grok, secretos, permisos ni medios.
+
+## Proyecto del 2 de diciembre
+
+**ID:** 2026-12-02_mineria-pm25-regional  
+**Fecha/slot:** 2026-12-02, 07:00, cesta mañana  
+**Estilo declarado:** atlas_antiguo
+
+- QA narrativo existente: FAIL/78, review_basis=lectura_en_frio_solo_narracion. Seis de siete checks son true; giro_cientifico_explicado=false. Flag: GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO. No se repitió la lectura ni se reescribió la narración.
+- Estructura leída: 8 escenas, 188 palabras, 84 s totales. Voz edge-tts es-MX-JorgeNeural, rate +7%, pitch -2Hz. SFX y ambiente presentes en 8/8 escenas.
+- approved_assets=[]; export.render_status=NOT_GENERATED; export solo contiene resolución, fps y estado. publicacion.status=PENDIENTE_DECISION_GROK.
+- cola/estado/2026-12-02_mineria-pm25-regional.json devolvió 404: RECEPCION_GROK_NO_CONFIRMADA.
+- No existe copia en cola/bloqueados/<id>/storyboard.json ni metadata en salidas/<id> en feature. No hay entrada plana en cola/entrada.
+- El plan semanal de main asigna 07:00 a Odín. Se clasifica CONFLICTO_DE_SLOT_ENTRE_RAMAS y NOT_DISPATCHABLE. El plan es evidencia de ocupación planificada, no prueba de publicación. No se redispatcha ni se cancela nada.
+
+## Backlog reciente re-leído
+
+| Proyecto | QA existente | Escenas | Palabras | Duración total | SFX | Ambiente |
+|---|---:|---:|---:|---:|---:|---:|
+| 2026-11-27_dato-pav1-bacteriofago | PASS/90 | 8 | 187 | 84 s | 8/8 | 8/8 |
+| 2026-11-27_dato-registros-intermareales-1950s | PASS/90 | 8 | 174 | 84 s | 8/8 | 8/8 |
+| 2026-11-28_llantas-hielo-albedo | PASS/90 | 7 | 225 | 84 s | 7/7 | 7/7 |
+| 2026-11-30_liquen-gen-cereales | PASS/93 | 8 | 200 | 84 s | 8/8 | 8/8 |
+| 2026-11-30_rapaces-clima-reino-unido | FAIL/82 | 8 | 184 | 84 s | 8/8 | 8/8 |
+| 2026-12-01_diversidad-resiliencia-bosques | FAIL/78 | 8 | 196 | 84 s | 8/8 | 8/8 |
+| 2026-12-01_elefantes-huerfanos-integracion-social | PASS/88 | 8 | 189 | 84 s | 8/8 | 8/8 |
+| 2026-12-02_mineria-pm25-regional | FAIL/78 | 8 | 188 | 84 s | 8/8 | 8/8 |
+
+Los ocho conservan approved_assets=[] y NOT_GENERATED. Los PASS no se repitieron porque las narraciones no cambiaron; su metadato no acredita por sí solo independencia intermodelo del redactor.
+
+## Lote obligatorio 5–7 de noviembre: 12 IDs
+
+| ID | QA existente |
+|---|---:|
+| 2026-11-05_comida-palomitas | FAIL/82 |
+| 2026-11-05_inter-arboles-se-comunican | FAIL/78 |
+| 2026-11-05_inter-rayo-globular | FAIL/81 |
+| 2026-11-05_kids-dia-en-venus | PASS/88 |
+| 2026-11-06_comida-aguacate-negro | FAIL/79 |
+| 2026-11-06_inter-arena-cantante | PASS/94 |
+| 2026-11-06_inter-ranas-congeladas | FAIL/83 |
+| 2026-11-06_kids-ballena-azul-corazon | FAIL/80 |
+| 2026-11-07_comida-hielo-caliente | FAIL/81 |
+| 2026-11-07_inter-nubes-pesan | FAIL/78 |
+| 2026-11-07_inter-pulpo-suenos | FAIL/72 |
+| 2026-11-07_kids-huesos-bebe | FAIL/82 |
+
+Los 12 storyboards no han cambiado desde los commits de refresco de QA del 18-nov. Sus 85 escenas carecen de los seis campos de progresión por escena (dramatic_beat, scene_function, causal_bridge_from_previous, question_state, reason_to_continue, new_information): 510 ausencias. SFX presente en 10/85 escenas; ambiente presente en 85/85. Los dos PASS existentes tampoco pasan la compuerta estructural; 0/12 aptos para promoción.
+
+Los 12 estados individuales cola/estado/<id>.json devolvieron 404: RECEPCION_GROK_NO_CONFIRMADA. No existe JSON plano de ninguno de esos 12 en la raíz cola/entrada. En cola/bloqueados hay copias exactas de Rayo globular, Aguacate negro, Arena cantante, Ranas congeladas, Nubes pesan y Huesos bebé; se conservaron intactas. Otros elementos bloqueados con nombres parecidos (Palomitas, Árboles, Venus, Ballena y Pulpo) tienen IDs distintos y no se trataron como equivalentes sin cotejo.
+
+## Producción previa en main
+
+main/data/publicaciones.json contiene dos coincidencias exactas del lote:
+
+- Hielo caliente: YouTube HSgrnejAcaI, publishAt 2026-11-11 13:30 CDMX; TikTok y Facebook figuran publicados. main/salidas contiene su directorio.
+- Nubes pesan: YouTube 4Qpl17Ts_vI, publishAt 2026-11-12 07:00 CDMX; TikTok y Facebook figuran publicados.
+
+No se redispatchan. Los medios MP4/portadas referenciados no están verificados en el árbol GitHub. El historial_youtube.json no existe en el árbol consultado (404); no se infiere historial adicional.
+
+## Capacidad, rotación y horario
+
+- scripts/rotacion.py declara MAX_POR_DIA=5.
+- planes/2026-11-29_semana.md contiene cuatro entradas main para el 2-dic: 00:30, 07:00 (Odín), 12:00 y 18:00. El proyecto feature 07:00 produce conflicto entre ramas y eleva el recuento observado a 5/5.
+- data/rotacion.json en main contiene 39 registros, último 21-nov. data/temas_del_dia.json llega al 28-oct; data/estilos_usados.json llega al 21-nov. La copia de data en feature no sustituye a main y todos los data/*.json siguen en solo lectura.
+- No se asignó candidato nuevo, estructura ni estilo. La verificación Crossref de los cinco candidatos del radar sigue pendiente.
+
+## Workflow, Actions, Issues y PRs
+
+- Workflow capcot-grok-dispatch.yml: el selector escucha cola/entrada/*.json a profundidad 1. La cola de feature no contiene entradas planas; conserva una carpeta anidada histórica del robot orbital, que no satisface el selector.
+- Último validador Kuroshio observado: run 46526348748, SUCCESS. Ejecutó validar_storyboard.py sin --check-doi; no acredita Crossref ni valida el backlog completo.
+- CodeQL dinámico de PR #3 en commits recientes: SUCCESS. No equivale a QA narrativo, validador estructural general, DOI ni dispatch.
+- Gitleaks run 46756422505: FAILURE, tres detecciones generic-api-key en tres rutas históricas. El comando usó --redact; no se copiaron valores ni se tocaron secretos.
+- Semgrep run 46693684565: FAILURE, 40 hallazgos bloqueantes en 1,593 archivos con 361 reglas. El log disponible no expone el detalle y no se encontró SARIF cargado; no se inventa una lista de findings.
+- En los 20 runs recientes visibles no aparece ejecución del workflow Grok ni envío de payload.
+- PR #3 OPEN/DRAFT y no mergeable; PR #15 OPEN y no mergeable; PR #14 OPEN/mergeable; PR #13 OPEN. Issue #11 e Issue #16 siguen OPEN. No se hizo merge, cierre, dispatch ni webhook.
+
+## Cambios de este corte
+
+- Se creó el radar 2026-12-02 con cinco candidatos científicos y estado PENDING_CROSSREF.
+- Se corrigió por addendum el conteo SFX erróneo del control 2026-12-01.
+- Se creó este control de cola.
+- No se crearon ni editaron storyboards, no se promovió contenido, no se movió ningún bloqueado, no se alteró cola/estado, no se modificó data/*.json ni main, no se generaron medios y no se consumieron créditos.
