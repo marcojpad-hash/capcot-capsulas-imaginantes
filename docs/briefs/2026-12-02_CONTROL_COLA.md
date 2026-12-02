@@ -390,3 +390,34 @@ Lectura estática de los ocho storyboards recientes (27-nov a 02-dic), sin repet
 Hallazgo nuevo: `2026-11-27_dato-pav1-bacteriofago` y `2026-11-30_liquen-gen-cereales` tienen `sfx=[]` en sus ocho escenas cada uno. El contrato exige ambiente y SFX por escena. El validador actual solo comprueba que exista la clave `sfx`, no que la lista contenga un efecto; por tanto, su salida estructural no detectaría esta omisión. Sus narrative_qa PASS permanecen registrados, pero no se consideran estructuralmente aptos para promoción hasta completar la decisión editorial de SFX. No se inventaron ni añadieron efectos.
 
 Los otros seis storyboards no presentan esa omisión; tres de ellos conservan narrative_qa FAIL (rapaces, bosques y minería/PM2.5), por lo que tampoco son promovibles. Los ocho archivos `cola/estado/<project_id>.json` consultados devolvieron 404: `RECEPCION_GROK_NO_CONFIRMADA`. No se creó cola, no se modificaron storyboards ni `data/*.json`, no se disparó ningún workflow y no se generaron medios.
+
+
+## Revalidación del operador — 2026-12-02 12:27 CDMX
+
+### Estado remoto, CI e inventario
+
+- HEAD de `feature/capcot-video-discovery-continuity`: `bc4107fd30b4a1916742430026011ac601a3e7e1`, commit de documentación del 2-dic 10:48 CDMX. En ese SHA, `Analyze (python)` y `Analyze (actions)` terminaron SUCCESS; `CodeQL` seguía QUEUED al consultar. No se disparó workflow.
+- `proyectos/` contiene 111 carpetas; el tramo reciente conserva los ocho IDs 27-nov a 2-dic y el backlog 20–23 nov conserva once. Los doce IDs del lote 5–7 nov siguen en el inventario de auditoría. No apareció un storyboard posterior a `2026-12-02_mineria-pm25-regional`.
+- `cola/entrada/` conserva solo `.gitkeep` en raíz y el paquete anidado `2026-11-09_dato-robot-ensambla-orbita/`; no hay JSON plano de los 31 proyectos auditados. `cola/bloqueados/` conserva 47 entradas. `salidas/` lista 59 carpetas históricas; no aparece salida para los 31 IDs recientes/backlog.
+- `cola/estado/` devuelve HTTP 404. Para los 31 storyboards auditados la recepción queda exactamente `RECEPCION_GROK_NO_CONFIRMADA`; no se creó ni modificó ningún estado.
+
+### Comprobación estructural manual de los ocho storyboards recientes
+
+Se leyeron de nuevo los ocho JSON sin alterar narraciones ni QA. Todos conservan 9:16, voz `es-MX-JorgeNeural` a `+7%` y `-2Hz`, 7–8 escenas, 84 s totales (78 s de escenas + 6 s de cortinilla), 173–229 palabras, `prompt_base` coincidente literalmente con el catálogo de 50 estilos, ambiente y SFX en todas las escenas, `approved_assets=[]`, `export.render_status=NOT_GENERATED` y ningún campo de ruta/nombre de medio.
+
+- PASS ya registrado: PAV1 (90), registros intermareales (90), llantas/albedo (90), líquenes/cereales (93), elefantes (88).
+- FAIL ya registrado: rapaces/clima (82), diversidad/resiliencia de bosques (78), minería/PM2.5 (78). No se repitió QA PASS ni se modificó `narrative_qa`.
+- `2026-12-02_mineria-pm25-regional`: FAIL/78, flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`; el storyboard declara `BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`. Su fuente tiene `VERIFIED_DOI_RESOLVER; CROSSREF_API_NOT_CHECKED; URL_PRIMARIA_VERIFICADA`. No pasa la compuerta DOI/Crossref.
+
+Esta comprobación fue manual sobre los JSON; **no equivale a ejecutar el validador estructural real**. Se intentó obtener el script desde `raw.githubusercontent.com` para ejecutarlo localmente; el intento alternativo devolvió literalmente `curl: (6) Could not resolve host: raw.githubusercontent.com`. El lector web también devolvió `Internal Error ()` y URL no accesible. CI de Python/Actions no acredita `--check-doi`.
+
+### Slot, producción previa y dispatch
+
+- `scripts/rotacion.py` fija `MAX_POR_DIA=5`. El control de la parrilla de main para 2-dic ya marca 5/5. El storyboard de minería ocupa 07:00 en feature, mientras main reserva 07:00 para Odín: `CONFLICTO_DE_SLOT_ENTRE_RAMAS`. No se promovió ni se creó una entrada.
+- El paquete heredado del 9-nov está anidado, no es JSON plano para el selector actual: `NOT_DISPATCHABLE_POR_SELECTOR`. En main se releyeron el MP4, portada, nueve frames, `programacion.json` y `data/publicaciones.json`; siguen documentados YouTube ID `ZG4iQgmWrLI`, `publishAt=2026-11-22T01:00:00Z` y programación TikTok/Facebook. Es producción preexistente: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No se canceló ni redispatchó.
+- Los proyectos que siguen solo en `proyectos/` son `NOT_DISPATCHABLE` por ruta: no tienen copia en `cola/entrada/`. La ausencia de estado Grok no se interpreta como recepción.
+
+### Issues y acciones pendientes
+
+- Issue #11 (auditoría narrativa independiente de cuásares) continúa abierto; Issue #16 (paquete de publicaciones y resubidas) continúa abierto. No se enviaron mensajes externos ni se ejecutaron tareas de publicación/resubida.
+- No se creó storyboard adicional, no se modificó `data/*.json`, no se tocó main, no se generaron medios y no se consumieron créditos.
