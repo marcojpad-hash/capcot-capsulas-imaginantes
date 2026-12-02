@@ -118,3 +118,17 @@ Se clasifica DISCREPANCIA_POLITICA_CODIGO. No se eludió MAX_POR_DIA ni se asign
 - Addendum de discrepancia de capacidad en este control: commit 71beb54f1ec8479a37b13ae7ee7b7d5213b978f8.
 - Nota complementaria en el radar: commit c99e8bd6c054bd1aaea212fa6f4c5fbb7185cc24.
 - El HEAD de feature después de ambos addenda es c99e8bd6c054bd1aaea212fa6f4c5fbb7185cc24. Ambos archivos se leyeron de vuelta.
+
+
+## Addendum de revalidación de medios preexistentes — 2026-12-02 00:27 CDMX
+
+Se releen las referencias de publicación y se comprueban las rutas en main, sin modificar main, cola, estados ni data:
+
+- **Hielo caliente** (2026-11-07_comida-hielo-caliente): main/salidas/2026-11-07_comida-hielo-caliente/ existe y contiene publicacion.json, metadata.json, qa.json, storyboard y captions. La publicación registra YouTube HSgrnejAcaI, publishAt=2026-11-11T19:30:00Z (13:30 CDMX), TikTok y Facebook publicados. La propia nota de YouTube indica que el ID ya no aparecía en el canal el 12-nov; esto no autoriza redispatch porque hay procesamiento/publicación previa en los otros canales y el registro de programación sigue existiendo. Se conserva PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR.
+  - La ruta salidas/.../frames es un symlink a /workspace/capcot_main/cola/entrada/2026-11-07_comida-hielo-caliente/frames. El destino no existe en el árbol de GitHub: la carpeta de entrada contiene únicamente ESTADO_EJECUCION.md, RELEVO_V2_APROBADO.md, capas_dato_mapa_borrador.json, fuentes.md y storyboard.json; no contiene frames/ ni MP4. capsula.mp4 está referenciado en publicaciones, pero no se verificó en el repositorio. Clasificación adicional: MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO.
+
+- **Nubes pesan** (2026-11-07_inter-nubes-pesan): main/data/publicaciones.json registra YouTube 4Qpl17Ts_vI, publishAt=2026-11-12T13:00:00Z (07:00 CDMX), TikTok y Facebook publicados. main/salidas/2026-11-07_inter-nubes-pesan/ devuelve 404; capsula_v2.mp4 está referenciado en el registro, pero no está verificado en el árbol. Clasificación: PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR y MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO.
+
+- historial_youtube.json y data/historial_youtube.json devuelven 404 tanto en main como en la rama feature. La revisión de IDs antiguos queda limitada a data/publicaciones.json y los artefactos presentes; no se infiere que un ID ausente del historial esté libre para reutilización.
+
+No se subieron medios, no se reconstruyeron symlinks, no se crearon estados Grok y no se reabrió ninguna cola.
