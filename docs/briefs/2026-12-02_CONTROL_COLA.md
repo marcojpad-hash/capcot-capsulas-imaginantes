@@ -260,3 +260,12 @@ Durante la revisión de las pruebas se detectó que incorporar `estilos_usados.j
 - El validador real scripts/validar_storyboard.py --check-doi **no se ejecutó**. El intento de clonación local terminó con el error literal: fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com. La lectura manual de los 20 JSON no se presenta como PASS del validador ni como verificación estructural automatizada.
 - El radar de respaldo recibió una actualización de fuentes y tres candidatos adicionales no seleccionados. Commit de radar: 6c5cd6d00ee58ad1e08d3849d7b25eabdcf849d9; blob leído de vuelta: f76a3c3532fe554a0e24c9e4bc7d596f6543a2c7.
 - No se leyeron valores de secretos; no se crearon estados Grok, no se enviaron payloads, no se dispararon workflows, no se modificó main, ningún data/*.json, storyboard, narrative_qa, cola, bloqueados, salida, publicación, historial ni programación. No se generaron medios ni se consumieron créditos.
+
+
+
+## Verificación posterior de CI — 2026-12-02 08:26 CDMX
+
+- HEAD de feature/capcot-video-discovery-continuity: fbbdf16fc65547a08a651a175c03dbe7dd290602.
+- Check runs de ese SHA exacto: CodeQL, Analyze (actions) y Analyze (python) concluyeron SUCCESS entre 14:25:52Z y 14:26:38Z. No hay check run de pytest; el estado combinado permanece pending sin status contexts.
+- PR #3 continúa OPEN/DRAFT y mergeable=false. La última ejecución de la validación Kuroshio en la rama sigue siendo #46526348748 (30-nov); no hay ejecución nueva de capcot-grok-dispatch.yml ni workflow_dispatch.
+- Estos checks no ejecutan scripts/validar_storyboard.py --check-doi ni acreditan QA narrativo o audiovisual. La limitación de validación documentada arriba permanece.
