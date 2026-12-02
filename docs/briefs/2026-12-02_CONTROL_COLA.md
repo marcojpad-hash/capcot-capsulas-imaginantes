@@ -177,3 +177,9 @@ No se subieron medios, no se reconstruyeron symlinks, no se crearon estados Grok
 - `data/rotacion.json`: 39 registros, último 21-nov; `data/temas_del_dia.json`: última fecha 28-oct; `data/estilos_usados.json`: 32 registros, último proyecto 09-nov. Todos se mantuvieron en solo lectura.
 - `main/planes/2026-11-29_semana.md` conserva Odín a las 07:00 del 02-dic; `main/data/publicaciones.json` no contiene una publicación del 02-dic ni el ID `Cgh3iGoZp4M`. La reserva del plan basta para mantener el conflicto de slot; no se duplica ni cancela.
 - No se modificaron storyboards, narrative_qa, cola, bloqueados, estados, salidas, publicaciones, historial ni `data/*.json`. No se generaron medios ni se consumieron créditos.
+
+
+## Trazabilidad de actualización — 2026-12-02 05:00 CDMX
+- Radar actualizado y leído de vuelta: commit `ddd65b5dfd76706c5ae70b29bef26af80488d466`; blob `7ccbe9fd867e325bc528e5525dc4ef8b29dfa5b9`.
+- Control actualizado y leído de vuelta: commit `1784b1f49a11570e0d6542cc78f9637d9e6f6556`; blob `24c519ee8be49378af9bb2d5fa4913772b2ff1ec`.
+- Esta nota de trazabilidad se agrega al control; no cambia storyboards, QA, cola, datos ni decisiones editoriales.
