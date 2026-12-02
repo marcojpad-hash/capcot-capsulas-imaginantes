@@ -222,3 +222,11 @@ Durante la revisión de las pruebas se detectó que incorporar `estilos_usados.j
 - La prueba de integración comprueba que el registro de ocupación excluya un proyecto que solo aparece en el log de estilos, que el selector visual sí lo recuerde y que los tres JSON locales permanezcan intactos.
 - Commits de esta corrección: `0f498abb0afec9777e3d09ddbe91fa5c5f8c5f49` (separación del log), `35f70ebd15508641c5bf188106281b30406312f2` (selector visual) y `c42ad7c08cc051f4fa0bde31085cee718725210b` (pruebas).
 - La suite unitaria sigue **añadida pero no ejecutada**; no se atribuye PASS por CodeQL.
+
+
+### Cierre de CI — 2026-12-02
+
+- Actions de PR #3: CodeQL #1494–#1504 concluyeron SUCCESS, incluidos los commits de registro, selectores, pruebas y documentación. No se observó job de pytest; los tests unitarios añadidos siguen sin ejecución acreditada.
+- No se ejecutó `scripts/validar_storyboard.py --check-doi`; CodeQL no acredita validación estructural del storyboard ni DOI/Crossref.
+- No hubo ejecución del workflow `capcot-grok-dispatch.yml`, `workflow_dispatch`, cambio de `cola/entrada/` ni envío de payload. La actualización de scripts/documentos no cumple ni intenta cumplir la compuerta de promoción.
+- La rama de trabajo conserva los cambios en feature; main no fue escrito por este operador.
