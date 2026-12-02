@@ -438,4 +438,4 @@ Por tanto, el hallazgo `SFX_VACIO` añadido a las 10:30 queda **SUPERSEDIDO_POR_
 
 Los jobs `Analyze (python)` y `Analyze (actions)` del run 46928920898 son los dos jobs de CodeQL: sus pasos fueron checkout, inicialización de CodeQL y análisis estático. Los logs no muestran ejecución de pytest ni de `validar_storyboard.py` con `--check-doi`. Su SUCCESS no equivale a pruebas de contrato, validación estructural ni verificación DOI.
 
-Tras los commits documentales de esta pasada, el HEAD es `fdd439e891612918249d4e224fcf639d22d93a2a`; sus dos jobs Analyze estaban IN_PROGRESS al consultar. No se disparó ningún workflow manual ni de dispatch.
+Tras los commits documentales de esta pasada, el HEAD es `0aef80ec875d2818de402c030d19bc1b3b5e931a`; sus dos jobs Analyze estaban QUEUED al consultar. No se disparó ningún workflow manual ni de dispatch.
