@@ -112,3 +112,9 @@ Se clasifica DISCREPANCIA_POLITICA_CODIGO. No se eludió MAX_POR_DIA ni se asign
 - Radar 2-dic: 195626ccaf7a4979ee7360a6c69838e15e1ad962.
 - Primer commit del control 2-dic: 339270d25dedb369a4661dfddb88c478e0c8cbf2.
 - HEAD observado al registrar este addendum: 339270d25dedb369a4661dfddb88c478e0c8cbf2.
+
+## Trazabilidad final del corte
+
+- Addendum de discrepancia de capacidad en este control: commit 71beb54f1ec8479a37b13ae7ee7b7d5213b978f8.
+- Nota complementaria en el radar: commit c99e8bd6c054bd1aaea212fa6f4c5fbb7185cc24.
+- El HEAD de feature después de ambos addenda es c99e8bd6c054bd1aaea212fa6f4c5fbb7185cc24. Ambos archivos se leyeron de vuelta.
