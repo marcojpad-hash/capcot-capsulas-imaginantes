@@ -182,3 +182,36 @@ Las páginas primarias PNAS/bioRxiv y los endpoints Crossref/resolvedor no pudie
 ### Decisión de radar
 
 Se conservan los cinco candidatos priorizados y sus estados de verificación previos; no se sustituye ninguno por una pista sin fuente primaria accesible. No hay selección editorial nueva, fecha_objetivo, slot_local ni storyboard nuevo.
+
+
+## Revalidación de fuentes RSS y Google Trends — 2026-12-02 12:27 CDMX
+
+### RSS consultados en esta pasada
+
+Se intentó abrir cada endpoint definido por la configuración de tendencias. Los once devolvieron el mismo error de acceso del lector: `Internal Error ()`; mensaje visible: `URL ... is not accessible via this tool`. No hubo respuesta HTTP/XML que permita atribuir el fallo al servidor ni extraer artículos.
+
+- ScienceDaily Science: https://www.sciencedaily.com/rss/top/science.xml
+- ScienceDaily Health: https://www.sciencedaily.com/rss/top/health.xml
+- ScienceDaily Space: https://www.sciencedaily.com/rss/space_time.xml
+- Phys.org: https://phys.org/rss-feed/
+- NASA News Releases: https://www.nasa.gov/news-release/feed/
+- ESA Space Science: https://www.esa.int/rssfeed/Our_Activities/Space_Science
+- Nature: https://www.nature.com/nature.rss
+- EurekAlert: https://www.eurekalert.org/rss/news.xml
+- Agencia SINC: https://www.agenciasinc.es/rss
+- UNAM Global: https://unamglobal.unam.mx/feed/
+- Google Trends RSS México: https://trends.google.com/trending/rss?geo=MX
+
+### Respaldo oficial
+
+La página HTML oficial de Google Trends México sí abrió: https://trends.google.com/trending?geo=MX. Indicó 165 tendencias; la primera página mostró 25 filas. En esas 25 no apareció una tendencia científica o de investigación claramente aprovechable. Esta observación se limita a la página visible; no demuestra que ninguna de las 165 sea científica.
+
+### Revalidación DOI y páginas primarias
+
+Se intentó consultar Crossref para los cinco DOI ya incluidos en el radar y abrir sus páginas editoriales primarias. Los endpoints de Crossref y las páginas editoriales devolvieron el mismo error de acceso del lector (`Internal Error ()`; URL no accesible). No se asigna una verificación nueva en esta pasada ni se invalida la verificación Crossref que ya estaba registrada para los cinco candidatos en la pasada anterior.
+
+El DOI del borrador `2026-12-02_mineria-pm25-regional` permanece con el estado que figura en su storyboard: resolvedor DOI verificado y URL primaria verificada, pero `CROSSREF_API_NOT_CHECKED`. Crossref y resolvedor siguen siendo compuertas separadas.
+
+### Decisión editorial de esta pasada
+
+Se conservan los cinco candidatos del radar previo. No se añade candidato ni se crea otro storyboard: la rotación fija `MAX_POR_DIA=5`, el día ya está al cupo y los slots disponibles están ocupados por la parrilla de main. No se confunde la lectura HTML de tendencias con selección editorial.
