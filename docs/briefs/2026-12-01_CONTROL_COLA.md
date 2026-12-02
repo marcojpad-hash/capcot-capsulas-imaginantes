@@ -775,3 +775,10 @@ No se repitió ningún PASS narrativo: los objetos QA ya contienen `review_basis
 - **EJECUTADO / VERIFICADO:** lectura de 20 storyboards, 20 estados Grok (404), inventarios de cola/bloqueados/salidas, main de solo lectura, workflow/selector/procesador y Actions/logs no sensibles.
 - **PENDIENTE:** completar SFX por escena en seis proyectos recientes; reparar los seis campos estructurales en los doce storyboards históricos requiere una pasada de investigación/redacción, no se hizo durante auditoría; Crossref/resolvedor para los candidatos; recepción individual Grok; resolver el conflicto de visibilidad antes de escribir datos operativos sensibles en repositorios públicos.
 - No se creó cola, no se creó/modificó `cola/estado`, no se promovió storyboard, no se generó medio, no se consumieron créditos y no se publicó.
+
+
+### Evidencia de persistencia de este run
+
+- Radar complementario: commit `f8f31cd5db6a608437720158306dc8899fe336ea`; lectura de vuelta verificada, blob `1e3129be08ae92d4c311be5bb8299fe4a3a78303`.
+- Control de cola y auditoría: commit `ab76453e4bead00dc2290df6173859f2d96c30d3`; lectura de vuelta verificada, blob `71e701927543e7dbe9cec9597a1dfd43250b3f44`.
+- Este apunte se agrega después de verificar ambos commits; no modifica storyboards, cola, estados Grok ni `data/*.json`.
