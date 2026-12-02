@@ -325,3 +325,59 @@ Se releyeron los ocho `ESTADO_EJECUCION.md` existentes en el árbol (30-oct; 1, 
 - Revisión de estilo en los borradores de feature: `2026-11-27_dato-registros-intermareales-1950s` y `2026-12-02_mineria-pm25-regional` usan `atlas_antiguo`, con cinco días de separación. Se registra `DUPLICADO_ESTILO_EN_BORRADOR`; no se reescribe el storyboard ni se altera la rotación. La reserva de main a las 07:00 y el QA FAIL/78 ya impiden promoción.
 - El mapa de minería es global y declara bounds válidos `[-90,-180,90,180]`; el artículo no publica coordenadas individuales de minas y el storyboard prohíbe inventarlas. No se añaden pines ni ubicaciones no respaldadas.
 - No se modificaron `data/*.json`, storyboards, narrative_qa, cola, estados Grok, bloqueados, salidas, publicaciones, programación, main ni medios.
+
+
+## Revalidación adicional del backlog interdiario — 2026-12-02 10:03 CDMX
+
+### Once proyectos de 20–23 nov que no estaban en el recuento anterior
+
+Se leyeron de nuevo sus `storyboard.json` y estados individuales. Los once continúan en `proyectos/`, fuera de la cola raíz:
+
+| Proyecto | Slot | QA existente |
+|---|---:|---:|
+| `2026-11-20_dato-dia-atlantico-humedad-sapropeles` | 23:30 | PASS 91 |
+| `2026-11-20_dato-marea-cerebral-en-sueno` | 17:00 | FAIL 82 |
+| `2026-11-21_fentale-metano-sin-erupcion` | 23:30 | PASS 90 |
+| `2026-11-21_homo-erectus-selva-tropical` | 07:00 | FAIL 83 |
+| `2026-11-21_pulsar-gamma-reticulo` | 17:00 | FAIL 83 |
+| `2026-11-22_bao-estrella-fusion-andromeda` | 13:30 | FAIL 84 |
+| `2026-11-22_genes-estatura-etapas` | 23:30 | FAIL 72 |
+| `2026-11-22_voyager-1-un-dia-luz` | 07:00 | FAIL 83 |
+| `2026-11-22_yubarta-genoma-soplo` | 17:00 | PASS 90 |
+| `2026-11-23_supersequias-722-eventos` | 23:30 | FAIL 82 |
+| `2026-11-23_tropical-biodiversity-turnover` | 13:30 | FAIL 82 |
+
+Los once tienen ocho escenas, 171–229 palabras, SFX y ambiente no vacíos en 8/8 y los seis campos de progresión presentes en 48/48. No se repitió QA ni se cambió narración. Los slots de noviembre ya vencieron; no se reasignaron fechas ni horas.
+
+### Conflictos y disponibilidad de slots
+
+Se verificó main en solo lectura contra `programacion.json`, `data/publicaciones.json` y el plan semanal:
+
+- `2026-11-21_fentale-metano-sin-erupcion` 23:30 ↔ `2026-11-21_colon-no-llamo-america` 23:30.
+- `2026-11-21_homo-erectus-selva-tropical` 07:00 ↔ `2026-11-21_tejon-se-burlo-zoologico` 07:00.
+- `2026-11-22_voyager-1-un-dia-luz` 07:00 ↔ `2026-11-22_salem-no-quemaron-brujas` 07:00.
+- `2026-11-22_bao-estrella-fusion-andromeda` 13:30 ↔ `2026-11-22_pulsar-criptografia` 13:30. El registro de main reserva ese slot, aunque no acredita medios listos; además 13:30 está fuera de las ventanas activas actuales.
+- `2026-11-23_supersequias-722-eventos` 23:30 ↔ `2026-11-23_oso-wojtek` 23:30.
+- `2026-12-01_elefantes-huerfanos-integracion-social` 07:00 ↔ Odiseo 07:00 en el plan de main.
+- `2026-12-02_mineria-pm25-regional` 07:00 ↔ Odín 07:00 en el plan de main.
+
+También hay ocupación de la misma ventana, pero no del mismo `slot_local`: Liquen 17:00 frente a Silicio 17:15 (30-nov), y Bosques 17:00 frente a BioPykrete 17:15 (01-dic). No se etiquetan como conflicto exacto; la ventana 16:30–18:00 no queda libre para promoverlos. Tropical biodiversity y BAO usan 13:30, fuera de las ventanas activas actuales.
+
+### Consolidado de auditoría de proyectos
+
+- Total auditado: **31 storyboards** — 11 del 20–23 nov, 8 del 27-nov al 02-dic y los 12 IDs del lote 5–7 nov.
+- QA ya existente: **10 PASS / 21 FAIL** (3/8 en el grupo 20–23 nov; 5/3 en el grupo reciente; 2/10 en el lote 5–7 nov). No se repitió ningún PASS válido ni se creó un QA nuevo.
+- En los doce IDs del 5–7 nov: 85 escenas, SFX no vacío en 10/85 y los seis campos de progresión ausentes en 85/85. Sus dos PASS narrativos no superan la compuerta estructural.
+- Los 31 archivos `cola/estado/<project_id>.json` devolvieron 404: **RECEPCION_GROK_NO_CONFIRMADA** en todos. Los 31 siguen en `proyectos/`, no en `cola/entrada/<id>.json`: **NOT_DISPATCHABLE**.
+- La cola raíz no tiene JSON dispatchable. La única carpeta anidada sigue siendo el robot orbital del 09-nov; su copia feature no contiene `capsula.mp4` ni `portada.jpg`, por lo que sus medios quedan **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. En main existe programación y YouTube ID `ZG4iQgmWrLI` con `publishAt` pasado y registro de publicación: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. Su estado Grok individual sigue 404.
+- `cola/bloqueados/` conserva 47 entradas históricas; no se movió ni eliminó ninguna. `salidas/` no contiene salidas para estos 31 proyectos. Doce carpetas de estacionamiento sin `fecha_objetivo`/`slot_local` permanecen sin asignación y no son elegibles para promoción.
+
+### Revisión de código, fuentes y registros
+
+- **Rectificación:** una nota anterior afirmaba que `scripts/registro_editorial.py` no recorría `cola/bloqueados/` ni `handoffs/grok_inbox/`. La lectura del código actual contradice esa afirmación: `_storyboard_paths()` recorre `proyectos/`, `cola/entrada/`, `cola/bloqueados/`, `cola/` y `salidas/`; `handoffs_grok_inbox()` lee los marcadores por separado y no los trata como recibos. La nota anterior queda supersedida.
+- `scripts/rotacion.py` usa el calendario de main y el límite diario; los JSON de datos siguen en solo lectura. En feature, `rotacion.json` llega hasta 31-oct y `temas_del_dia.json` hasta 28-oct; `horarios.json` conserva actualización 09-nov. No se modificaron.
+- El validador estructural real no se pudo ejecutar localmente: `git clone` falló por resolución de `github.com` (`Could not resolve host`). La revisión manual de los 31 archivos no se presenta como ejecución de `scripts/validar_storyboard.py`. Ese validador tampoco exige SFX/ambiente no vacíos ni comprueba por sí solo el conflicto de slot contra main; la selección de slot queda en `rotacion.py`. No se promueve ningún proyecto.
+- El árbol no contiene un archivo independiente `historial_youtube.json`; el cierre diario más reciente disponible es 28-nov. En `data/publicaciones.json` hay 62 registros, 53 con `publishAt_utc`; 21 conservan marcas de programación/private→public pese a tener `publishAt` pasado. Cinco aperturas de Shorts de muestra devolvieron `Internal Error ()`; no se pudo comprobar el estado actual en YouTube Studio. Se conserva el riesgo como **PENDIENTE_VERIFICACION_PLATAFORMA**; no se cancela ni modifica nada.
+- Los runs de Kuroshio y CodeQL ya leídos permanecen SUCCESS. No se disparó `capcot-grok-dispatch` ni `workflow_dispatch`, no se enviaron payloads y no se leyeron valores de secretos.
+
+No se modificaron `data/*.json`, storyboards, `narrative_qa`, cola, estados Grok, bloqueados, salidas, publicaciones, programación, main ni medios. No hubo promoción ni producción.
