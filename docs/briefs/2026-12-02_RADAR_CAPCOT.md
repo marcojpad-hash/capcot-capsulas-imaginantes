@@ -76,3 +76,30 @@ Los cinco DOI anteriores se consultaron individualmente en `api.crossref.org/wor
 - **Decisión:** los cinco quedan como `PROPUESTA_NO_SELECCIONADA`; no se asigna `fecha_objetivo + slot_local`, no se crea storyboard y no se altera rotación ni `data/*.json`.
 
 No se generaron imágenes, frames, voz, audio, video, renders ni placeholders. No se creó entrada de cola, no se programó ni publicó, y no se consumieron créditos.
+
+
+## Revisión complementaria de respaldo — 2026-12-02 06:04 CDMX
+
+### Ingesta RSS y respaldo
+
+Se intentó la lectura de los 10 feeds científicos definidos en `scripts/tendencias.py` y de Google Trends RSS con `geo=MX` (11 endpoints efectivos). Los 11 fallaron en esta ejecución con el mismo error literal:
+
+`URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`
+
+El lector web tampoco pudo abrir los endpoints RSS. Se continuó con búsqueda de respaldo en páginas primarias de Nature y registros bibliográficos de PubMed. El endpoint Crossref y el resolvedor DOI también fallaron por DNS con el mismo `URLError`; por tanto, los DOI siguientes coinciden entre la página editorial y PubMed, pero quedan **PENDING_CROSSREF**. No se les atribuye verificación Crossref.
+
+### Candidatos complementarios — no seleccionados
+
+1. **Interacciones sensibles a temperatura de N⁶-metiladenosina y transmisión de malaria.** Nature Microbiology, publicado el 25-nov-2026. DOI: `10.1038/s41564-026-02516-y`. La investigación estudia cómo interacciones de m⁶A preparan la transición rápida de gametocitos a gametos durante la transmisión. Fuentes: [artículo primario](https://www.nature.com/articles/s41564-026-02516-y) · [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/43086403/). Límite editorial: no convertir un mecanismo molecular estudiado en laboratorio en una afirmación sobre reducción de transmisión en campo.
+
+2. **Un gen de un hongo liquen extremófilo mejora la tolerancia a sequía y el rendimiento de cereales.** Nature, publicado el 25-nov-2026. DOI: `10.1038/s41586-026-11151-w`. El artículo reporta aumentos de rendimiento bajo déficit hídrico en cinco cultivares de trigo y en ensayos de arroz y maíz; las magnitudes dependen del cultivo y del diseño experimental. Fuentes: [artículo primario](https://www.nature.com/articles/s41586-026-11151-w) · [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/43086429/). Límite editorial: conservar las condiciones experimentales y declarar que el artículo informa una solicitud de patente relacionada; no presentarlo como garantía universal de rendimiento.
+
+3. **Estructura del complejo que integra ADN guiado por ARN en sistemas CAST tipo I.** Nature, publicado el 25-nov-2026. DOI: `10.1038/s41586-026-11196-x`. El estudio presenta estructuras del ensamblaje transpososomal, incluido un complejo de aproximadamente 1.2 MDa, y describe el acoplamiento entre reconocimiento del ADN, oligomerización y activación catalítica. Fuentes: [artículo primario](https://www.nature.com/articles/s41586-026-11196-x) · [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/43086443/). Límite editorial: es una base mecanística para ingeniería genética, no una terapia clínica ya disponible.
+
+4. **Oscilaciones coherentes de paridad en cadenas de Kitaev mínimas acopladas.** Nature, publicado el 25-nov-2026. DOI: `10.1038/s41586-026-11309-6`. El trabajo demuestra rotaciones coherentes y dependientes del tiempo entre estados de paridad codificados en cuatro modos de Majorana de cadenas mínimas acopladas. Fuentes: [artículo primario](https://www.nature.com/articles/s41586-026-11309-6) · [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/43086435/). Límite editorial: los modos mínimos estudiados no poseen por sí mismos protección topológica; no describir el resultado como un qubit topológicamente protegido ya logrado.
+
+### Estado
+
+- Los cinco candidatos principales de este radar conservan su verificación Crossref previa; esta ejecución no la invalida.
+- Los cuatro candidatos complementarios quedan como descubrimientos de respaldo con DOI editorial/PubMed coincidente y Crossref pendiente.
+- Ninguno queda seleccionado ni recibe `fecha_objetivo + slot_local`; no se crea storyboard mientras persistan el conflicto del 07:00 y el límite diario.
