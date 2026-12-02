@@ -89,3 +89,7 @@ Este orden mide potencial narrativo, no calidad absoluta ni selección editorial
 No se creó storyboard. El plan semanal de main asigna 07:00 del 2-dic a Odín; el proyecto de feature 2026-12-02_mineria-pm25-regional también declara 07:00. La combinación deja el día en el máximo de cinco registros observado y produce conflicto entre ramas. La rotación principal tiene 39 registros y su último registro es del 21-nov; temas_del_dia llega al 28-oct y estilos_usados al 21-nov. No hay base suficiente para asignar un slot ni afirmar rotación limpia.
 
 No se generaron medios, imágenes, frames, voz, audio, video, renders ni placeholders. No se modificó data/*.json, cola, main, programación, publicación ni estados Grok.
+
+### Nota de capacidad horaria
+
+La ventana tarde 16:30–18:00 tiene 17:00 libre en el plan main; sin embargo, exigir_cupo suma los cuatro registros main del día aunque tres estén fuera de la ventana activa o en su extremo excluido. Con el registro feature, MAX_POR_DIA=5 queda consumido. No se asignó 17:00 ni se eludió el límite; queda pendiente aclarar la discrepancia entre el conteo diario y las ventanas activas.
