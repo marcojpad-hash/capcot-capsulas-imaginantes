@@ -59,7 +59,7 @@
       "publication_date": "2026-11-28",
       "url": "https://www.nature.com/articles/s41598-026-81164-y",
       "doi": "10.1038/s41598-026-81164-y",
-      "verification_status": "PENDING_CROSSREF; URL_PRIMARIA_VERIFICADA",
+      "verification_status": "VERIFIED_DOI_RESOLVER; CROSSREF_API_NOT_CHECKED; URL_PRIMARIA_VERIFICADA",
       "supports": [
         "Más de 35 mil sitios mineros en 119 países.",
         "Uso de estimaciones satelitales de PM2.5 regional.",
