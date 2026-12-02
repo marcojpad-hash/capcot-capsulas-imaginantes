@@ -155,3 +155,30 @@ La ejecución local de scripts/tendencias.py **no se realizó**: el intento de c
 - **Upcycling electrocatalítico de PLA a ácido pirúvico:** Crossref devolvió status=ok para el DOI 10.1021/jacs.6c17491, pero la página primaria de ACS devolvió CRAWL_LIVECRAWL_TIMEOUT; se conserva como PENDING_SOURCE, sin usar sus cifras en un guion.
 - **Bioink de ácido lipoico para andamios óseos:** Crossref devolvió status=ok para el DOI 10.1002/adma.75880, pero la página primaria Wiley no pudo recuperarse en esta pasada; se conserva como PENDING_SOURCE.
 - Ninguno de los tres candidatos adicionales recibe selección, fecha_objetivo o slot_local. La parrilla del 02-dic sigue al límite diario y el 07:00 mantiene conflicto entre ramas. No se crea storyboard.
+
+
+## Reconsulta de RSS y tendencias — 2026-12-02 10:03 CDMX
+
+### Fuentes y errores de acceso
+
+Se intentó abrir directamente cada endpoint RSS definido en `scripts/tendencias.py`: ScienceDaily (science, health y space), Phys.org, NASA, ESA Space Science, Nature, EurekAlert, SINC y UNAM Global. En esta sesión, cada apertura devolvió `Internal Error ()` y el mensaje de que la URL no era accesible mediante esta herramienta. Google Trends RSS México (`https://trends.google.com/trending/rss?geo=MX`) devolvió el mismo error.
+
+El script no se ejecutó localmente: el intento de clonar la rama falló por resolución DNS de `github.com` (`Could not resolve host: github.com`). Esto no demuestra que los feeds estén caídos; solo deja la consulta de RSS **NO_VERIFICADA_EN_ESTE_RUNTIME**. No se registró una falsa caída de los proveedores.
+
+### Respaldo oficial de Google Trends México
+
+La página oficial HTML de Google Trends sí abrió, con región México y ventana “Past 24 hours”. Entre las señales visibles aparecieron “inundaciones en Tijuana” (50K+ búsquedas) y “cueva” (500+). Son señales de interés, no evidencia científica ni candidatos editoriales por sí solos. Fuente: https://trends.google.com/trending?geo=MX
+
+### Leads recientes no admitidos
+
+La búsqueda de respaldo produjo tres pistas que no se incorporan al grupo de candidatos verificados:
+
+- **“Paleomagnetic evidence suggesting atmospheric Hadley Cells at 3.4 Ga”**, PNAS, DOI 10.1073/pnas.2614799123.
+- **“Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination”**, PNAS, DOI 10.1073/pnas.2627574123.
+- **“Fastest known bacterium powers emergent collective motility with internal respiratory membranes”**, preprint bioRxiv: los resultados consultados mostraron dos identificadores DOI distintos (10.64898/2026.11.30.769182 y 10.64898/2026.11.30.770408) para el mismo título.
+
+Las páginas primarias PNAS/bioRxiv y los endpoints Crossref/resolvedor no pudieron verificarse en esta pasada (`Internal Error ()`). Los tres quedan **PENDING_SOURCE**; el preprint queda además **DOI_CONFLICT**. No se usan sus cifras ni afirmaciones en un guion.
+
+### Decisión de radar
+
+Se conservan los cinco candidatos priorizados y sus estados de verificación previos; no se sustituye ninguno por una pista sin fuente primaria accesible. No hay selección editorial nueva, fecha_objetivo, slot_local ni storyboard nuevo.
