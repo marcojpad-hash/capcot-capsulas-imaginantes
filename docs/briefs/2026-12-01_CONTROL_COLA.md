@@ -649,18 +649,18 @@ Se inspeccionaron en main los dos paquetes de proyectos/2026-12-03_* y sus metad
 
 | Proyecto | fecha / slot de storyboard | narrative_qa existente | Resultado estructural observado |
 |---|---|---|---|
-| `2026-11-27_dato-pav1-bacteriofago` | 27-11 / 07:00 | PASS 90 | 8 escenas, 187 palabras, 84 s totales con cortinilla; sin capas `capa.tipo=mapa` ni `capa.tipo=dato`. |
-| `2026-11-27_dato-registros-intermareales-1950s` | 27-11 / 23:30 | PASS 90 | 8 escenas, 173 palabras, 84 s; faltan ambas capas estructurales. |
-| `2026-11-28_llantas-hielo-albedo` | 28-11 / 23:30 | PASS 90 | 7 escenas, 229 palabras, 84 s; faltan ambas capas. |
-| `2026-11-30_liquen-gen-cereales` | 30-11 / 17:00 | PASS 93 | 8 escenas, 199 palabras, 84 s; faltan ambas capas. Una coordenada textual excede el rango válido de latitud; no se convirtió en pin. |
-| `2026-11-30_rapaces-clima-reino-unido` | 30-11 / 07:00 | FAIL 82 | 8 escenas, 182 palabras, 84 s; faltan ambas capas. |
-| `2026-12-01_diversidad-resiliencia-bosques` | 01-12 / 17:00 | FAIL 78 | 8 escenas, 196 palabras, 84 s; faltan ambas capas. |
-| `2026-12-01_elefantes-huerfanos-integracion-social` | 01-12 / 07:00 | PASS 88 | 8 escenas, 189 palabras, 84 s; faltan ambas capas. |
-| `2026-12-02_mineria-pm25-regional` | 02-12 / 07:00 | FAIL 78 | 8 escenas, 188 palabras, 84 s; faltan ambas capas. |
+| `2026-11-27_dato-pav1-bacteriofago` | 27-11 / 07:00 | PASS 90 | 8 escenas, 187 palabras, 84 s; mapa de Bari con coordenada publicada y capas de dato/gráfico presentes. |
+| `2026-11-27_dato-registros-intermareales-1950s` | 27-11 / 23:30 | PASS 90 | 8 escenas, 174 palabras, 84 s; mapa por bounds GBIF y dato de 6,925 registros presentes. |
+| `2026-11-28_llantas-hielo-albedo` | 28-11 / 23:30 | PASS 90 | 7 escenas, 225 palabras, 84 s; mapa global y dato de fusión modelada presentes. |
+| `2026-11-30_liquen-gen-cereales` | 30-11 / 17:00 | PASS 93 | 8 escenas, 200 palabras, 84 s; mapa con cuatro puntos lat/lon válidos y dato de rendimiento presentes. |
+| `2026-11-30_rapaces-clima-reino-unido` | 30-11 / 07:00 | FAIL 82 | 8 escenas, 184 palabras, 84 s; mapa del dominio UK y capas de datos presentes; QA FAIL. |
+| `2026-12-01_diversidad-resiliencia-bosques` | 01-12 / 17:00 | FAIL 78 | 8 escenas, 196 palabras, 84 s; mapa global y dato 51.5%/48.5% presentes; QA FAIL. |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | 01-12 / 07:00 | PASS 88 | 8 escenas, 189 palabras, 84 s; bounds publicados de Sera y dato hormonal presentes. |
+| `2026-12-02_mineria-pm25-regional` | 02-12 / 07:00 | FAIL 78 | 8 escenas, 188 palabras, 84 s; mapa global y dato PM2.5 presentes; QA FAIL. |
 
-En los ocho storyboards se comprobaron voz `es-MX-JorgeNeural` con `+7%` y `-2Hz`, 7–9 escenas, 170–235 palabras, 78 s de escenas más 6 s de cortinilla, ambiente y SFX por escena, `approved_assets=[]` y `export.render_status=NOT_GENERATED`. Los PASS existentes no se repitieron. La metadata de QA registra `review_basis=lectura_en_frio_solo_narracion` y rol de auditor independiente en los casos revisados.
+En los ocho storyboards se comprobaron voz `es-MX-JorgeNeural` con `+7%` y `-2Hz`, 7–9 escenas, 170–235 palabras, 78 s de escenas más 6 s de cortinilla, ambiente y SFX por escena, una capa de mapa y una de dato/gráfico con fuente, `approved_assets=[]`, `export.resolution=1080x1920` y `export.render_status=NOT_GENERATED`. Los cinco PASS existentes no se repitieron. La metadata de QA registra `review_basis=lectura_en_frio_solo_narracion` y `reviewer_role=auditor_capcot_independiente`.
 
-**Compuerta estructural:** el código de `scripts/validar_storyboard.py` exige al menos una capa `capa.tipo=mapa` con fuente y puntos/bounds válidos, y una `capa.tipo=dato` con fuente y valores. Ninguno de estos ocho storyboards contiene esas capas. El validador real no se ejecutó en este run y no se declara PASS estructural. Tampoco se ejecutó `--check-doi`; la etiqueta `VERIFICADO_CROSSREF` de una fuente de minería contradice el aviso de Crossref pendiente de su cortinilla y queda como discrepancia, no como verificación nueva.
+**Compuerta estructural:** el código de `scripts/validar_storyboard.py` exige al menos una capa de mapa con fuente y puntos/regiones válidos, y una capa de dato/gráfico con fuente. Las ocho fichas contienen ambas; se releyeron las capas y se validaron manualmente puntos, bounds, fuentes, prompt_base, arcos, narrativa contractual, campos por escena, duración, cortinilla, cierre, voz, resolución, assets y estado de publicación. La réplica estática de las reglas encontró cero errores estructurales no narrativos en los cinco storyboards con QA PASS; los otros tres fallan por `narrative_qa` (status/score/checks/flags). Esto no sustituye una ejecución del validador Python: no se declara `VALIDATOR_PASS` ni se ejecutó `--check-doi`. La fuente de minería conserva la discrepancia entre `VERIFICADO_CROSSREF` y el aviso de Crossref pendiente en la cortinilla.
 
 ### Cola, recepción y dispatch
 
@@ -682,3 +682,15 @@ En los ocho storyboards se comprobaron voz `es-MX-JorgeNeural` con `+7%` y `-2Hz
 - La ejecución más reciente de Actions en la rama de trabajo fue `46768253796` (PR #3, 01-12, 17:17 CDMX), exitosa; no ejecutó el validador estructural ni `--check-doi`.
 - No se promovió ningún proyecto. No se generaron medios, no se publicó, no se programó, no se consumieron créditos y no se modificó ninguna cola.
 - Siguiente paso mínimo: obtener coordenadas y valores de mapa/dato directamente de las fuentes de cada storyboard futuro, resolver DOI/Crossref con una vía verificable y volver a ejecutar el validador estructural; solo después revisar slot, estado Grok individual y producción preexistente.
+
+
+### Revisión estructural del lote 05–07 nov — corrección de lectura
+
+La lectura de las 12 fichas antiguas se repitió inspeccionando todas las escenas, no solo la primera:
+
+- 11 de 12 contienen una capa de mapa y una de dato; `2026-11-05_inter-arboles-se-comunican` es la única sin ambas y además tiene 169 palabras, por debajo del mínimo de 170.
+- Las 12 fichas carecen de los seis campos narrativos por escena exigidos por el validador (`dramatic_beat`, `scene_function`, `causal_bridge_from_previous`, `question_state`, `reason_to_continue`, `new_information`). Por ello, incluso las dos QA PASS no pasan estructura.
+- QA existente: `2026-11-05_kids-dia-en-venus` PASS 88 y `2026-11-06_inter-arena-cantante` PASS 94; las otras diez son FAIL. No se repitió ni alteró ninguna revisión.
+- Se mantienen siete copias bloqueadas y el procesamiento preexistente de `2026-11-07_comida-hielo-caliente` en `main`; no se reactivó ni redispatchó nada.
+
+**Corrección explícita:** la afirmación anterior de que los ocho storyboards recientes carecían de capas mapa/dato fue producto de inspeccionar solo las claves superficiales de escena. La relectura de todos los objetos `capa` demuestra que las ocho sí contienen ambas capas. La afirmación anterior sobre una coordenada inválida en Lichen también se retira: los puntos `lat/lon` están dentro de rango; los valores mayores de 90 corresponden al campo `region`, que no es el campo de bounds que valida el script.
