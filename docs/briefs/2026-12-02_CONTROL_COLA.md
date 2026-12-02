@@ -381,3 +381,12 @@ También hay ocupación de la misma ventana, pero no del mismo `slot_local`: Liq
 - Los runs de Kuroshio y CodeQL ya leídos permanecen SUCCESS. No se disparó `capcot-grok-dispatch` ni `workflow_dispatch`, no se enviaron payloads y no se leyeron valores de secretos.
 
 No se modificaron `data/*.json`, storyboards, `narrative_qa`, cola, estados Grok, bloqueados, salidas, publicaciones, programación, main ni medios. No hubo promoción ni producción.
+
+
+## Revalidación estructural complementaria — 2026-12-02, 10:30 CDMX
+
+Lectura estática de los ocho storyboards recientes (27-nov a 02-dic), sin repetir narrative_qa: se mantienen 5 PASS y 3 FAIL. Los ocho conservan 7–9 escenas, 170–235 palabras, 84 s totales con cortinilla de 6 s, voz es-MX-JorgeNeural +7% / -2Hz, 9:16, capas mapa y dato/gráfico, prompt_base del catálogo, approved_assets=[] y export NOT_GENERATED; no se encontraron rutas ni nombres de medios declarados.
+
+Hallazgo nuevo: `2026-11-27_dato-pav1-bacteriofago` y `2026-11-30_liquen-gen-cereales` tienen `sfx=[]` en sus ocho escenas cada uno. El contrato exige ambiente y SFX por escena. El validador actual solo comprueba que exista la clave `sfx`, no que la lista contenga un efecto; por tanto, su salida estructural no detectaría esta omisión. Sus narrative_qa PASS permanecen registrados, pero no se consideran estructuralmente aptos para promoción hasta completar la decisión editorial de SFX. No se inventaron ni añadieron efectos.
+
+Los otros seis storyboards no presentan esa omisión; tres de ellos conservan narrative_qa FAIL (rapaces, bosques y minería/PM2.5), por lo que tampoco son promovibles. Los ocho archivos `cola/estado/<project_id>.json` consultados devolvieron 404: `RECEPCION_GROK_NO_CONFIRMADA`. No se creó cola, no se modificaron storyboards ni `data/*.json`, no se disparó ningún workflow y no se generaron medios.
