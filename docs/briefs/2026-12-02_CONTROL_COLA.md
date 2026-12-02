@@ -269,3 +269,30 @@ Durante la revisión de las pruebas se detectó que incorporar `estilos_usados.j
 - Check runs de ese SHA exacto: CodeQL, Analyze (actions) y Analyze (python) concluyeron SUCCESS entre 14:25:52Z y 14:26:38Z. No hay check run de pytest; el estado combinado permanece pending sin status contexts.
 - PR #3 continúa OPEN/DRAFT y mergeable=false. La última ejecución de la validación Kuroshio en la rama sigue siendo #46526348748 (30-nov); no hay ejecución nueva de capcot-grok-dispatch.yml ni workflow_dispatch.
 - Estos checks no ejecutan scripts/validar_storyboard.py --check-doi ni acreditan QA narrativo o audiovisual. La limitación de validación documentada arriba permanece.
+
+
+## Revalidación adicional del operador — 2026-12-02 08:31 CDMX
+
+### Recuento y bloqueados
+
+- Se releyeron los ocho storyboards recientes y los doce del lote 5–7 nov. El backlog reciente conserva 5 PASS y 3 FAIL; sus 63 escenas tienen SFX no vacío en 63/63, ambiente en 63/63 y los seis campos de progresión presentes en 378/378. No hubo cambios narrativos ni se repitió ningún PASS.
+- El lote 5–7 nov conserva 2 PASS y 10 FAIL; 85 escenas, SFX no vacío en 10/85, ambiente en 85/85 y 0/510 campos de progresión. No se modifica narrative_qa ni se reescribe narración.
+- Los seis bloqueados que comparten ID con proyectos actuales no son copias idénticas por contenido: se comparó el blob SHA de cada par y los seis difieren. Tres son storyboard.json anidados (Aguacate, Ranas, Huesos) y tres son JSON planos (Rayo, Arena, Nubes). Se conservan intactos; no se sustituyen ni se eliminan.
+- Los 20 estados individuales consultados continúan devolviendo 404: RECEPCION_GROK_NO_CONFIRMADA. El árbol de feature no contiene archivos bajo cola/estado/.
+
+### Entrada histórica del robot orbital: producción preexistente
+
+- La única entrada de cola en feature sigue anidada: `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json`. El selector del workflow escucha solo `cola/entrada/*.json` a profundidad 1; esta carpeta no es DISPATCHABLE.
+- La misma identidad de proyecto existe en main con un paquete completo en cola/entrada: `capsula.mp4`, nueve frames, storyboard, QA, programación y metadatos. `programacion.json` fija 2026-11-21 19:00 CDMX / 2026-11-22T01:00:00Z, con YouTube ID ZG4iQgmWrLI y TikTok/Facebook programados. La publicación de main conserva el mismo publishAt.
+- `ESTADO_EJECUCION.md` de main afirma que no había medios ni programación; contradice los archivos actuales del paquete y se considera registro obsoleto, no autoridad sobre el contenido del árbol.
+- El marcador de `handoffs/grok_inbox` en main tiene `status=pending`; no acredita recepción de Grok. El estado individual `cola/estado/2026-11-09_dato-robot-ensambla-orbita.json` devuelve 404. La copia de storyboard en feature y la de main tienen blob SHA distintos.
+- Clasificación: PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR y RECEPCION_GROK_NO_CONFIRMADA. No se afirma CONFLICTO_DE_SLOT_ENTRE_RAMAS porque la copia feature no expone fecha_objetivo/slot_local en la raíz; sí se evita cualquier redispatch por la programación y producción ya registradas.
+
+### Radar, CI y límites de verificación
+
+- El radar vigente se leyó de vuelta en blob `905c2c958fb662936be058d274095717414920ba`: los cinco candidatos priorizados tienen Crossref `status=ok`; tres candidatos adicionales también tienen verificación Crossref; cuatro candidatos complementarios siguen PENDING_CROSSREF. Ninguno está seleccionado ni asignado a slot. Esto corrige la frase anterior del control que dejaba pendientes los cinco DOI priorizados.
+- El lector web no pudo abrir los endpoints RSS, Google Trends RSS ni Crossref API: error literal `URL ... is not accessible via this tool`. Es una limitación de esta vía de lectura, no evidencia de caída de los feeds. No se añadió candidato a partir de ese error; se conserva el radar y sus respaldos oficiales.
+- HEAD de feature observado: `b291ef8cff932f21d7fb01115e8c0b8b20f44e15`. PR #3 continúa OPEN/DRAFT y mergeable=false. CodeQL, Analyze (actions) y Analyze (python) del SHA actual concluyeron SUCCESS. No hubo pytest ni ejecución de `validar_storyboard.py --check-doi`; esos checks no acreditan DOI, QA narrativo ni dispatch.
+- Se releen los logs de main: Gitleaks sigue FAILURE con tres hallazgos `generic-api-key` redactados en rutas históricas; Semgrep sigue FAILURE con 40 hallazgos bloqueantes sobre 1,593 archivos y 361 reglas. No se copiaron valores, no se modificó main y no se intentó remediar fuera de rama.
+- Issue #18 de `agente-cero-costo` permanece OPEN y documenta que el marcador del robot era `pending`; es un bus adicional de solo lectura. Su mención de GROK_WEBHOOK_URL ausente corresponde a noviembre y no se toma como estado actual. El conector GitHub no expone el listado de Actions secrets, por lo que no se afirma que GROK_WEBHOOK_URL ni GROK_WEBHOOK_TOKEN falten; no se leyeron valores.
+- No se disparó capcot-grok-dispatch ni workflow_dispatch, no se envió payload, no se modificó main, data/*.json, cola, bloqueados, estados Grok, storyboards, publicaciones, programación ni medios.
