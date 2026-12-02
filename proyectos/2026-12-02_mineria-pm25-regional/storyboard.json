@@ -36,7 +36,7 @@
     "tipo": "artículo original de investigación; versión aceptada publicada anticipadamente",
     "url": "https://www.nature.com/articles/s41598-026-81164-y",
     "doi": "10.1038/s41598-026-81164-y",
-    "status": "CANDIDATO_PRINCIPAL; DOI VERIFICADO_CROSSREF_Y_RESOLVEDOR",
+    "status": "CANDIDATO_PRINCIPAL; URL_PRIMARIA_VERIFICADA; PENDING_CROSSREF",
     "observacion": "La ficha editorial indica versión aceptada y citable, publicada anticipadamente; puede ser sustituida por la versión final de registro. El DOI aparece en la página editorial, pero no se obtuvo respuesta directa de Crossref/resolvedor en este entorno."
   },
   "narrative_contract": {
@@ -59,7 +59,7 @@
       "publication_date": "2026-11-28",
       "url": "https://www.nature.com/articles/s41598-026-81164-y",
       "doi": "10.1038/s41598-026-81164-y",
-      "verification_status": "VERIFICADO_CROSSREF",
+      "verification_status": "PENDING_CROSSREF; URL_PRIMARIA_VERIFICADA",
       "supports": [
         "Más de 35 mil sitios mineros en 119 países.",
         "Uso de estimaciones satelitales de PM2.5 regional.",
@@ -366,14 +366,15 @@
     "Borrador textual: 8 escenas, 188 palabras, 78 segundos de escenas + 6 segundos de cortinilla = 84 segundos.",
     "No se ejecutó scripts/validar_storyboard.py; la compuerta estructural permanece pendiente.",
     "El DOI figura en la ficha editorial primaria; Crossref/resolvedor no fue recuperado directamente, por lo que permanece PENDIENTE_CROSSREF.",
-    "No se realizó QA narrativo independiente; narrative_qa se omite intencionalmente.",
+    "QA narrativo independiente registrado en commit 08c8a1df534dddb7dfb97aa9c5dbae825d046612, posterior al borrador 07edb894b7b70bb1fc453e019299128643e98444; resultado FAIL/78, con giro_cientifico_explicado=false.",
     "No se generaron imágenes, frames, voz, audio, video, renders, assets ni placeholders."
   ],
   "risk_notes": [
     "VALIDADOR_ESTRUCTURAL_PENDIENTE",
     "RECEPCION_GROK_NO_CONFIRMADA",
     "NO_PROMOVER_A_COLA",
-    "REVISION_INDEPENDIENTE_AUSENTE"
+    "PENDING_CROSSREF",
+    "CONFLICTO_DE_SLOT_ENTRE_RAMAS"
   ],
   "narrative_qa": {
     "status": "FAIL",
