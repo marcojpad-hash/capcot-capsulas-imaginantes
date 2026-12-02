@@ -258,7 +258,7 @@ Durante la revisión de las pruebas se detectó que incorporar `estilos_usados.j
 - Run main #46872987018, Orquestador: SUCCESS. El commit posterior main 44972d7bbf60 modifica únicamente tools/orquestador/reporte.md; no cambia horarios, publicaciones, proyectos ni cola.
 - PR #3 sigue OPEN/DRAFT y dirty. CodeQL y Analyze (Python) están SUCCESS; no se observó ejecución de pytest. No hubo run nuevo de capcot-grok-dispatch.yml ni workflow_dispatch.
 - El validador real scripts/validar_storyboard.py --check-doi **no se ejecutó**. El intento de clonación local terminó con el error literal: fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com. La lectura manual de los 20 JSON no se presenta como PASS del validador ni como verificación estructural automatizada.
-- El radar de respaldo recibió una actualización de fuentes y tres candidatos adicionales no seleccionados. Commit de radar: 6c5cd6d00ee58ad1e08d3849d7b25eabdcf849d9; blob leído de vuelta: f76a3c3532fe554a0e24c9e4bc7d596f6543a2c7.
+- El radar de respaldo recibió una actualización de fuentes y tres candidatos adicionales no seleccionados. Radar: actualización inicial 6c5cd6d00ee58ad1e08d3849d7b25eabdcf849d9; corrección de cifras y alcance de TIR/músculos  afc98e261b77645a011131c9d7cddf99708aea3d; blob leído de vuelta 905c2c958fb662936be058d274095717414920ba.
 - No se leyeron valores de secretos; no se crearon estados Grok, no se enviaron payloads, no se dispararon workflows, no se modificó main, ningún data/*.json, storyboard, narrative_qa, cola, bloqueados, salida, publicación, historial ni programación. No se generaron medios ni se consumieron créditos.
 
 
