@@ -289,3 +289,52 @@ Se intentó abrir desde el lector web cada URL declarada en `scripts/tendencias.
 
 ### DOI y decisión editorial
 Las consultas directas al endpoint de Crossref y a `doi.org` para los cinco DOI del radar devolvieron `URL not accessible` en este lector web. Que el editor muestre el DOI en la URL/cita no equivale a una comprobación Crossref/resolvedor. Mantener esos registros como `PENDING_CROSSREF`; no declarar DOI verificado ni crear storyboard. La preselección de candidatos sigue siendo investigación, no selección/producción; los slots del 01-dic y 02-dic continúan sin cupo libre según el control de cola.
+
+
+## Corte complementario 2026-12-01 20:01 CDMX — investigación primaria
+
+**Estado:** tres candidatos nuevos, ninguno seleccionado. No se creó storyboard: los slots 07:00 del 1 y 2 de diciembre están ocupados en main (Odiseo y Odín); los proyectos ya existentes en esta rama tampoco se duplican. Los tres candidatos quedan **PENDING_CROSSREF**: el editor del artículo muestra el DOI, pero no se logró verificarlo independientemente en Crossref/resolvedor.
+
+### Candidatos
+
+1. **Superconductividad en cupratos de capa infinita, con dopaje de huecos y electrones.**
+   - Fuente primaria: Nature, publicado 2026-12-01 — https://www.nature.com/articles/s41586-026-11486-4
+   - DOI declarado por el editor: 10.1038/s41586-026-11486-4.
+   - **Observación:** el artículo reporta superconductividad en películas monocristalinas delgadas de (Ca,Li)CuO₂+δ y (Sr,Eu)CuO₂. Para el material dopado con huecos, el artículo informa dopaje aproximado de 0.07, inicio de transición por encima de 40 K y resistencia cero a 24 K.
+   - **Cálculo:** ninguno añadido; se conservan los valores reportados por el artículo.
+   - **Inferencia:** el interés no es “superconductividad a temperatura ambiente”, sino haber abierto una plataforma experimental para estudiar el dopaje de huecos en una estructura de capa infinita.
+   - **Límite:** películas y condiciones experimentales específicas; no generalizar a materiales comerciales ni a temperatura ambiente.
+   - **Estado DOI:** PENDING_CROSSREF.
+
+2. **Bioelectrónica que se adapta a la piel mediante una transición reversible sólido-líquido.**
+   - Fuente primaria: Nature Nanotechnology, versión de registro publicada 2026-11-30 — https://www.nature.com/articles/s41565-026-02318-7
+   - DOI declarado por el editor: 10.1038/s41565-026-02318-7.
+   - **Observación:** una red polimérica supramolecular se vuelve fluida al calentarse alrededor de 42 °C y vuelve a solidificarse al enfriarse. En la demostración sobre piel psoriásica, los electrodos reportan aproximadamente 96 % menos impedancia específica de área que electrodos comerciales de gel y registran señales electrocardiográficas de alta fidelidad.
+   - **Cálculo:** ninguno añadido; el 96 % se conserva como comparación reportada por el artículo.
+   - **Inferencia:** la transición permite que un dispositivo ya fabricado copie irregularidades de una superficie antes de recuperar rigidez; es una solución de interfaz, no una cura dermatológica.
+   - **Límite:** no extrapolar el resultado de la demostración a todos los pacientes, sensores implantables ni uso clínico general.
+   - **Estado DOI:** PENDING_CROSSREF.
+
+3. **Inmovilización de iones para fabricar termoelectricidad de telururo de bismuto a escala de kilogramo.**
+   - Fuente primaria: Nature Energy, versión de registro publicada 2026-11-30 — https://www.nature.com/articles/s41560-026-02167-7
+   - DOI declarado por el editor: 10.1038/s41560-026-02167-7.
+   - **Observación:** el artículo reporta barras cristalinas de escala kilogramo, factor de mérito máximo ZT = 1.41 a 400 K y módulos completos con eficiencia máxima cercana a 8 % bajo un gradiente de 200 K; informa estabilidad durante 500 ciclos térmicos y 1,200 horas a 493 K.
+   - **Cálculo:** ninguno añadido; las cifras son las reportadas por el artículo.
+   - **Inferencia:** el resultado apunta a recuperar parte del calor residual con módulos termoeléctricos más estables; no implica conversión eficiente de cualquier fuente de calor.
+   - **Límite:** material, gradiente, módulos y protocolo de envejecimiento concretos; no generalizar a todos los generadores termoeléctricos.
+   - **Estado DOI:** PENDING_CROSSREF.
+
+### Consulta de tendencias y verificación
+
+- Los feeds RSS definidos por `scripts/tendencias.py` se intentaron leer directamente; el lector no aceptó los tipos XML/RSS. Errores exactos:
+  - ScienceDaily science, health y space_time: `400 Unsupported content-type: application/xml`.
+  - Phys.org: `400 Unsupported content-type: text/xml`.
+  - NASA: `400 Unsupported content-type: application/rss+xml`.
+  - ESA Space Science: `404 Not Found`.
+  - Nature RSS: `500 Redirected to https://idp.nature.com/authorize?... (non-retryable error)`.
+  - EurekAlert y Agencia SINC: `URL ... is not accessible via this tool`.
+  - UNAM Global: `400 Unsupported content-type: application/rss+xml`.
+- Google Trends RSS México (`https://trends.google.com/trending/rss?geo=MX`) devolvió `URL ... is not accessible via this tool`. Respaldo oficial HTML: https://trends.google.com/trending?geo=MX, México / últimas 24 h; la página mostró 166 tendencias, con 25 en la primera vista. No apareció un tema científico claro entre esas primeras 25; “tormenta” fue tendencia, pero no se convirtió en candidato sin una fuente primaria y un ángulo verificable.
+- Las consultas directas a `https://api.crossref.org/works/{DOI}` y `https://doi.org/{DOI}` para los tres DOI devolvieron `URL ... is not accessible via this tool`. No se marca ningún DOI como verificado.
+- **Recomendación no vinculante:** bioelectrónica adaptable primero por su demostración visual y límite fácil de explicar; cupratos después por novedad científica con mayor complejidad; termoelectricidad tercero por aplicación industrial. No equivale a selección editorial ni autoriza un slot.
+- No se ejecutó `scripts/tendencias.py` en el entorno del repositorio; este corte documenta los intentos de lectura directa y sus errores. No se generaron medios ni se consumieron créditos.
