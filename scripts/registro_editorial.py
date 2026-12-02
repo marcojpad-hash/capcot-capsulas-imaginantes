@@ -25,6 +25,7 @@ MAIN_API_HEADERS = {
 }
 _MAIN_FILE_CACHE = {}
 _MAIN_TREE_CACHE = None
+_MAIN_HISTORY_STATUS = {"estado": "NO_CONSULTADO", "fuentes": [], "errores": []}
 
 def _read(path, default):
     try:
@@ -175,8 +176,18 @@ def handoffs_grok_inbox():
     return rows
 
 
+def estado_historial_principal():
+    """Diagnóstico de las instantáneas de main usadas para evitar repeticiones."""
+    return {
+        "estado": _MAIN_HISTORY_STATUS.get("estado", "NO_CONSULTADO"),
+        "fuentes": [dict(item) for item in _MAIN_HISTORY_STATUS.get("fuentes", [])],
+        "errores": list(_MAIN_HISTORY_STATUS.get("errores", [])),
+    }
+
+
 def registros():
-    """Registros unidos por project_id; la evidencia de storyboard completa campos faltantes."""
+    """Une historial local, snapshots autoritativos de main y storyboards por project_id."""
+    global _MAIN_HISTORY_STATUS
     data = ROOT / "data"
     rows = []
     for filename, source in (
@@ -192,6 +203,42 @@ def registros():
                     if source == "cola" and str(rec.get("estado") or "").lower() in {"rechazado", "invalido", "invalid", "rejected"}:
                         continue
                     rows.append(rec)
+
+    # La rama de continuidad puede llevar snapshots antiguos. Main aporta la
+    # historia editorial autoritativa en solo lectura para rotación y deduplicación.
+    main_sources = (
+        ("data/rotacion.json", "rotacion"),
+        ("data/publicaciones.json", "publicacion"),
+        ("data/estilos_usados.json", "estilo_usado"),
+    )
+    main_errors = []
+    main_loaded = []
+    for main_path, source in main_sources:
+        content, blob_sha, error = _fetch_main_file(main_path)
+        if error or content is None:
+            main_errors.append(f"{main_path}: {error or 'contenido vacío'}")
+            continue
+        try:
+            raw = json.loads(content)
+        except (TypeError, json.JSONDecodeError) as exc:
+            main_errors.append(f"{main_path}: {type(exc).__name__}: {exc}")
+            continue
+        if not isinstance(raw, list):
+            main_errors.append(f"{main_path}: JSON no es una lista")
+            continue
+        main_loaded.append({"path": f"main:{main_path}", "blob_sha": blob_sha, "records": len(raw)})
+        for item in raw:
+            rec = _normal_record(item, source)
+            if rec:
+                rec["_source_ref"] = f"main:{main_path}"
+                rec["_source_blob_sha"] = blob_sha
+                rows.append(rec)
+    _MAIN_HISTORY_STATUS = {
+        "estado": "INCOMPLETO" if main_errors else "CARGADO",
+        "fuentes": main_loaded,
+        "errores": main_errors,
+    }
+
     for path in _storyboard_paths():
         rec = _storyboard_record(path)
         if rec:
