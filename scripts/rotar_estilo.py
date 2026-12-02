@@ -14,13 +14,21 @@ CAT, LOG = os.path.join(R, "scripts", "estilos.json"), os.path.join(R, "data", "
 TEN = os.path.join(R, "data", "tendencias_estilos.json")
 def catalogo(): return json.load(open(CAT, encoding="utf-8"))
 def usados():
-    """Une el registro de estilos con proyectos/cola; no modifica data/*.json."""
+    """Une el log local con historial de main y proyectos/cola; no modifica data/*.json."""
+    records = registro_editorial.registros()
+    status = registro_editorial.estado_historial_principal()
+    if status.get("estado") != "CARGADO":
+        detail = "; ".join(status.get("errores") or []) or "fuentes principales no verificadas"
+        raise RuntimeError(
+            "Historial editorial principal incompleto; no se elige estilo para evitar repeticiones: "
+            + detail
+        )
     base = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else []
     by_project = {}
     for x in base:
         if isinstance(x, dict) and x.get("estilo"):
             by_project[str(x.get("proyecto") or x.get("project_id") or len(by_project))] = dict(x)
-    for r in registro_editorial.registros():
+    for r in records:
         if r.get("estilo"):
             pid = str(r.get("project_id") or r.get("fecha") or len(by_project))
             by_project[pid] = {"estilo": r["estilo"], "proyecto": pid, "fecha": r.get("fecha")}
