@@ -151,3 +151,29 @@ No se subieron medios, no se reconstruyeron symlinks, no se crearon estados Grok
 - Corrección de precisión sobre bloqueados: las seis copias planas de Rayo, Aguacate, Arena, Ranas, Nubes y Huesos **no son byte-identical** respecto de los storyboards actuales. La narración concatenada coincide en Rayo y Arena; difiere en Aguacate, Ranas, Nubes y Huesos. La afirmación anterior de “copias exactas” no queda sustentada y se rectifica aquí. No se modificó ni movió ninguna copia.
 - Hielo caliente y Nubes pesan conservan procesamiento/publicación previa en main y siguen `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; los medios referenciados continúan sin verificación en el árbol. `historial_youtube.json` y `data/historial_youtube.json` siguen 404 en main.
 - Issues #11 y #16 continúan OPEN. #11 corresponde a una auditoría independiente de un proyecto del 15-nov; #16 solicita envíos/resubidas externas de medios. No se enviaron mensajes, no se subieron ni republicaron medios y no se activó ningún workflow.
+
+
+## Revalidación de cola, QA y CI — 2026-12-02 05:00 CDMX
+
+### Lote 5–7 nov (12 IDs)
+- Se releen los 12 `proyectos/<id>/storyboard.json` y sus 12 `cola/estado/<id>.json`; los 12 estados devuelven 404. Se conserva `RECEPCION_GROK_NO_CONFIRMADA` para cada ID.
+- Los 12 storyboards suman 85 escenas. En las 85 faltan los seis campos de progresión exigidos (`dramatic_beat`, `scene_function`, `causal_bridge_from_previous`, `question_state`, `reason_to_continue`, `new_information`): 510 ausencias. Los dos `narrative_qa` PASS heredados no superan esta compuerta estructural; los otros diez QA siguen FAIL. No se repitió QA ni se cambió narración.
+- El inventario muestra seis copias bloqueadas con ID exacto (Rayo, Aguacate, Ranas, Arena, Huesos y Nubes) y una variante `2026-11-05_comida-palomitas-explotan`, que no se equipara automáticamente a `2026-11-05_comida-palomitas`. Se conserva la corrección previa: las copias exactas no son byte-identical; no se movió ni retiró ninguna.
+
+### Backlog reciente (27 nov–2 dic, 8 IDs)
+- Relectura de los ocho storyboards: QA existente PASS en PAV1 (90), registros intermareales (90), llantas/hielo/albedo (90), líquenes/gen de cereales (93) y elefantes huérfanos (88). QA existente FAIL en rapaces/clima (82), bosques/resiliencia (78) y minería/PM2.5 (78).
+- Los ocho `cola/estado/<id>.json` devuelven 404 y no existe entrada plana ni carpeta anidada de esos IDs en `cola/entrada/`. Ninguno es DISPATCHABLE. No se infiere recepción por commits ni por Actions.
+- Minería/PM2.5 conserva `estado=BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION`, QA FAIL/78 y flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`. No necesitó corrección mecánica de estado. El slot 07:00 sigue en conflicto con Odín en main.
+- El validador estructural no se ejecutó sobre estos 20 storyboards. El run Kuroshio #46526348748 fue SUCCESS sobre otro proyecto (18-nov) y ejecutó `validar_storyboard.py` sin `--check-doi`; no acredita estructura ni DOI de estos expedientes.
+
+### Actions, Issues y PR
+- Run #46861719029, `Trabajador de cola` en main: SUCCESS; log literal `sin trabajo en cola`. No fue un dispatch de Grok ni produjo recepción.
+- PR #3 sigue OPEN/DRAFT y `mergeable_state=dirty`; sus checks CodeQL y Analyze (Python) están SUCCESS. No se fusionó.
+- PR #15 sigue OPEN y dirty; `Semgrep OSS` SUCCESS con una alerta, pero el job `semgrep` termina con `Process completed with exit code 1`. No se modificó el PR.
+- Issues #11 y #16 siguen OPEN. #11 conserva etiqueta `hecho` pero continúa abierto; #16 contiene acciones externas de medios. No se enviaron mensajes ni se subieron/republicaron medios.
+- El workflow `.github/workflows/capcot-grok-dispatch.yml` no se disparó. No se enviaron payloads, no se crearon estados Grok y no se inspeccionaron valores de secretos.
+
+### Lectura de datos y límites
+- `data/rotacion.json`: 39 registros, último 21-nov; `data/temas_del_dia.json`: última fecha 28-oct; `data/estilos_usados.json`: 32 registros, último proyecto 09-nov. Todos se mantuvieron en solo lectura.
+- `main/planes/2026-11-29_semana.md` conserva Odín a las 07:00 del 02-dic; `main/data/publicaciones.json` no contiene una publicación del 02-dic ni el ID `Cgh3iGoZp4M`. La reserva del plan basta para mantener el conflicto de slot; no se duplica ni cancela.
+- No se modificaron storyboards, narrative_qa, cola, bloqueados, estados, salidas, publicaciones, historial ni `data/*.json`. No se generaron medios ni se consumieron créditos.
