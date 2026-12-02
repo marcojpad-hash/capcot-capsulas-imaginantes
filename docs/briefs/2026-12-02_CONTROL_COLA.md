@@ -432,3 +432,10 @@ La nota de las 10:30 que clasificó `sfx=[]` para PAV1 y líquenes no se sostien
 - La consulta de historial por ruta muestra que las últimas modificaciones de esos dos storyboards fueron 28-nov 10:26Z y 29-nov 06:17Z, respectivamente; no hay commit de storyboard posterior que explique un cambio después de la nota de 10:30.
 
 Por tanto, el hallazgo `SFX_VACIO` añadido a las 10:30 queda **SUPERSEDIDO_POR_LECTURA_DE_VUELTA**. No se modificó ningún storyboard. La limitación del validador se conserva: comprobar la presencia de la clave `sfx` no equivale a comprobar que su valor sea no vacío; esta pasada manual sí comprobó el valor.
+
+
+## Aclaración de CI — 2026-12-02 12:39 CDMX
+
+Los jobs `Analyze (python)` y `Analyze (actions)` del run 46928920898 son los dos jobs de CodeQL: sus pasos fueron checkout, inicialización de CodeQL y análisis estático. Los logs no muestran ejecución de pytest ni de `validar_storyboard.py` con `--check-doi`. Su SUCCESS no equivale a pruebas de contrato, validación estructural ni verificación DOI.
+
+Tras los commits documentales de esta pasada, el HEAD es `fdd439e891612918249d4e224fcf639d22d93a2a`; sus dos jobs Analyze estaban IN_PROGRESS al consultar. No se disparó ningún workflow manual ni de dispatch.
