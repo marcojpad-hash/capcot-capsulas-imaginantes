@@ -93,3 +93,16 @@ No se generaron medios, imágenes, frames, voz, audio, video, renders ni placeho
 ### Nota de capacidad horaria
 
 La ventana tarde 16:30–18:00 tiene 17:00 libre en el plan main; sin embargo, exigir_cupo suma los cuatro registros main del día aunque tres estén fuera de la ventana activa o en su extremo excluido. Con el registro feature, MAX_POR_DIA=5 queda consumido. No se asignó 17:00 ni se eludió el límite; queda pendiente aclarar la discrepancia entre el conteo diario y las ventanas activas.
+
+## Revalidación de fuentes y tendencias — 2026-12-02 04:03 CDMX
+
+- Se reintentaron los RSS definidos en `scripts/tendencias.py` y Google Trends RSS México. En esta sesión, la apertura directa de cada URL devolvió el error literal `URL ... is not accessible via this tool`; esto describe la limitación del lector usado, no demuestra que los proveedores estén caídos.
+- Respaldo oficial consultado: [Google Trends México — Tendencias actuales](https://trends.google.com/trending?geo=mx&hl=es-mx). El snapshot disponible muestra **169 tendencias activas** y 25 visibles; la muestra está dominada por actualidad, deporte, entretenimiento, clima y economía. No se observó una señal científica clara. No se convirtió una tendencia general en afirmación científica.
+- Se cotejaron de nuevo los cinco DOI del radar contra las páginas editoriales de Nature y los registros PubMed. Los identificadores coinciden en ambos registros:
+  - Cemento líquido: `10.1038/s41586-026-11313-w` — [Nature](https://www.nature.com/articles/s41586-026-11313-w) / [PubMed 43086430](https://pubmed.ncbi.nlm.nih.gov/43086430/).
+  - Circuito intestino-cerebro en Drosophila: `10.1038/s41586-026-11315-8` — [Nature](https://www.nature.com/articles/s41586-026-11315-8) / [PubMed 43086442](https://pubmed.ncbi.nlm.nih.gov/43086442/).
+  - Drenaje de turberas: `10.1038/s41586-026-11339-0` — [Nature](https://www.nature.com/articles/s41586-026-11339-0) / [PubMed 43086434](https://pubmed.ncbi.nlm.nih.gov/43086434/).
+  - Tándem de perovskitas: `10.1038/s41586-026-11465-9` — [Nature](https://www.nature.com/articles/s41586-026-11465-9) / [PubMed 43085757](https://pubmed.ncbi.nlm.nih.gov/43085757/).
+  - Polimerización enzimática: `10.1038/s41586-026-11304-x` — [Nature](https://www.nature.com/articles/s41586-026-11304-x) / [PubMed 43086427](https://pubmed.ncbi.nlm.nih.gov/43086427/).
+- **Crossref/resolvedor siguen pendientes:** las aperturas directas de `api.crossref.org/works/{doi}`, `doi.org/{doi}` y Crossmark devolvieron `URL ... is not accessible via this tool`. Nature + PubMed corroboran DOI, título y fecha, pero no sustituyen la comprobación directa de Crossref/resolvedor exigida por el contrato. Los cinco candidatos conservan `PENDING_CROSSREF`.
+- No se creó storyboard nuevo a partir de estos cinco candidatos: el inventario ya contiene un borrador del 2-dic a las 07:00 y ese slot está ocupado/conflictivo entre ramas.
