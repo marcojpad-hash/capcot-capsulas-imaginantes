@@ -439,3 +439,11 @@ Por tanto, el hallazgo `SFX_VACIO` añadido a las 10:30 queda **SUPERSEDIDO_POR_
 Los jobs `Analyze (python)` y `Analyze (actions)` del run 46928920898 son los dos jobs de CodeQL: sus pasos fueron checkout, inicialización de CodeQL y análisis estático. Los logs no muestran ejecución de pytest ni de `validar_storyboard.py` con `--check-doi`. Su SUCCESS no equivale a pruebas de contrato, validación estructural ni verificación DOI.
 
 Tras los commits documentales de esta pasada, el HEAD es `0aef80ec875d2818de402c030d19bc1b3b5e931a`; sus dos jobs Analyze estaban QUEUED al consultar. No se disparó ningún workflow manual ni de dispatch.
+
+
+## Revisión de historial YouTube y programación heredada — 2026-12-02 12:43 CDMX
+
+- La búsqueda de código exacta `historial_youtube` devolvió 0 resultados en el repositorio. La búsqueda de `historial` + `youtube` encontró solo `data/horarios.json` y el handoff histórico de `salidas/_ops`; `horarios.json` contiene `historial_ajustes`, no un historial de publicaciones por video.
+- La entrada de `main/data/publicaciones.json` para `2026-11-09_dato-robot-ensambla-orbita` conserva YouTube ID `ZG4iQgmWrLI`, fecha/slot 21-nov 19:00 CDMX y `publishAt_utc=2026-11-22T01:00:00Z`. TikTok y Facebook siguen rotulados `programado`, con hora 21-nov 19:00 CDMX, pero sin IDs públicos de esas plataformas.
+- La fecha de programación ya pasó; el registro confirma ID de YouTube y programación histórica, pero no prueba por sí solo la visibilidad actual. La URL pública de Shorts se intentó abrir y devolvió literalmente `Internal Error ()`; mensaje: `URL https://www.youtube.com/shorts/ZG4iQgmWrLI is not accessible via this tool`.
+- Clasificación conservadora: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; riesgo residual de estado TikTok/Facebook heredado no confirmado. No se canceló, reprogramó ni duplicó nada. Se requiere una lectura autorizada de Studio/Analytics para confirmar el estado actual.
