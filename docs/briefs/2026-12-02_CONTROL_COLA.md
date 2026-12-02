@@ -230,3 +230,33 @@ Durante la revisión de las pruebas se detectó que incorporar `estilos_usados.j
 - No se ejecutó `scripts/validar_storyboard.py --check-doi`; CodeQL no acredita validación estructural del storyboard ni DOI/Crossref.
 - No hubo ejecución del workflow `capcot-grok-dispatch.yml`, `workflow_dispatch`, cambio de `cola/entrada/` ni envío de payload. La actualización de scripts/documentos no cumple ni intenta cumplir la compuerta de promoción.
 - La rama de trabajo conserva los cambios en feature; main no fue escrito por este operador.
+
+
+
+## Revalidación incremental — 2026-12-02 08:03 CDMX
+
+### Inventario de proyectos, QA y recepción
+
+- Se releen los 12 IDs del lote 5–7-nov y los ocho storyboards del backlog 27-nov–2-dic. Los 20 archivos individuales cola/estado/<id>.json devuelven 404; se conserva para cada uno el estado exacto RECEPCION_GROK_NO_CONFIRMADA. No se infiere recepción por commits ni Actions.
+- **Ocho recientes:** cinco narrative_qa PASS (PAV1 90, registros intermareales 90, llantas/hielo/albedo 90, líquenes 93 y elefantes 88) y tres FAIL (rapaces 82, bosques 78 y minería 78). Los 63/63 pares de escena tienen los seis campos de progresión; ambiente 63/63. SFX está presente en 47/63 escenas: faltan ocho escenas en PAV1 y ocho en líquenes. Los ocho conservan approved_assets vacío, render_status NOT_GENERATED y publicacion.status PENDIENTE_DECISION_GROK.
+- **Lote histórico de 12 IDs:** dos narrative_qa PASS heredados y diez FAIL. En 85 escenas faltan los seis campos de progresión: 510 ausencias; SFX aparece en 10/85 escenas y falta en 75; ambiente está en 85/85. Los dos PASS no habilitan promoción porque la estructura por escena sigue incompleta. No se repitió QA ni se reescribieron narraciones o claims.
+- Las seis copias bloqueadas exactas y la variante de nombre ya registradas permanecen intactas; no se movió, retiró ni equiparó ninguna copia. Ninguno de los 20 storyboards tiene una entrada nueva plana en cola/entrada ni un estado Grok confirmado. Clasificación: NOT_DISPATCHABLE.
+
+### Revisión de profundidad, selector y producción preexistente en main
+
+- scripts/procesar_cola.py admite tanto cola/entrada/<id>.json como cola/entrada/<id>/storyboard.json; procesa únicamente la fecha indicada y no consume automáticamente colas históricas.
+- .github/workflows/capcot-grok-dispatch.yml tiene un selector distinto: el trigger push escucha cola/entrada/*.json y el selector de workflow_dispatch usa find -maxdepth 1. Por tanto, una carpeta anidada no es DISPATCHABLE para ese workflow, aunque procesar_cola.py pueda reconocerla.
+- En main, el proyecto 2026-12-01_biopykrete-super-hielo conserva programacion.json con publish_at=2026-12-01T23:15:00Z y estado programado_paquete_listo_falta_montar. La copia en cola/entrada/<id>/ contiene fuentes.md y storyboard.json; no es una entrada plana.
+- El storyboard referencia frames/scene_001.jpg a frames/scene_007.jpg, pero proyectos/<id>/frames/ devuelve 404. Se registra MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO. salidas/<id>/ y cola/bloqueados/<id>/ también devuelven 404; historial_youtube.json y data/historial_youtube.json devuelven 404. No se encontró video_id/publicación del 01-dic en el snapshot de publicaciones.
+- La presencia de publish_at y del registro de programación obliga a marcar PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. No se duplica, cancela, monta ni reprograma.
+- Run main #46861719029, Trabajador de cola: SUCCESS; su log informa literalmente “sin trabajo en cola”. La fecha de la carpeta anidada es 01-dic y el trabajador no consume automáticamente fechas anteriores. No hubo recepción Grok ni salida acreditada.
+- La fila Mié 2 de main/planes/2026-11-29_semana.md conserva 00:30 Houdini, 07:00 Odín, 12:00 vida imita cuántico y 18:00 Silencio corderos. main/data/horarios.json mantiene ventanas 06:30–07:30 y 16:30–18:00 con fin exclusivo, más el slot fijo 23:30. Se conserva DISCREPANCIA_PLAN_VS_POLITICA_HORARIA para las reservas fuera de ventana y CONFLICTO_DE_SLOT_ENTRE_RAMAS para minería/PM2.5 a las 07:00.
+- El límite diario queda en 5/5 según las reservas existentes: cuatro entradas del plan main y el borrador de minería en feature. No se asigna otro slot el 02-dic.
+
+### Actions, CI y límites de validación
+
+- Run main #46872987018, Orquestador: SUCCESS. El commit posterior main 44972d7bbf60 modifica únicamente tools/orquestador/reporte.md; no cambia horarios, publicaciones, proyectos ni cola.
+- PR #3 sigue OPEN/DRAFT y dirty. CodeQL y Analyze (Python) están SUCCESS; no se observó ejecución de pytest. No hubo run nuevo de capcot-grok-dispatch.yml ni workflow_dispatch.
+- El validador real scripts/validar_storyboard.py --check-doi **no se ejecutó**. El intento de clonación local terminó con el error literal: fatal: unable to access 'https://github.com/marcojpad-hash/capcot-capsulas-imaginantes.git/': Could not resolve host: github.com. La lectura manual de los 20 JSON no se presenta como PASS del validador ni como verificación estructural automatizada.
+- El radar de respaldo recibió una actualización de fuentes y tres candidatos adicionales no seleccionados. Commit de radar: 6c5cd6d00ee58ad1e08d3849d7b25eabdcf849d9; blob leído de vuelta: f76a3c3532fe554a0e24c9e4bc7d596f6543a2c7.
+- No se leyeron valores de secretos; no se crearon estados Grok, no se enviaron payloads, no se dispararon workflows, no se modificó main, ningún data/*.json, storyboard, narrative_qa, cola, bloqueados, salida, publicación, historial ni programación. No se generaron medios ni se consumieron créditos.
