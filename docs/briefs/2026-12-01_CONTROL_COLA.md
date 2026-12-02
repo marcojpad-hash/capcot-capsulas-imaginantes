@@ -666,7 +666,7 @@ En los ocho storyboards se comprobaron voz `es-MX-JorgeNeural` con `+7%` y `-2Hz
 
 - Se releyeron `cola/entrada/` en ambas profundidades, `cola/bloqueados/`, `salidas/` y los estados individuales.
 - No existe JSON plano en `cola/entrada/*.json` en la rama de trabajo. Solo permanece un paquete anidado heredado del 09-11; el workflow actual selecciona entradas planas de profundidad 1. Resultado: los ocho storyboards recientes son `NOT_DISPATCHABLE`; no se envió payload ni se disparó workflow.
-- Para los 12 IDs del lote 05–07 nov y los nueve proyectos recientes listados arriba, `cola/estado/<project_id>.json` devolvió 404 en cada lectura. Registrar `RECEPCION_GROK_NO_CONFIRMADA` para los 21 IDs; no se crearon ni editaron estados.
+- Para los 12 IDs del lote 05–07 nov, los ocho storyboards recientes de la rama de trabajo, el Narval que solo existe en `main` y los tres proyectos adicionales de `main` (Biopykrete, Xin Xin y Milgram), `cola/estado/<project_id>.json` devolvió 404 en cada lectura: 24 IDs únicos. `2026-11-07_comida-hielo-caliente` también se releyó en `main` y su estado falta. Registrar `RECEPCION_GROK_NO_CONFIRMADA` para los 24 IDs; no se crearon ni editaron estados.
 - De los 12 IDs antiguos, siete conservan copia en `cola/bloqueados/`. `2026-11-07_comida-hielo-caliente` aparece además en cola y salida de `main`: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No se reactivó ni duplicó.
 - Última ejecución del workflow Grok observada: `41306776689`, fallida el 01-11-2026. Su log de esa revisión antigua mostró `GROK_WEBHOOK_URL` y `GROK_WEBHOOK_TOKEN` vacíos; la presencia actual de secretos no es consultable. El YAML actual permite inbox de repositorio sin webhook y sigue limitado a entradas planas. No hubo ejecución posterior observada.
 
