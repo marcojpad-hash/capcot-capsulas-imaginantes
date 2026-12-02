@@ -718,3 +718,60 @@ La lectura de las 12 fichas antiguas se repitió inspeccionando todas las escena
 
 ### Límite de ejecución
 - Se inspeccionaron el workflow y el validador real. No se ejecutó `validar_storyboard.py` ni `--check-doi` en un runtime del repositorio; el estado estructural/DOI no se presenta como prueba de CI. No se promovió nada a `cola/entrada`, no se generaron medios y no se modificó `data/*.json` ni main.
+
+
+## Revalidación del operador único — 2026-12-01 20:01 CDMX
+
+### Referencias y alcance
+
+- Rama de trabajo: `feature/capcot-video-discovery-continuity`, HEAD observado `51eb22bb077ec88d17fe1f529c4707783fd27234`. Main observado: `0c993155fe8ff5a9963d616c6063e7a86b33872d`.
+- Se releyeron inventarios, briefs, workflow de dispatch, selector y procesador de cola, registros de rotación/publicación y los storyboards de los ocho proyectos recientes y los doce IDs del lote 5–7 nov.
+- No se disparó workflow, no se envió payload, no se creó cola, no se modificó `data/*.json`, main, secretos ni estados Grok.
+
+### Auditoría de los ocho proyectos recientes
+
+| Proyecto | QA narrativo vigente | Estructura observada | Resultado de auditoría |
+|---|---:|---|---|
+| `2026-11-27_dato-pav1-bacteriofago` | PASS / 90 | 8 escenas, 189 palabras, 84 s; SFX 8/8 | NOT_DISPATCHABLE: recepción no confirmada y DOI/Crossref no acreditado por CI |
+| `2026-11-27_dato-registros-intermareales-1950s` | PASS / 90 | 8 escenas, 174 palabras, 84 s; SFX 0/8 | NOT_DISPATCHABLE: falta SFX por escena, recepción no confirmada y DOI/Crossref pendiente |
+| `2026-11-28_llantas-hielo-albedo` | PASS / 90 | 7 escenas, 234 palabras, 84 s; SFX 0/7 | NOT_DISPATCHABLE: falta SFX por escena, recepción no confirmada y DOI/Crossref pendiente |
+| `2026-11-30_liquen-gen-cereales` | PASS / 93 | 8 escenas, 202 palabras, 84 s; SFX 8/8 | NOT_DISPATCHABLE: recepción no confirmada, DOI/Crossref no acreditado y slot/ventana principal ya ocupada |
+| `2026-11-30_rapaces-clima-reino-unido` | FAIL / 82 | 8 escenas, 187 palabras, 84 s; SFX 0/8 | NOT_DISPATCHABLE: FAIL narrativo, falta SFX y main ya ocupa 07:00 |
+| `2026-12-01_diversidad-resiliencia-bosques` | FAIL / 78 | 8 escenas, 198 palabras, 84 s; SFX 0/8 | NOT_DISPATCHABLE: FAIL narrativo, falta SFX y misma ventana de main (17:00 frente a 17:15; no son horas idénticas) |
+| `2026-12-01_elefantes-huerfanos-integracion-social` | PASS / 88 | 8 escenas, 189 palabras, 84 s; SFX 0/8 | NOT_DISPATCHABLE: falta SFX, recepción no confirmada y conflicto exacto 07:00 con Odiseo en main |
+| `2026-12-02_mineria-pm25-regional` | FAIL / 78 | 8 escenas, 192 palabras, 84 s; SFX 0/8 | NOT_DISPATCHABLE: FAIL narrativo, falta SFX y conflicto exacto 07:00 con Odín en main |
+
+Los ocho conservan voz `es-MX-JorgeNeural`, rate `+7%`, pitch `-2Hz`, prompt_base del catálogo, cortinilla de 6 s, capa de mapa y dato/gráfico. Los ocho tienen ambiente por escena; solo PAV1 y líquenes tienen SFX no vacíos en todas las escenas. Los seis restantes no superan la estructura exigida aunque tengan narrative_qa PASS. Todos conservan `approved_assets=[]`, `export.render_status=NOT_GENERATED` y ausencia de rutas/archivos de medios.
+
+No se repitió ningún PASS narrativo: los objetos QA ya contienen `review_basis=lectura_en_frio_solo_narracion`, `reviewer_role=auditor_capcot_independiente`, fecha, siete checks y flags. Los tres FAIL vigentes siguen siendo: rapaces (82; giro no explicado), bosques (78; giro no explicado y stakes insuficientes) y minería (78; giro no explicado).
+
+### Lote 5–7 nov: doce IDs
+
+- QA vigente: 2 PASS (Venus 88; arena cantante 94) y 10 FAIL (palomitas 82; árboles 78; rayo globular 81; ballena 80; aguacate 79; ranas 83; huesos 82; hielo caliente 81; pulpo 72; nubes 78).
+- Los doce storyboards conservan entre 7 y 8 escenas y 84 s; `2026-11-05_inter-arboles-se-comunican` tiene 169 palabras, por debajo del mínimo de 170.
+- Los doce carecen, en todas sus escenas, de los seis campos estructurales de función/beat/puente causal/estado de pregunta/razón para continuar/información nueva. Los PASS narrativos no compensan ese fallo estructural.
+- Hay copias históricas en `cola/bloqueados/` para palomitas, rayo, aguacate, ranas, arena, huesos y nubes. Sus blob SHAs no coinciden con los storyboards actuales de `proyectos/`; se conservaron sin sobrescribir ni retirar originales.
+- En main ya hay procesamiento/publicación preexistente para `2026-11-07_comida-hielo-caliente` (YT ID `HSgrnejAcaI`, 11-nov; TT/FB publicados), `2026-11-07_inter-nubes-pesan` (YT ID `4Qpl17Ts_vI`, 12-nov; público y TT/FB publicados) y el tema de árboles en `2026-11-07_arboles-comunicacion-bosque` (YT ID `EX0W3q-yKRw`, publishAt 13-nov; TT/FB publicados el 15-nov). Se clasifican `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. Main también conserva la salida de Barreleye (`YV_3JgGv1kg`), que no se confunde con uno de los doce IDs.
+- No se promovió ni se duplicó ninguno de los doce.
+
+### Recepción Grok, cola y dispatch
+
+- Para los veinte IDs auditados, `cola/estado/<project_id>.json` devolvió 404. Registro operativo exacto: `RECEPCION_GROK_NO_CONFIRMADA` para cada uno.
+- Ninguno de los veinte aparece en `cola/entrada/`; no hay salida correspondiente en la rama feature. Clasificación de los veinte: `NOT_DISPATCHABLE`.
+- El workflow `.github/workflows/capcot-grok-dispatch.yml` se dispara por push solo ante `cola/entrada/*.json` en profundidad raíz. El procesador admite también `cola/entrada/<id>/storyboard.json`, pero esa forma anidada no satisface el filtro de paths del workflow. El dispatch manual `all` también busca solo JSON raíz. El workflow escribe marcador `pending` en `handoffs/grok_inbox/`; el webhook es opcional y exige ambos secretos.
+- El último dispatch histórico (#41306776689, 2026-11-01) mostró vacíos `GROK_WEBHOOK_URL` y `GROK_WEBHOOK_TOKEN`; ambos faltaban entonces. El estado actual de secretos no pudo verificarse por esta conexión; no se leyó ningún valor.
+- El run de validación CAPCOT #46526348748 (2026-11-30) fue SUCCESS, pero el comando ejecutó `validar_storyboard.py` sin `--check-doi`; no acredita DOI/Crossref.
+- Main: Semgrep #46693684565 terminó FAILURE con 40 hallazgos bloqueantes en 1,593 archivos; Gitleaks programado #46756422505 terminó FAILURE. No se inspeccionaron logs de Gitleaks por riesgo de exponer hallazgos de secretos. No se modificó main.
+- PR #3 sigue OPEN con checks dinámicos recientes SUCCESS; PR #15 sigue OPEN. Issue #16 permanece abierto con tareas externas de Imaginantes que no se ejecutaron. No se hizo merge ni se enviaron mensajes.
+
+### Estado de fuentes de rotación
+
+- `data/temas_del_dia.json` en main llega solo a 2026-10-28; `data/rotacion.json` en main llega a 2026-11-21 y en feature a 2026-11-29; `data/publicaciones.json` en main tiene 62 registros y su cola temporal llega a 2026-11-23. `data/horarios.json` no aporta registros para 2026-12-01 a 2026-12-03.
+- Estos archivos permanecen solo lectura. Para los días 1–3 dic se contrastó el plan semanal y los `programacion.json` de main: Odiseo 1-dic 07:00, Odín 2-dic 07:00, Hades 3-dic 07:00; BioPykrete 1-dic 17:15 y Silicio 30-nov 17:15. No se asignó un slot nuevo.
+- En los ocho proyectos recientes no se observó estado `PREPARADO`; los estados leídos son BORRADOR o BORRADOR_EN_PROYECTOS_NO_APTO_PARA_PROMOCION. No existió corrección mecánica de estado que ejecutar.
+
+### Trabajo y bloqueos
+
+- **EJECUTADO / VERIFICADO:** lectura de 20 storyboards, 20 estados Grok (404), inventarios de cola/bloqueados/salidas, main de solo lectura, workflow/selector/procesador y Actions/logs no sensibles.
+- **PENDIENTE:** completar SFX por escena en seis proyectos recientes; reparar los seis campos estructurales en los doce storyboards históricos requiere una pasada de investigación/redacción, no se hizo durante auditoría; Crossref/resolvedor para los candidatos; recepción individual Grok; resolver el conflicto de visibilidad antes de escribir datos operativos sensibles en repositorios públicos.
+- No se creó cola, no se creó/modificó `cola/estado`, no se promovió storyboard, no se generó medio, no se consumieron créditos y no se publicó.
