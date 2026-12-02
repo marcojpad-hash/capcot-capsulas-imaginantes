@@ -93,3 +93,22 @@ No se redispatchan. Los medios MP4/portadas referenciados no están verificados 
 - Se corrigió por addendum el conteo SFX erróneo del control 2026-12-01.
 - Se creó este control de cola.
 - No se crearon ni editaron storyboards, no se promovió contenido, no se movió ningún bloqueado, no se alteró cola/estado, no se modificó data/*.json ni main, no se generaron medios y no se consumieron créditos.
+
+
+## Discrepancia entre capacidad diaria y ventanas horarias
+
+La lectura conjunta de scripts/rotacion.py y data/horarios.json (main, solo lectura) descubre una discrepancia de implementación:
+
+- MAX_POR_DIA=5 y exigir_cupo cuentan todos los registros del calendario principal, sin filtrar si su hora cae dentro de una ventana activa.
+- hora_publicacion, en cambio, solo asigna horas dentro de las ventanas activas: mañana 06:30–07:30 y tarde 16:30–18:00, con límite superior excluido.
+- El plan main del 2-dic contiene 00:30, 07:00, 12:00 y 18:00. De esas cuatro horas, solo 07:00 cae dentro de una ventana; 00:30 y 12:00 quedan fuera, y 18:00 coincide con el extremo excluido. La ventana 16:30–18:00 tendría 17:00 libre, pero el conteo bruto suma esos cuatro registros main más el registro feature y alcanza 5/5.
+- El comentario del script que llama 23:30 “slot fijo” no corresponde a una ventana activa en el data/horarios.json consultado ni a una hora devuelta por hora_publicacion.
+
+Se clasifica DISCREPANCIA_POLITICA_CODIGO. No se eludió MAX_POR_DIA ni se asignó 17:00 manualmente. Requiere decisión del responsable sobre si el límite cuenta todos los registros históricos o solo slots válidos de las ventanas activas.
+
+## Commits verificados del corte
+
+- Corrección SFX del control 1-dic: 1d3d28b7249d3ff9b4b47f5d8f4a3514521a6044.
+- Radar 2-dic: 195626ccaf7a4979ee7360a6c69838e15e1ad962.
+- Primer commit del control 2-dic: 339270d25dedb369a4661dfddb88c478e0c8cbf2.
+- HEAD observado al registrar este addendum: 339270d25dedb369a4661dfddb88c478e0c8cbf2.
