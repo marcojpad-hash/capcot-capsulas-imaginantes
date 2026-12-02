@@ -694,3 +694,27 @@ La lectura de las 12 fichas antiguas se repitió inspeccionando todas las escena
 - Se mantienen siete copias bloqueadas y el procesamiento preexistente de `2026-11-07_comida-hielo-caliente` en `main`; no se reactivó ni redispatchó nada.
 
 **Corrección explícita:** la afirmación anterior de que los ocho storyboards recientes carecían de capas mapa/dato fue producto de inspeccionar solo las claves superficiales de escena. La relectura de todos los objetos `capa` demuestra que las ocho sí contienen ambas capas. La afirmación anterior sobre una coordenada inválida en Lichen también se retira: los puntos `lat/lon` están dentro de rango; los valores mayores de 90 corresponden al campo `region`, que no es el campo de bounds que valida el script.
+
+
+## Revalidación 2026-12-01 18:54 CDMX — ejecución 11
+
+### Estado de rama y proyectos
+- Rama de trabajo: `feature/capcot-video-discovery-continuity`, HEAD observado `69338198817051a99f2d86a19019e41592e3f986`. Los commits posteriores a la auditoría anterior modifican briefs/control; no se detectó cambio de storyboard en esa secuencia.
+- Relectura de los 8 storyboards recientes (27-nov a 02-dic): 5 conservan QA almacenado PASS (PAV1, registros intermareales, llantas/albedo, líquenes y elefantes); 3 conservan FAIL (rapaces, bosques y minería PM2.5). No se repitió ni se emitió PASS nuevo. Los 8 archivos siguen en proyectos/ y no tienen acuse individual.
+- Relectura de los 12 IDs exactos de `ajustes_entre_modelos/PARA_CHATGPT_5-7nov_PASS_auditor.md`: 2 QA almacenados PASS (Venus, score 88; arena cantante, score 94) y 10 FAIL. Los 12 conservan ausencia de los seis campos dramáticos/causales exigidos por escena; uno carece además de capa mapa y dato/gráfico. No se reescribió narración ni claims.
+- Para los 20 IDs anteriores, `cola/estado/<project_id>.json` devuelve 404: registrar `RECEPCION_GROK_NO_CONFIRMADA`. No crear ni modificar estados.
+
+### Cola, producción previa y selector
+- `feature/.../cola/entrada/` contiene únicamente el paquete heredado del 09-nov en una carpeta anidada; no hay JSON plano en la raíz. El workflow actual selecciona `cola/entrada/*.json` y, en dispatch manual, `find ... -maxdepth 1 -type f -name '*.json'`. Por ruta, el paquete anidado y los storyboards que siguen en proyectos son `NOT_DISPATCHABLE`.
+- El paquete anidado del robot tiene QA almacenado PASS/90, pero conserva `video_id`, `publishAt` y estado de publicación previo. La carpeta `cola/estado/2026-11-09_dato-robot-ensambla-orbita.json` devuelve 404. Clasificación: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, `RECEPCION_GROK_NO_CONFIRMADA`; no mover ni reenviar.
+- En main, `2026-12-01_biopykrete-super-hielo` tiene `programacion.json` con publicación prevista a las 17:15 CDMX y estado `programado_paquete_listo_falta_montar`; existe copia anidada en `cola/entrada/`. No existe `salidas/<id>/`, no aparecen los frames referenciados ni en proyectos ni en la copia de cola, y `cola/estado/<id>.json` devuelve 404. Marcar `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, `MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO` y `RECEPCION_GROK_NO_CONFIRMADA`.
+- El borrador de bosques de feature usa 17:00 CDMX; BioPykrete en main usa 17:15. No son el mismo `slot_local` exacto, por lo que no se declara `CONFLICTO_DE_SLOT_ENTRE_RAMAS`; sí comparten la ventana vespertina y la capacidad diaria ya está al límite. Se conserva el límite reportado de 6/5 para 01-dic y 5/5 para 02-dic. No promover ni crear storyboard nuevo.
+- El último dispatch histórico localizado sigue siendo el run #147 del 01-nov, fallido en una versión anterior del workflow por `Falta configurar GROK_WEBHOOK_URL.` El YAML actual cambió a webhook opcional y buzón `handoffs/grok_inbox`; el estado actual de secretos no se consultó. No se disparó workflow ni se envió payload.
+
+### Issues y PRs
+- Issue #11 continúa OPEN con etiqueta `hecho`, pero el campo de evidencia sigue vacío; no se da por cerrado.
+- Issue #16 continúa OPEN y solicita cargas/resubidas externas; no se realizaron por requerir publicación externa.
+- PR #3 sigue DRAFT/OPEN (760 archivos modificados); no se fusionó ni se alteró.
+
+### Límite de ejecución
+- Se inspeccionaron el workflow y el validador real. No se ejecutó `validar_storyboard.py` ni `--check-doi` en un runtime del repositorio; el estado estructural/DOI no se presenta como prueba de CI. No se promovió nada a `cola/entrada`, no se generaron medios y no se modificó `data/*.json` ni main.
