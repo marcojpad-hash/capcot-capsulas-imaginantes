@@ -210,3 +210,15 @@ No se subieron medios, no se reconstruyeron symlinks, no se crearon estados Grok
 - Los 11 endpoints efectivos (10 RSS científicos + Google Trends RSS México) fallaron en este entorno con `URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`. Se usó búsqueda de respaldo en páginas editoriales y PubMed; no se fabricaron resultados de RSS.
 - Radar actualizado y leído de vuelta: commit `bda32c33093cce037b849b3f40952ec58460a8e7`; blob `7efc74209718614dfd9f7c1efa6692c1ac24d72e`.
 - No hay slot libre verificable: el 07:00 está en conflicto y las reservas de main se conservan para el cómputo diario. Los candidatos siguen sin selección; no se creó storyboard adicional ni se modificaron `data/*.json`, cola, estados, publicaciones, medios o programación.
+
+
+### Corrección de separación entre historial y ocupación — 2026-12-02
+
+Durante la revisión de las pruebas se detectó que incorporar `estilos_usados.json` al registro general también podría hacer que una mera selección de estilo contara como cápsula ocupada para el límite diario. Se separó antes del cierre:
+
+- `registro_editorial.registros()` incorpora únicamente `main:data/rotacion.json` y `main:data/publicaciones.json` al historial usado por rotación/ocupación.
+- `main:data/estilos_usados.json` se obtiene mediante `estilos_usados_principal()` y solo se mezcla dentro de `rotar_estilo.usados()`; no se convierte en una ocupación de slot ni en una publicación.
+- `rotacion.historial()` falla cerrada si falta rotación/publicaciones de main. `rotar_estilo.usados()` falla cerrada si falta cualquiera de esas fuentes o el log principal de estilos.
+- La prueba de integración comprueba que el registro de ocupación excluya un proyecto que solo aparece en el log de estilos, que el selector visual sí lo recuerde y que los tres JSON locales permanezcan intactos.
+- Commits de esta corrección: `0f498abb0afec9777e3d09ddbe91fa5c5f8c5f49` (separación del log), `35f70ebd15508641c5bf188106281b30406312f2` (selector visual) y `c42ad7c08cc051f4fa0bde31085cee718725210b` (pruebas).
+- La suite unitaria sigue **añadida pero no ejecutada**; no se atribuye PASS por CodeQL.
