@@ -185,6 +185,41 @@ def estado_historial_principal():
     }
 
 
+def estilos_usados_principal():
+    """Lee el log de estilos de main sin incorporarlo al registro de ocupación."""
+    main_path = "data/estilos_usados.json"
+    content, blob_sha, error = _fetch_main_file(main_path)
+    if error or content is None:
+        return [], {
+            "estado": "INCOMPLETO",
+            "blob_sha": None,
+            "records": 0,
+            "errores": [f"{main_path}: {error or 'contenido vacío'}"],
+        }
+    try:
+        raw = json.loads(content)
+    except (TypeError, json.JSONDecodeError) as exc:
+        return [], {
+            "estado": "INCOMPLETO",
+            "blob_sha": blob_sha,
+            "records": 0,
+            "errores": [f"{main_path}: {type(exc).__name__}: {exc}"],
+        }
+    if not isinstance(raw, list):
+        return [], {
+            "estado": "INCOMPLETO",
+            "blob_sha": blob_sha,
+            "records": 0,
+            "errores": [f"{main_path}: JSON no es una lista"],
+        }
+    return raw, {
+        "estado": "CARGADO",
+        "blob_sha": blob_sha,
+        "records": len(raw),
+        "errores": [],
+    }
+
+
 def registros():
     """Une historial local, snapshots autoritativos de main y storyboards por project_id."""
     global _MAIN_HISTORY_STATUS
@@ -209,7 +244,6 @@ def registros():
     main_sources = (
         ("data/rotacion.json", "rotacion"),
         ("data/publicaciones.json", "publicacion"),
-        ("data/estilos_usados.json", "estilo_usado"),
     )
     main_errors = []
     main_loaded = []
