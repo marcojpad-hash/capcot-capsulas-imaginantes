@@ -681,7 +681,7 @@ En los ocho storyboards se comprobaron voz `es-MX-JorgeNeural` con `+7%` y `-2Hz
 
 - La ejecución más reciente de Actions en la rama de trabajo fue `46768253796` (PR #3, 01-12, 17:17 CDMX), exitosa; no ejecutó el validador estructural ni `--check-doi`.
 - No se promovió ningún proyecto. No se generaron medios, no se publicó, no se programó, no se consumieron créditos y no se modificó ninguna cola.
-- Siguiente paso mínimo: obtener coordenadas y valores de mapa/dato directamente de las fuentes de cada storyboard futuro, resolver DOI/Crossref con una vía verificable y volver a ejecutar el validador estructural; solo después revisar slot, estado Grok individual y producción preexistente.
+- Siguiente paso mínimo: ejecutar `scripts/validar_storyboard.py` en un entorno autorizado y resolver DOI/Crossref con una vía verificable; después revisar slot, estado Grok individual y producción preexistente. Los tres QA FAIL no se promueven ni se reevalúan mientras la narración permanezca sin cambios.
 
 
 ### Revisión estructural del lote 05–07 nov — corrección de lectura
