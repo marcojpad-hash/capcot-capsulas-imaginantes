@@ -183,3 +183,30 @@ No se subieron medios, no se reconstruyeron symlinks, no se crearon estados Grok
 - Radar actualizado y leído de vuelta: commit `ddd65b5dfd76706c5ae70b29bef26af80488d466`; blob `7ccbe9fd867e325bc528e5525dc4ef8b29dfa5b9`.
 - Control actualizado y leído de vuelta: commit `1784b1f49a11570e0d6542cc78f9637d9e6f6556`; blob `24c519ee8be49378af9bb2d5fa4913772b2ff1ec`.
 - Esta nota de trazabilidad se agrega al control; no cambia storyboards, QA, cola, datos ni decisiones editoriales.
+
+
+## Revalidación y corrección de rotación — 2026-12-02 06:04 CDMX
+
+### Inventario de ramas y datos
+
+- Se releyeron los snapshots de rotación/publicación/estilos en ambas ramas. En `main`: `data/rotacion.json` = 39 registros (blob `1cb16c1cfad8b968e24221793047df27d83eb5e0`), `data/publicaciones.json` = 62 registros (blob `a822459849571a443196e6a5b5d4ee73d109b1cd`) y `data/estilos_usados.json` = 32 registros (blob `d5532a357e6b2c3b13e3a0b57701ce74513d900b`). En feature, los snapshots locales están atrasados: rotación = 27 registros (último 31-oct) y publicaciones = 22 registros (último 31-oct); estilos usados = 21 registros. `data/temas_del_dia.json` sigue con última fecha 28-oct.
+- La cifra 39/32 del radar anterior corresponde a **main**, no a los snapshots locales de feature. No se modificó ningún `data/*.json`.
+- Diagnóstico de código: `registro_editorial.registros()` leía solo los snapshots locales y los storyboards; `rotacion.historial()` y `rotar_estilo.usados()` consumían ese historial, por lo que podían omitir publicaciones/rotaciones/estilos de main y repetir una estructura, cama o estilo ya usado.
+- Corrección en feature, sin escribir en main ni en datos: el registro ahora incorpora en solo lectura `main:data/rotacion.json`, `main:data/publicaciones.json` y `main:data/estilos_usados.json`, deduplica por `project_id` y conserva blob SHA de origen. Los selectores de estructura/cama/duración y estilo fallan cerrados si cualquiera de esas fuentes principales no se puede cargar.
+- Se añadieron pruebas para fusión de snapshots, precedencia de main, deduplicación, no escritura de JSON local y cierre seguro ante error de red. **Las pruebas se añadieron, pero no se ejecutó pytest en este run.** Actions #1494–#1497 de PR #3 terminaron SUCCESS en CodeQL; esos checks no equivalen a ejecutar la suite unitaria.
+- Commits leídos de vuelta: `6eae7fe640cc4d61e5ae6a44627fdbb4a933f124` (registro), `8ba48a203f8b3da70591cd5e8facdd6f2fd0bddb` (rotación), `1c22b0b9db98c875993ffa0ced8d3ba2c3646b6b` (estilos), `b2f9e4540b4abcb0f15d3b189c01d642c0390935` (pruebas).
+- El intento de actualización por árbol/commit devolvió `GithubGraphQLAPIError: Something went wrong while executing your query on 2026-12-02T12:17:53Z. Please include EAEF:2CC986:E62F8:2D7FB2:6B100C70 when reporting this issue.`; la referencia permaneció en `6fff7201082f14227224f85569be6bd5f06a0d57`. Se cambió a la API Contents `update_file`; los cuatro archivos se leyeron de vuelta con los blobs nuevos y commits anteriores. No se usó force ni se alteró main.
+
+### Revalidación de fecha, horario y proyecto
+
+- Nuevo commit de main `44972d7bbf60` (run 1493 SUCCESS) solo añade `pendientes/REPORTE_ORQUESTADOR.md`; no modifica el plan semanal, publicaciones ni el inventario del 02-dic. La fila `Mié 2` de `main:planes/2026-11-29_semana.md` conserva 00:30 Houdini, 07:00 Odín (`Cgh3iGoZp4M`), 12:00 vida imita cuántico y 18:00 Silencio corderos. `main:data/publicaciones.json` no contiene publicación del 02-dic ni ese ID.
+- La política autoritativa de `main:data/horarios.json` fue actualizada el 23-nov: ventanas activas 06:30–07:30 y 16:30–18:00, con slot fijo 23:30. El selector trata el fin de ventana como exclusivo. La fila del plan incluye 00:30 y 12:00 fuera de esas ventanas y 18:00 justo en el límite excluido; se registra `DISCREPANCIA_PLAN_VS_POLITICA_HORARIA` sin corregir main ni reinterpretar esas reservas. Odín a las 07:00 sí cae en la ventana activa y mantiene `CONFLICTO_DE_SLOT_ENTRE_RAMAS` con minería/PM2.5 a las 07:00.
+- Lectura de vuelta del storyboard de minería: 8 escenas, 188 palabras, 78 s de escenas + 6 s de cortinilla = 84 s; 9:16; `es-MX-JorgeNeural`, +7%, -2Hz; `approved_assets=[]`; `export.render_status=NOT_GENERATED`; `publicacion.status=PENDIENTE_DECISION_GROK`. El QA narrativo sigue FAIL/78, con `giro_cientifico_explicado=false` y flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`.
+- `cola/entrada/` solo conserva `.gitkeep` y una carpeta heredada ajena al ID; `cola/estado/2026-12-02_mineria-pm25-regional.json` devuelve 404; no hay salida ni bloqueo de ese ID. Clasificación: `NOT_DISPATCHABLE` y `RECEPCION_GROK_NO_CONFIRMADA`. No se creó entrada ni estado Grok, no se movió el storyboard y no se disparó el workflow de Grok.
+
+### Radar de respaldo y trazabilidad
+
+- El radar complementario se actualizó con cuatro candidatos de Nature del 25-nov y sus páginas primarias/registros PubMed. El DOI coincide entre editor y PubMed, pero Crossref/resolvedor no se pudo consultar por DNS; quedan `PENDING_CROSSREF`, separados de los cinco candidatos principales cuya verificación Crossref previa sigue vigente.
+- Los 11 endpoints efectivos (10 RSS científicos + Google Trends RSS México) fallaron en este entorno con `URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`. Se usó búsqueda de respaldo en páginas editoriales y PubMed; no se fabricaron resultados de RSS.
+- Radar actualizado y leído de vuelta: commit `bda32c33093cce037b849b3f40952ec58460a8e7`; blob `7efc74209718614dfd9f7c1efa6692c1ac24d72e`.
+- No hay slot libre verificable: el 07:00 está en conflicto y las reservas de main se conservan para el cómputo diario. Los candidatos siguen sin selección; no se creó storyboard adicional ni se modificaron `data/*.json`, cola, estados, publicaciones, medios o programación.
