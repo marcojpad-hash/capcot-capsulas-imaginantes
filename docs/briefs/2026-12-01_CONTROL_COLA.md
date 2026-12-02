@@ -838,3 +838,11 @@ La nota anterior decía que no se habían inspeccionado los logs de Gitleaks. Es
 ### Cierre de este corte
 
 No se modificaron `data/*.json`, `main`, storyboards, cola, bloqueados, estados Grok, secretos, permisos ni archivos canónicos. No se crearon medios, no se publicó ni programó contenido y no se consumieron créditos. Las dos únicas escrituras de este corte son los briefs de radar y control en la rama feature; no se disparó el workflow Grok.
+
+
+### Persistencia y verificación de cambios de este corte
+
+- Radar actualizado y releído: commit `84450ee5a678d1b8ebffa20a3862b98ab119e29d`, blob `6c2744b21abee22aa770d7cee5fe06712994947b`.
+- Este control actualizado y releído: commit `86d46f37681e35f6d03f90dd1690962c0c26e7b6`, blob `74fda7f042d7e3f7c31035dae1bff8335577db07`.
+- HEAD de la rama feature después de ambos commits: `86d46f37681e35f6d03f90dd1690962c0c26e7b6`. `main` no se modificó.
+- CodeQL automático de PR #3 para ambos commits: run `46808060593` (radar) y `46808348900` (control), ambos `SUCCESS`. No se ejecutó el workflow Grok ni se envió payload.
