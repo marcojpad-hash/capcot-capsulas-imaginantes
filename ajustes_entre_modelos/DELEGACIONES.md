@@ -9,22 +9,6 @@ su propio tablero.
 
 ## Pendientes
 
-### 1. Montar la cápsula Mpemba
-- DE: ChatGPT / Grok
-- PARA: Imaginantes
-- QUÉ: montar el MP4 oficial con voz es-MX-JorgeNeural, correr QA oficial y programar. Paquete en `cola/entrada/2026-11-07_comida-hielo-caliente/`
-- PARA CUÁNDO: slot 2026-11-07 13:30 (ya pasó; reprogramar)
-- ESTADO: PENDIENTE
-- NOTA: Imaginantes pausado por ahorro de créditos
-
-### 2. Montar la cápsula Barreleye
-- DE: ChatGPT / Grok
-- PARA: Imaginantes
-- QUÉ: montar el MP4 oficial con los 2 arreglos de texto (scene_002: "frente a la costa de California"; scene_004: quitar "verdes" o citar Robison y Reisenbichler 2008), correr QA oficial y programar. Paquete en `cola/entrada/2026-11-07_barreleye-4k/`
-- PARA CUÁNDO: primera cápsula de la semana 8-14 nov (propuesto, sin confirmar)
-- ESTADO: PENDIENTE
-- NOTA: Imaginantes pausado por ahorro de créditos
-
 ### 3. Subir los workflows de seguridad de CAPCOT
 - DE: Pecas
 - PARA: Pecas (por navegador; ruta probada con guardian.yml 2026-11-09)
@@ -85,6 +69,22 @@ su propio tablero.
 (nada)
 
 ## Hechas
+
+### 1. Montar la cápsula Mpemba
+- DE: ChatGPT / Grok
+- PARA: Imaginantes
+- QUÉ: montar el MP4 oficial con voz es-MX-JorgeNeural, correr QA oficial y programar. Paquete en `cola/entrada/2026-11-07_comida-hielo-caliente/`
+- PARA CUÁNDO: slot 2026-11-07 13:30 (ya pasó; reprogramar)
+- ESTADO: HECHO (publicado 2 veces: 11-nov 13:30 HSgrnejAcaI, retirado como duplicado; copia viva V4h28RA8bq0 «El agua caliente se congela más rápido que la fría #Shorts», público verificado oEmbed 1-dic-2026). Quitado de pendientes por orden de Marco 1-dic-2026.
+- NOTA: Imaginantes pausado por ahorro de créditos
+
+### 2. Montar la cápsula Barreleye
+- DE: ChatGPT / Grok
+- PARA: Imaginantes
+- QUÉ: montar el MP4 oficial con los 2 arreglos de texto (scene_002: "frente a la costa de California"; scene_004: quitar "verdes" o citar Robison y Reisenbichler 2008), correr QA oficial y programar. Paquete en `cola/entrada/2026-11-07_barreleye-4k/`
+- PARA CUÁNDO: primera cápsula de la semana 8-14 nov (propuesto, sin confirmar)
+- ESTADO: HECHO (publicado 12-nov 13:30, YV_3JgGv1kg «El pez que mira a través de su cabeza #Shorts», público verificado oEmbed 29-nov y 1-dic-2026). Quitado de pendientes por orden de Marco 1-dic-2026.
+- NOTA: Imaginantes pausado por ahorro de créditos
 
 ### 7. Montar la semana 15–21 nov (lote oficial + reporte de créditos)
 - DE: Pecas (orden de Marco, 2026-11-14 ~16:38 CST)
