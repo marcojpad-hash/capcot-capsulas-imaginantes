@@ -215,3 +215,8 @@ El DOI del borrador `2026-12-02_mineria-pm25-regional` permanece con el estado q
 ### Decisión editorial de esta pasada
 
 Se conservan los cinco candidatos del radar previo. No se añade candidato ni se crea otro storyboard: la rotación fija `MAX_POR_DIA=5`, el día ya está al cupo y los slots disponibles están ocupados por la parrilla de main. No se confunde la lectura HTML de tendencias con selección editorial.
+
+
+## Actualización de Google Trends HTML — 2026-12-02 12:43 CDMX
+
+Se reabrió la página oficial de Trends México: https://trends.google.com/trending?geo=MX. En esta lectura el contador cambió a **168 tendencias**, con filas visibles **1–25 de 168**. El conteo anterior de 165 corresponde a la lectura de las 12:27 y queda como snapshot histórico, no como total actual. Las primeras 25 siguen dominadas por deporte, finanzas, sucesos y búsquedas generales; no aparece un tema científico/de investigación claramente aprovechable. No se añade candidato.
