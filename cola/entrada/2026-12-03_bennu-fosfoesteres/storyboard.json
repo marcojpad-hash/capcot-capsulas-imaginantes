@@ -1,0 +1,169 @@
+{
+  "project_id": "2026-12-03_bennu-fosfoesteres",
+  "title": "Fosfoésteres en Bennu: el origen abiótico",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 85,
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-11329-2",
+    "estudio_doi": "10.1038/s41586-026-11329-2",
+    "fecha_publicacion": "2026-12-02",
+    "termino": "fosfoésteres abióticos Bennu",
+    "fecha_consulta": "2026-12-03"
+  },
+  "estilo_id": "van_gogh",
+  "estilo_visual": "Noche estrellada (Van Gogh)",
+  "estructura": "pregunta",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Hirakawa et al. (2026). Evidence of abiotic phosphorylation in samples from asteroid Bennu. Nature.",
+      "url": "https://www.nature.com/articles/s41586-026-11329-2",
+      "doi": "10.1038/s41586-026-11329-2",
+      "accessed": "2026-12-03",
+      "supports": ["Detección de metil y etil fosfatos en muestras de Bennu a 30-200 pmol/g", "Formación abiótica por evaporación de fluidos fosfatados"],
+      "ref_display": "Hirakawa et al. Nature 2026"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 9,
+      "narration": "¿Y si los enlaces que usa la vida se formaron sin vida, en una roca del espacio?",
+      "on_screen_text": "¿Sin vida?",
+      "visual_description": "Asteroide Bennu flotando en el espacio con estrellas arremolinadas estilo Van Gogh",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + asteroid Bennu floating in swirling starry night sky with glowing yellow stars and deep blue cosmic swirls",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "viento",
+      "sfx": ["viento_espacial"]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "En diciembre de 2026, científicos hallaron metil y etil fosfatos en muestras del asteroide Bennu traídas por OSIRIS-REx.",
+      "on_screen_text": "Bennu 2026",
+      "visual_description": "Cápsula de retorno de OSIRIS-REx aterrizando en el desierto con cielo estrellado",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + sample return capsule landing in desert under swirling starry night sky with yellow highlights",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "viento",
+      "sfx": ["aterrizaje"]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Esos compuestos tienen enlaces carbono-oxígeno-fósforo, los mismos que forman el ADN, el ATP y las membranas celulares.",
+      "on_screen_text": "C-O-P",
+      "visual_description": "Moléculas de fosfoéster flotando en un remolino cósmico",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + organic molecules with glowing bonds floating in swirling cosmic night sky",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "viento",
+      "sfx": ["zumbido_molecular"]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Nunca antes se habían detectado fosfoésteres formados abióticamente en material extraterrestre.",
+      "on_screen_text": "Primera vez",
+      "visual_description": "Científicos examinando muestras bajo microscopio con estilo Van Gogh",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + scientists in lab examining asteroid samples under swirling starry background",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "viento",
+      "sfx": ["microscopio"]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "El equipo de Hirakawa encontró concentraciones de unos 30 a 200 picomoles por gramo, más altas en material moteado rico en fosfatos.",
+      "on_screen_text": "30-200 pmol/g",
+      "visual_description": "Partículas de Bennu con cristales de fosfato brillando",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + close-up of asteroid rock particles with glowing phosphate crystals in swirling night sky",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "viento",
+      "sfx": ["cristales"]
+    },
+    {
+      "id": "scene_006",
+      "arc": "cierre_historia",
+      "duration_seconds": 10,
+      "narration": "La evaporación de fluidos ricos en fosfato y moléculas orgánicas en el cuerpo padre de Bennu pudo formarlos, igual que en experimentos de laboratorio.",
+      "on_screen_text": "Evaporación",
+      "visual_description": "Agua evaporándose de un charco en la superficie del asteroide bajo estrellas",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + evaporating brine pool on asteroid surface with swirling cosmic sky above",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_006.jpg",
+      "ambiente": "viento",
+      "sfx": ["evaporacion"]
+    },
+    {
+      "id": "scene_007",
+      "arc": "cierre_historia",
+      "duration_seconds": 9,
+      "narration": "Esto sugiere que la fosforilación abiótica ocurrió en el sistema solar temprano, antes de que hubiera vida.",
+      "on_screen_text": "Sistema solar",
+      "visual_description": "Sistema solar temprano con asteroides y nebulosa en estilo Van Gogh",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + early solar system with asteroids and glowing nebula in swirling brushstrokes",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_007.jpg",
+      "ambiente": "viento",
+      "sfx": ["cosmos"]
+    },
+    {
+      "id": "scene_008",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 10,
+      "narration": "Si estos bloques llegaron a la Tierra en asteroides, ¿cuánto de nuestro origen vino del espacio? Esto fue Datos y ociosidades.",
+      "on_screen_text": "¿Del espacio?",
+      "visual_description": "Tierra y Bennu conectados por un remolino de estrellas",
+      "image_prompt": "post-impressionist painting in the style of Van Gogh's Starry Night, swirling brushstrokes, deep blues and glowing yellows, vertical 9:16, no text + Earth and asteroid Bennu connected by swirling starry night brushstrokes",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_008.jpg",
+      "ambiente": "viento",
+      "sfx": ["final"]
+    }
+  ],
+  "capas": [
+    {
+      "tipo": "mapa",
+      "region": [-115, -110, 39, 42],
+      "puntos": [{"lon": -113.5, "lat": 40.5, "etiqueta": "Aterrizaje cápsula Utah"}]
+    },
+    {
+      "tipo": "dato",
+      "valor": "30-200 pmol/g",
+      "etiqueta": "fosfoésteres en Bennu",
+      "fuente": "Hirakawa et al. 2026"
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  }
+}
