@@ -47,3 +47,12 @@ El workflow `.github/workflows/capcot-grok-dispatch.yml` se leyó en feature (bl
 - **PENDIENTE:** auditoría integral de proyectos/backlog, lote 5–7 nov, inventario completo de cola/salidas/historial y últimas Actions/logs; requiere acceso a inventario de árbol/runs que no quedó disponible mediante las lecturas de archivo efectuadas en este corte.
 
 No se modificaron `data/*.json`, main, estados Grok, secretos, permisos, medios ni workflows.
+
+
+## Actualización de ejecución — 2026-12-03, revisión posterior al corte 07:56
+
+- Radar de investigación creado en `docs/briefs/2026-12-03_RADAR_CAPCOT.md`, commit `7b84f5a221c80d970b1c53c03cecc57273203a1e`; lectura de vuelta confirmada (blob `6c56890fc95d73fa59ac1ae18877e2963ac12780`). Incluye cuatro artículos primarios recientes; DOI visibles/resueltos por ficha editorial, Crossref REST no verificado. No se creó storyboard ni se asignó slot.
+- Relectura de inventario feature: `cola/entrada/` contiene solo `.gitkeep` y un directorio heredado `2026-11-09_dato-robot-ensambla-orbita`; `cola/bloqueados/` conserva backlog antiguo; `salidas/` contiene numerosas carpetas históricas. No se afirma auditoría integral de cada carpeta ni de los 12 IDs del lote 5–7 nov.
+- GitHub Actions de main, run `47154703181` (Semgrep, 2026-12-03 16:47:07Z): **FAIL**. Log de job `144425414526`: escaneó 1,602 archivos con 361 reglas; 40 hallazgos bloqueantes; 37 archivos de más de 1 MB omitidos; exit code 1. No se descargó SARIF ni se atribuyeron hallazgos a archivos concretos. Gitleaks run `47154703386`: SUCCESS; push run `47154702481`: SUCCESS. Estos runs corresponden a main, no validan el storyboard del radar ni el validador CAPCOT.
+- El inventario de ramas/producción conserva los conflictos Xin Xin 12:00 y Milgram 18:00 descritos arriba. El slot 23:30 no se asigna hasta reconciliar historial y rotación; los JSON de `data/` permanecen solo lectura.
+- La ruta U7 `casos/fabrica/preparar_entrada_solo.py` existe en `alterno/cameo-pesos`; su código separa entrada y destino y la prueba correspondiente exige que solo se escriban `entrada.json` y `entrada.sha256`. No se ejecutó la prueba ni se preparó lote: F007 sigue sin ser cohorte independiente y no hay entrega verificable de custodia independiente.
