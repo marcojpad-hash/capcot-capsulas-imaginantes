@@ -68,3 +68,64 @@ Se localizó el proyecto `2026-12-03_bennu-fosfoesteres` en `main`, commit `4bc4
 - En feature, tanto `cola/entrada/<id>.json`, `cola/entrada/<id>/storyboard.json`, como `cola/estado/<id>.json` devolvieron 404. No hay copia heredada que mover a bloqueados.
 
 **Clasificación:** EJECUTADO = lecturas de commit, storyboard, programación, rutas de cola y estados individuales; VERIFICADO = programación futura y defectos estructurales del storyboard en main, ausencia de copia/acuse en feature; INFERENCIA = no-dispatch por incompatibilidad entre ruta anidada y selector plano; PENDIENTE = auditoría de inventario completo, logs Actions recientes, historial/rotación y lote de 12 IDs. No se modificó main ni el paquete existente.
+
+
+## Auditoría de continuidad — corte 2026-12-03 15:16 CDMX
+
+**Rama y árbol:** `feature/capcot-video-discovery-continuity`, HEAD observado `c51c9fc4a9f8a4ae19d907abb832c3b82685b72c` (árbol recursivo completo, 1,392 entradas, no truncado).
+
+### Inventario del día en feature
+- `proyectos/2026-12-03_*/storyboard.json`: ninguno.
+- `cola/entrada/` para 2026-12-03: ninguno.
+- `cola/estado/` para 2026-12-03: ninguno.
+- `handoffs/grok_inbox/` para 2026-12-03: ninguno.
+- Por tanto no hay paquete del día que pueda declararse DISPATCHABLE. La única entrada de cola detectada en feature es histórica y anidada: `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json`; no es del día y no satisface el selector de dispatch de JSON plano.
+
+### Selector de dispatch
+El workflow `.github/workflows/capcot-grok-dispatch.yml` fue releído. En push escucha únicamente `cola/entrada/*.json`; usa `git diff-tree` y exige exactamente un JSON nuevo/modificado de primer nivel. En workflow_dispatch, `all` usa `find cola/entrada -maxdepth 1 -type f -name '*.json'`; por ID arma exclusivamente `cola/entrada/${ID}.json`. El paquete histórico anidado no coincide con ninguna ruta seleccionable. El workflow escribe markers pendientes en `handoffs/grok_inbox/`; esos markers no son acuse Grok. No se disparó workflow ni se envió payload.
+
+### Backlog de proyectos releído
+- 2026-12-02 `2026-12-02_mineria-pm25-regional`: QA JSON FAIL/78; siete checks: seis true y `giro_cientifico_explicado=false`; flag `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`. Estructura observada: 8 escenas, 188 palabras, 84 s; `approved_assets=[]`, `export.render_status=NOT_GENERATED`, sin asset_filename/asset_type en escenas. Conflicto de slot 07:00 con el plan de main ya documentado en el control del 2-dic. No promoción.
+- 2026-12-01 `2026-12-01_diversidad-resiliencia-bosques`: narrative_qa FAIL/78, flag de giro no explicado y stakes insuficientes; 8 escenas, 196 palabras, 84 s; approved_assets vacío, NOT_GENERATED, sin campos de assets en escenas.
+- 2026-12-01 `2026-12-01_elefantes-huerfanos-integracion-social`: narrative_qa PASS/88, siete checks true, flags vacíos; 8 escenas, 189 palabras, 84 s; approved_assets vacío, NOT_GENERATED, sin campos de assets en escenas. Este PASS no autoriza promoción por sí solo: faltan aquí evidencia actual de --check-doi, conflicto de slot/main y guardia completa de producción/estado.
+- 2026-11-18 `2026-11-18_dato-catorce-campos-hidrotermales`: QA vigente FAIL/68; checks false: pregunta central, progresión por escena, transiciones causales, giro científico y payoff. Flags: `PREGUNTA_CENTRAL_NO_RECONSTRUIBLE`, `SECUENCIA_DE_HALLAZGOS_SIN_PROGRESION_CAUSAL`, `GIRO_CIENTIFICO_NOMBRADO_PERO_NO_EXPLICADO`, `CIERRE_RESUMEN_SIN_PAYOFF`. No promoción.
+
+No se repitió lectura narrativa donde ya existe QA y no se observó cambio de narración en esta consulta. Los scores y checks arriba son los valores leídos del JSON actual, no resultados nuevos de esta corrida.
+
+### Lote obligatorio 5–7 noviembre — relectura de JSON
+Se releyeron los 12 storyboards canónicos; fechas/slots/cestas almacenados coinciden con los IDs y los slots indicados en el horario:
+- 05-nov 07:00 kids Venus — PASS/88.
+- 05-nov 13:30 comida palomitas — FAIL/82.
+- 05-nov 17:00 inter árboles — FAIL/78. Se mantiene la identidad canónica de redes micorrícicas; no se marca desajuste temático.
+- 05-nov 17:45 inter rayo globular — FAIL/81.
+- 06-nov 07:00 kids ballena azul — FAIL/80.
+- 06-nov 13:30 comida aguacate negro — FAIL/79.
+- 06-nov 17:00 inter ranas congeladas — FAIL/83.
+- 06-nov 17:45 inter arena cantante — PASS/94.
+- 07-nov 07:00 kids huesos bebé — FAIL/82.
+- 07-nov 13:30 comida hielo caliente — FAIL/81.
+- 07-nov 17:00 inter pulpo sueños — FAIL/72.
+- 07-nov 17:45 inter nubes pesan — FAIL/78.
+
+Los PASS conservados no se consideran aptos para handoff sin evidencia estructural completa y --check-doi. Los FAIL permanecen fuera de cola. El detalle narrativo y los flags permanecen en cada JSON; no se reescribieron ni se modificaron. El slot 17:45 del 7-nov corresponde a `2026-11-07_inter-nubes-pesan`; la variante `2026-11-07_extra-nubes-pesan` no se trató como segundo proyecto.
+
+### Recepción y cola
+No existe ningún archivo bajo `cola/estado/` en el árbol feature. Para cada ID de storyboard revisado cuya ruta individual se consultó o cuya recepción se pretende acreditar, el resultado es `RECEPCION_GROK_NO_CONFIRMADA`. La presencia de proyectos, bloqueados o markers no se equipara con recepción.
+
+### Pull requests abiertos
+Consulta viva de PRs abiertos:
+- **#14** `chatgpt/quasar-audit-fixes-20261115` → `main`, OPEN/NOT MERGED. Diff modifica storyboard y ledger; el storyboard añade `asset_filename` a ocho escenas y conserva QA histórico FAIL/82. No hay evidencia de ejecución de `validar_storyboard.py --check-doi`. No tratar como aprobado ni integrado.
+- **#15** `fix/capcot-map-coordinate-types-20261122` → feature, OPEN/NOT MERGED. Diff toca `scripts/validar_storyboard.py` y tests: rechaza booleanos como coordenadas y agrega validación de bounds; añade pruebas unitarias y endurece la consulta DOI a host HTTPS fijo. Es cambio propuesto, no integrado.
+- **#3** `feature/capcot-video-discovery-continuity` → `main`, OPEN/NOT MERGED. Diff extenso incluye workflow de descubrimiento/continuidad, tooling de APIs y contratos. No equivale a integración en main.
+- También siguen abiertos #13, #9, #8, #7, #6 y #4; sus ramas/destinos no se interpretan como cambios integrados.
+
+### Actions recientes observadas
+- Run `47190842448`, CodeQL dinámico PR #3, SUCCESS, SHA `c51c9fc4a9f8a4ae19d907abb832c3b82685b72c`.
+- Run `47169085734`, CodeQL dinámico PR #3, SUCCESS.
+- Run `47168928217`, CodeQL dinámico PR #3, SUCCESS.
+- Main: run `47154703181` Semgrep FAILURE; run `47154703386` Gitleaks SUCCESS; run `47154702481` CodeQL SUCCESS. Son de main y no validan storyboards de feature.
+- Run `47141339893` Orquestador SUCCESS y `47131132115` Trabajador de cola SUCCESS, ambos main. No equivalen a validación de esta rama ni al QA narrativo.
+- No se observó ejecución reciente del workflow `capcot-grok-dispatch.yml` en el conjunto de 20 runs consultado. No se atribuye un error de webhook ni se afirman secretos ausentes sin log concluyente. Los nombres de configuración relevantes son `GROK_WEBHOOK_URL` y `GROK_WEBHOOK_TOKEN`; el workflow los trata como opcionales y, si no están configurados, escribe solo el marker del buzón.
+
+### Limitaciones de esta corrida
+No se ejecutó runtime local del repositorio ni `scripts/validar_storyboard.py`; las verificaciones de estructura aquí son lecturas estáticas de JSON y se conserva la distinción respecto de --check-doi. No se completó un barrido campo por campo de todos los 90+ storyboards históricos, todas las carpetas de `salidas/`, todos los estados/publicaciones ni cada archivo de `data/`; el inventario del árbol sí identificó los proyectos de fecha actual (ninguno en feature), el backlog reciente y los 12 IDs obligatorios. No se modificaron storyboards, cola, estados Grok, data/*.json, workflows, secretos, permisos ni main. No se produjeron medios ni se consumieron créditos.
