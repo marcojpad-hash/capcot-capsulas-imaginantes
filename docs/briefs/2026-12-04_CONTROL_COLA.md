@@ -138,3 +138,12 @@ Se consultó el commit main observado por búsqueda GitHub `cfd1690f0ee0a3349e0f
 - El radar 2026-12-03 ya contiene cuatro candidatos recientes; no se duplicó ni se creó un radar/storyboard adicional.
 
 **Estado de esta ampliación:** EJECUTADO = lecturas de los dos storyboards, render log, publicación, metadata y programación; VERIFICADO = blobs citados y dos 404 de estados Grok. PENDIENTE = auditoría individual del resto de proyectos/salidas y estados, validación estructural ejecutable, DOI/Crossref y reconciliación integral de slots.
+
+
+## Reintento de feeds científicos y Google Trends — 2026-12-04
+
+- ScienceDaily Science RSS (`https://www.sciencedaily.com/rss/top/science.xml`): la herramienta devolvió literalmente `Internal Error ()` y `URL is not accessible via this tool`.
+- Phys.org RSS (`https://phys.org/rss-feed/`): devolvió literalmente `Internal Error ()` y `URL is not accessible via this tool`.
+- Google Trends RSS México (`https://trends.google.com/trending/rss?geo=MX`): devolvió literalmente `Internal Error ()` y `URL is not accessible via this tool`.
+- Respaldo oficial Google Trends Trending Now México abrió, pero la página fue servida con marca de rastreo de cinco días y muestra un panel “Past 24 hours” relativo a esa captura. Por antigüedad no se usa como observación vigente del 4-dic ni como fuente científica.
+- No se declara que `scripts/tendencias.py` se haya ejecutado ni que XML se haya ingerido. No se generó radar nuevo ni se asignó tema/slot. El radar de 3-dic conserva sus cuatro candidatos; DOI Crossref siguen pendientes según el registro previo.
