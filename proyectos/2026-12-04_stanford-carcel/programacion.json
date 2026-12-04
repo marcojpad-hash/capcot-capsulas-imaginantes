@@ -1,7 +1,11 @@
 {
-  "plataforma": "youtube",
-  "privacyStatus": "private",
-  "publishAt": "2026-12-05T00:00:00Z",
-  "zona": "America/Mexico_City",
-  "local": "2026-12-04 18:00"
+  "plataforma": ["youtube", "tiktok"],
+  "publish_at": "2026-12-05T00:00:00Z",
+  "ventana": "tarde",
+  "local": "2026-12-04 18:00 CDMX",
+  "titulo_yt": "NO: la cárcel de Stanford no demostró lo que se cuenta #Shorts",
+  "caption_tt": "NO: la cárcel de Stanford no demostró lo que se cuenta. Netflix la revivió, pero el estudio de 1971 tiene grietas. #Stanford #psicologia #Shorts",
+  "privacidad": "private→público a esa hora",
+  "estado": "paquete listo, falta montar frames+voz",
+  "nota": "TikTok: Mj sube desde teléfono en el slot. Frames generados con Imagine, no en repo (gitignore)."
 }
