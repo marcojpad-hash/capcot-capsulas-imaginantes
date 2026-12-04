@@ -115,3 +115,26 @@ El PR #41 del motor está **MERGED** en `alterno/cameo-pesos` mediante commit `7
 ## DOI/Crossref — reintento de resolución 2026-12-04
 
 Se intentó abrir directamente `https://api.crossref.org/works/<DOI>` para los cuatro DOI del radar (10.1038/s41586-026-11365-y; 10.1038/s41586-026-11363-0; 10.1038/s41586-026-11193-0; 10.1038/s41586-026-11360-3). Los cuatro intentos devolvieron literalmente `URL is not accessible via this tool` (la capa de búsqueda también devolvió `Internal Error: URL is not accessible via this tool`). No se marca ningún DOI como verificado por Crossref; permanecen `PENDING_CROSSREF`. La página primaria de Nature y el DOI declarado por el editor no sustituyen esta comprobación independiente.
+
+
+## Revalidación de main — 2026-12-04, corte posterior
+
+Se consultó el commit main observado por búsqueda GitHub `cfd1690f0ee0a3349e0f70b7e923ac79ee7aed9c`. Esta lectura detecta dos paquetes fechados 4-dic en main que no aparecen en el inventario feature de 02:01. No se modifica main.
+
+### `2026-12-04_animal-balto-togo`
+- Storyboard blob `ceb1bd4d15774cb7cd175ca4944621038ed3bf32`: 6 escenas, 200 palabras, duración declarada 88 s. Incumple 7–9 escenas; incluye `asset_filename` en cada escena y `export.filename=capsula.mp4`.
+- `render.log` blob `7fa7f00607417b40ac1c9cddd16c1e98dae12e88` registra MP4 de 85.60 s.
+- `publicacion.json` blob `163c7aa0022d16a7d4150d12503e008cc519164b` contiene video_id `bcqF6K7E-XE` y `publishedAt=2026-11-29T00:23:05Z`.
+- Clasificación: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. `cola/estado/2026-12-04_animal-balto-togo.json` devolvió HTTP 404 NOT_FOUND: **RECEPCION_GROK_NO_CONFIRMADA**.
+
+### `2026-12-04_stanford-carcel`
+- Storyboard blob `b89f1d60e457f7f22b1dc11dd2de6e5dfe202be2`: 5 escenas, 211 palabras, duración declarada 88 s. Incumple 7–9 escenas; contiene `asset_filename` y `export.filename`.
+- `metadata.json` blob `eb8745d4594e938451a49c959401ab2a1d0ca565` y `programacion.json` blob `a792701e0afc04a52d08772932d81acb4c67ab` registran YouTube/TikTok para 2026-12-04 18:00 CDMX (2026-12-05T00:00Z); la nota indica que falta montar frames+voz.
+- Clasificación: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR** por programación registrada. `cola/estado/2026-12-04_stanford-carcel.json` devolvió HTTP 404 NOT_FOUND: **RECEPCION_GROK_NO_CONFIRMADA**.
+
+### QA narrativo y decisión
+- Se extrajo y leyó la narración concatenada de ambos JSON sin usar título, resumen, arco, notas ni `narrative_contract` para puntuar. No se escribió `narrative_qa`: los dos artefactos auditados están en main, que permanece solo lectura; no existe copia equivalente en feature para registrar el dictamen.
+- Ambos paquetes ya tienen procesamiento o programación preexistente; ninguno se promueve ni redispatcha. El slot 18:00 de main está ocupado. No se asigna otro slot ni se declara libre 23:30 sin reconciliación completa de rotación/historial.
+- El radar 2026-12-03 ya contiene cuatro candidatos recientes; no se duplicó ni se creó un radar/storyboard adicional.
+
+**Estado de esta ampliación:** EJECUTADO = lecturas de los dos storyboards, render log, publicación, metadata y programación; VERIFICADO = blobs citados y dos 404 de estados Grok. PENDIENTE = auditoría individual del resto de proyectos/salidas y estados, validación estructural ejecutable, DOI/Crossref y reconciliación integral de slots.
