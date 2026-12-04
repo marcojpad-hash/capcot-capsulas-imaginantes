@@ -69,3 +69,9 @@ Se usaron páginas de artículos primarios de Nature fechadas 2-dic-2026, ademá
 - Nature, expansión forestal: https://www.nature.com/articles/s41586-026-11347-0
 - Nature, topología de polímeros: https://www.nature.com/articles/s41586-026-11343-4
 - MIT/Phys.org, contexto del estudio de polímeros: https://phys.org/news/2026-12-chemists-bond-reactions-loops.html
+
+## Revalidación de feeds y Trends — 2026-12-03, 20:04 CDMX
+
+- Se reintentó la lectura de ScienceDaily Science RSS (https://www.sciencedaily.com/rss/top/science.xml), Phys.org RSS (https://phys.org/rss-feed/) y Google Trends RSS México (https://trends.google.com/trending/rss?geo=MX). En los tres intentos la interfaz devolvió literalmente: `Internal Error ()` y `URL is not accessible via this tool`. Esto no prueba un error HTTP del servidor ni equivale a ejecutar `scripts/tendencias.py`; no se declara XML ingerido.
+- Respaldo oficial: Google Trends Trending Now México, últimas 24 horas: https://trends.google.com/trending?geo=mx. Observación: «contingencia ambiental» figuró con 100K+ búsquedas y activa; «nueva variante covid» con 2K+ y activa; el resto de los primeros resultados fue mayoritariamente deportivo o de entretenimiento. Son señales de búsqueda, no evidencia científica ni validación de una noticia.
+- Decisión: no convertir esas tendencias en storyboard ni en claim científico. Se conserva el radar de cuatro candidatos respaldados por fuentes editoriales primarias; no se selecciona ni asigna slot nuevo.
