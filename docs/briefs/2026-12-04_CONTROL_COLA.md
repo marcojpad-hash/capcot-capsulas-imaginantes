@@ -110,3 +110,8 @@ El selector del workflow vigente acepta solo `cola/entrada/*.json` y profundidad
 ## Corrección U7 relevante para continuidad (solo evidencia externa; no registrar datos operativos sensibles aquí)
 
 El PR #41 del motor está **MERGED** en `alterno/cameo-pesos` mediante commit `7b79098d4402065646f29b69d21a71a8dab6d209`. La ruta entry-only y su workflow existen en el HEAD activo. El workflow solo se activa con un push que añada exactamente una nueva entrada en `casos/fabrica/entradas_solo/<CASE_ID>/entrada.json`; no se ejecutó en esta reauditoría. El runner no elimina la necesidad de fuente primaria, Z congelado, destino sellado por custodio independiente y recibos completos. No se preparó ni ejecutó una cohorte F007.
+
+
+## DOI/Crossref — reintento de resolución 2026-12-04
+
+Se intentó abrir directamente `https://api.crossref.org/works/<DOI>` para los cuatro DOI del radar (10.1038/s41586-026-11365-y; 10.1038/s41586-026-11363-0; 10.1038/s41586-026-11193-0; 10.1038/s41586-026-11360-3). Los cuatro intentos devolvieron literalmente `URL is not accessible via this tool` (la capa de búsqueda también devolvió `Internal Error: URL is not accessible via this tool`). No se marca ningún DOI como verificado por Crossref; permanecen `PENDING_CROSSREF`. La página primaria de Nature y el DOI declarado por el editor no sustituyen esta comprobación independiente.
