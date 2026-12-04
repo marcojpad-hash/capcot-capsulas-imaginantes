@@ -56,3 +56,21 @@
 - **RECOMENDACIÓN:** el candidato 2 (melatonina y ritmo ultradiano) ofrece la distinción más clara y contraintuitiva; el candidato 1 (tardígrados) ofrece una imagen mental más inmediata.
 - **PENDIENTE:** confirmar cada DOI con Crossref o resolvedor; reconciliar la rotación y los slots con el inventario completo de feature y main; solo entonces elegir un tema/estilo y preparar storyboard. No se ha creado storyboard, cola ni estado Grok.
 
+
+
+## Revisión posterior de DOI — 2026-12-04 04:02 CDMX
+
+Se repitió la verificación por dos rutas independientes:
+
+- **Página primaria Nature:** las cuatro páginas del artículo resuelven y muestran el mismo DOI declarado en el radar, título y fecha de publicación 2026-12-02:
+  - https://www.nature.com/articles/s41586-026-11365-y
+  - https://www.nature.com/articles/s41586-026-11363-0
+  - https://www.nature.com/articles/s41586-026-11193-0
+  - https://www.nature.com/articles/s41586-026-11360-3
+- **Crossref API y resolvedor DOI:** las cuatro aperturas directas devolvieron literalmente `URL is not accessible via this tool`; no se obtuvo respuesta de Crossref ni redirección HTTP del resolvedor en esta sesión.
+
+**Clasificación corregida:** DOI_VISIBLE_EN_FUENTE_PRIMARIA para los cuatro; PENDING_CROSSREF para los cuatro. No convertir la coincidencia visible en Nature en una consulta Crossref exitosa. La compuerta editorial que exige Crossref/resolvedor sigue abierta.
+
+La inspección del artículo CRISPR confirma que el aumento aproximado de 20 veces se informa para inserción bialélica sin marcador en células iPS humanas *in vitro*. El artículo también describe experimentos en hepatocitos de ratón *in vivo*, con resultados y magnitudes distintos. Se conserva la limitación del radar: no atribuir el 20× al experimento in vivo ni a eficacia clínica.
+
+No se asignó slot ni se creó storyboard. Esta nota no cambia la decisión editorial del radar.
