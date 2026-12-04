@@ -60,3 +60,16 @@ Obtener una vista recursiva del árbol de la rama feature y main para enumerar p
 La lectura de `ChatGPT-migracion/main/CONTINUIDAD_CHATGPT.md` registra que el control completo del 3-dic a las 15:16 CDMX recorrió 1,392 entradas y encontró cero proyectos/cola/handoffs del día en feature; en main identificó tres proyectos, incluido Bennu a las 17:15. Después se registró una corrección mecánica de Bennu en feature (commit `b25682a809ffd250d070e7973255a086f84a967d`) y otra revalidación (commit `db055f9c5b1004e36c9beb1aa601aca23d9980b7`). La lectura actual del blob feature `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1` arroja 147 palabras y QA FAIL/43, por lo que no se hereda el conteo de 150 palabras consignado en el corte anterior. La versión main sigue teniendo referencias a medios y programación. Se conserva la autoridad de los blobs actuales; no se aplicó una corrección editorial ni se alteró main.
 
 La diferencia entre los cortes se explica por commits posteriores al inventario de las 15:16. Este control registra la reaparición posterior del paquete Bennu y evita tratar el inventario anterior como estado actual.
+
+
+## Actions y logs observados
+
+Para el commit main `4bc4f20c78627db0a7897ac8b9f39aaa1997a451` se consultaron los runs asociados al evento push:
+- Semgrep `47154703181`: FAILURE. Job `semgrep`; el log ejecutó `semgrep scan --config p/default --config p/python --sarif --output semgrep.sarif --error`, escaneó 1,602 archivos y reportó **40 findings (40 blocking)**; salida 1. El log no se usó para atribuir esos hallazgos a Bennu en particular.
+- Gitleaks `47154703386`: SUCCESS.
+
+Para el commit de métricas `75e3ef8361a30b1c3e95d5bce8eb167b19d2bb64`:
+- Gitleaks `47236162895`: SUCCESS.
+- Semgrep `47236162975`: FAILURE.
+
+No se disparó ni reintentó ningún workflow. Los checks de seguridad no sustituyen el validador CAPCOT, QA narrativo ni Crossref.
