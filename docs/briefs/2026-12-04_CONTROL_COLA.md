@@ -73,3 +73,40 @@ Para el commit de métricas `75e3ef8361a30b1c3e95d5bce8eb167b19d2bb64`:
 - Semgrep `47236162975`: FAILURE.
 
 No se disparó ni reintentó ningún workflow. Los checks de seguridad no sustituyen el validador CAPCOT, QA narrativo ni Crossref.
+
+
+## Reauditoría de inventario recursivo — 2026-12-04 02:01 CDMX
+
+Se obtuvo y procesó el árbol Git recursivo de feature en HEAD `5b65914bfb4f36df11dd7be54434aa35031e882a` (1,396 entradas). Esto corrige el límite de inventario señalado arriba: ya existe un inventario de rutas completo para ese commit, aunque no equivale a QA individual de los 99 storyboards.
+
+| Ruta / objeto | Conteo observado |
+|---|---:|
+| `proyectos/*/storyboard.json` | 99 |
+| Proyectos fechados 1–4 dic | 4: dos del 1-dic, uno del 2-dic y Bennu del 3-dic; ninguno del 4-dic |
+| `cola/entrada/*.json` planos | 0 |
+| `cola/entrada/<id>/storyboard.json` anidados | 1: robot-ensambla-orbita (9-nov) |
+| JSON bajo `cola/bloqueados/` | 61 |
+| Storyboards bajo `salidas/` | 56 |
+| Markers `handoffs/grok_inbox/*.json` | 1: robot-ensambla-orbita (9-nov) |
+| Briefs 1–4 dic | 8 (4 controles y 4 radares) |
+
+El selector del workflow vigente acepta solo `cola/entrada/*.json` y profundidad máxima 1; por tanto, el único paquete de entrada encontrado está **NOT_DISPATCHABLE por ruta**. El marker de handoff solo registra un payload pendiente; no confirma recepción individual. No apareció paquete nuevo del 4-dic en proyectos ni cola. Los conteos de bloqueados/salidas son inventario de rutas, no certificación de QA ni de estado de publicación de cada artefacto.
+
+### Pull requests abiertos — revisión de alcance
+
+- **PR #3**, `feature/capcot-video-discovery-continuity → main`: OPEN, DRAFT, NOT MERGED, actualizado el 4-dic. Su diff incluye el workflow de handoff y cambios operativos amplios; el cuerpo reconoce modificaciones a `data/*.json`, que son incompatibles con la regla de solo lectura. No fusionar ni tratarlo como integrado. Las Actions recientes asociadas al PR terminaron SUCCESS, pero eso no resuelve la objeción de alcance ni prueba recepción Grok.
+- **PR #14**, `chatgpt/quasar-audit-fixes-20261115 → main`: OPEN, NOT MERGED. El diff afecta el ledger y el storyboard del cuásar; no se incorpora por estar abierto.
+- **PR #15**, `fix/capcot-map-coordinate-types-20261122 → feature/capcot-video-discovery-continuity`: OPEN, NOT MERGED. Añade rechazo de booleanos en coordenadas/bounds y endurece la consulta DOI con HTTPS fijo y validación TLS. El propio PR declara sus pruebas unitarias pendientes; no se acredita PASS ni se depende de ese cambio para los cuatro DOI del radar.
+- También permanecen abiertos PR #13, #6, #4 y actualizaciones Dependabot #7–#9; no se fusionó ni cerró ninguno.
+
+### Estado de ramas y compuertas
+
+- Feature auditada: `5b65914bfb4f36df11dd7be54434aa35031e882a`.
+- Main observado: `75e3ef8361a30b1c3e95d5bce8eb167b19d2bb64` (solo lectura).
+- No se modificaron `data/*.json`, main, cola, estados Grok, salidas, programación, workflows, secretos ni permisos.
+- No se dispararon Actions ni se enviaron payloads. No se promovió ningún storyboard.
+- El barrido recursivo cierra la incertidumbre de inventario de rutas para este HEAD, pero quedan pendientes la lectura/QA individual del backlog, la conciliación slot por slot con main, la consulta de estados Grok por cada proyecto elegible y la verificación Crossref de los DOI del radar.
+
+## Corrección U7 relevante para continuidad (solo evidencia externa; no registrar datos operativos sensibles aquí)
+
+El PR #41 del motor está **MERGED** en `alterno/cameo-pesos` mediante commit `7b79098d4402065646f29b69d21a71a8dab6d209`. La ruta entry-only y su workflow existen en el HEAD activo. El workflow solo se activa con un push que añada exactamente una nueva entrada en `casos/fabrica/entradas_solo/<CASE_ID>/entrada.json`; no se ejecutó en esta reauditoría. El runner no elimina la necesidad de fuente primaria, Z congelado, destino sellado por custodio independiente y recibos completos. No se preparó ni ejecutó una cohorte F007.
