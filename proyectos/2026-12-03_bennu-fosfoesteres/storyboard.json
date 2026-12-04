@@ -204,5 +204,27 @@
   "approved_assets": [],
   "publicacion": {
     "status": "PENDIENTE_DECISION_GROK"
+  },
+  "narrative_qa": {
+    "status": "FAIL",
+    "score": 43,
+    "review_basis": "lectura_en_frio_solo_narracion",
+    "checks": {
+      "pregunta_central_reconstruible": true,
+      "apertura_in_medias_res": false,
+      "progresion_por_escena": true,
+      "transiciones_causales": false,
+      "giro_cientifico_explicado": true,
+      "limite_evidencia_explicito": false,
+      "payoff_cierre_apertura": false
+    },
+    "critical_flags": [
+      "APERTURA_NO_IN_MEDIAS_RES",
+      "TRANSICIONES_CAUSALES_DEBILES",
+      "LIMITE_DE_EVIDENCIA_AUSENTE",
+      "PAYOFF_INCOMPLETO",
+      "NARRACION_147_PALABRAS"
+    ],
+    "reviewer_role": "auditor_capcot_independiente"
   }
 }
