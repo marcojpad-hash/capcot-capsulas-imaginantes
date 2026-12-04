@@ -154,3 +154,25 @@ No se ejecutó runtime local del repositorio ni `scripts/validar_storyboard.py`;
 - **VERIFICADO:** hashes de ambas versiones y sus diferencias de medios; QA FAIL/43; existencia del preparador entry-only; resultado SUCCESS del run exploratorio.
 - **INFERENCIA:** no hay transición segura a handoff por compuertas fallidas y producción ya existente.
 - **PENDIENTE:** auditoría integral restante de salidas/historial/12 IDs y ejecución de pruebas locales CAPCOT/U7. No se ejecutó workflow ni se modificó estado Grok, main, data, secretos, permisos o custodia.
+
+
+### Relectura de los 12 storyboards del lote 5–7 noviembre — 20:39 CDMX
+
+Se consultaron de nuevo los doce JSON en feature y se comprobaron blob, fecha/slot, QA, longitud, assets aprobados y estado de exportación. Los resultados coinciden con la clasificación previa:
+
+| Fecha | Slot | Proyecto | QA | Palabras |
+|---|---:|---|---:|---:|
+| 05-nov | 07:00 | kids Venus | PASS/88 | 170 |
+| 05-nov | 13:30 | comida palomitas | FAIL/82 | 173 |
+| 05-nov | 17:00 | inter árboles | FAIL/78 | 170 |
+| 05-nov | 17:45 | inter rayo globular | FAIL/81 | 197 |
+| 06-nov | 07:00 | kids ballena azul | FAIL/80 | 174 |
+| 06-nov | 13:30 | comida aguacate negro | FAIL/79 | 170 |
+| 06-nov | 17:00 | inter ranas congeladas | FAIL/83 | 177 |
+| 06-nov | 17:45 | inter arena cantante | PASS/94 | 206 |
+| 07-nov | 07:00 | kids huesos bebé | FAIL/82 | 172 |
+| 07-nov | 13:30 | comida hielo caliente | FAIL/81 | 172 |
+| 07-nov | 17:00 | inter pulpo sueños | FAIL/72 | 170 |
+| 07-nov | 17:45 | inter nubes pesan | FAIL/78 | 221 |
+
+Los doce conservan `approved_assets=[]` y `export.render_status=NOT_GENERATED`. Los dos PASS no se promueven: continúan sujetos a validador estructural real, DOI/Crossref y comprobación de producción/slot. Los diez FAIL permanecen fuera de cola; no se reescribió narración ni se alteró QA. No se repitió PASS ni se atribuyó recepción Grok.
