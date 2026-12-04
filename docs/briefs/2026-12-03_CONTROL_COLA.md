@@ -129,3 +129,28 @@ Consulta viva de PRs abiertos:
 
 ### Limitaciones de esta corrida
 No se ejecutó runtime local del repositorio ni `scripts/validar_storyboard.py`; las verificaciones de estructura aquí son lecturas estáticas de JSON y se conserva la distinción respecto de --check-doi. No se completó un barrido campo por campo de todos los 90+ storyboards históricos, todas las carpetas de `salidas/`, todos los estados/publicaciones ni cada archivo de `data/`; el inventario del árbol sí identificó los proyectos de fecha actual (ninguno en feature), el backlog reciente y los 12 IDs obligatorios. No se modificaron storyboards, cola, estados Grok, data/*.json, workflows, secretos, permisos ni main. No se produjeron medios ni se consumieron créditos.
+
+
+## Revalidación posterior — 2026-12-03 20:36 CDMX
+
+### Bennu: lectura comparada de ambas ramas
+
+- Feature `proyectos/2026-12-03_bennu-fosfoesteres/storyboard.json`, blob `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1`: 8 escenas, 147 palabras, QA narrativo ya registrado **FAIL/43** con `review_basis=lectura_en_frio_solo_narracion`. Checks falsos: apertura in medias res, transiciones causales, límite explícito de evidencia y payoff. Flags: `APERTURA_NO_IN_MEDIAS_RES`, `TRANSICIONES_CAUSALES_DEBILES`, `LIMITE_DE_EVIDENCIA_AUSENTE`, `PAYOFF_INCOMPLETO`, `NARRACION_147_PALABRAS`.
+- La copia de feature está mecánicamente limpia respecto de medios: `approved_assets=[]`, `export.render_status=NOT_GENERATED`, sin `asset_filename` ni ruta de medios. Sin embargo, no contiene `fecha_objetivo` ni `slot_local`; no satisface por sí sola el contrato de slot.
+- La copia homónima en main, blob `bc93b433e5cfe9af736c59c9d7ff7121477fe983`, contiene ocho `asset_filename` y `export.filename=capsula.mp4`. Esto confirma material de producción preexistente en main; se conserva `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`. No se modifica ni cancela.
+- No se crea entrada de cola: QA FAIL, 147 palabras (mínimo 170), falta fecha/slot en el JSON y existe producción preexistente en main. La recepción individual Grok no se infiere; si el estado no existe, registrar exactamente `RECEPCION_GROK_NO_CONFIRMADA`.
+- No se reescribió narración, no se cambió QA, no se promovió ni se generaron medios.
+
+### U7: revalidación de la orden #465
+
+- La lectura más reciente del issue #465 (comentario 2026-12-02) confirma una ejecución exploratoria `EXPLORATORIO_ANDREW_NG_20261202`, run `46821931594` SUCCESS, con RESULT/RECIBO/CEB/manifiesto auditados. Es una repetición corregida del mismo case_id, no F007 independiente ni incremento de n.
+- La ruta entry-only `casos/fabrica/preparar_entrada_solo.py` existe en `alterno/cameo-pesos`; escribe únicamente `entrada.json` y `entrada.sha256`, valida fuente/fechas/duplicados y excluye campos de destino. No se ejecutó en esta revisión.
+- La semilla F007 sigue siendo inelegible: ocho sujetos, dos cortes cada uno y referencias Wikipedia secundarias. No se abrió el módulo de destinos ni custodia. F007 independiente certificado sigue en 0 por ausencia de cohorte con custodia independiente entregada.
+- El repositorio `motor-u6-storage` continúa apareciendo como público en los metadatos de Actions/API, en contradicción con la política documental de privacidad. No se escribió en U7 ni en repositorios adicionales.
+
+### Clasificación
+
+- **EJECUTADO:** lectura comparada de Bennu en feature/main, lectura del QA existente, inspección del contrato entry-only, consulta del issue #465 y de Actions.
+- **VERIFICADO:** hashes de ambas versiones y sus diferencias de medios; QA FAIL/43; existencia del preparador entry-only; resultado SUCCESS del run exploratorio.
+- **INFERENCIA:** no hay transición segura a handoff por compuertas fallidas y producción ya existente.
+- **PENDIENTE:** auditoría integral restante de salidas/historial/12 IDs y ejecución de pruebas locales CAPCOT/U7. No se ejecutó workflow ni se modificó estado Grok, main, data, secretos, permisos o custodia.
