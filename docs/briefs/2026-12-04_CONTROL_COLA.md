@@ -169,3 +169,29 @@ Se releen desde la rama feature los doce `proyectos/<id>/storyboard.json`. Los Q
 | 2026-11-07_inter-nubes-pesan | `190090e434d16acb4126e83d86fea17ad6e8f4e6` | FAIL | 78 | 7 | 221 | ESCENA_7_REITERA_CIFRA_Y_LIMITE_SIN_PAYOFF_DE_SUSPENSION |
 
 Resultado de esta relectura: 2 PASS narrativos y 10 FAIL; 12/12 conservan 7–8 escenas, 170–221 palabras, `approved_assets=[]`, `export.render_status=NOT_GENERATED` y sin `asset_filename` por escena. Esto no acredita las demás compuertas: fuente/DOI, campos completos del contrato, validador estructural ejecutado, slot, producción previa y recepción Grok siguen independientes. No se promueve ninguno ni se cambia el QA existente.
+
+
+## Corte de auditoría adicional — 2026-12-04 15:51 CDMX
+
+### HEAD y reconciliación de rutas actual
+- Árbol recursivo releído en feature: HEAD `4c9687dcb3476ddd5113ee3f09a605647d91c332`, 1,396 entradas. Se confirma que el inventario anterior de 99 proyectos sigue coincidiendo con este árbol; los proyectos fechados 1–4 dic siguen siendo los cuatro enumerados en la sección previa y no hay storyboard de 4-dic en feature.
+- Entradas: cero JSON planos en `cola/entrada/*.json`; un único paquete anidado: `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json`. El workflow solo escucha `cola/entrada/*.json`; su búsqueda usa `find cola/entrada -maxdepth 1 -type f`. Resultado: **NOT_DISPATCHABLE** para la ruta anidada. El marker `handoffs/grok_inbox/2026-11-09_dato-robot-ensambla-orbita.json` no prueba lectura por Grok.
+- No existe ningún archivo bajo `cola/estado/` en esta rama. Para el paquete de entrada y para cualquier proyecto sin estado individual no se acredita recepción: **RECEPCION_GROK_NO_CONFIRMADA**. No se creó ni editó estado.
+- `data/cola.json` solo contiene un registro antiguo de 31-oct con estado `fallo`; no representa el inventario actual de cola ni autoriza a declarar recepción. Los datos de rotación/estilos/temas se mantienen como lectura auxiliar, no como verdad exhaustiva.
+- El inventario de rutas muestra 61 objetos bajo bloqueados y 56 storyboards bajo salidas; esto prueba existencia de artefactos, no su estado individual de publicación ni QA. Se mantienen los riesgos de duplicado de `historial_youtube` descritos en el control previo; no se borró ni canceló nada.
+
+### Pull requests — estado vivo
+- PR #3: OPEN, DRAFT, rama `feature/capcot-video-discovery-continuity` → `main`, actualizado 2026-12-04 20:05Z; no integrado. Su diff añade/modifica workflow y material operativo; el propio alcance del PR incluye cambios a datos operativos que contradicen la restricción de no tocar `data/*.json`. No aprobar ni tratar sus checks como integración.
+- PR #14: OPEN, NOT MERGED, `chatgpt/quasar-audit-fixes-20261115` → `main`. El diff actual conserva en el ledger el QA histórico del cuásar como FAIL/82; incorpora `asset_filename` en las ocho escenas del storyboard propuesto y no demuestra ejecución de `validar_storyboard.py --check-doi`. No apto para promoción.
+- PR #15: OPEN, NOT MERGED, `fix/capcot-map-coordinate-types-20261122` → `feature/capcot-video-discovery-continuity`. Endurece coordenadas/bounds y consulta Crossref con HTTPS/TLS; el propio PR declara pruebas unitarias pendientes. No se considera validado ni integrado.
+- Los PR abiertos no modifican por sí mismos el estado de la rama destino; no se hizo merge.
+
+### Actions recientes consultadas
+- Run 47414915060, PR #3, commit `4c9687dcb3476ddd5113ee3f09a605647d91c332`: completed / success. No equivale a ejecución del workflow de dispatch para un paquete nuevo ni a acuse de Grok.
+- Run 47428192910, Orquestador, main, commit `cfd1690f0ee0a3349e0f70b7e923ac79ee7aed9c`: completed / success.
+- Run 47377837944, Semgrep, main, mismo commit: completed / failure. Run 47377838017, Gitleaks: completed / success. Estos controles no son validación CAPCOT de storyboard.
+- No se atribuye error literal de webhook a un run de dispatch en este corte: no se obtuvo log de una ejecución reciente de `capcot-grok-dispatch.yml`. El workflow contempla el modo buzón sin webhook si faltan `GROK_WEBHOOK_URL` y/o `GROK_WEBHOOK_TOKEN`; no se exponen valores.
+- No se ejecutó localmente `scripts/validar_storyboard.py` ni `scripts/registro_editorial.py`: no hay checkout/runtime del repositorio en esta ejecución. La revisión es estática contra blobs GitHub; el QA narrativo y los conteos de la tabla del lote 5–7 nov se conservan exactamente como están registrados en el JSON vigente, sin reescribirlos.
+
+### Decisión de handoff
+No se promueve ningún paquete: el único paquete de entrada es anidado y no despachable; los dos únicos PASS narrativos del lote obligatorio siguen sujetos a validador estructural real, DOI, slot, producción previa y estado Grok. No se cambió `main`, `data/*.json`, storyboards, cola, bloqueados, salidas, estados Grok, workflows, secretos ni permisos. No se disparó workflow, no se envió payload y no se generó ningún medio.
