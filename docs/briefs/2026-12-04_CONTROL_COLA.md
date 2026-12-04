@@ -53,3 +53,10 @@ El mismo `project_id` existe en main, con una versión distinta del storyboard (
 ## Siguiente paso mínimo
 
 Obtener una vista recursiva del árbol de la rama feature y main para enumerar proyectos/colas/bloqueados/salidas, manteniendo main en solo lectura; después verificar los DOI pendientes del radar mediante Crossref/resolvedor antes de asignar un slot.
+
+
+## Conciliación con la continuidad transversal
+
+La lectura de `ChatGPT-migracion/main/CONTINUIDAD_CHATGPT.md` registra que el control completo del 3-dic a las 15:16 CDMX recorrió 1,392 entradas y encontró cero proyectos/cola/handoffs del día en feature; en main identificó tres proyectos, incluido Bennu a las 17:15. Después se registró una corrección mecánica de Bennu en feature (commit `b25682a809ffd250d070e7973255a086f84a967d`) y otra revalidación (commit `db055f9c5b1004e36c9beb1aa601aca23d9980b7`). La lectura actual del blob feature `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1` arroja 147 palabras y QA FAIL/43, por lo que no se hereda el conteo de 150 palabras consignado en el corte anterior. La versión main sigue teniendo referencias a medios y programación. Se conserva la autoridad de los blobs actuales; no se aplicó una corrección editorial ni se alteró main.
+
+La diferencia entre los cortes se explica por commits posteriores al inventario de las 15:16. Este control registra la reaparición posterior del paquete Bennu y evita tratar el inventario anterior como estado actual.
