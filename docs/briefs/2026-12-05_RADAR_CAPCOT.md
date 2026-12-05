@@ -53,3 +53,31 @@
 - **VERIFICADO:** tres artículos primarios del 4-dic muestran título, DOI y fecha de publicación; inventario main confirma dos proyectos del 5-dic; feature no contiene proyecto de esa fecha.
 - **PENDIENTE:** consulta real de RSS científicos y Google Trends RSS México mediante runtime; Crossref/resolvedor para los tres DOI; reconciliación completa de slots, cola profunda, salidas y programación; decisión editorial y autorización de slot.
 - **NO CREADO:** storyboard, cola, estado Grok, medios, renders o programación.
+
+
+## Reconsulta de fuentes — 2026-12-05, 08:00 CDMX
+
+### RSS: intento directo y error exacto
+
+Se intentaron las diez URL científicas declaradas por `scripts/tendencias.py` (ScienceDaily ciencia/salud/espacio, Phys.org, NASA, ESA, Nature, EurekAlert, SINC y UNAM Global) y Google Trends RSS México (`geo=MX`). Para cada una, la herramienta devolvió literalmente: `URL is not accessible via this tool`. No hubo código HTTP ni respuesta XML; por tanto, esto acredita una limitación de acceso de esta sesión, no un fallo confirmado de los servidores de origen. El script no se ejecutó en un runtime del repositorio.
+
+### Respaldo oficial de Google Trends
+
+La página oficial [Google Trends — Trending Now, México](https://trends.google.com/trending?geo=MX) sí abrió. Corte observado: México, últimas 24 horas, 145 tendencias. “oms nueva variante covid” aparece activa con 2K+ búsquedas y aumento de 600%, iniciada aproximadamente 15 horas antes de la consulta. Es únicamente una señal de interés: no se convierte en candidato científico sin una fuente primaria de OMS/estudio que confirme el hecho. No se encontró evidencia primaria suficiente en esta pasada para desarrollar ese tema.
+
+### Revalidación de los tres candidatos
+
+Las páginas editoriales primarias de Nature muestran fecha de publicación 04-dic-2026 y el DOI correspondiente para los tres artículos ya registrados:
+- [Genome-wide analysis reveals deaminase-specific genotoxicity of base editors](https://www.nature.com/articles/s41467-026-79558-7) — DOI 10.1038/s41467-026-79558-7.
+- [Model-guided discovery of bat coronaviruses and paramyxoviruses in contemporary natural history collections](https://www.nature.com/articles/s41467-026-78789-y) — DOI 10.1038/s41467-026-78789-y.
+- [Reaction-encoded structural plasticity in peptide nanofibrils for adaptive supramolecular catalysis](https://www.nature.com/articles/s41565-026-02322-x) — DOI 10.1038/s41565-026-02322-x.
+
+El acceso directo tanto a `api.crossref.org/works/{DOI}` como a `doi.org/{DOI}` devolvió el mismo error literal `URL is not accessible via this tool`. El DOI visible en la página del editor no sustituye la verificación independiente: los tres siguen `PENDING_CROSSREF`. No se altera esa clasificación.
+
+### Reconciliación de slots de main
+
+Lectura de vuelta de los registros individuales de main:
+- `2026-12-05_animal-dian-fossey`: YouTube ID `EDIwjV3_Dyw`, `publishedAt=2026-11-29T00:23:12Z`; procesamiento preexistente, no redispatchar.
+- `2026-12-05_asch-conformidad`: privacidad `private`, `publishAt=2026-12-06T00:00:00Z`, equivalente a 18:00 CDMX del 05-dic; programación preexistente, no duplicar ni cancelar.
+
+La decisión permanece `NO_ASIGNAR_SLOT / NO_CREAR_STORYBOARD`. No se selecciona un candidato, no se crea storyboard ni se emite handoff.
