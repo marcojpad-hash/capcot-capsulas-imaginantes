@@ -39,3 +39,8 @@ La última ejecución visible en feature es run 30, `46526348748`, del 30-nov-20
 ## Siguiente paso mínimo
 
 Mantener los tres proyectos de main en solo lectura y esperar una fecha/slot realmente libre; cuando se abra uno, ejecutar RSS/Trends en runtime, validar DOI con Crossref y auditar el storyboard candidato antes de crear un borrador.
+
+
+## Radar científico del día
+
+Se creó y releyó `docs/briefs/2026-12-06_RADAR_CAPCOT.md` (commit `9f8853f644e7b1468fa2239e14a3db268d473684`, blob `e518cccf1f367d88951441fd420794ead9dd9276`). Contiene cuatro candidatos de fuentes primarias de Nature Communications publicados entre el 4 y 6-dic. Los diez RSS científicos y Google Trends México respondieron `URL is not accessible via this tool`; los DOI aparecen en las páginas del editor, pero Crossref/resolvedor quedó PENDING_CROSSREF. No se creó storyboard por ocupación de slots en main.
