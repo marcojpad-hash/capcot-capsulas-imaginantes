@@ -1,1 +1,13 @@
-PLACEHOLDER
+{
+  "plataforma": ["youtube", "tiktok"],
+  "publish_at": "2026-12-06T23:15:00Z",
+  "ventana": "tarde",
+  "hora_cdmx": "2026-12-06 17:15",
+  "caption_tt": "En el polvo de Bennu encontraron enlaces de fósforo que usa el ADN. Sin vida. #ciencia #bennu #origenes",
+  "titulo_yt": "El fósforo de Bennu se formó sin vida #Shorts",
+  "descripcion_yt": "Muestras del asteroide Bennu contienen fosfoésteres (metil y etil fosfato) formados por química abiótica. Estudio en Nature (2 dic 2026). DOI: 10.1038/s41586-026-11329-2\n\nTikTok: https://www.tiktok.com/@datosyociosidades",
+  "tags": ["ciencia", "bennu", "osiris-rex", "origenes de la vida", "fosforo", "prebiotico", "naturaleza", "short"],
+  "privacidad": "private",
+  "estado": "programado_paquete",
+  "nota": "Falta montaje FFmpeg+edge-tts JorgeNeural. Mj sube TikTok en el slot."
+}
