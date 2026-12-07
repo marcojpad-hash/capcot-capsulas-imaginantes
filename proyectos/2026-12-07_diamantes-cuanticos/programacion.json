@@ -1,1 +1,12 @@
-PLACEHOLDER
+{
+  "plataforma": ["youtube", "tiktok"],
+  "publish_at": "2026-12-07T23:15:00Z",
+  "ventana": "tarde",
+  "hora_cdmx": "17:15",
+  "caption_tt": "Estiras un diamante y su luz cambia de color. Así nace un sensor cuántico. #ciencia #cuantica #diamante #datosyociosidades",
+  "titulo_yt": "El diamante que mide al estirarse #Shorts",
+  "privacidad": "private",
+  "estado": "programado_para_montaje",
+  "project_id": "2026-12-07_diamantes-cuanticos",
+  "nota": "Falta montar mp4 (edge-tts JorgeNeural + ffmpeg). YT private hasta publish_at. TT: Mj sube desde teléfono."
+}

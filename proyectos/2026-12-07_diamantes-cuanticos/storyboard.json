@@ -1,1 +1,143 @@
-PLACEHOLDER_READ_FROM_LOCAL
+{
+  "project_id": "2026-12-07_diamantes-cuanticos",
+  "title": "Diamantes que miden al estirarse",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 82,
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "ScienceDaily / Applied Physics Letters",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+    "estudio_doi": "10.1063/5.0300210",
+    "fecha_publicacion": "2026-12-02",
+    "termino": "diamantes cuanticos SiV",
+    "fecha_consulta": "2026-12-07"
+  },
+  "estilo_id": "vitral",
+  "estilo_visual": "Vitral",
+  "estructura": "historia",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Yue et al. (2026). Effects of hydrostatic compression and tension on silicon-vacancy centers in diamond. Applied Physics Letters.",
+      "url": "https://doi.org/10.1063/5.0300210",
+      "doi": "10.1063/5.0300210",
+      "accessed": "2026-12-07",
+      "supports": ["estirar diamante >4% cambia simetría del defecto SiV", "luz emitida cambia de forma predecible", "útil para sensores cuánticos de presión"],
+      "ref_display": "Yue et al. APL 2026"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 9,
+      "narration": "Un diamante se estira y su luz cambia de color. No es magia.",
+      "on_screen_text": "Luz que mide",
+      "visual_description": "Vitral con diamante brillante cambiando de color",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + glowing diamond crystal with rainbow light rays from defects",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "viento",
+      "sfx": ["cristal"]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Dentro del diamante hay defectos de silicio y vacío. Brillan de forma estable.",
+      "on_screen_text": "Defectos SiV",
+      "visual_description": "Vitral mostrando átomos y vacío en diamante",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + microscopic view of diamond lattice with silicon vacancy defect glowing",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["microscopio"]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 11,
+      "narration": "Investigadores en Singapur y China simularon estirar y comprimir el cristal.",
+      "on_screen_text": "Simulación",
+      "visual_description": "Vitral de científicos con computadoras y diamante",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + scientists in lab stretching a diamond crystal under simulation",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["teclado"]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Al comprimir, el defecto se queda igual. Al estirar más del cuatro por ciento, cambia de forma.",
+      "on_screen_text": "Más de 4%",
+      "visual_description": "Vitral de diamante estirado con cambio de simetría",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + diamond being stretched with atoms rearranging in color shift",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "viento",
+      "sfx": ["estirar"]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 10,
+      "narration": "Ese cambio altera la luz que emite. El color y la intensidad se mueven de manera predecible.",
+      "on_screen_text": "Color predecible",
+      "visual_description": "Vitral con rayos de luz de colores saliendo del diamante",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + diamond emitting shifting colored light beams",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "viento",
+      "sfx": ["luz"]
+    },
+    {
+      "id": "scene_006",
+      "arc": "cierre_historia",
+      "duration_seconds": 9,
+      "narration": "Así el diamante se vuelve un sensor microscópico de presión y temperatura.",
+      "on_screen_text": "Sensor cuántico",
+      "visual_description": "Vitral de diamante como instrumento de medición",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + diamond used as tiny quantum sensor measuring pressure",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_006.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["medicion"]
+    },
+    {
+      "id": "scene_007",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 12,
+      "narration": "Un defecto que antes era problema ahora mide el mundo. Esto fue Datos y ociosidades.",
+      "on_screen_text": "Datos y ociosidades",
+      "visual_description": "Vitral final con firma y diamante brillante",
+      "image_prompt": "stained glass window, colorful glass pieces with thick black lead lines, light shining through, gothic arch, vertical 9:16, no text + final glowing diamond with subtle text area for credits",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_007.jpg",
+      "ambiente": "viento",
+      "sfx": ["cierre"]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  }
+}
