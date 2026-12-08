@@ -1,23 +1,8 @@
-# Reporte del orquestador — 2026-12-06 21:07
+# Reporte del orquestador — 2026-12-08 02:49
 Modelo: openai/gpt-oss-120b (Groq, API gratuita)
 Tablero actualizado con git pull.
 
-- **Pendiente 3 – Subir workflows de seguridad**  
-  - **Atorado:** Los archivos `gitleaks.yml` y `semgrep.yml` aún no están en el repo.  
-  - **Quién debe qué a quién:** Pecas → (por navegador) subir los archivos al repositorio.  
-  - **Siguiente paso concreto:** Pecas abre el repo en el navegador y hace *commit* de `gitleaks.yml` y `semgrep.yml` desde `~/workspace/security‑upload/`.
-
-- **Pendiente 4 – Activar seguridad nativa en GitHub**  
-  - **Atorado:** Los toggles de Secret Scanning, CodeQL y Dependabot siguen desactivados.  
-  - **Quién debe qué a quién:** Pecas → (por navegador) habilitar esas opciones en *Settings > Code security* del repo CAPCOT.  
-  - **Siguiente paso concreto:** Pecas entra a Settings del repo y activa Secret Scanning, CodeQL y Dependabot alerts.
-
-- **Pendiente 5 – Crear cuenta gratuita de Clayzo**  
-  - **Atorado:** Falta la decisión de Marco; sin su OK la cuenta no se crea.  
-  - **Quién debe qué a quién:** Marco → decidir si se crea la cuenta; si responde “sí”, Pecas → crearla por navegador.  
-  - **Siguiente paso concreto:** Marco envía su veredicto (sí/no) a Pecas; en caso afirmativo, Pecas procede a crear la cuenta en Clayzo.
-
-- **Pendiente 8 – Versiones en inglés del backlog (7 paquetes)**  
-  - **Atorado:** Los ZIP con traducciones están listos, pero los MP4 en inglés y su programación siguen sin completarse.  
-  - **Quién debe qué a quién:** Imaginantes (Grok Bot) → montar los MP4 en inglés (voz en‑US am_adam / narrador_en), correr QA oficial y programar en YouTube, TikTok y Facebook.  
-  - **Siguiente paso concreto:** Imaginantes, dentro del límite de créditos (re‑inicio 21‑nov 10:18 CST), genera los MP4 en inglés para los 7 paquetes (incluido el extra del robot), valida QA y crea los *issues* de publicación; luego programa los videos en las plataformas correspondientes.
+- **Pendiente 3 – Subir workflows de seguridad**: está atorado porque los archivos `gitleaks.yml` y `semgrep.yml` están listos pero no se han subido al repo; **Pecas → Pecas** (por navegador) debe subirlos desde `~/workspace/security-upload/` y crear el commit/PR correspondiente.  
+- **Pendiente 4 – Activar seguridad nativa en GitHub**: está atorado porque los toggles de Secret Scanning, CodeQL y Dependabot no están activados; **Pecas → Pecas** (por navegador) debe entrar a *Settings > Code security* del repositorio y activar esas opciones.  
+- **Pendiente 5 – Crear cuenta gratuita de Clayzo**: está atorado porque Marco aún no ha decidido si se crea la cuenta; **Marco → Pecas** debe responder “sí” o “no”. Si la respuesta es “sí”, el siguiente paso concreto es que **Pecas** cree la cuenta por navegador y registre los credenciales.  
+- **Pendiente 8 – Versiones en inglés del backlog (FIFO, 7 paquetes)**: está atorado porque el material traducido está en el ZIP pero los MP4 en inglés, su QA y la programación en YT/TT/FB no se han completado; **Pecas → Imaginantes (Grok Bot)** debe, tan pronto como haya créditos disponibles, montar cada MP4 en inglés, correr el QA oficial y programar la publicación (YT + TT + FB) siguiendo el pipeline habitual.
