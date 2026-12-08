@@ -1,0 +1,173 @@
+{
+  "project_id": "2026-12-08_noctambulos-pachita-02",
+  "serie": "Noctámbulos",
+  "title": "Pachita: lo que cuentan los testimonios",
+  "titulo": "PACHITA: LO QUE CUENTAN LOS TESTIMONIOS",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 85,
+  "audience": "Público general; no presupone conocimiento previo del tema.",
+  "trend_source": {
+    "tipo": "atemporal_backlog",
+    "termino": "Pachita y las prácticas de curandería espiritual en México",
+    "fecha_consulta": "2026-12-08"
+  },
+  "estructura": "historia",
+  "estilo_id": "tv_estatica",
+  "estilo_visual": "TV vieja con estática",
+  "voice": {
+    "engine": "Muse",
+    "voice_id": "Arroyo",
+    "nota": "Voz Arroyo seleccionada por Mj para Noctámbulos. No sustituir sin autorización."
+  },
+  "sources": [
+    {
+      "id": "SRC-01",
+      "cita_corta": "Ávalos-Flórez, Edison Duván (2025). La descolocación epistemológica de Pachita: la exhibición pública de la magia. Izquierdas, 54.",
+      "url": "https://doi.org/10.4067/S0718-50492025000100255",
+      "accessed": "2026-12-08",
+      "supports": [
+        "Bárbara Guerrero, conocida como Pachita; cronología biográfica consignada por el artículo.",
+        "Descripciones de las operaciones y sesiones atribuidas a Pachita, presentadas como relatos y representaciones.",
+        "La práctica se conoce principalmente por libros, fotografías, observaciones y testimonios de pacientes, ayudantes y visitantes.",
+        "El artículo analiza las interpretaciones de Grinberg, Jodorowsky y Cocagnac sin evaluar la veracidad de los resultados médicos."
+      ]
+    },
+    {
+      "id": "SRC-02",
+      "cita_corta": "Grinberg-Zylberbaum, Jacobo (1989). Los chamanes de México, vol. III: Pachita. INPEC.",
+      "url": "https://books.google.com.mx/books/about/Los_chamanes_de_M%C3%A9xico_Pachita.html?id=1QVZAAAAMAAJ",
+      "accessed": "2026-12-08",
+      "supports": [
+        "Relato de primera persona de Grinberg sobre sus visitas y observaciones de Pachita.",
+        "Descripción de la presencia denominada el Hermano y de la interpretación de Pachita sobre Cuauhtémoc."
+      ]
+    },
+    {
+      "id": "SRC-03",
+      "cita_corta": "Bibliografía de autor de Jacobo Grinberg-Zylberbaum.",
+      "url": "https://www.jacobogrinberg.com/bibliograf%C3%ADa-de-autor",
+      "accessed": "2026-12-08",
+      "supports": [
+        "Datos bibliográficos de Las manifestaciones del ser: Pachita y Los chamanes de México III: Pachita."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 12,
+      "narration": "Para entender a Pachita, hay que entrar en su consultorio. No tenemos una grabación completa de su práctica ni un relato suyo que explique todo el ritual.",
+      "on_screen_text": "¿CÓMO SABEMOS QUÉ HACÍA?",
+      "visual_description": "Televisor CRT antiguo con estática que revela una mesa de consulta reconstruida como ilustración documental; sin pretender ser archivo real.",
+      "image_prompt": "black and white cartoon image displayed on an old CRT television in a dark dusty room, scan lines, static noise, eerie vintage mood, archival-style illustration of a modest consultation room, clearly illustrative not documentary footage, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01"
+      ],
+      "asset_filename": "frames/scene_001.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 13,
+      "narration": "Lo que conservamos son libros, fotografías, notas y testimonios de pacientes, ayudantes y visitantes. Entre las fuentes principales están los libros que Jacobo Grinberg dedicó a Bárbara Guerrero, conocida como Pachita.",
+      "on_screen_text": "LIBROS Y TESTIMONIOS",
+      "visual_description": "Libros abiertos, fotografías sin rostros identificables, notas de campo y cartas colocadas frente a un televisor antiguo.",
+      "image_prompt": "black and white cartoon image displayed on an old CRT television in a dark dusty room, scan lines, static noise, eerie vintage mood, old books, field notes, photographs and handwritten testimonies on a desk, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_002.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 12,
+      "narration": "En esas descripciones, la sesión no era solamente una intervención sobre el cuerpo. Había preparación, participantes, instrumentos, palabras y una explicación espiritual de lo que estaba ocurriendo.",
+      "on_screen_text": "UN RITUAL COMPLETO",
+      "visual_description": "Recreación ilustrada de la disposición de una sesión: espacio, participantes, mesa, herramientas y objetos rituales.",
+      "image_prompt": "black and white cartoon image displayed on an old CRT television in a dark dusty room, scan lines, static noise, eerie vintage mood, diagram-like illustrated arrangement of a ritual healing session with participants and objects, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_003.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 14,
+      "narration": "Pachita decía que el espíritu de Cuauhtémoc tomaba su cuerpo para realizar las curaciones. Grinberg interpretó esa experiencia mediante su teoría de la Lattice, una red que, según él, conectaba toda la realidad.",
+      "on_screen_text": "DOS EXPLICACIONES",
+      "visual_description": "Pantalla dividida simbólicamente: a un lado una sombra espiritual; al otro, una red de puntos conectados que representa la teoría de Grinberg.",
+      "image_prompt": "black and white cartoon image displayed on an old CRT television in a dark dusty room, scan lines, static noise, eerie vintage mood, split composition contrasting a spiritual silhouette and an abstract interconnected lattice network, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_004.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 14,
+      "narration": "Son dos explicaciones de una misma práctica: la de Pachita, transmitida por quienes la escucharon, y la del investigador, que intentó traducirla a su propio marco. Un estudio de 2025 analizó también las interpretaciones de Grinberg, Jodorowsky y Cocagnac.",
+      "on_screen_text": "TRES MIRADAS SOBRE PACHITA",
+      "visual_description": "Tres libros o expedientes simbólicos, cada uno iluminado por una lámpara distinta, representan tres observadores y marcos de interpretación.",
+      "image_prompt": "black and white cartoon image displayed on an old CRT television in a dark dusty room, scan lines, static noise, eerie vintage mood, three separate archival folders representing three observers and interpretive lenses, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_005.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_006",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 14,
+      "narration": "Así podemos investigar cómo se organizaban las sesiones sin confundir su descripción con la comprobación médica de sus resultados. La pregunta cambia: ¿qué nos dicen esos relatos sobre el trance, la autoridad y la relación entre cuerpo y espíritu?",
+      "on_screen_text": "¿QUÉ NOS DICEN LOS RELATOS?",
+      "visual_description": "Cuaderno de campo abierto frente a una pantalla CRT apagándose; la última imagen es la pregunta de investigación, no un veredicto.",
+      "image_prompt": "black and white cartoon image displayed on an old CRT television in a dark dusty room, scan lines, static noise, eerie vintage mood, open field notebook beside a television fading to black, thoughtful documentary ending, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01"
+      ],
+      "asset_filename": "frames/scene_006.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética.",
+    "firma": "Noctámbulos"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "subtitle_max_words": 3
+  },
+  "production_note": "Díptico Noctámbulos: cápsula 1 es el gancho narrativo; cápsula 2 explica el contexto documental y antropológico. Mantener ambas conectadas, no fusionarlas. Ilustraciones generadas deben ser reconocibles como recreaciones, nunca presentarse como fotografías o archivo real.",
+  "estado": "BORRADOR_LISTO_PARA_MONTAJE"
+}
