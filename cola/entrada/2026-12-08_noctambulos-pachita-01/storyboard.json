@@ -1,0 +1,172 @@
+{
+  "project_id": "2026-12-08_noctambulos-pachita-01",
+  "serie": "Noctámbulos",
+  "title": "Pachita: las operaciones del Hermanito",
+  "titulo": "PACHITA: LAS OPERACIONES DEL HERMANITO",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 88,
+  "audience": "Público general; no presupone conocimiento previo del tema.",
+  "trend_source": {
+    "tipo": "atemporal_backlog",
+    "termino": "Pachita y las prácticas de curandería espiritual en México",
+    "fecha_consulta": "2026-12-08"
+  },
+  "estructura": "historia",
+  "estilo_id": "teatro_sombras",
+  "estilo_visual": "Teatro de sombras retroiluminado",
+  "voice": {
+    "engine": "Muse",
+    "voice_id": "Arroyo",
+    "nota": "Voz Arroyo seleccionada por Mj para Noctámbulos. No sustituir sin autorización."
+  },
+  "sources": [
+    {
+      "id": "SRC-01",
+      "cita_corta": "Ávalos-Flórez, Edison Duván (2025). La descolocación epistemológica de Pachita: la exhibición pública de la magia. Izquierdas, 54.",
+      "url": "https://doi.org/10.4067/S0718-50492025000100255",
+      "accessed": "2026-12-08",
+      "supports": [
+        "Bárbara Guerrero, conocida como Pachita; cronología biográfica consignada por el artículo.",
+        "Descripciones de las operaciones y sesiones atribuidas a Pachita, presentadas como relatos y representaciones.",
+        "La práctica se conoce principalmente por libros, fotografías, observaciones y testimonios de pacientes, ayudantes y visitantes.",
+        "El artículo analiza las interpretaciones de Grinberg, Jodorowsky y Cocagnac sin evaluar la veracidad de los resultados médicos."
+      ]
+    },
+    {
+      "id": "SRC-02",
+      "cita_corta": "Grinberg-Zylberbaum, Jacobo (1989). Los chamanes de México, vol. III: Pachita. INPEC.",
+      "url": "https://books.google.com.mx/books/about/Los_chamanes_de_M%C3%A9xico_Pachita.html?id=1QVZAAAAMAAJ",
+      "accessed": "2026-12-08",
+      "supports": [
+        "Relato de primera persona de Grinberg sobre sus visitas y observaciones de Pachita.",
+        "Descripción de la presencia denominada el Hermano y de la interpretación de Pachita sobre Cuauhtémoc."
+      ]
+    },
+    {
+      "id": "SRC-03",
+      "cita_corta": "Bibliografía de autor de Jacobo Grinberg-Zylberbaum.",
+      "url": "https://www.jacobogrinberg.com/bibliograf%C3%ADa-de-autor",
+      "accessed": "2026-12-08",
+      "supports": [
+        "Datos bibliográficos de Las manifestaciones del ser: Pachita y Los chamanes de México III: Pachita."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 13,
+      "narration": "Una mujer abría cuerpos con un cuchillo común. Así describieron testigos las sesiones de Pachita, una curandera mexicana conocida por realizar operaciones espirituales en Ciudad de México durante los años setenta.",
+      "on_screen_text": "¿OPERACIONES IMPOSIBLES?",
+      "visual_description": "Mesa ritual en penumbra; figura femenina anónima de espaldas y un cuchillo de cocina visiblemente oxidado, tratado como objeto simbólico, sin sangre ni heridas.",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, anonymous female healer silhouette at a ritual table, visibly rusty kitchen knife as a symbolic prop, no gore, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01"
+      ],
+      "asset_filename": "frames/scene_001.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 14,
+      "narration": "Su nombre era Bárbara Guerrero. Quienes acudían a ella buscaban ayuda y quienes presenciaban las sesiones describieron un ritual que parecía romper las reglas de una consulta médica: instrumentos cotidianos, intervenciones sobre el cuerpo y una explicación espiritual.",
+      "on_screen_text": "BÁRBARA GUERRERO",
+      "visual_description": "Consultorio recreado como teatrino de sombras: mesa, lámpara, asistentes en semicírculo y herramientas cotidianas, sin representar una cirugía explícita.",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, a modest improvised consultation room with a table lamp and gathered visitors, ordinary tools arranged on a cloth, no gore, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01"
+      ],
+      "asset_filename": "frames/scene_002.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 14,
+      "narration": "En los relatos reunidos por Jacobo Grinberg, Pachita decía que durante esas operaciones actuaba a través de ella el espíritu de Cuauhtémoc, el último gobernante mexica. Grinberg llamó a esa presencia el Hermano o el Hermanito.",
+      "on_screen_text": "EL HERMANO",
+      "visual_description": "Silueta de la curandera detrás de un telón; una segunda sombra simbólica aparece superpuesta, sin identificarla como representación histórica de Cuauhtémoc.",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, two overlapping human silhouettes suggesting a spiritual presence, respectful symbolic imagery, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_003.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 13,
+      "narration": "Los testimonios describen que Pachita entraba en un estado distinto, cambiaba la voz y dirigía la sesión como si otra personalidad estuviera hablando y trabajando por medio de su cuerpo.",
+      "on_screen_text": "EL CUERPO COMO CANAL",
+      "visual_description": "Figura central iluminada desde atrás, asistentes atentos y sombras que sugieren cambio de presencia, sin dramatizar como hecho sobrenatural comprobado.",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, central healer silhouette in a ritual gathering, audience watching, shifting layered shadows, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_004.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 13,
+      "narration": "El investigador también registró relatos de pacientes, ayudantes y visitantes. No todos ocupaban el mismo lugar: unos narraban lo que vivieron, otros lo que observaron y otros repetían historias que habían escuchado.",
+      "on_screen_text": "TRES TIPOS DE TESTIGO",
+      "visual_description": "Tres siluetas diferenciadas: paciente, ayudante y visitante; cada una frente a un pequeño marco de recuerdo.",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, three distinct witness silhouettes each framed by a different memory vignette, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01"
+      ],
+      "asset_filename": "frames/scene_005.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    },
+    {
+      "id": "scene_006",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 15,
+      "narration": "Así aparece Pachita en los registros que han llegado hasta nosotros: una práctica de curación rodeada de operaciones extraordinarias, trance y una presencia espiritual. ¿Qué ocurría dentro de aquellas sesiones? Para entenderlo, primero hay que reconstruir cómo trabajaba y quiénes dejaron testimonio.",
+      "on_screen_text": "¿QUÉ OCURRÍA EN LA SESIÓN?",
+      "visual_description": "El teatrino se cierra lentamente alrededor de una mesa vacía, con cuaderno abierto y una silla; final de misterio que invita a la segunda cápsula.",
+      "image_prompt": "shadow puppet theater, black paper cut silhouettes backlit by warm amber light, layered cut paper scenery, ornate wooden stage frame, empty ritual table, open notebook and an empty chair, unresolved mystery, vertical 9:16, no text",
+      "source_ids": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "asset_filename": "frames/scene_006.jpg",
+      "asset_type": "image",
+      "motion": "kenburns_auto",
+      "animated_hook": false
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética.",
+    "firma": "Noctámbulos"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14,
+    "subtitle_max_words": 3
+  },
+  "production_note": "Díptico Noctámbulos: cápsula 1 es el gancho narrativo; cápsula 2 explica el contexto documental y antropológico. Mantener ambas conectadas, no fusionarlas. Ilustraciones generadas deben ser reconocibles como recreaciones, nunca presentarse como fotografías o archivo real.",
+  "estado": "BORRADOR_LISTO_PARA_MONTAJE"
+}
