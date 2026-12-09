@@ -102,3 +102,15 @@ Se inspeccionaron los archivos auxiliares del proyecto `2026-12-09_eliade-ano-nu
 - `guion.md` propone jueves 10-dic-2026 a las 12:00 CDMX. Esa hora no pertenece a las ventanas activas del calendario de main (mañana 06:30–07:30, tarde 16:30–18:00; 23:30 fijo). No existe `fecha_objetivo` ni `slot_local` estructurado; no se declara conflicto exacto de fecha+slot con el 9-dic.
 - Existe `storyboard_montaje.json` (plan textual de ocho escenas), no un MP4 montado. `storyboard.json` y `storyboard_montaje.json` referencian `frames/scene_001.jpg`–`scene_008.jpg` y `export.filename=capsula.mp4`. No hay archivos de esos frames ni `capsula.mp4` dentro de la carpeta del proyecto; tampoco hay carpeta de salida para ese ID.
 - Clasificación adicional: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. No se afirma render, montaje final, programación ni publicación. No tocar ni duplicar la propuesta de main.
+
+## Hallazgo de producción preexistente: Bennu 3-dic en main
+
+La búsqueda por ID en ambas ramas encontró que `2026-12-03_bennu-fosfoesteres` no está aislado en feature:
+- **main/proyectos** y **main/cola/entrada** contienen el mismo storyboard, blob `bc93b433e5cfe9af736c59c9d7ff7121477fe983`.
+- `main/proyectos/2026-12-03_bennu-fosfoesteres/programacion.json` y su copia de cola son idénticas (blob `d8f8260724dca01cb0b0b16fd87ec13bb7b222fd`): YouTube/TikTok, `publish_at=2026-12-03T23:15:00Z` = 17:15 CDMX, ventana `tarde`, estado `programado_para_publicar`. Es una programación previa, no prueba de publicación.
+- La copia feature del mismo ID tiene narración de 147 palabras y `narrative_qa.status=FAIL`, score 43 (blob `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1`); no declara `slot_local`. Por ello se marca **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No se afirma `CONFLICTO_DE_SLOT_ENTRE_RAMAS` como hecho exacto porque falta el slot estructurado en feature; el par de slot queda **CONFLICTO_DE_SLOT_NO_DETERMINABLE**.
+- La entrada de main está anidada bajo `cola/entrada/2026-12-03_bennu-fosfoesteres/`: **NOT_DISPATCHABLE** por el selector de profundidad 1. No se modifica ni se mueve.
+- No existe `cola/estado/2026-12-03_bennu-fosfoesteres.json`: **RECEPCION_GROK_NO_CONFIRMADA**. No se crea estado.
+- No hay `salidas/2026-12-03_bennu-fosfoesteres/`, `frames/scene_001.jpg`–`scene_008.jpg` ni `capsula.mp4` en el árbol para ese proyecto: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**.
+- La búsqueda de `historial_youtube` no devolvió archivo. `data/publicaciones.json` en main llega al 24-nov y no acredita publicación de Bennu. No se infiere si la programación del 3-dic se ejecutó, falló o sigue pendiente.
+- **Decisión:** no redispatchar, no duplicar, no cancelar ni editar. La programación pasada y el resultado de publicación requieren verificación del sistema de publicación por el responsable; hasta entonces se conserva como procesamiento preexistente sin resultado confirmado.
