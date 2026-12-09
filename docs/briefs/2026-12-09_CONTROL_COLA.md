@@ -140,3 +140,34 @@ Clasificación de los siete: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No 
 - Los cinco IDs restantes sin sidecars/producción hallada son inter-arboles, rayo globular, huesos de bebé, pulpo y nubes. Sus QA FAIL permanecen bloqueados o solo en proyectos; no se promueven.
 
 No se abrieron cuentas externas ni se modificó, canceló o reprogramó ningún post. El estado de los IDs antiguos que no aparecen en el historial sigue sin poder confirmarse desde el repositorio.
+
+## Paquete nuevo en main: Noctámbulos / Pachita (Issue #17)
+
+Se inspeccionó el encargo abierto #17 (actualizado 8-dic 21:12Z) y se leyeron en frío, por separado, las narraciones concatenadas de ambos storyboards antes de consultar sus metadatos. Las fuentes adjuntas identifican el artículo de Ávalos-Flórez (2025) como análisis de representaciones/testimonios, no como validación clínica.
+
+### Cápsula 1 — `2026-12-08_noctambulos-pachita-01`
+
+- Blob: `8df3b44d51b411e38491de91b4a6da5f56d7ba59`.
+- Lectura en frío: 204 palabras; 6 escenas.
+- **FAIL / 71** — `review_basis=lectura_en_frio_solo_narracion`.
+- Checks: `pregunta_central_reconstruible=true`, `apertura_in_medias_res=true`, `progresion_por_escena=true`, `transiciones_causales=true`, `giro_cientifico_explicado=false`, `limite_evidencia_explicito=false`, `payoff_cierre_apertura=false`.
+- Flags: `GIRO_CIENTIFICO_NO_EXPLICADO`, `LIMITE_EVIDENCIA_NO_HABLADO`, `PAYOFF_INCOMPLETO`, `SEIS_ESCENAS_FUERA_DE_CONTRATO`.
+- La narración abre con una acción concreta, pero el cierre anuncia la cápsula siguiente en vez de pagar la pregunta de apertura. La distinción entre tipos de testimonio aparece, pero no se dice que esos relatos no demuestran eficacia médica.
+
+### Cápsula 2 — `2026-12-08_noctambulos-pachita-02`
+
+- Blob: `0df2d1f4eff05dfa7bcecad260196da287f2e9a2`.
+- Lectura en frío: 196 palabras; 6 escenas.
+- **FAIL / 70** — `review_basis=lectura_en_frio_solo_narracion`.
+- Checks: `pregunta_central_reconstructible=true`, `apertura_in_medias_res=false`, `progresion_por_escena=true`, `transiciones_causales=true`, `giro_cientifico_explicado=false`, `limite_evidencia_explicito=true`, `payoff_cierre_apertura=false`.
+- Flags: `APERTURA_EXPOSITIVA`, `GIRO_CIENTIFICO_NO_EXPLICADO`, `PAYOFF_INCOMPLETO`, `SEIS_ESCENAS_FUERA_DE_CONTRATO`.
+- Declara límites documentales y distingue descripción de comprobación médica, pero el estudio de 2025 solo se menciona: no se explica qué encontró ni cómo cambia la lectura de los testimonios.
+
+### Estado estructural y handoff
+
+- Ambos JSON están en `main/cola/entrada/<project_id>/storyboard.json`, un nivel anidado: **NOT_DISPATCHABLE** por el selector de profundidad 1.
+- Ambos carecen de `narrative_qa`; la revisión independiente anterior se registra aquí porque **main es solo lectura** en este corte. No se escribieron campos QA en main.
+- Ambos declaran seis escenas y `export.filename=capsula.mp4`; no hay frames, MP4, `salidas/<id>/`, `programacion.json` ni publicación para ninguno.
+- No existen `cola/estado/<project_id>.json`: **RECEPCION_GROK_NO_CONFIRMADA**.
+- La voz `Arroyo` coincide con el lock específico del issue #17. No se sustituye por JorgeNeural. El issue pide seis escenas, mientras el contrato maestro vigente pide 7–9; no se altera la decisión editorial en main. El paquete no se promueve ni se monta desde este rol.
+- El issue #17 declara montaje pendiente y prohíbe publicar/programar sin autorización. No se enviaron mensajes a Muse ni se disparó workflow.
