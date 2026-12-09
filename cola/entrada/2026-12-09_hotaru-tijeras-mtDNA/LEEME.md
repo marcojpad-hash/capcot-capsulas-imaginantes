@@ -1,0 +1,1 @@
+Paquete Hotaru mtDNA (linea_fina, pregunta). Storyboard y fuentes en proyectos/. Frames Imagine pendientes de generación HD post-QA. Montaje con edge-tts JorgeNeural +7% -2Hz. Programado 17:15 CDMX (tarde).

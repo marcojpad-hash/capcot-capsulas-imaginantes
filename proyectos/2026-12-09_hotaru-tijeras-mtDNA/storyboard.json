@@ -1,0 +1,153 @@
+{
+  "project_id": "2026-12-09_hotaru-tijeras-mtDNA",
+  "serie": "Datos y ociosidades",
+  "title": "Las tijeras que borran el ADN del padre en el esperma",
+  "titulo": "Tijeras que borran ADN paterno",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 82,
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "Science / EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1154194",
+    "estudio_doi": "10.1126/science.aei0263",
+    "fecha_publicacion": "2026-12-03",
+    "termino": "Hotaru endonuclease mtDNA sperm",
+    "fecha_consulta": "2026-12-09"
+  },
+  "estilo_id": "linea_fina",
+  "estilo_visual": "Sketch de línea fina",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.35,
+    "modo_pausas": "continuo"
+  },
+  "estructura": "pregunta",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Shimomura et al. (2026). A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance. Science.",
+      "url": "https://www.science.org/doi/10.1126/science.aei0263",
+      "doi": "10.1126/science.aei0263",
+      "accessed": "2026-12-09",
+      "supports": ["Hotaru es endonucleasa GIY-YIG que corta estructuras cruciformes en región de control del mtDNA en espermatidas elongadas de Drosophila; mutantes retienen mtDNA paterno y lo transmiten a embriones"],
+      "ref_display": "Shimomura et al. Science 2026"
+    },
+    {
+      "id": "SRC-002",
+      "cita_corta": "EurekAlert! University of Toronto (2026). The mystery of Mitochondrial Eve.",
+      "url": "https://www.eurekalert.org/news-releases/1154194",
+      "accessed": "2026-12-09",
+      "supports": ["primera evidencia de cómo se degrada mtDNA paterno en esperma; proteína Hotaru nombrada por luciérnaga"],
+      "ref_display": "EurekAlert U Toronto"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8.0,
+      "narration": "En el esperma de la mosca, unas tijeras moleculares cortan el ADN de la mitocondria del padre.",
+      "on_screen_text": "Tijeras en el esperma",
+      "visual_description": "fine line sketch of fruit fly sperm with glowing scissors cutting DNA helix inside mitochondrion",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + fruit fly elongated spermatid with molecular scissors cutting cruciform mtDNA inside mitochondrion, scientific diagram style",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Se llama Hotaru, como luciérnaga, porque los puntos brillantes de ADN mitocondrial parecían luciérnagas de noche.",
+      "on_screen_text": "Hotaru: luciérnaga",
+      "visual_description": "fine line of fireflies over DNA strands in microscopic view",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + glowing firefly-like dots of mtDNA in fly spermatid, molecular scissors nearby",
+      "source_ids": ["SRC-001", "SRC-002"],
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "noche",
+      "sfx": ["campanas"]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 11.0,
+      "narration": "La enzima reconoce la forma en cruz del ADN, no la secuencia de letras. Por eso funciona aunque el ADN muta mucho.",
+      "on_screen_text": "Corta por forma, no secuencia",
+      "visual_description": "diagram of cruciform DNA being cut by enzyme",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + cruciform DNA structure with GIY-YIG endonuclease cutting it, clean scientific sketch",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "En moscas sin Hotaru, el esperma conserva el ADN mitocondrial del padre y lo pasa al embrión.",
+      "on_screen_text": "Sin tijeras: se hereda",
+      "visual_description": "mutant sperm retaining mtDNA vs normal empty",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + comparison of normal empty mitochondria in sperm vs mutant with retained DNA dots",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "laboratorio",
+      "sfx": ["reloj"]
+    },
+    {
+      "id": "scene_005",
+      "arc": "cierre_historia",
+      "duration_seconds": 9.0,
+      "narration": "Así casi todos los eucariotas heredamos solo las mitocondrias de mamá. El mecanismo es robusto a las mutaciones.",
+      "on_screen_text": "Solo hereda mamá",
+      "visual_description": "family tree with maternal mitochondria only",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + simple lineage diagram showing maternal mtDNA inheritance only",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    },
+    {
+      "id": "scene_006",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 8.0,
+      "narration": "¿Por qué la evolución borró el ADN del padre en casi todas las especies? Esto fue Datos y ociosidades.",
+      "on_screen_text": "¿Por qué solo de mamá?",
+      "visual_description": "question mark over sperm and egg",
+      "image_prompt": "fine line pencil illustration on white paper, precise thin strokes, subtle graphite shading, minimal composition, vertical 9:16, no text + sperm and egg with question mark, maternal mitochondria highlighted",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_006.jpg",
+      "ambiente": "viento",
+      "sfx": ["pluma"]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  },
+  "capas": [
+    {
+      "tipo": "mapa",
+      "region": [-80, -79, 43, 44],
+      "puntos": [{"lon": -79.4, "lat": 43.66, "etiqueta": "Toronto"}]
+    },
+    {
+      "tipo": "dato",
+      "valor": "0 mtDNA paterno en esperma maduro normal",
+      "etiqueta": "Herencia uniparental",
+      "fuente": "SRC-001"
+    }
+  ]
+}
