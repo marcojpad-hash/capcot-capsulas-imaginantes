@@ -66,3 +66,29 @@
 5. Solo después seleccionar candidato y redactar en `proyectos/<project_id>/storyboard.json`; la auditoría narrativa independiente seguirá siendo una compuerta separada.
 
 **Estado final del radar:** EJECUTADO como búsqueda preliminar; contenido del brief sujeto a verificación primaria completa. No se creó storyboard, no se promovió a cola, no se generaron medios y no se publicó ni programó.
+
+## Actualización de fuentes primarias — 2026-12-09
+
+La búsqueda posterior permitió recuperar las páginas individuales de dos artículos que el radar inicial solo había identificado en el índice editorial. Esto mejora la trazabilidad, pero **no sustituye la comprobación Crossref/resolvedor**: el endpoint Crossref y doi.org devolvieron `URL is not accessible via this tool` en esta sesión. Se conserva el estado `PENDING_CROSSREF`; no se autoriza storyboard ni handoff por esta actualización.
+
+### Candidato 3 — tardígrados y anhidrobiosis
+
+- **Página primaria individual:** https://www.nature.com/articles/s41586-026-11365-y
+- **DOI declarado por Nature:** 10.1038/s41586-026-11365-y.
+- **Corroboración bibliográfica:** PubMed, PMID 43127039, registra el mismo DOI y fecha de publicación 2026-12-02: https://pubmed.ncbi.nlm.nih.gov/43127039/
+- **OBSERVADO en el artículo:** modelo ex vivo de células de almacenamiento de *Ramazzottius varieornatus*; el citoplasma ya presenta alta densidad antes de deshidratarse; la mayoría de los ribosomas permanece en estado inhibido y una pequeña fracción se reactiva transitoriamente durante la rehidratación. El trabajo relaciona ese pulso de traducción con la recuperación celular.
+- **LÍMITE:** el modelo es de células aisladas/ex vivo de una especie; no equivale a demostrar que todo el organismo use exactamente el mismo mecanismo en todas las condiciones.
+- **Estado:** DOI visible en editor y PubMed; Crossref/resolvedor pendiente.
+
+### Candidato 4 — cooperación entre hongo, bacteria y planta
+
+- **Página primaria individual:** https://www.nature.com/articles/s41586-026-11358-x
+- **DOI declarado por Nature:** 10.1038/s41586-026-11358-x.
+- **Corroboración bibliográfica:** PubMed, PMID 43127056, registra el mismo DOI y fecha de publicación 2026-12-02: https://pubmed.ncbi.nlm.nih.gov/43127056/
+- **OBSERVADO en el artículo:** el hongo endófito *Colletotrichum tofieldiae* favorece el crecimiento vegetal bajo limitación de nitrógeno; el trazado isotópico respalda transferencia directa de nitrógeno mediada por el hongo. Las hifas sirven además como conducto para *Paraburkholderia monticola*, que degrada aminoácidos y favorece la adquisición de nitrógeno; ambos microorganismos limitan recíprocamente su colonización.
+- **LÍMITE:** los resultados dependen de especies, condiciones y ensayos concretos de campo/laboratorio; no prometen que cualquier inoculante reduzca fertilizantes en cualquier cultivo o suelo. El artículo declara una solicitud de patente relacionada con el uso de Ct4 y Pam10 como inoculantes.
+- **Estado:** DOI visible en editor y PubMed; Crossref/resolvedor pendiente.
+
+### Decisión operativa
+
+Los dos artículos ya tienen URL primaria individual y metadatos DOI concordantes entre editor y PubMed. No se marca Crossref como verificado. El candidato tardígrado ofrece un mecanismo celular visualizable y un límite experimental claro; el candidato de cooperación microbiana ofrece un arco de tres participantes y trazado isotópico. Ambos siguen siendo candidatos, no selección editorial. La creación de storyboard continúa bloqueada hasta cerrar Crossref/resolvedor y reconciliar fecha+slot, rotación, producción previa y programación.
