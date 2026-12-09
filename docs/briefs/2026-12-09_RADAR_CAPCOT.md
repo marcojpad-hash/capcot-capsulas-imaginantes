@@ -92,3 +92,28 @@ La búsqueda posterior permitió recuperar las páginas individuales de dos art�
 ### Decisión operativa
 
 Los dos artículos ya tienen URL primaria individual y metadatos DOI concordantes entre editor y PubMed. No se marca Crossref como verificado. El candidato tardígrado ofrece un mecanismo celular visualizable y un límite experimental claro; el candidato de cooperación microbiana ofrece un arco de tres participantes y trazado isotópico. Ambos siguen siendo candidatos, no selección editorial. La creación de storyboard continúa bloqueada hasta cerrar Crossref/resolvedor y reconciliar fecha+slot, rotación, producción previa y programación.
+
+## Ingesta de tendencias y quinto candidato — 2026-12-09
+
+### RSS y respaldo oficial
+
+- Se leyó `scripts/tendencias.py`: los feeds configurados incluyen ScienceDaily (ciencia/salud/espacio), Phys.org, NASA, ESA, Nature, EurekAlert, SINC y UNAM Global; Google Trends RSS usa `geo=MX`.
+- No se ejecutó el script: esta sesión no tiene runtime conectado al repositorio. Al abrir directamente los endpoints `https://trends.google.com/trending/rss?geo=MX`, `https://www.sciencedaily.com/rss/top/science.xml` y `https://phys.org/rss-feed/`, la herramienta devolvió literalmente `URL is not accessible via this tool`. Esto no se presenta como un error de ejecución Python.
+- **Respaldo oficial Google Trends México:** https://trends.google.com/trending?geo=MX — vista “Past 24 hours”. La mayoría de tendencias visibles fueron deportivas o locales; la señal científica identificable fue “telescopio espacial Nancy Grace Roman”, 500+ búsquedas y actividad indicada aproximadamente una hora antes de la consulta. Se registra como señal, no como selección editorial.
+- **Respaldo científico oficial:** página “Top Science News” de ScienceDaily con noticias del 8-dic y archivo de NASA Science con entradas del 8-dic. Se usaron para descubrir el candidato siguiente; la fuente primaria del artículo se verificó por separado.
+
+### 5. El viento solar recibe energía en distintas etapas
+
+- **Estudio primario:** “Measured Energy Exchange in Coronal-hole Solar Wind from Its Solar Origins to the Heliosphere”, *The Astrophysical Journal* 1013, 87; publicado el 7-dic-2026.
+- **Página del editor:** https://iopscience.iop.org/article/10.3847/1538-4357/aeb260
+- **DOI declarado por el editor:** 10.3847/1538-4357/aeb260 — Crossref/resolvedor aún pendiente.
+- **OBSERVADO en el resumen primario:** combina observaciones remotas coordinadas desde tierra y espacio con mediciones in situ; deriva parámetros del plasma y un presupuesto energético en el origen coronal del flujo, a 1.05 radios solares, y lo calcula de forma independiente más allá de la superficie de Alfvén.
+- **Contexto de descubrimiento:** el resumen de CfA difundido por ScienceDaily atribuye un papel a ondas acústicas en la zona baja y a ondas de Alfvén en etapas posteriores. La narración no debe convertir esto en “misterio resuelto”: la propia fuente divulgativa indica que aún se estudian la velocidad de esas ondas y la rapidez con que transfieren energía.
+- **LÍMITE:** es un análisis de un flujo y una campaña coordinada; no demuestra que todos los flujos solares sigan exactamente la misma secuencia.
+- **Estado:** CANDIDATO; fuente primaria individual disponible; DOI visible en el editor; Crossref/resolvedor pendiente.
+
+### Recuento del radar
+
+Quedan cinco candidatos en el radar, dentro del rango solicitado: metilación y envejecimiento; ondas de rarefacción; anhidrobiosis de tardígrados; cooperación hongo-bacteria-planta; intercambio energético del viento solar. Google Trends se conserva como señal secundaria y no se fuerza una relación entre búsquedas y mérito científico.
+
+**Decisión sin cambio:** no se redacta storyboard ni se reserva slot hasta completar DOI/Crossref/resolvedor y reconciliar fecha+slot con main, rotación, cola y programación.
