@@ -94,3 +94,11 @@ Los JSON de `data/` se mantuvieron en solo lectura. Sus cortes no cubren el 9-di
 - **Feature:** `data/rotacion.json` termina en 2026-10-31 (27 registros); `data/publicaciones.json` termina en 2026-10-31 (22 registros); `data/temas_del_dia.json` termina en 2026-10-28.
 - **Main:** `data/rotacion.json` termina en 2026-11-21 (39 registros); `data/publicaciones.json` termina en 2026-11-24 (62 registros); `data/temas_del_dia.json` termina en 2026-10-28; `data/horarios.json` declara actualización 2026-11-23.
 - **Implicación:** estos registros no prueban unicidad ni ocupación/liberación de un slot el 9-dic. El storyboard de main del 9-dic tampoco declara `slot_local`. La decisión NO_CREAR_STORYBOARD se mantiene; no se altera ningún JSON de datos.
+
+## Precisión de la propuesta que aparece en main — 2026-12-09
+
+Se inspeccionaron los archivos auxiliares del proyecto `2026-12-09_eliade-ano-nuevo-crea-mundo` en `main`:
+- `metadata.json` declara explícitamente “PROPUESTA — no programar / sin render”; `storyboard.json` dice “PROPUESTA — sin render, sin subir, sin programar”.
+- `guion.md` propone jueves 10-dic-2026 a las 12:00 CDMX. Esa hora no pertenece a las ventanas activas del calendario de main (mañana 06:30–07:30, tarde 16:30–18:00; 23:30 fijo). No existe `fecha_objetivo` ni `slot_local` estructurado; no se declara conflicto exacto de fecha+slot con el 9-dic.
+- Existe `storyboard_montaje.json` (plan textual de ocho escenas), no un MP4 montado. `storyboard.json` y `storyboard_montaje.json` referencian `frames/scene_001.jpg`–`scene_008.jpg` y `export.filename=capsula.mp4`. No hay archivos de esos frames ni `capsula.mp4` dentro de la carpeta del proyecto; tampoco hay carpeta de salida para ese ID.
+- Clasificación adicional: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. No se afirma render, montaje final, programación ni publicación. No tocar ni duplicar la propuesta de main.
