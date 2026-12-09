@@ -177,5 +177,4 @@ Se inspeccionó el encargo abierto #17 (actualizado 8-dic 21:12Z) y se leyeron e
 - **#17 — Noctámbulos/Pachita:** actualizado 8-dic; guiones y fuentes entregados, montaje pendiente. QA frío de ambas narraciones FAIL (ver arriba); no se montó ni se publicó.
 - **#16 — Pendientes Imaginantes 25-nov:** sigue abierto, sin comentarios. Pide 17 MP4, 10 resubidas TikTok y una subida Pancho EN. Son envíos/publicaciones externos; no se ejecutan sin autorización expresa y este run no abrió ni operó cuentas externas.
 - **#11 — Auditoría cuásares:** sigue abierto, 10 comentarios; últimos comentarios del 16-nov enlazan PR #12 y #13 y artefacto `AUDITORIA.md`. No se repitió la auditoría ni se modificó el issue.
-- En `motor-u6-storage` no hay Issues abiertos propios en la consulta actual. El bus #465 de `agente-cero-costo` sigue abierto, actualizado 3-dic; último comentario: 0 casos F007 independientes, custodia pendiente.
 
