@@ -1,0 +1,82 @@
+# Control de cola CAPCOT — 2026-12-09
+
+**Rama auditada:** `feature/capcot-video-discovery-continuity`  
+**Corte:** 2026-12-09, 06:03–06:20 CDMX  
+**Tipo:** auditoría de staging, backlog y handoff. No se generaron medios ni se publicó.
+
+## 1. Fecha actual y ocupación
+
+- Existe `docs/briefs/2026-12-09_RADAR_CAPCOT.md`; se enriqueció con páginas primarias individuales de tardígrados y cooperación hongo-bacteria. El radar sigue siendo investigación preliminar, no selección ni paquete.
+- En la rama feature hay **0** storyboards con ID `2026-12-09`; el último storyboard de proyectos es `2026-12-03_bennu-fosfoesteres`.
+- En `main` existe `proyectos/2026-12-09_eliade-ano-nuevo-crea-mundo/storyboard.json` (blob `a869762ee9bcde957ad773dafe3b3ee04cc74d05`). No contiene `fecha_objetivo`, `slot_local` ni campo equivalente de ventana. Por tanto, no se puede certificar que el slot del 9-dic esté libre ni declarar conflicto exacto de fecha+slot: **SLOT_NO_RECONCILIABLE_MAIN_SIN_SLOT_LOCAL**. No se crea storyboard en feature ni se reserva slot.
+- No se encontraron salidas ni registros de publicación del 9-dic en main o feature.
+
+## 2. Inventario de staging y recepción
+
+Inventario de la rama feature:
+- `proyectos/`: 99 storyboard JSON.
+- `cola/entrada/`: cero JSON planos; un único paquete anidado, `2026-11-09_dato-robot-ensambla-orbita/storyboard.json`.
+- `cola/estado/`: directorio/archivos ausentes (0 estados).
+- `cola/bloqueados/`: 168 rutas/elementos.
+- `salidas/`: 560 rutas/elementos; sin salida fechada 2026-12-09.
+- `docs/briefs/`: 96 rutas/elementos; radar 9-dic presente.
+- `publicaciones/`: directorio ausente; `data/publicaciones.json` consultado en solo lectura.
+
+Para los 99 storyboard de proyectos, la ausencia completa de `cola/estado/<project_id>.json` implica **RECEPCION_GROK_NO_CONFIRMADA**. No se crearon ni modificaron estados Grok.
+
+### Paquete heredado 2026-11-09
+
+- Ruta anidada `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json`.
+- **NOT_DISPATCHABLE:** el workflow escucha `cola/entrada/*.json`; el selector manual busca `-maxdepth 1`. El paquete está un nivel más profundo y no es candidato de ese selector.
+- Marker `handoffs/grok_inbox/2026-11-09_dato-robot-ensambla-orbita.json`: `status=pending`, `receipt_id=repo-2026-11-09_dato-robot-ensambla-orbita-7ea62b5e0081`. Esto es un marker de buzón, no acuse de lectura por Grok.
+- El estado individual sigue ausente: **RECEPCION_GROK_NO_CONFIRMADA**. No se redispatcha ni se mueve.
+
+## 3. Revisión narrativa del backlog 5–7 nov
+
+Se releeyeron los 12 storyboard de la instrucción de auditoría vigente y se cotejaron sus valores machine-readable con el control del 8-dic. Resultado sin cambios:
+
+| Project ID | QA | Score | Blob actual |
+|---|---:|---:|---|
+| 2026-11-05_kids-dia-en-venus | PASS | 88 | `3660c16f866d6ec74471e6ad88e640ea7df7df1d` |
+| 2026-11-05_comida-palomitas | FAIL | 82 | `8c913dc8ad16b005735da9ebe882206d285c96bf` |
+| 2026-11-05_inter-arboles-se-comunican | FAIL | 78 | `05618f1d5d2cd8f713ee43ac802bcfb04bb9bb1d` |
+| 2026-11-05_inter-rayo-globular | FAIL | 81 | `5cd02d9a5d21ecdbd416a2858e433395cb9acc63` |
+| 2026-11-06_kids-ballena-azul-corazon | FAIL | 80 | `37eda55883011c0f7a2ec022c43e880d33b58313` |
+| 2026-11-06_comida-aguacate-negro | FAIL | 79 | `d63b2afcbf22a579b7d5d8ced11265aca8b3dc2a` |
+| 2026-11-06_inter-ranas-congeladas | FAIL | 83 | `84585c042be07fa1ea52f1c9de310e83a1105f16` |
+| 2026-11-06_inter-arena-cantante | PASS | 94 | `386ad015311e277782a09f82a72b7e1118b72e69` |
+| 2026-11-07_kids-huesos-bebe | FAIL | 82 | `981f384d44db08469ef8290b988b96fd26bc4cd0` |
+| 2026-11-07_comida-hielo-caliente | FAIL | 81 | `fe8baf47a0e97f4c3607a187f6bac5524546e875` |
+| 2026-11-07_inter-pulpo-suenos | FAIL | 72 | `89080ebda22783403d5d8033d52c93dd00bc5fde` |
+| 2026-11-07_inter-nubes-pesan | FAIL | 78 | `190090e434d16acb4126e83d86fea17ad6e8f4e6` |
+
+Balance: **2 PASS / 10 FAIL**. Los dos PASS no se promueven: no hay verificación estructural completa, DOI/Crossref con `--check-doi`, ni compuertas de producción/slot acreditadas. Los diez FAIL permanecen fuera de cola. No se repitió QA ni se reescribió narración.
+
+## 4. Últimos storyboards del backlog
+
+Lectura en frío de narración concatenada ya existente, cotejada con el QA registrado:
+
+| Project ID | QA existente | Score | Palabras de narración | Dictamen |
+|---|---:|---:|---:|---|
+| 2026-12-01_diversidad-resiliencia-bosques | FAIL | 78 | 196 | Giro científico no explicado suficientemente; stakes insuficientes. |
+| 2026-12-01_elefantes-huerfanos-integracion-social | PASS | 88 | 189 | Pregunta, comparación, asociación social y límites de causalidad/generalización reconstruibles. |
+| 2026-12-02_mineria-pm25-regional | FAIL | 78 | 188 | Contraste regional presente, mecanismo del giro no explicado. |
+| 2026-12-03_bennu-fosfoesteres | FAIL | 43 | 147 | Apertura no in medias res, transiciones débiles, límite de evidencia ausente y payoff incompleto. |
+
+Los cuatro tienen ocho escenas. No se repitió ni sobrescribió `narrative_qa`; el PASS de elefantes se conserva porque el registro existente satisface el umbral. No se ejecutó el validador estructural real en esta sesión; estos dictámenes no equivalen a aptitud de handoff.
+
+## 5. Workflow y Actions
+
+- Leído `.github/workflows/capcot-grok-dispatch.yml`: trigger por push limitado a `cola/entrada/*.json`; el selector manual usa profundidad 1. No procesa el paquete anidado de 9-nov.
+- La consulta de Actions por rama muestra como run más reciente visible `validar-kuroshio.yml`, run `46526348748`, concluido success el 30-nov-2026 22:22:12Z. No es dispatch ni recepción Grok.
+- No se disparó ningún workflow ni se envió payload.
+- No se inspeccionaron valores de secretos. No se creó ni modificó `cola/estado/`.
+
+## 6. Decisión de este corte
+
+- **EJECUTADO:** inventario de proyectos, cola, bloqueados, estados, salidas, briefs, data y publicaciones; revisión de los 12 IDs 5–7 nov; lectura narrativa de los cuatro storyboards más recientes; inspección del workflow y Actions.
+- **EJECUTADO y VERIFICADO:** actualización de `2026-12-09_RADAR_CAPCOT.md` con dos páginas primarias individuales, DOI declarados por Nature y corroboración PubMed. Commit `133e9462b99dccb9901b4a61dd17638876a46ef0`; blob releído `bfedabe05aac9674c9e4e5627a674a76496117ff`.
+- **PENDIENTE:** Crossref/resolvedor para ambos DOI. Respuesta literal de la herramienta: `URL is not accessible via this tool`.
+- **PENDIENTE:** slot 9-dic, porque el storyboard de main no declara `slot_local` ni `fecha_objetivo`.
+- **NO PROMOVER:** no hay storyboard del 9-dic en feature; los paquetes anteriores no superan todas las compuertas; el único paquete en cola es NOT_DISPATCHABLE.
+- **Sin cambios:** no se modificaron `data/*.json`, main, secretos, permisos, estados Grok, medios, publicaciones ni decisiones editoriales.
