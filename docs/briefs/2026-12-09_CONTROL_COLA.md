@@ -80,3 +80,10 @@ Los cuatro tienen ocho escenas. No se repitió ni sobrescribió `narrative_qa`; 
 - **PENDIENTE:** slot 9-dic, porque el storyboard de main no declara `slot_local` ni `fecha_objetivo`.
 - **NO PROMOVER:** no hay storyboard del 9-dic en feature; los paquetes anteriores no superan todas las compuertas; el único paquete en cola es NOT_DISPATCHABLE.
 - **Sin cambios:** no se modificaron `data/*.json`, main, secretos, permisos, estados Grok, medios, publicaciones ni decisiones editoriales.
+
+## Actualización posterior de investigación — 2026-12-09
+
+- Se leyó `scripts/tendencias.py` para identificar los feeds oficiales configurados. No se ejecutó el script por ausencia de runtime conectado al repositorio.
+- La apertura directa de Google Trends RSS México, ScienceDaily `top/science.xml` y Phys.org RSS devolvió literalmente `URL is not accessible via this tool`. Se consultó como respaldo la página oficial Google Trends Trending Now México (últimas 24 h) y páginas oficiales de ScienceDaily/NASA. Se identificó “telescopio espacial Nancy Grace Roman” con 500+ búsquedas como señal secundaria, sin forzarla como tema científico.
+- Se añadió un quinto candidato al radar: intercambio energético del viento solar, *The Astrophysical Journal* 1013, 87, publicado 7-dic-2026; página primaria del editor y DOI declarado 10.3847/1538-4357/aeb260. Crossref/resolvedor sigue pendiente.
+- **Segundo cambio ejecutado y verificado:** commit `7f516f0e03ec0cfbbfead807740c4b35f47458e4`; blob de lectura de vuelta `6883fd765444fb11cb028a0ce429d7e254a93e8d`. El radar conserva cinco candidatos y la decisión NO_CREAR_STORYBOARD.
