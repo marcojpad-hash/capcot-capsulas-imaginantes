@@ -1,210 +1,56 @@
-# Control de cola CAPCOT — 2026-12-09
 
-**Rama auditada:** `feature/capcot-video-discovery-continuity`  
-**Corte:** 2026-12-09, 06:03–06:20 CDMX  
-**Tipo:** auditoría de staging, backlog y handoff. No se generaron medios ni se publicó.
 
-## 1. Fecha actual y ocupación
+---
 
-- Existe `docs/briefs/2026-12-09_RADAR_CAPCOT.md`; se enriqueció con páginas primarias individuales de tardígrados y cooperación hongo-bacteria. El radar sigue siendo investigación preliminar, no selección ni paquete.
-- En la rama feature hay **0** storyboards con ID `2026-12-09`; el último storyboard de proyectos es `2026-12-03_bennu-fosfoesteres`.
-- En `main` existe `proyectos/2026-12-09_eliade-ano-nuevo-crea-mundo/storyboard.json` (blob `a869762ee9bcde957ad773dafe3b3ee04cc74d05`). No contiene `fecha_objetivo`, `slot_local` ni campo equivalente de ventana. Por tanto, no se puede certificar que el slot del 9-dic esté libre ni declarar conflicto exacto de fecha+slot: **SLOT_NO_RECONCILIABLE_MAIN_SIN_SLOT_LOCAL**. No se crea storyboard en feature ni se reserva slot.
-- No se encontraron salidas ni registros de publicación del 9-dic en main o feature.
+## Addendum de auditoría — 2026-12-09, corte 15:08 CDMX
 
-## 2. Inventario de staging y recepción
+### Alcance y fuente
 
-Inventario de la rama feature:
-- `proyectos/`: 99 storyboard JSON.
-- `cola/entrada/`: cero JSON planos; un único paquete anidado, `2026-11-09_dato-robot-ensambla-orbita/storyboard.json`.
-- `cola/estado/`: directorio/archivos ausentes (0 estados).
-- `cola/bloqueados/`: 168 rutas/elementos.
-- `salidas/`: 560 rutas/elementos; sin salida fechada 2026-12-09.
-- `docs/briefs/`: 96 rutas/elementos; radar 9-dic presente.
-- `publicaciones/`: directorio ausente; `data/publicaciones.json` consultado en solo lectura.
+Relectura desde GitHub de la rama `feature/capcot-video-discovery-continuity`. Se consultaron de nuevo el contrato operativo, Plan Maestro, Receta, Guía, Flujo Externo, contrato Grok, QA narrativo, workflow de dispatch, validador, registro editorial, plantilla/catálogo y registros `data/` disponibles. No se ejecutó producción, publicación, programación ni consumo de créditos. No se modificó `data/*.json`, `main`, estados Grok ni decisiones editoriales.
 
-Para los 99 storyboard de proyectos, la ausencia completa de `cola/estado/<project_id>.json` implica **RECEPCION_GROK_NO_CONFIRMADA**. No se crearon ni modificaron estados Grok.
+### Briefs, proyectos y cola
 
-### Paquete heredado 2026-11-09
+- El brief del día existe: `docs/briefs/2026-12-09_RADAR_CAPCOT.md`, blob `6883fd765444fb11cb028a0ce429d7e254a93e8d`. Su decisión explícita sigue siendo `NO_CREAR_STORYBOARD`: DOI/Crossref y slot no están cerrados.
+- El control del día ya existía; este addendum se incorpora al mismo documento, no se crea un segundo reporte.
+- La carpeta `proyectos/` devuelve 112 entradas de directorio en el árbol actual. Los IDs fechados más recientes siguen siendo los cuatro del 1–3 dic enumerados en el corte anterior; no aparece un proyecto fechado 9-dic ni un storyboard posterior a `2026-12-03_bennu-fosfoesteres`. El número de directorios no se presenta como número de storyboards: hay respaldos, demos y lotes auxiliares.
+- `cola/entrada/` contiene una sola carpeta de paquete: `2026-11-09_dato-robot-ensambla-orbita/`; no hay JSON plano `cola/entrada/*.json`. Dentro se releyó `storyboard.json` (blob `fac47f592abdb6f6ea129bd242095da287a53595`), además de `ESTADO_EJECUCION.md`, `PARA_GROK.md`, `fuentes.md` y `frames/`.
+- `frames/` contiene únicamente `.gitkeep` (blob vacío); no es un medio. El storyboard está anidado un nivel bajo `cola/entrada/<project_id>/storyboard.json`.
+- No existe `cola/estado/` en esta rama. Para los proyectos vigentes revisados y el paquete heredado: **RECEPCION_GROK_NO_CONFIRMADA**. El marker en `handoffs/grok_inbox/` tiene `status=pending`; solo acredita la escritura del marker, no lectura ni aceptación de Grok.
+- El estado de ejecución del paquete 9-nov conserva `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`, YouTube ID `ZG4iQgmWrLI`, programación histórica 21-nov 19:00 CDMX y discrepancias ya documentadas. El árbol feature solo conserva storyboard/documentos y `.gitkeep`; los medios binarios no están en esta rama. No redispatchar.
 
-- Ruta anidada `cola/entrada/2026-11-09_dato-robot-ensambla-orbita/storyboard.json`.
-- **NOT_DISPATCHABLE:** el workflow escucha `cola/entrada/*.json`; el selector manual busca `-maxdepth 1`. El paquete está un nivel más profundo y no es candidato de ese selector.
-- Marker `handoffs/grok_inbox/2026-11-09_dato-robot-ensambla-orbita.json`: `status=pending`, `receipt_id=repo-2026-11-09_dato-robot-ensambla-orbita-7ea62b5e0081`. Esto es un marker de buzón, no acuse de lectura por Grok.
-- El estado individual sigue ausente: **RECEPCION_GROK_NO_CONFIRMADA**. No se redispatcha ni se mueve.
+### Dispatchabilidad
 
-## 3. Revisión narrativa del backlog 5–7 nov
+Workflow releído: `.github/workflows/capcot-grok-dispatch.yml`, blob `47bbd228cfce5a1d402dc952e283e8d0f8e37030`.
 
-Se releeyeron los 12 storyboard de la instrucción de auditoría vigente y se cotejaron sus valores machine-readable con el control del 8-dic. Resultado sin cambios:
+- Trigger push: path exacto `cola/entrada/*.json`.
+- Selector de workflow_dispatch: `find cola/entrada -maxdepth 1 -type f -name '*.json'`.
+- Selector por ID: construye `cola/entrada/<project_id>.json`.
+- No recorre `cola/entrada/<project_id>/storyboard.json`.
 
-| Project ID | QA | Score | Blob actual |
-|---|---:|---:|---|
-| 2026-11-05_kids-dia-en-venus | PASS | 88 | `3660c16f866d6ec74471e6ad88e640ea7df7df1d` |
-| 2026-11-05_comida-palomitas | FAIL | 82 | `8c913dc8ad16b005735da9ebe882206d285c96bf` |
-| 2026-11-05_inter-arboles-se-comunican | FAIL | 78 | `05618f1d5d2cd8f713ee43ac802bcfb04bb9bb1d` |
-| 2026-11-05_inter-rayo-globular | FAIL | 81 | `5cd02d9a5d21ecdbd416a2858e433395cb9acc63` |
-| 2026-11-06_kids-ballena-azul-corazon | FAIL | 80 | `37eda55883011c0f7a2ec022c43e880d33b58313` |
-| 2026-11-06_comida-aguacate-negro | FAIL | 79 | `d63b2afcbf22a579b7d5d8ced11265aca8b3dc2a` |
-| 2026-11-06_inter-ranas-congeladas | FAIL | 83 | `84585c042be07fa1ea52f1c9de310e83a1105f16` |
-| 2026-11-06_inter-arena-cantante | PASS | 94 | `386ad015311e277782a09f82a72b7e1118b72e69` |
-| 2026-11-07_kids-huesos-bebe | FAIL | 82 | `981f384d44db08469ef8290b988b96fd26bc4cd0` |
-| 2026-11-07_comida-hielo-caliente | FAIL | 81 | `fe8baf47a0e97f4c3607a187f6bac5524546e875` |
-| 2026-11-07_inter-pulpo-suenos | FAIL | 72 | `89080ebda22783403d5d8033d52c93dd00bc5fde` |
-| 2026-11-07_inter-nubes-pesan | FAIL | 78 | `190090e434d16acb4126e83d86fea17ad6e8f4e6` |
+Resultado para el único paquete encontrado: **NOT_DISPATCHABLE**, evidencia de ruta anidada y ausencia de JSON plano. No se ejecutó ni disparó el workflow. El listado de Actions/logs no pudo recuperarse con el conector en este corte; por tanto no se inventa un error de ejecución ni se afirma que faltan secretos. Nombres de secretos no inspeccionados.
 
-Balance: **2 PASS / 10 FAIL**. Los dos PASS no se promueven: no hay verificación estructural completa, DOI/Crossref con `--check-doi`, ni compuertas de producción/slot acreditadas. Los diez FAIL permanecen fuera de cola. No se repitió QA ni se reescribió narración.
+### Revisión narrativa y estructural
 
-## 4. Últimos storyboards del backlog
+- Los 12 IDs del lote 5–7 nov conservan los resultados del control releído de las 06:03–06:20: **2 PASS / 10 FAIL**. PASS: `2026-11-05_kids-dia-en-venus` 88 y `2026-11-06_inter-arena-cantante` 94. FAIL: palomitas 82; árboles 78; rayo globular 81; ballena azul 80; aguacate 79; ranas 83; huesos bebé 82; hielo caliente 81; pulpo 72; nubes 78. No se repitió lectura narrativa ya registrada; ninguno se promueve porque faltan compuertas estructurales/DOI y hay guardias de producción preexistente para parte del lote.
+- `2026-11-18_dato-catorce-campos-hidrotermales` fue releído. Blob `912fb2222ea5106d763c9e94bd95d9f9d66ebe41`; narrative_qa exacto: **FAIL / 68**, cuatro flags. La narración enumera hallazgos sin una pregunta central sostenida ni progresión causal suficiente. Permanece en `proyectos/`; no se reescribe ni se promueve.
+- `2026-12-03_bennu-fosfoesteres` fue releído. Blob `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1`; narrative_qa exacto: **FAIL / 43**. Ocho escenas, 147 palabras; duración declarada 85 s y cortinilla de 6 s; `approved_assets=[]`; `export.render_status=NOT_GENERATED`. Bloqueos: narración por debajo de 170 palabras, apertura no in medias res, transiciones débiles, límite de evidencia ausente y payoff incompleto. No contiene `narrative_contract`; por tanto tampoco satisface el contrato estructural vigente. No se reescribe ni se promueve.
+- Los cuatro proyectos 1–3 dic evaluados en el corte anterior conservan sus QA/statuses de archivo; no se recalculan ni se alteran en este addendum. Para Bennu 3-dic hay además programación/entrada preexistente en main, por lo que aplica **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. La programación en main no confirma recepción formal de Grok.
 
-Lectura en frío de narración concatenada ya existente, cotejada con el QA registrado:
+### Procesador, datos y registro editorial
 
-| Project ID | QA existente | Score | Palabras de narración | Dictamen |
-|---|---:|---:|---:|---|
-| 2026-12-01_diversidad-resiliencia-bosques | FAIL | 78 | 196 | Giro científico no explicado suficientemente; stakes insuficientes. |
-| 2026-12-01_elefantes-huerfanos-integracion-social | PASS | 88 | 189 | Pregunta, comparación, asociación social y límites de causalidad/generalización reconstruibles. |
-| 2026-12-02_mineria-pm25-regional | FAIL | 78 | 188 | Contraste regional presente, mecanismo del giro no explicado. |
-| 2026-12-03_bennu-fosfoesteres | FAIL | 43 | 147 | Apertura no in medias res, transiciones débiles, límite de evidencia ausente y payoff incompleto. |
+- `docs/FLUJO_EXTERNO.md` confirma que `procesar_cola.py` selecciona solo entradas cuya fecha coincide con `--fecha`; no consume automáticamente la cola histórica más antigua.
+- `scripts/registro_editorial.py` no es inventario completo: el código enumera proyectos/cola/salidas y tiene un lector específico de handoffs, pero no convierte marker pending en recepción. Se mantiene la inspección directa de `handoffs/grok_inbox/` y profundidades anidadas.
+- Los JSON de `data/` siguen siendo históricos/incompletos para certificar rotación del 9-dic. Se mantienen solo lectura. No se declara unicidad ni slot libre por ausencia de registros.
+- El brief del 9-dic continúa siendo propuesta de investigación, no selección, recepción, producción, QA ni publicación.
 
-Los cuatro tienen ocho escenas. No se repitió ni sobrescribió `narrative_qa`; el PASS de elefantes se conserva porque el registro existente satisface el umbral. No se ejecutó el validador estructural real en esta sesión; estos dictámenes no equivalen a aptitud de handoff.
+### Pull requests
 
-## 5. Workflow y Actions
+- PR #15, `fix/capcot-map-coordinate-types-20261122` → base `feature/capcot-video-discovery-continuity`, sigue OPEN/NOT MERGED (actualizado 24-nov según metadata releída). Toca solo `scripts/validar_storyboard.py` y `tests/test_validar_storyboard_textual.py`; endurece tipos de coordenadas/bounds y conexión HTTPS Crossref. La descripción declara pruebas unitarias pendientes. No modifica storyboards, cola, ledger, workflow ni contratos.
+- PR #14 no apareció en la lista viva de PR abiertos consultada; no se presume integrado ni se declara su estado actual sin respuesta específica de GitHub. El corte histórico de 20-nov no sustituye una comprobación de merge/estado concluyente.
 
-- Leído `.github/workflows/capcot-grok-dispatch.yml`: trigger por push limitado a `cola/entrada/*.json`; el selector manual usa profundidad 1. No procesa el paquete anidado de 9-nov.
-- La consulta de Actions por rama muestra como run más reciente visible `validar-kuroshio.yml`, run `46526348748`, concluido success el 30-nov-2026 22:22:12Z. No es dispatch ni recepción Grok.
-- No se disparó ningún workflow ni se envió payload.
-- No se inspeccionaron valores de secretos. No se creó ni modificó `cola/estado/`.
+### Ejecución técnica y decisión
 
-## 6. Decisión de este corte
-
-- **EJECUTADO:** inventario de proyectos, cola, bloqueados, estados, salidas, briefs, data y publicaciones; revisión de los 12 IDs 5–7 nov; lectura narrativa de los cuatro storyboards más recientes; inspección del workflow y Actions.
-- **EJECUTADO y VERIFICADO:** actualización de `2026-12-09_RADAR_CAPCOT.md` con dos páginas primarias individuales, DOI declarados por Nature y corroboración PubMed. Commit `133e9462b99dccb9901b4a61dd17638876a46ef0`; blob releído `bfedabe05aac9674c9e4e5627a674a76496117ff`.
-- **PENDIENTE:** Crossref/resolvedor para ambos DOI. Respuesta literal de la herramienta: `URL is not accessible via this tool`.
-- **PENDIENTE:** slot 9-dic, porque el storyboard de main no declara `slot_local` ni `fecha_objetivo`.
-- **NO PROMOVER:** no hay storyboard del 9-dic en feature; los paquetes anteriores no superan todas las compuertas; el único paquete en cola es NOT_DISPATCHABLE.
-- **Sin cambios:** no se modificaron `data/*.json`, main, secretos, permisos, estados Grok, medios, publicaciones ni decisiones editoriales.
-
-## Actualización posterior de investigación — 2026-12-09
-
-- Se leyó `scripts/tendencias.py` para identificar los feeds oficiales configurados. No se ejecutó el script por ausencia de runtime conectado al repositorio.
-- La apertura directa de Google Trends RSS México, ScienceDaily `top/science.xml` y Phys.org RSS devolvió literalmente `URL is not accessible via this tool`. Se consultó como respaldo la página oficial Google Trends Trending Now México (últimas 24 h) y páginas oficiales de ScienceDaily/NASA. Se identificó “telescopio espacial Nancy Grace Roman” con 500+ búsquedas como señal secundaria, sin forzarla como tema científico.
-- Se añadió un quinto candidato al radar: intercambio energético del viento solar, *The Astrophysical Journal* 1013, 87, publicado 7-dic-2026; página primaria del editor y DOI declarado 10.3847/1538-4357/aeb260. Crossref/resolvedor sigue pendiente.
-- **Segundo cambio ejecutado y verificado:** commit `7f516f0e03ec0cfbbfead807740c4b35f47458e4`; blob de lectura de vuelta `6883fd765444fb11cb028a0ce429d7e254a93e8d`. El radar conserva cinco candidatos y la decisión NO_CREAR_STORYBOARD.
-
-## Vigencia de datos operativos — verificación adicional
-
-Los JSON de `data/` se mantuvieron en solo lectura. Sus cortes no cubren el 9-dic:
-- **Feature:** `data/rotacion.json` termina en 2026-10-31 (27 registros); `data/publicaciones.json` termina en 2026-10-31 (22 registros); `data/temas_del_dia.json` termina en 2026-10-28.
-- **Main:** `data/rotacion.json` termina en 2026-11-21 (39 registros); `data/publicaciones.json` termina en 2026-11-24 (62 registros); `data/temas_del_dia.json` termina en 2026-10-28; `data/horarios.json` declara actualización 2026-11-23.
-- **Implicación:** estos registros no prueban unicidad ni ocupación/liberación de un slot el 9-dic. El storyboard de main del 9-dic tampoco declara `slot_local`. La decisión NO_CREAR_STORYBOARD se mantiene; no se altera ningún JSON de datos.
-
-## Precisión de la propuesta que aparece en main — 2026-12-09
-
-Se inspeccionaron los archivos auxiliares del proyecto `2026-12-09_eliade-ano-nuevo-crea-mundo` en `main`:
-- `metadata.json` declara explícitamente “PROPUESTA — no programar / sin render”; `storyboard.json` dice “PROPUESTA — sin render, sin subir, sin programar”.
-- `guion.md` propone jueves 10-dic-2026 a las 12:00 CDMX. Esa hora no pertenece a las ventanas activas del calendario de main (mañana 06:30–07:30, tarde 16:30–18:00; 23:30 fijo). No existe `fecha_objetivo` ni `slot_local` estructurado; no se declara conflicto exacto de fecha+slot con el 9-dic.
-- Existe `storyboard_montaje.json` (plan textual de ocho escenas), no un MP4 montado. `storyboard.json` y `storyboard_montaje.json` referencian `frames/scene_001.jpg`–`scene_008.jpg` y `export.filename=capsula.mp4`. No hay archivos de esos frames ni `capsula.mp4` dentro de la carpeta del proyecto; tampoco hay carpeta de salida para ese ID.
-- Clasificación adicional: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. No se afirma render, montaje final, programación ni publicación. No tocar ni duplicar la propuesta de main.
-
-## Hallazgo de producción preexistente: Bennu 3-dic en main
-
-La búsqueda por ID en ambas ramas encontró que `2026-12-03_bennu-fosfoesteres` no está aislado en feature:
-- **main/proyectos** y **main/cola/entrada** contienen el mismo storyboard, blob `bc93b433e5cfe9af736c59c9d7ff7121477fe983`.
-- `main/proyectos/2026-12-03_bennu-fosfoesteres/programacion.json` y su copia de cola son idénticas (blob `d8f8260724dca01cb0b0b16fd87ec13bb7b222fd`): YouTube/TikTok, `publish_at=2026-12-03T23:15:00Z` = 17:15 CDMX, ventana `tarde`, estado `programado_para_publicar`. Es una programación previa, no prueba de publicación.
-- La copia feature del mismo ID tiene narración de 147 palabras y `narrative_qa.status=FAIL`, score 43 (blob `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1`); no declara `slot_local`. Por ello se marca **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No se afirma `CONFLICTO_DE_SLOT_ENTRE_RAMAS` como hecho exacto porque falta el slot estructurado en feature; el par de slot queda **CONFLICTO_DE_SLOT_NO_DETERMINABLE**.
-- La entrada de main está anidada bajo `cola/entrada/2026-12-03_bennu-fosfoesteres/`: **NOT_DISPATCHABLE** por el selector de profundidad 1. No se modifica ni se mueve.
-- No existe `cola/estado/2026-12-03_bennu-fosfoesteres.json`: **RECEPCION_GROK_NO_CONFIRMADA**. No se crea estado.
-- No hay `salidas/2026-12-03_bennu-fosfoesteres/`, `frames/scene_001.jpg`–`scene_008.jpg` ni `capsula.mp4` en el árbol para ese proyecto: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**.
-- La búsqueda de `historial_youtube` no devolvió archivo. `data/publicaciones.json` en main llega al 24-nov y no acredita publicación de Bennu. No se infiere si la programación del 3-dic se ejecutó, falló o sigue pendiente.
-- **Decisión:** no redispatchar, no duplicar, no cancelar ni editar. La programación pasada y el resultado de publicación requieren verificación del sistema de publicación por el responsable; hasta entonces se conserva como procesamiento preexistente sin resultado confirmado.
-
-## Revalidación de producción del lote 5–7 nov
-
-Se inspeccionaron de nuevo los 14 sidecars sociales presentes en feature (siete proyectos × Facebook/TikTok), las rutas de `salidas/` en main y los registros de publicación disponibles:
-
-| Proyecto | Facebook | TikTok | YouTube citado en sidecar |
-|---|---|---|---|
-| 2026-11-05_kids-dia-en-venus | PUBLICADO 7-nov 17:58; post `2544385142727016` | PUBLICADO 7-nov 17:00; post `7705488176793652481` | No declarado |
-| 2026-11-05_comida-palomitas | PUBLICADO 8-nov 07:00; post `1167496802382795` | PUBLICADO 8-nov 07:00; post `7705593452003691794` | `zTP5akrGA9M`, sin reconciliación de estado |
-| 2026-11-06_kids-ballena-azul-corazon | PROGRAMADO 11-nov 07:00; sin post_id confirmado | PUBLICADO 11-nov 07:00; post `7705594333574991122` | `wbFrlM2e_YE`, sin reconciliación de estado |
-| 2026-11-06_comida-aguacate-negro | PROGRAMADO 10-nov 07:00; sin post_id confirmado | PUBLICADO 10-nov 07:00; post `7705594217136966920` | `nSS_q2tj2P0`, sin reconciliación de estado |
-| 2026-11-06_inter-ranas-congeladas | PROGRAMADO 9-nov 07:00; sin post_id confirmado | PUBLICADO 9-nov 07:00; post `7705596671807245586` | `UBFuKBU3cx0`, sin reconciliación de estado |
-| 2026-11-06_inter-arena-cantante | PUBLICADO 7-nov 17:58; post `2224920108452190` | PUBLICADO 7-nov 13:30; post `7705502155427368212` | `m4RqQRaz55k` público y `ztIkYcXB91U` descrito como programado 19:00; riesgo de ID antiguo pendiente |
-| 2026-11-07_comida-hielo-caliente | PUBLICADO 11-nov 13:30 según `salidas/facebook.json` | PROGRAMADO 11-nov 13:30; post `7706905447424347393` | `HSgrnejAcaI`; snapshot YouTube: privacyStatus `private`, publishAt `2026-11-11T19:30:00Z` (13:30 CDMX), sin confirmación actual de publicación |
-
-Clasificación de los siete: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No hay entrada plana dispatchable para ninguno; las copias de cola existentes son anidadas o están en bloqueados. Los sidecars referencian MP4 en rutas `/workspace/...` que no forman parte del árbol GitHub; para los siete aplica **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. En Hielo sí existe una carpeta `salidas/` con frames, QA y metadatos, pero no el MP4 binario dentro del árbol.
-
-### Riesgo de IDs de YouTube
-
-- No existe archivo `historial_youtube` en el árbol consultado.
-- `data/publicaciones.json` de main (62 registros, último 24-nov) solo contiene coincidencia para Hielo: `HSgrnejAcaI`. No contiene los IDs de Popcorn, Ballena, Aguacate, Ranas o Arena.
-- El snapshot de Hielo conserva `privacyStatus=private` y `publishAt` pasado; Arena conserva dos IDs, uno público y otro descrito como programado. Los IDs restantes aparecen en sidecars sin un estado YouTube reconciliado.
-- Para los 12 IDs no hay archivos individuales en `cola/estado/`: **RECEPCION_GROK_NO_CONFIRMADA**. La existencia de sidecars, IDs o programación no sustituye el acuse Grok ni permite inferir publicación actual.
-- Los cinco IDs restantes sin sidecars/producción hallada son inter-arboles, rayo globular, huesos de bebé, pulpo y nubes. Sus QA FAIL permanecen bloqueados o solo en proyectos; no se promueven.
-
-No se abrieron cuentas externas ni se modificó, canceló o reprogramó ningún post. El estado de los IDs antiguos que no aparecen en el historial sigue sin poder confirmarse desde el repositorio.
-
-## Paquete nuevo en main: Noctámbulos / Pachita (Issue #17)
-
-Se inspeccionó el encargo abierto #17 (actualizado 8-dic 21:12Z) y se leyeron en frío, por separado, las narraciones concatenadas de ambos storyboards antes de consultar sus metadatos. Las fuentes adjuntas identifican el artículo de Ávalos-Flórez (2025) como análisis de representaciones/testimonios, no como validación clínica.
-
-### Cápsula 1 — `2026-12-08_noctambulos-pachita-01`
-
-- Blob: `8df3b44d51b411e38491de91b4a6da5f56d7ba59`.
-- Lectura en frío: 204 palabras; 6 escenas.
-- **FAIL / 71** — `review_basis=lectura_en_frio_solo_narracion`.
-- Checks: `pregunta_central_reconstruible=true`, `apertura_in_medias_res=true`, `progresion_por_escena=true`, `transiciones_causales=true`, `giro_cientifico_explicado=false`, `limite_evidencia_explicito=false`, `payoff_cierre_apertura=false`.
-- Flags: `GIRO_CIENTIFICO_NO_EXPLICADO`, `LIMITE_EVIDENCIA_NO_HABLADO`, `PAYOFF_INCOMPLETO`, `SEIS_ESCENAS_FUERA_DE_CONTRATO`.
-- La narración abre con una acción concreta, pero el cierre anuncia la cápsula siguiente en vez de pagar la pregunta de apertura. La distinción entre tipos de testimonio aparece, pero no se dice que esos relatos no demuestran eficacia médica.
-
-### Cápsula 2 — `2026-12-08_noctambulos-pachita-02`
-
-- Blob: `0df2d1f4eff05dfa7bcecad260196da287f2e9a2`.
-- Lectura en frío: 196 palabras; 6 escenas.
-- **FAIL / 70** — `review_basis=lectura_en_frio_solo_narracion`.
-- Checks: `pregunta_central_reconstructible=true`, `apertura_in_medias_res=false`, `progresion_por_escena=true`, `transiciones_causales=true`, `giro_cientifico_explicado=false`, `limite_evidencia_explicito=true`, `payoff_cierre_apertura=false`.
-- Flags: `APERTURA_EXPOSITIVA`, `GIRO_CIENTIFICO_NO_EXPLICADO`, `PAYOFF_INCOMPLETO`, `SEIS_ESCENAS_FUERA_DE_CONTRATO`.
-- Declara límites documentales y distingue descripción de comprobación médica, pero el estudio de 2025 solo se menciona: no se explica qué encontró ni cómo cambia la lectura de los testimonios.
-
-### Estado estructural y handoff
-
-- Ambos JSON están en `main/cola/entrada/<project_id>/storyboard.json`, un nivel anidado: **NOT_DISPATCHABLE** por el selector de profundidad 1.
-- Ambos carecen de `narrative_qa`; la revisión independiente anterior se registra aquí porque **main es solo lectura** en este corte. No se escribieron campos QA en main.
-- Ambos declaran seis escenas y `export.filename=capsula.mp4`; no hay frames, MP4, `salidas/<id>/`, `programacion.json` ni publicación para ninguno.
-- No existen `cola/estado/<project_id>.json`: **RECEPCION_GROK_NO_CONFIRMADA**.
-- La voz `Arroyo` coincide con el lock específico del issue #17. No se sustituye por JorgeNeural. El issue pide seis escenas, mientras el contrato maestro vigente pide 7–9; no se altera la decisión editorial en main. El paquete no se promueve ni se monta desde este rol.
-- El issue #17 declara montaje pendiente y prohíbe publicar/programar sin autorización. No se enviaron mensajes a Muse ni se disparó workflow.
-
-## Issues CAPCOT abiertos — corte 9-dic
-
-- **#17 — Noctámbulos/Pachita:** actualizado 8-dic; guiones y fuentes entregados, montaje pendiente. QA frío de ambas narraciones FAIL (ver arriba); no se montó ni se publicó.
-- **#16 — Pendientes Imaginantes 25-nov:** sigue abierto, sin comentarios. Pide 17 MP4, 10 resubidas TikTok y una subida Pancho EN. Son envíos/publicaciones externos; no se ejecutan sin autorización expresa y este run no abrió ni operó cuentas externas.
-- **#11 — Auditoría cuásares:** sigue abierto, 10 comentarios; últimos comentarios del 16-nov enlazan PR #12 y #13 y artefacto `AUDITORIA.md`. No se repitió la auditoría ni se modificó el issue.
-
-## Backlog interdiario adicional en main — 4 a 8 dic
-
-Se inspeccionaron los siete proyectos de main posteriores al último bloque de diciembre, sus `programacion.json`, `metadata.json`, storyboard y rutas de cola/salidas. Main permanece sin cambios.
-
-| Project ID | PublishAt / hora local registrada | QA / estructura | Resultado en árbol |
-|---|---|---|---|
-| 2026-12-04_stanford-carcel | 5-dic 00:00Z / 4-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 211 palabras | Sin cola, frames, MP4 ni salidas. Estado: paquete listo, faltan frames+voz. |
-| 2026-12-05_asch-conformidad | 6-dic 00:00Z / 5-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 195 palabras | Sin cola, frames, MP4 ni salidas; privacidad private. |
-| 2026-12-06_bennu-fosfoesteres | 6-dic 23:15Z / 6-dic 17:15 CDMX | Sin narrative_qa; 6 escenas, 135 palabras | Copia anidada en cola; nota indica que falta montaje FFmpeg+Edge TTS; sin salida. |
-| 2026-12-06_genovese-espectador | 7-dic 00:00Z / 6-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 192 palabras | Sin cola, frames, MP4 ni salidas; privacidad private. |
-| 2026-12-07_diamantes-cuanticos | 7-dic 23:15Z / 7-dic 17:15 CDMX | Sin narrative_qa; 7 escenas, 98 palabras | Copia anidada en cola; estado dice que falta montar MP4; sin salida. |
-| 2026-12-08_corales-extincion | Sin programación válida | Storyboard, fuentes, metadata y programación son texto literal `PLACEHOLDER_*`, no JSON | Copia anidada en cola; **NOT_DISPATCHABLE**, sin fuente utilizable, QA ni medios. |
-| 2026-12-08_tercera-ola | 9-dic 00:00Z / 8-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 192 palabras | Sin cola, frames, MP4 ni salidas; publishAt ya pasó y privacyStatus private. |
-
-### Clasificación común
-
-- Los seis proyectos con `publishAt` quedan **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. Es una programación declarada en metadatos; no prueba que el video exista ni que se haya publicado.
-- No se halló `salidas/<project_id>/`, MP4, video_id, ni archivo `historial_youtube` para esos siete IDs. Los storyboards que declaran `export.filename=capsula.mp4` no tienen el archivo en el árbol: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**.
-- No existen estados individuales en `cola/estado/`: **RECEPCION_GROK_NO_CONFIRMADA**. Los paquetes anidados de Bennu-6, Diamantes y Corales son **NOT_DISPATCHABLE** por el selector de profundidad 1.
-- Ninguno tiene `narrative_qa`; no se hizo una revisión en frío de estos siete porque el corte actual ya había leído metadatos/títulos antes de aislar las narraciones. Para el gate, la revisión independiente sigue ausente: **FAIL / score 0 / REVISION_INDEPENDIENTE_AUSENTE**. No se escribió QA en main.
-- Bennu-6 comparte el DOI `10.1038/s41586-026-11329-2` con Bennu-3 (mismo hallazgo y mismo artículo). Se marca **RIESGO_DE_DUPLICACIÓN_TEMÁTICA**; no se decide ni reescribe el paquete.
-- Tercera Ola tenía publishAt 8-dic 18:00 CDMX, ya pasado al corte. No hay video ID ni registro de publicación; no se infiere si quedó privado, se publicó o falló. No se duplica.
-- Corales permanece **PENDING_SOURCE / PLACEHOLDER_NO_APTO**: no se sustituye el placeholder ni se crea un storyboard desde esta auditoría.
-
-No se activó ningún workflow, no se enviaron payloads y no se alteró programación ni publicación.
-
-## Dos proyectos adicionales de main — 1 y 3 dic
-
-- **2026-12-01_biopykrete-super-hielo:** storyboard en main con 7 escenas, 126 palabras, sin `narrative_qa`, `export.filename=capsula.mp4`; programación `publish_at=2026-12-01T23:15:00Z` (17:15 CDMX), estado `programado_paquete_listo_falta_montar`. Copia anidada en cola, sin MP4 ni salida. **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**, **NOT_DISPATCHABLE**, **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**, **RECEPCION_GROK_NO_CONFIRMADA**. No se declara publicado.
-- **2026-12-03_milgram-obediencia:** storyboard en main con 5 escenas, 197 palabras, sin `narrative_qa`, `export.filename=capsula.mp4`. Existe `publicacion.json` con video ID `OSK4fB6yxM8`, `uploadStatus=uploaded`, `privacyStatus=private`, `publishAt=2026-12-04T00:00:00Z`. El proyecto contiene portadas JPG, pero no MP4 ni carpeta `salidas/<id>/`. No existe `historial_youtube` ni registro coincidente en `data/publicaciones.json` (corte 24-nov). **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR** y **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. El estado actual del video después de su publishAt no puede inferirse del snapshot; no duplicar ni cancelar.
+- Se hizo revisión estática de código/JSON desde GitHub. **No hubo runtime conectado al repositorio**: no se ejecutó `registro_editorial.py`, `validar_storyboard.py`, tests ni `--check-doi`. La lectura de campos no equivale a validación ejecutada ni a Crossref.
+- No se obtuvo listado de ejecuciones/logs de Actions en este corte; queda como limitación explícita.
+- No se hizo revisión de cambios de APIs porque no se aportó evidencia oficial nueva que exigiera actualización.
+- Resultado: **NO PROMOVER / NO REDISPATCHAR**. No existe storyboard del 9-dic en feature, el paquete 9-nov es NOT_DISPATCHABLE y de procesamiento preexistente, y los borradores relevantes conservan bloqueos QA/estructura/DOI. Recepción Grok no confirmada donde falta el estado individual.
