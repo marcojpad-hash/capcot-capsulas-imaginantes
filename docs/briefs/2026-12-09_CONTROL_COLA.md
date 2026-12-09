@@ -178,3 +178,28 @@ Se inspeccionó el encargo abierto #17 (actualizado 8-dic 21:12Z) y se leyeron e
 - **#16 — Pendientes Imaginantes 25-nov:** sigue abierto, sin comentarios. Pide 17 MP4, 10 resubidas TikTok y una subida Pancho EN. Son envíos/publicaciones externos; no se ejecutan sin autorización expresa y este run no abrió ni operó cuentas externas.
 - **#11 — Auditoría cuásares:** sigue abierto, 10 comentarios; últimos comentarios del 16-nov enlazan PR #12 y #13 y artefacto `AUDITORIA.md`. No se repitió la auditoría ni se modificó el issue.
 
+## Backlog interdiario adicional en main — 4 a 8 dic
+
+Se inspeccionaron los siete proyectos de main posteriores al último bloque de diciembre, sus `programacion.json`, `metadata.json`, storyboard y rutas de cola/salidas. Main permanece sin cambios.
+
+| Project ID | PublishAt / hora local registrada | QA / estructura | Resultado en árbol |
+|---|---|---|---|
+| 2026-12-04_stanford-carcel | 5-dic 00:00Z / 4-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 211 palabras | Sin cola, frames, MP4 ni salidas. Estado: paquete listo, faltan frames+voz. |
+| 2026-12-05_asch-conformidad | 6-dic 00:00Z / 5-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 195 palabras | Sin cola, frames, MP4 ni salidas; privacidad private. |
+| 2026-12-06_bennu-fosfoesteres | 6-dic 23:15Z / 6-dic 17:15 CDMX | Sin narrative_qa; 6 escenas, 135 palabras | Copia anidada en cola; nota indica que falta montaje FFmpeg+Edge TTS; sin salida. |
+| 2026-12-06_genovese-espectador | 7-dic 00:00Z / 6-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 192 palabras | Sin cola, frames, MP4 ni salidas; privacidad private. |
+| 2026-12-07_diamantes-cuanticos | 7-dic 23:15Z / 7-dic 17:15 CDMX | Sin narrative_qa; 7 escenas, 98 palabras | Copia anidada en cola; estado dice que falta montar MP4; sin salida. |
+| 2026-12-08_corales-extincion | Sin programación válida | Storyboard, fuentes, metadata y programación son texto literal `PLACEHOLDER_*`, no JSON | Copia anidada en cola; **NOT_DISPATCHABLE**, sin fuente utilizable, QA ni medios. |
+| 2026-12-08_tercera-ola | 9-dic 00:00Z / 8-dic 18:00 CDMX | Sin narrative_qa; 5 escenas, 192 palabras | Sin cola, frames, MP4 ni salidas; publishAt ya pasó y privacyStatus private. |
+
+### Clasificación común
+
+- Los seis proyectos con `publishAt` quedan **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. Es una programación declarada en metadatos; no prueba que el video exista ni que se haya publicado.
+- No se halló `salidas/<project_id>/`, MP4, video_id, ni archivo `historial_youtube` para esos siete IDs. Los storyboards que declaran `export.filename=capsula.mp4` no tienen el archivo en el árbol: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**.
+- No existen estados individuales en `cola/estado/`: **RECEPCION_GROK_NO_CONFIRMADA**. Los paquetes anidados de Bennu-6, Diamantes y Corales son **NOT_DISPATCHABLE** por el selector de profundidad 1.
+- Ninguno tiene `narrative_qa`; no se hizo una revisión en frío de estos siete porque el corte actual ya había leído metadatos/títulos antes de aislar las narraciones. Para el gate, la revisión independiente sigue ausente: **FAIL / score 0 / REVISION_INDEPENDIENTE_AUSENTE**. No se escribió QA en main.
+- Bennu-6 comparte el DOI `10.1038/s41586-026-11329-2` con Bennu-3 (mismo hallazgo y mismo artículo). Se marca **RIESGO_DE_DUPLICACIÓN_TEMÁTICA**; no se decide ni reescribe el paquete.
+- Tercera Ola tenía publishAt 8-dic 18:00 CDMX, ya pasado al corte. No hay video ID ni registro de publicación; no se infiere si quedó privado, se publicó o falló. No se duplica.
+- Corales permanece **PENDING_SOURCE / PLACEHOLDER_NO_APTO**: no se sustituye el placeholder ni se crea un storyboard desde esta auditoría.
+
+No se activó ningún workflow, no se enviaron payloads y no se alteró programación ni publicación.
