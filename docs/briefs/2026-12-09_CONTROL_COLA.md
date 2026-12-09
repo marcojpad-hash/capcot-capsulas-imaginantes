@@ -203,3 +203,8 @@ Se inspeccionaron los siete proyectos de main posteriores al último bloque de d
 - Corales permanece **PENDING_SOURCE / PLACEHOLDER_NO_APTO**: no se sustituye el placeholder ni se crea un storyboard desde esta auditoría.
 
 No se activó ningún workflow, no se enviaron payloads y no se alteró programación ni publicación.
+
+## Dos proyectos adicionales de main — 1 y 3 dic
+
+- **2026-12-01_biopykrete-super-hielo:** storyboard en main con 7 escenas, 126 palabras, sin `narrative_qa`, `export.filename=capsula.mp4`; programación `publish_at=2026-12-01T23:15:00Z` (17:15 CDMX), estado `programado_paquete_listo_falta_montar`. Copia anidada en cola, sin MP4 ni salida. **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**, **NOT_DISPATCHABLE**, **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**, **RECEPCION_GROK_NO_CONFIRMADA**. No se declara publicado.
+- **2026-12-03_milgram-obediencia:** storyboard en main con 5 escenas, 197 palabras, sin `narrative_qa`, `export.filename=capsula.mp4`. Existe `publicacion.json` con video ID `OSK4fB6yxM8`, `uploadStatus=uploaded`, `privacyStatus=private`, `publishAt=2026-12-04T00:00:00Z`. El proyecto contiene portadas JPG, pero no MP4 ni carpeta `salidas/<id>/`. No existe `historial_youtube` ni registro coincidente en `data/publicaciones.json` (corte 24-nov). **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR** y **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. El estado actual del video después de su publishAt no puede inferirse del snapshot; no duplicar ni cancelar.
