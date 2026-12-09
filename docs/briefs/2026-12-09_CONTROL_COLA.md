@@ -114,3 +114,29 @@ La búsqueda por ID en ambas ramas encontró que `2026-12-03_bennu-fosfoesteres`
 - No hay `salidas/2026-12-03_bennu-fosfoesteres/`, `frames/scene_001.jpg`–`scene_008.jpg` ni `capsula.mp4` en el árbol para ese proyecto: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**.
 - La búsqueda de `historial_youtube` no devolvió archivo. `data/publicaciones.json` en main llega al 24-nov y no acredita publicación de Bennu. No se infiere si la programación del 3-dic se ejecutó, falló o sigue pendiente.
 - **Decisión:** no redispatchar, no duplicar, no cancelar ni editar. La programación pasada y el resultado de publicación requieren verificación del sistema de publicación por el responsable; hasta entonces se conserva como procesamiento preexistente sin resultado confirmado.
+
+## Revalidación de producción del lote 5–7 nov
+
+Se inspeccionaron de nuevo los 14 sidecars sociales presentes en feature (siete proyectos × Facebook/TikTok), las rutas de `salidas/` en main y los registros de publicación disponibles:
+
+| Proyecto | Facebook | TikTok | YouTube citado en sidecar |
+|---|---|---|---|
+| 2026-11-05_kids-dia-en-venus | PUBLICADO 7-nov 17:58; post `2544385142727016` | PUBLICADO 7-nov 17:00; post `7705488176793652481` | No declarado |
+| 2026-11-05_comida-palomitas | PUBLICADO 8-nov 07:00; post `1167496802382795` | PUBLICADO 8-nov 07:00; post `7705593452003691794` | `zTP5akrGA9M`, sin reconciliación de estado |
+| 2026-11-06_kids-ballena-azul-corazon | PROGRAMADO 11-nov 07:00; sin post_id confirmado | PUBLICADO 11-nov 07:00; post `7705594333574991122` | `wbFrlM2e_YE`, sin reconciliación de estado |
+| 2026-11-06_comida-aguacate-negro | PROGRAMADO 10-nov 07:00; sin post_id confirmado | PUBLICADO 10-nov 07:00; post `7705594217136966920` | `nSS_q2tj2P0`, sin reconciliación de estado |
+| 2026-11-06_inter-ranas-congeladas | PROGRAMADO 9-nov 07:00; sin post_id confirmado | PUBLICADO 9-nov 07:00; post `7705596671807245586` | `UBFuKBU3cx0`, sin reconciliación de estado |
+| 2026-11-06_inter-arena-cantante | PUBLICADO 7-nov 17:58; post `2224920108452190` | PUBLICADO 7-nov 13:30; post `7705502155427368212` | `m4RqQRaz55k` público y `ztIkYcXB91U` descrito como programado 19:00; riesgo de ID antiguo pendiente |
+| 2026-11-07_comida-hielo-caliente | PUBLICADO 11-nov 13:30 según `salidas/facebook.json` | PROGRAMADO 11-nov 13:30; post `7706905447424347393` | `HSgrnejAcaI`; snapshot YouTube: privacyStatus `private`, publishAt `2026-11-11T19:30:00Z` (13:30 CDMX), sin confirmación actual de publicación |
+
+Clasificación de los siete: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No hay entrada plana dispatchable para ninguno; las copias de cola existentes son anidadas o están en bloqueados. Los sidecars referencian MP4 en rutas `/workspace/...` que no forman parte del árbol GitHub; para los siete aplica **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. En Hielo sí existe una carpeta `salidas/` con frames, QA y metadatos, pero no el MP4 binario dentro del árbol.
+
+### Riesgo de IDs de YouTube
+
+- No existe archivo `historial_youtube` en el árbol consultado.
+- `data/publicaciones.json` de main (62 registros, último 24-nov) solo contiene coincidencia para Hielo: `HSgrnejAcaI`. No contiene los IDs de Popcorn, Ballena, Aguacate, Ranas o Arena.
+- El snapshot de Hielo conserva `privacyStatus=private` y `publishAt` pasado; Arena conserva dos IDs, uno público y otro descrito como programado. Los IDs restantes aparecen en sidecars sin un estado YouTube reconciliado.
+- Para los 12 IDs no hay archivos individuales en `cola/estado/`: **RECEPCION_GROK_NO_CONFIRMADA**. La existencia de sidecars, IDs o programación no sustituye el acuse Grok ni permite inferir publicación actual.
+- Los cinco IDs restantes sin sidecars/producción hallada son inter-arboles, rayo globular, huesos de bebé, pulpo y nubes. Sus QA FAIL permanecen bloqueados o solo en proyectos; no se promueven.
+
+No se abrieron cuentas externas ni se modificó, canceló o reprogramó ningún post. El estado de los IDs antiguos que no aparecen en el historial sigue sin poder confirmarse desde el repositorio.
