@@ -87,3 +87,10 @@ Los cuatro tienen ocho escenas. No se repitió ni sobrescribió `narrative_qa`; 
 - La apertura directa de Google Trends RSS México, ScienceDaily `top/science.xml` y Phys.org RSS devolvió literalmente `URL is not accessible via this tool`. Se consultó como respaldo la página oficial Google Trends Trending Now México (últimas 24 h) y páginas oficiales de ScienceDaily/NASA. Se identificó “telescopio espacial Nancy Grace Roman” con 500+ búsquedas como señal secundaria, sin forzarla como tema científico.
 - Se añadió un quinto candidato al radar: intercambio energético del viento solar, *The Astrophysical Journal* 1013, 87, publicado 7-dic-2026; página primaria del editor y DOI declarado 10.3847/1538-4357/aeb260. Crossref/resolvedor sigue pendiente.
 - **Segundo cambio ejecutado y verificado:** commit `7f516f0e03ec0cfbbfead807740c4b35f47458e4`; blob de lectura de vuelta `6883fd765444fb11cb028a0ce429d7e254a93e8d`. El radar conserva cinco candidatos y la decisión NO_CREAR_STORYBOARD.
+
+## Vigencia de datos operativos — verificación adicional
+
+Los JSON de `data/` se mantuvieron en solo lectura. Sus cortes no cubren el 9-dic:
+- **Feature:** `data/rotacion.json` termina en 2026-10-31 (27 registros); `data/publicaciones.json` termina en 2026-10-31 (22 registros); `data/temas_del_dia.json` termina en 2026-10-28.
+- **Main:** `data/rotacion.json` termina en 2026-11-21 (39 registros); `data/publicaciones.json` termina en 2026-11-24 (62 registros); `data/temas_del_dia.json` termina en 2026-10-28; `data/horarios.json` declara actualización 2026-11-23.
+- **Implicación:** estos registros no prueban unicidad ni ocupación/liberación de un slot el 9-dic. El storyboard de main del 9-dic tampoco declara `slot_local`. La decisión NO_CREAR_STORYBOARD se mantiene; no se altera ningún JSON de datos.
