@@ -78,3 +78,20 @@
 - La lectura de `salidas/<project_id>/` falló con el error literal `UNKNOWN: Action failed` en los tres intentos. Por tanto, **SALIDAS_NO_VERIFICADAS_EN_REPOSITORIO**; no se afirma que no existan salidas.
 - Baldr tiene `publishAt_propuesta` 2026-12-11 12:00 CDMX y el metadata dice expresamente `no programar / sin render`. Es una reserva editorial propuesta para el 11-dic, no una publicación confirmada. La fila 17:15 del resumen es obsoleta; no usarla para asignar slots.
 - No se realizó QA narrativo en frío: no hubo auditor independiente separado. No se escribió `narrative_qa`, no se promovió cola y no se disparó el workflow.
+
+
+## Ampliación documental — 2026-12-10, verificación de fuente primaria
+
+### Candidato 1: elefante de Ali Toyta 2
+
+Se amplió la lectura del artículo completo de Nature y su suplemento; esto mejora la trazabilidad del candidato, pero **no levanta PENDING_CROSSREF** ni autoriza storyboard/slot.
+
+- **OBSERVADO en el artículo primario:** la excavación reporta 513 herramientas líticas talladas mayores de 20 mm, dos percutores, 788 fragmentos de hueso/diente mayores de 10 mm y 26 coprolitos. El conjunto incluye un esqueleto de proboscídeo adulto identificado como *Elephas shungurensis*.
+- **OBSERVADO:** los autores describen 17 secuencias de remontaje de artefactos y nueve remontajes fósiles. Más del 90% de los remontajes líticos presentan menos de 25 cm de desplazamiento vertical. Estos datos respaldan la integridad espacial/temporal del horizonte; no identifican por sí solos la especie de hominino responsable.
+- **OBSERVADO:** las marcas de corte y la distribución de restos/herramientas apoyan acceso a tejidos del cadáver. El artículo interpreta visitas de múltiples individuos o grupos durante el periodo de valor nutricional del cadáver; esa coordinación es interpretación de los autores, no observación directa de identidades ni de una escena concreta.
+- **LÍMITE reforzado:** no afirmar que los homininos mataron al elefante, que fueran necesariamente *Homo*, ni que el conjunto demuestre una cacería. El paper no identifica de forma concluyente al taxón responsable.
+- **Fuente primaria ampliada:** https://www.nature.com/articles/s41586-026-11386-7
+- **DOI editorial confirmado por la página del editor:** 10.1038/s41586-026-11386-7. **Crossref REST/resolvedor independiente:** sigue PENDING; el endpoint consultado no fue accesible en esta sesión. No marcar DOI como verificado por Crossref.
+- **Tendencias:** la consulta actual de Google Trends México (últimas 24 h) muestra principalmente búsquedas deportivas y actualidad general; “virus misterioso” aparece como término emergente, pero no aporta evidencia científica ni un paper primario asociado en esta pasada. No cambia la prioridad científica ni se usa como claim.
+
+**Decisión:** conservar el candidato como PRIORIDAD_ALTA_PARA_INVESTIGACIÓN; no crear storyboard mientras Crossref/resolvedor siga pendiente y no exista slot libre confirmado contra ambas ramas, rotación, cola, estados, salidas y programación.
