@@ -77,3 +77,8 @@ Los siete checks se consignan en este orden: `pregunta_central_reconstruible`, `
 Comprobaciones estructurales leídas del JSON (no equivalen a ejecutar el validador): Baldr 8 escenas/206 palabras/87 s; Estigmas 05 7/198/88; Estigmas 06 7/201/88. Los tres carecen de `narrative_qa`; los tres declaran `export.filename=capsula.mp4` y rutas de frames; solo Baldr contiene el cierre hablado exacto “Esto fue Datos y ociosidades.” Los otros dos no lo contienen. Los tres fallan la compuerta narrativa; no se modifica su texto ni se les atribuye PASS.
 
 **Estado:** lectura en frío ejecutada; escritura de `narrative_qa` no autorizada sobre main; ninguna promoción ni redispatch.
+
+
+### Relectura de integridad del lote 5–7 nov — 06:02 CDMX
+
+Se releyeron desde GitHub los 12 archivos `proyectos/<project_id>/storyboard.json` de la tabla de `docs/briefs/2026-12-09_CONTROL_COLA.md`. Los 12 blob SHA coinciden exactamente con los valores de aquella tabla; no cambió ninguna narración. Por contrato, no se repitió el QA de los dos PASS ni de los diez FAIL. Se conserva el balance 2 PASS / 10 FAIL y las mismas compuertas de estructura, DOI, slot y producción.
