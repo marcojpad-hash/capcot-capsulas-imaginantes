@@ -236,3 +236,19 @@ Se releyeron desde GitHub los contratos operativos, Plan Maestro, Receta, Guía,
 - No se revisaron APIs: no apareció evidencia oficial nueva que requiriera actualización.
 
 **Decisión del corte:** NO PROMOVER / NO REDISPATCHAR. No se crea storyboard 9-dic, no se modifica `data/*.json`, main, workflow, estado Grok ni medios. La recepción sigue sin confirmar donde falta el estado individual.
+
+
+## Reconciliación posterior entre ramas — 2026-12-09, operador
+
+Se corrigió una atribución del run anterior tras comparar el árbol completo de la rama de trabajo con `main`:
+
+- **Rama feature:** HEAD `696f2de39061f90f08dcd5f3e43b59cc1c3697b6`; el árbol recursivo contiene cero rutas `2026-12-09_hotaru-tijeras-mtDNA` y cero storyboards con fecha 9-dic. El inventario vigente de feature no contiene ese paquete.
+- **Main:** HEAD `0ca4321d076ab580a2c12710be803a07dc7eabe2`; sí contiene `proyectos/2026-12-09_hotaru-tijeras-mtDNA/storyboard.json`, `metadata.json` y `programacion.json`. El commit de creación es `6625402004151ae35a8424b466cb474825e6bcfa`, ancestro directo del HEAD de main, no del HEAD de feature. La comparación feature/main devuelve ramas divergidas.
+- **Slot:** `programacion.json` declara 2026-12-09 17:15 CDMX (23:15Z), ventana tarde. Esa hora cae dentro de la ventana activa 16:30–18:00 de main. Se clasifica como ocupación preexistente del slot en main; cualquier segundo paquete de feature para esa misma fecha/hora debe bloquearse como `CONFLICTO_DE_SLOT_ENTRE_RAMAS`. En feature no existe un segundo paquete que promover.
+- **Procesamiento:** el mismo archivo declara `estado=programado_paquete_listo_sin_mp4`, `mp4=false`, `yt_programado=false` y subida TikTok manual. Existe programación/plan de publicación, pero no evidencia de render ni publicación completada: `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no afirmar que el video esté montado o publicado.
+- **Dispatch:** en main, `cola/entrada/2026-12-09_hotaru-tijeras-mtDNA/` contiene únicamente `LEEME.md`; no contiene JSON de storyboard en esa ruta. El workflow de feature busca `cola/entrada/*.json` y el selector manual usa profundidad 1. El paquete de main no es dispatchable por esa ruta y tampoco pertenece a la rama configurada de trabajo.
+- **Recepción:** `cola/estado/2026-12-09_hotaru-tijeras-mtDNA.json` devuelve 404 en main; `cola/estado/` no existe en feature. Estado: **RECEPCION_GROK_NO_CONFIRMADA**.
+- **Medios:** el storyboard de main contiene `asset_filename` en escenas y `export.filename=capsula.mp4`, pero el árbol de main no contiene frames, MP4 ni carpeta de salida para el ID. Estado: **MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO**. No se crean placeholders ni se modifica main.
+- **Compuertas editoriales:** el storyboard de main no aporta `narrative_qa` independiente y contiene rutas de medios en el JSON. No es apto para promover ni para copiar a feature. No se reescribió ni se movió.
+
+**Corrección de atribución:** el run anterior identificó el commit `6625402` como paquete nuevo de la rama feature. La comparación de árboles demuestra que ese commit pertenece a la historia actual de `main`; no está presente en el HEAD de feature. Prevalece la evidencia de los árboles y commits actuales. No se hizo merge, cherry-pick, dispatch, publicación ni modificación de main.
