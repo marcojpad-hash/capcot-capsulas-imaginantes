@@ -41,7 +41,7 @@ Se releyó el inventario de blobs en feature y los 12 SHA coinciden con la audit
 
 No hay storyboard nuevo en feature posterior al radar 10-dic. No se creó `narrative_qa`: no existe en este run una segunda persona/agente revisor que haya hecho una pasada independiente a ciegas. No se atribuye QA frío a la lectura del investigador. Sin revisión independiente real, no hay PASS ni promoción.
 
-Los tres proyectos de main tampoco se autoevalúan aquí. No se cambia narración, claims, decisiones editoriales, estados Grok ni cola.
+Los tres proyectos de main no se autoevaluaron durante el inventario inicial. La pasada narrativa separada se documenta en §7. No se cambia narración, claims, decisiones editoriales, estados Grok ni cola.
 
 ## 5. Decisión de handoff
 
@@ -57,7 +57,7 @@ Los tres proyectos de main tampoco se autoevalúan aquí. No se cambia narració
 
 **PENDIENTE:** auditor independiente distinto del redactor para los storyboards que se quieran promover; validación estructural real y DOI/Crossref cuando corresponda; resolución por Grok/custodio de recepción y procesamiento externo. Ninguno de esos bloqueos autoriza redispatch o duplicación.
 
-## 7. Complemento de lectura narrativa en frío — 2026-12-10, 06:xx CDMX
+## 7. Complemento de lectura narrativa en frío — 2026-12-10, 06:02 CDMX
 
 Se realizó una pasada posterior usando **solo la narración concatenada por escena**, sin título, resumen, arco, notas, metadata ni `narrative_contract`. Los checks se registran aquí como auditoría; no se escribió `narrative_qa` dentro de los storyboards porque estos archivos solo existen en `main`, que permanece en solo lectura, y no existen en la rama autorizada de trabajo. No se promovió ni se copió ningún archivo.
 
