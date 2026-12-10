@@ -1,0 +1,144 @@
+{
+  "project_id": "2026-12-10_piel-mapa-eczema",
+  "title": "El mapa que explica por qué vuelve el eczema",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 82,
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "The Guardian / Nature Medicine",
+    "url": "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
+    "estudio_doi": "10.1038/s41591-026-04738-3",
+    "fecha_publicacion": "2026-12-10",
+    "termino": "mapa piel eczema psoriasis",
+    "fecha_consulta": "2026-12-10"
+  },
+  "estilo_id": "papel_rasgado_capas",
+  "estilo_visual": "Papel rasgado por capas (diorama)",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Steele et al. (2026). Single-cell and spatial transcriptomic atlas of skin pathological niches. Nature Medicine.",
+      "url": "https://doi.org/10.1038/s41591-026-04738-3",
+      "doi": "10.1038/s41591-026-04738-3",
+      "accessed": "2026-12-10",
+      "supports": ["mapa de 3.7 millones de células", "26 nichos", "glándulas sebáceas albergan células T de memoria residente", "glándulas sudoríparas albergan células plasmáticas en eczema"],
+      "ref_display": "Steele 2026 Nat Med"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 8.0,
+      "narration": "Te rascas el mismo lugar otra vez. El eczema vuelve justo ahí.",
+      "on_screen_text": "¿Por qué el mismo lugar?",
+      "visual_description": "Mano rascando piel en diorama de papel rasgado",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + close-up of hand scratching layered paper skin",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "ambiente": "viento",
+      "sfx": ["rascar"]
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Científicos mapearon 3.7 millones de células de piel sana y enferma.",
+      "on_screen_text": "3.7 millones de células",
+      "visual_description": "Atlas molecular en capas de papel",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + molecular map of skin cells as layered paper",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_002.jpg",
+      "ambiente": "viento",
+      "sfx": ["papel"]
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 11.0,
+      "narration": "Encontraron 26 nichos. Dos escondían células inmunes en las glándulas.",
+      "on_screen_text": "26 nichos ocultos",
+      "visual_description": "Glándulas de aceite como bunkers de papel",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + oil glands as secret paper bunkers with white cell clusters",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "ambiente": "viento",
+      "sfx": ["glandula"]
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Las glándulas sebáceas guardan células T de memoria que reactivan la inflamación.",
+      "on_screen_text": "Bunkers de células T",
+      "visual_description": "Células blancas dentro de glándulas de papel",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + white memory T cells hiding in paper oil glands",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "ambiente": "viento",
+      "sfx": ["celulas"]
+    },
+    {
+      "id": "scene_005",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "En el eczema, las glándulas sudoríparas albergan células plasmáticas.",
+      "on_screen_text": "Glándulas sudoríparas",
+      "visual_description": "Glándulas de sudor con células en capas",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + sweat glands with plasma cells in paper layers",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "ambiente": "viento",
+      "sfx": ["sudor"]
+    },
+    {
+      "id": "scene_006",
+      "arc": "cierre_historia",
+      "duration_seconds": 11.0,
+      "narration": "Al parar el medicamento, esas células salen y la enfermedad regresa al mismo sitio.",
+      "on_screen_text": "Regresa al mismo sitio",
+      "visual_description": "Células saliendo de glándulas hacia piel",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + immune cells emerging from paper glands into skin",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_006.jpg",
+      "ambiente": "viento",
+      "sfx": ["emergencia"]
+    },
+    {
+      "id": "scene_007",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 12.0,
+      "narration": "Este atlas es una piedra Rosetta para la piel. ¿Podremos atacar esos bunkers? Esto fue Datos y ociosidades.",
+      "on_screen_text": "Datos y ociosidades",
+      "visual_description": "Atlas abierto de papel como libro",
+      "image_prompt": "layered torn paper collage diorama, deckled paper edges, felt and cardstock textures, muted teal, forest green, ochre and cream, soft side light with depth shadows between layers, vertical 9:16, no text + open paper atlas book of skin niches",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_007.jpg",
+      "ambiente": "viento",
+      "sfx": ["libro"]
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  },
+  "estructura": "historia",
+  "titulo": "¿Por qué vuelve al mismo lugar?"
+}
