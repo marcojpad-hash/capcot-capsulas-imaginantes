@@ -56,3 +56,24 @@ Los tres proyectos de main tampoco se autoevalúan aquí. No se cambia narració
 **EJECUTADO/VERIFICADO:** inventario de árbol de feature y main; reconciliación de los tres proyectos del 10-dic; 404 individual de estados Grok; comprobación de workflow y Actions; revalidación de SHA de los 12 IDs del lote 5–7 nov.
 
 **PENDIENTE:** auditor independiente distinto del redactor para los storyboards que se quieran promover; validación estructural real y DOI/Crossref cuando corresponda; resolución por Grok/custodio de recepción y procesamiento externo. Ninguno de esos bloqueos autoriza redispatch o duplicación.
+
+## 7. Complemento de lectura narrativa en frío — 2026-12-10, 06:xx CDMX
+
+Se realizó una pasada posterior usando **solo la narración concatenada por escena**, sin título, resumen, arco, notas, metadata ni `narrative_contract`. Los checks se registran aquí como auditoría; no se escribió `narrative_qa` dentro de los storyboards porque estos archivos solo existen en `main`, que permanece en solo lectura, y no existen en la rama autorizada de trabajo. No se promovió ni se copió ningún archivo.
+
+Los siete checks se consignan en este orden: `pregunta_central_reconstruible`, `apertura_in_medias_res`, `progresion_por_escena`, `transiciones_causales`, `giro_cientifico_explicado`, `limite_evidencia_explicito`, `payoff_cierre_apertura`.
+
+| Project ID | Checks (T/F) | Score | QA |
+|---|---|---:|---|
+| `2026-12-10_baldr-muerdago-frazer` | T, T, T, T, F, T, F | 71 | **FAIL** |
+| `2026-12-10_tanda2-05_estigmas_dato` | T, T, T, T, F, T, F | 71 | **FAIL** |
+| `2026-12-10_tanda2-06_estigmas_ciencia` | T, F, T, T, T, T, F | 71 | **FAIL** |
+
+**Flags críticas:**
+- Baldr: `GIRO_CIENTIFICO_NO_EXPLICADO`, `PAYOFF_CIERRE_APERTURA_INCOMPLETO`. El relato explica la lectura de Frazer y limita correctamente la evidencia, pero no convierte esa interpretación en un giro científico y la pregunta final no resuelve la apertura.
+- Estigmas 05: `GIRO_CIENTIFICO_NO_EXPLICADO`, `PAYOFF_CIERRE_APERTURA_AUSENTE`. La narración acaba remitiendo a la siguiente cápsula (“Lo vemos en la siguiente cápsula”), por lo que no paga la pregunta del episodio.
+- Estigmas 06: `APERTURA_NO_IN_MEDIAS_RES`, `PAYOFF_CIERRE_APERTURA_INCOMPLETO`. La narración abre con contexto de efeméride, no con una anomalía/acción en curso, y termina con una pregunta nueva sin cerrar la pregunta central.
+
+Comprobaciones estructurales leídas del JSON (no equivalen a ejecutar el validador): Baldr 8 escenas/206 palabras/87 s; Estigmas 05 7/198/88; Estigmas 06 7/201/88. Los tres carecen de `narrative_qa`; los tres declaran `export.filename=capsula.mp4` y rutas de frames; solo Baldr contiene el cierre hablado exacto “Esto fue Datos y ociosidades.” Los otros dos no lo contienen. Los tres fallan la compuerta narrativa; no se modifica su texto ni se les atribuye PASS.
+
+**Estado:** lectura en frío ejecutada; escritura de `narrative_qa` no autorizada sobre main; ninguna promoción ni redispatch.
