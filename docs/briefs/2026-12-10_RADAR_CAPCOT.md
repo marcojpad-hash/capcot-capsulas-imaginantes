@@ -57,7 +57,7 @@
 ## Control de slot y duplicación
 
 - La búsqueda de repositorio encontró proyectos del 10-dic ya existentes: `2026-12-10_baldr-muerdago-frazer` y dos paquetes `2026-12-10_tanda2-05_estigmas_dato` / `2026-12-10_tanda2-06_estigmas_ciencia`. No se duplican.
-- El proyecto Baldr pertenece a la serie Tiempo cíclico y ocupa la ventana de tarde (17:15, según el resumen editorial). Los otros dos paquetes tienen `publish_cdmx` 00:30 y 01:30 en sus metadatos.
+- **Corrección de calendario:** `RESUMEN.md` conserva una fila antigua de 17:15, pero su propia actualización del 28-nov dice que fue reemplazada por la opción B. `PAQUETE_PECAS.md` y `metadata.json` confirman Baldr para **viernes 11-dic, 12:00 CDMX**, en estado `PROPUESTA — no programar / sin render`; es `publishAt_propuesta`, no una publicación confirmada. Para el 10-dic, la misma parrilla reserva Eliade a las 12:00. Los dos paquetes Tanda 2 de estigmas tienen `publish_cdmx` 00:30 y 01:30 en sus metadatos de main.
 - `data/programacion.json` y `data/historial_youtube.json` no existen en la ruta consultada (GitHub 404); no se usan como prueba de hueco.
 - La parrilla vigente consultada no incluye 23:30; por eso no se redacta storyboard ni se marca un slot libre.
 - Estado de este radar: **4 CANDIDATOS / 0 SELECCIONADOS / 0 STORYBOARDS / 0 HANDOFFS**.
@@ -68,3 +68,13 @@
 2. Leer fuentes completas y suplementos de los candidatos priorizados.
 3. Reconstruir rotación, cola, estados Grok, salidas y programación antes de asignar fecha+slot.
 4. Solo entonces redactar storyboard en `proyectos/<project_id>/storyboard.json`; no crear cola ni estados Grok desde investigación.
+
+
+## Auditoría adicional de los paquetes del 10-dic (main, solo lectura)
+
+- Se leyeron los metadatos de `2026-12-10_tanda2-05_estigmas_dato` y `2026-12-10_tanda2-06_estigmas_ciencia`: ambos indican `privacyStatus=private`, `contenido_sintetico=true` y horas `publish_cdmx` 00:30 y 01:30, respectivamente. Se tratan como procesamiento/agenda preexistente: **PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR**. No se copian ni se vuelven a enviar.
+- Para los tres proyectos del 10-dic consultados (`tanda2-05`, `tanda2-06`, `baldr-muerdago-frazer`), `cola/estado/<project_id>.json` devolvió GitHub 404. Registro de auditoría: **RECEPCION_GROK_NO_CONFIRMADA** para cada uno; no se creó ni editó estado Grok.
+- `cola/entrada/<project_id>/storyboard.json` también devolvió 404 en main para esos tres IDs; clasificación de dispatch en esa rama: **NOT_DISPATCHABLE** (no hay paquete en la ruta de entrada consultada). No se infiere recepción desde la presencia de proyectos.
+- La lectura de `salidas/<project_id>/` falló con el error literal `UNKNOWN: Action failed` en los tres intentos. Por tanto, **SALIDAS_NO_VERIFICADAS_EN_REPOSITORIO**; no se afirma que no existan salidas.
+- Baldr tiene `publishAt_propuesta` 2026-12-11 12:00 CDMX y el metadata dice expresamente `no programar / sin render`. Es una reserva editorial propuesta para el 11-dic, no una publicación confirmada. La fila 17:15 del resumen es obsoleta; no usarla para asignar slots.
+- No se realizó QA narrativo en frío: no hubo auditor independiente separado. No se escribió `narrative_qa`, no se promovió cola y no se disparó el workflow.
