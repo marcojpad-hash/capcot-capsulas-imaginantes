@@ -82,3 +82,12 @@ Comprobaciones estructurales leídas del JSON (no equivalen a ejecutar el valida
 ### Relectura de integridad del lote 5–7 nov — 06:02 CDMX
 
 Se releyeron desde GitHub los 12 archivos `proyectos/<project_id>/storyboard.json` de la tabla de `docs/briefs/2026-12-09_CONTROL_COLA.md`. Los 12 blob SHA coinciden exactamente con los valores de aquella tabla; no cambió ninguna narración. Por contrato, no se repitió el QA de los dos PASS ni de los diez FAIL. Se conserva el balance 2 PASS / 10 FAIL y las mismas compuertas de estructura, DOI, slot y producción.
+
+
+### Workflow y logs: relectura de la última Action visible — 06:02 CDMX
+
+- Run `46526348748`, job `142228281231` (`validar`): SUCCESS, 30-nov-2026. Checkout del commit `c4542dd74621a40a99f31a9e04a906bc81674219`; no corresponde a los storyboards del 10-dic.
+- Los pasos completados fueron checkout, configuración de Python, validación textual y comprobación del expediente Kuroshio (`2026-11-18_dato-kuroshio-puente-atmosferico`). El log confirma `production_mode=storyboard_only`, `approved_assets=[]` y `export.render_status=NOT_GENERATED` para ese expediente.
+- El log no contiene `--check-doi` ni `narrative_qa`; por tanto, SUCCESS no acredita DOI/Crossref ni QA narrativo. Tampoco es un dispatch ni un acuse de Grok.
+- El workflow de dispatch mantiene trigger por `cola/entrada/*.json` y selector manual `-maxdepth 1`. Su bloque de webhook es opcional y referencia secretos por nombre; no se inspeccionaron valores ni se infiere si están configurados.
+- No se disparó ni se reintentó ninguna Action.
