@@ -1,0 +1,11 @@
+{
+  "plataforma": ["youtube", "tiktok"],
+  "publish_at": "2026-12-10T23:15:00Z",
+  "ventana": "tarde",
+  "hora_cdmx": "17:15",
+  "caption_tt": "¿Por qué el eczema siempre vuelve al mismo lugar? Un mapa de 3.7 millones de células de piel lo explica: las glándulas esconden células inmunes. #eczema #psoriasis #ciencia #salud",
+  "titulo_yt": "¿Por qué el eczema vuelve al mismo lugar? #Shorts",
+  "privacidad": "private→public a las 17:15 CDMX",
+  "estado": "programado_paquete_listo_falta_montar",
+  "nota": "Sin edge-tts JorgeNeural en este entorno. Paquete completo en proyectos/ y cola/entrada/. Mj sube TikTok desde teléfono."
+}
