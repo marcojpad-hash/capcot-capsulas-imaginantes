@@ -1,0 +1,133 @@
+{
+  "project_id": "2026-12-11_adn-errores-sbs5",
+  "serie": "Datos y ociosidades",
+  "title": "Los errores de reparación que dejan la misma firma en el ADN",
+  "titulo": "¿Por qué se acumula SBS5?",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 85,
+  "estructura": "historia",
+  "estilo_id": "claymation",
+  "estilo_visual": "Claymation / plastilina (propio)",
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-11407-5",
+    "estudio_doi": "10.1038/s41586-026-11407-5",
+    "fecha_publicacion": "2026-12-09",
+    "termino": "SBS5 mutational signature DNA repair errors",
+    "fecha_consulta": "2026-12-11"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Spisak et al. (2026). Nature. Collateral mutagenesis funnels varied DNA damage types into signature SBS5.",
+      "doi": "10.1038/s41586-026-11407-5",
+      "url": "https://doi.org/10.1038/s41586-026-11407-5",
+      "accessed": "2026-12-11",
+      "supports": ["SBS5 arises from collateral errors during DNA repair and TLS near damage sites", "Different damage types funnel into the same SBS5 signature", "Accumulates with age across cell types"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 9.0,
+      "narration": "En casi todas las células se acumula la misma firma de mutaciones. Nadie sabía por qué, hasta ahora.",
+      "on_screen_text": "La firma misteriosa",
+      "visual_description": "plasticine DNA double helix with small clay mutation spots accumulating like stamps on an aging clay cell",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + plasticine DNA double helix with small clay mutation spots accumulating like stamps on an aging clay cell",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "sfx": ["reloj"],
+      "ambiente": "viento"
+    },
+    {
+      "id": "scene_002",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Un estudio de Nature de este mes muestra que SBS5 nace de errores colaterales cuando la célula repara o copia ADN cerca de un daño.",
+      "on_screen_text": "Errores colaterales",
+      "visual_description": "tiny plasticine repair enzymes working on a damaged DNA strand, leaving small clay mistakes nearby",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + tiny plasticine repair enzymes working on a damaged DNA strand, leaving small clay mistakes nearby",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_002.jpg",
+      "sfx": ["pluma"],
+      "ambiente": "viento",
+      "capa": {"tipo": "dato", "valor": "SBS5", "etiqueta": "firma mutacional común", "fuente": "Spisak et al. Nature 2026"}
+    },
+    {
+      "id": "scene_003",
+      "arc": "desarrollo",
+      "duration_seconds": 9.5,
+      "narration": "Distintos daños —humo, luz ultravioleta, quimioterapia— terminan en la misma firma porque el error ocurre cerca, no en el daño original.",
+      "on_screen_text": "Mismo resultado",
+      "visual_description": "plasticine funnel collecting different damage types (smoke cloud, sun rays, chemo vial) into one SBS5 clay stamp",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + plasticine funnel collecting different damage types into one SBS5 clay stamp",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_003.jpg",
+      "sfx": ["reloj"],
+      "ambiente": "lluvia"
+    },
+    {
+      "id": "scene_004",
+      "arc": "desarrollo",
+      "duration_seconds": 10.0,
+      "narration": "Aparece en tumores y en células sanas de pulmón, hígado y piel. Se acumula con la edad.",
+      "on_screen_text": "En todo el cuerpo",
+      "visual_description": "miniature plasticine body with glowing cells in lung, liver and skin showing accumulating mutation dots",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + miniature plasticine body with glowing cells in lung, liver and skin showing accumulating mutation dots",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_004.jpg",
+      "sfx": ["campanas"],
+      "ambiente": "viento",
+      "capa": {"tipo": "mapa", "region": [-100, -80, 15, 35], "puntos": [{"nombre": "estudio global", "lon": -74, "lat": 40}], "titulo": "Datos de células humanas", "fuente": "Spisak et al. 2026"}
+    },
+    {
+      "id": "scene_005",
+      "arc": "cierre_historia",
+      "duration_seconds": 9.0,
+      "narration": "El modelo explica por qué una sola firma aparece en tantos contextos: es el embudo de los errores de reparación.",
+      "on_screen_text": "El embudo de errores",
+      "visual_description": "plasticine scientists looking at a model of DNA with a funnel of errors pouring into a common signature bottle",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + plasticine scientists looking at a model of DNA with a funnel of errors pouring into a common signature bottle",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_005.jpg",
+      "sfx": ["pluma"],
+      "ambiente": "viento"
+    },
+    {
+      "id": "scene_006",
+      "arc": "reflexion_o_pregunta",
+      "duration_seconds": 12.0,
+      "narration": "Entender estos errores abre caminos para ver cómo envejecemos y cómo se forman algunos cánceres. ¿Qué otros embudos esconde el ADN? Esto fue Datos y ociosidades.",
+      "on_screen_text": "¿Qué más esconde?",
+      "visual_description": "reflective plasticine microscope looking at a DNA helix with soft light, tiny question mark clay figure",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + reflective plasticine microscope looking at a DNA helix with soft light, tiny question mark clay figure",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_006.jpg",
+      "sfx": ["olas"],
+      "ambiente": "viento"
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  },
+  "export": {
+    "filename": "capsula.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs": -14
+  }
+}

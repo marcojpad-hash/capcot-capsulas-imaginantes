@@ -1,0 +1,60 @@
+{
+  "project_id": "2026-12-11_adn-errores-sbs5",
+  "serie": "Datos y ociosidades",
+  "title": "Los errores de reparación que dejan la misma firma en el ADN",
+  "titulo": "¿Por qué se acumula SBS5?",
+  "language": "es-MX",
+  "aspect_ratio": "9:16",
+  "target_duration_seconds": 85,
+  "estructura": "historia",
+  "estilo_id": "claymation",
+  "estilo_visual": "Claymation / plastilina (propio)",
+  "trend_source": {
+    "tipo": "noticia_cientifica",
+    "medio": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-11407-5",
+    "estudio_doi": "10.1038/s41586-026-11407-5",
+    "fecha_publicacion": "2026-12-09",
+    "termino": "SBS5 mutational signature DNA repair errors",
+    "fecha_consulta": "2026-12-11"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "es-MX-JorgeNeural",
+    "rate": "+7%",
+    "pitch": "-2Hz",
+    "pad_seconds": 0.3,
+    "modo_pausas": "continuo"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "cita_corta": "Spisak et al. (2026). Nature. Collateral mutagenesis funnels varied DNA damage types into signature SBS5.",
+      "doi": "10.1038/s41586-026-11407-5",
+      "url": "https://doi.org/10.1038/s41586-026-11407-5",
+      "accessed": "2026-12-11",
+      "supports": ["SBS5 arises from collateral errors during DNA repair and TLS near damage sites", "Different damage types funnel into the same SBS5 signature", "Accumulates with age across cell types"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "arc": "hook_medias_res",
+      "duration_seconds": 9.0,
+      "narration": "En casi todas las células se acumula la misma firma de mutaciones. Nadie sabía por qué, hasta ahora.",
+      "on_screen_text": "La firma misteriosa",
+      "visual_description": "plasticine DNA double helix with small clay mutation spots accumulating like stamps on an aging clay cell",
+      "image_prompt": "claymation stop-motion scene, plasticine characters and set with visible fingerprints, soft studio lighting, miniature handmade props, vertical 9:16, no text + plasticine DNA double helix with small clay mutation spots accumulating like stamps on an aging clay cell",
+      "source_ids": ["SRC-001"],
+      "asset_filename": "frames/scene_001.jpg",
+      "sfx": ["reloj"],
+      "ambiente": "viento"
+    }
+  ],
+  "cortinilla_fuentes": {
+    "duration_seconds": 6,
+    "titulo": "Fuentes",
+    "aviso": "Imágenes generadas con IA. Voz sintética. Audio sintetizado.",
+    "firma": "Datos y ociosidades · @datosyociosidades"
+  }
+}
