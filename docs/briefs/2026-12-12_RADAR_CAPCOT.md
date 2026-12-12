@@ -60,3 +60,32 @@
 - **Fuentes:** se priorizaron páginas editoriales/institucionales y artículos primarios cuando fueron accesibles. La fuente secundaria de baterías se usa solo para descubrir el candidato, no para cerrar claims.
 - **Slot:** no crear storyboard para 2026-12-12; cuatro proyectos de esa fecha ya constan en `main`. El radar no ocupa slot.
 - **Estado:** radar documental creado; ningún storyboard, QA, handoff, workflow, medio, publicación o programación generado.
+
+
+## Addendum de verificación — 2026-12-12 12:00 CDMX
+
+Esta sección actualiza únicamente el estado de fuentes; no cambia selección, slot ni autorización editorial.
+
+### Candidato lunar — DOI y artículo primario recuperados
+- **OBSERVADO / CROSSREF VERIFICADO:** Crossref devuelve registro journal-article para Nypaver y Morgan, “Constraining the Distribution and Evolution of Surface Rock Populations Across the Lunar Maria”, *Geophysical Research Letters*, DOI `10.1029/2026gl122906`, publicado en línea el 7-dic-2026; volumen 53, número 23. El registro incluye resumen y enlace del editor AGU/Wiley.
+- **URL del registro:** https://api.crossref.org/works/10.1029/2026GL122906
+- **URL editorial registrada:** https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122906
+- **Corrección de estado:** el candidato 3 deja de estar `PENDING_SOURCE` para identificación bibliográfica/DOI. El artículo primario está localizado y su resumen es accesible; lectura del texto completo y evaluación metodológica siguen pendientes. No se convierte en storyboard porque el slot 2026-12-12 está ocupado en main.
+- **Límite de claim:** el resumen atribuye dos correlaciones entre densidad de rocas y edad superficial, relacionadas con variaciones del flujo de impactos; no autoriza narrar como hecho demostrado que el bombardeo cesó exactamente hace 3,500 millones de años. NASA lo formula como posible pista.
+
+### Candidato de baterías — corrección de cronología y fuente
+- La página institucional de Chalmers confirma el título, autores, revista *Joule*, volumen 11, artículo 102758 y DOI `10.1016/j.joule.2026.102758`. Sin embargo, la ficha de Chalmers lo etiqueta como artículo de **2027**, aunque su DOI contiene 2026 y su última actualización figura 30-nov-2026.
+- **Estado:** mantener `PENDING_CROSSREF` y no presentarlo como publicación del 11-dic-2026 hasta resolver la discrepancia de año/fecha en el registro editorial/Crossref. La fuente secundaria usada para descubrirlo no cierra esa compuerta.
+- **Fuente institucional:** https://research.chalmers.se/en/publication/555128
+
+### DOI restantes
+- Los endpoints Crossref consultados para `10.1098/rspb.2026.1068` y `10.1016/j.joule.2026.102758` no fueron accesibles desde esta interfaz (error de apertura del endpoint); no se marca Crossref verificado por inferencia a partir del DOI editorial.
+- Para el estudio de larvas, INRAE sí enlaza el DOI y da la referencia completa del artículo primario, pero el estado Crossref permanece pendiente hasta una respuesta verificable del registro.
+
+### Fuentes consultadas en este addendum
+- NASA Science, 10-dic-2026: https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/
+- Crossref, registro lunar: https://api.crossref.org/works/10.1029/2026GL122906
+- Chalmers, ficha del artículo de baterías: https://research.chalmers.se/en/publication/555128
+- INRAE, comunicado de larvas y vinificación, 9-dic-2026: https://www.inrae.fr/en/news/importance-fly-larvae-winemaking
+
+**Resultado operativo:** investigación bibliográfica ampliada y estado de fuentes corregido; no se creó storyboard ni se ocupó un slot, no se ejecutó workflow, no se generaron medios ni se publicó.
